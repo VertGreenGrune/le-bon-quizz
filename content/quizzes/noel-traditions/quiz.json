@@ -1,0 +1,373 @@
+{
+  "title": "Noël — traditions, légendes et histoires (très difficile)",
+  "description": "20 questions très difficiles sur les traditions de Noël du monde entier, les légendes et l’histoire de la fête : saint Nicolas, les ogres islandais, le Caga Tió, Hans Trapp, la trêve des balais norvégienne…",
+  "theme": "christmas",
+  "questions": [
+    {
+      "type": "PIN",
+      "text": "📍 Touchez sur la carte la ville dont saint Nicolas, le vrai, était l’évêque au IVe siècle.",
+      "imageUrl": "images/world-map.jpg",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "zone": {
+        "x": 0.5833,
+        "y": 0.2986,
+        "radius": 0.02
+      },
+      "explanation": "Myre, en Lycie (aujourd’hui Demre, en Turquie). Saint Nicolas y fut évêque au IVe siècle ; sa générosité envers les pauvres est à l’origine de la tradition des cadeaux."
+    },
+    {
+      "type": "MCQ",
+      "text": "Où reposent aujourd’hui la plupart des reliques de saint Nicolas ?",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "choices": [
+        {
+          "text": "Myre",
+          "isCorrect": false
+        },
+        {
+          "text": "Bari",
+          "isCorrect": true
+        },
+        {
+          "text": "Saint-Nicolas-de-Port",
+          "isCorrect": false
+        },
+        {
+          "text": "Constantinople",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "À Bari, en Italie : des marins de la ville les ont emportées de Myre en 1087. Saint-Nicolas-de-Port, en Lorraine, garde une phalange du saint, rapportée peu après."
+    },
+    {
+      "type": "TYPE_ANSWER",
+      "text": "En Alsace, quel personnage sombre, tiré d’un chevalier brigand du XVe siècle, effraie les enfants pas sages ?",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "acceptedAnswers": ["Hans Trapp", "Hanstrapp"],
+      "typoTolerance": true,
+      "explanation": "Hans Trapp, inspiré de Hans von Trotha, un chevalier qui terrorisa la région de Wissembourg à la fin du XVe siècle. Il est l’équivalent alsacien du Père Fouettard."
+    },
+    {
+      "type": "TRUE_FALSE",
+      "text": "Vrai ou faux : c’est Coca-Cola qui a inventé le Père Noël habillé en rouge.",
+      "timeLimitSec": 15,
+      "basePoints": 1000,
+      "choices": [
+        {
+          "text": "Vrai",
+          "isCorrect": false
+        },
+        {
+          "text": "Faux",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Faux. Le Père Noël en rouge existait bien avant : on le voit dès la fin du XIXe siècle, par exemple dans les dessins de Thomas Nast. Les publicités de Haddon Sundblom pour Coca-Cola, à partir de 1931, ont surtout fixé son image."
+    },
+    {
+      "type": "MCQ",
+      "text": "En Catalogne, le Caga Tió est…",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "choices": [
+        {
+          "text": "Un âne qui porte les cadeaux des Rois mages",
+          "isCorrect": false
+        },
+        {
+          "text": "Un ogre qui enlève les enfants désobéissants",
+          "isCorrect": false
+        },
+        {
+          "text": "Un gâteau en forme de bûche fourré aux figues",
+          "isCorrect": false
+        },
+        {
+          "text": "Une bûche qu’on frappe avec un bâton pour qu’elle « fasse » des cadeaux",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Une bûche avec un visage et une couverture, que les enfants nourrissent pendant l’Avent. À Noël, ils la frappent avec un bâton en chantant pour qu’elle « fasse caca » des friandises !"
+    },
+    {
+      "type": "SLIDER",
+      "text": "En quelle année est paru le poème « A Visit from St. Nicholas », qui a donné au Père Noël ses huit rennes ?",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "slider": {
+        "step": 1,
+        "min": 1780,
+        "max": 1840,
+        "correct": 1823,
+        "margin": 5
+      },
+      "explanation": "En 1823, sans nom d’auteur, dans le journal Troy Sentinel (New York). Il est attribué à Clement Clarke Moore. C’est lui qui nomme les huit rennes, dont Donner et Blitzen."
+    },
+    {
+      "type": "MATCH",
+      "text": "Associer 🎁 Reliez chaque pays à celui ou celle qui apporte les cadeaux.",
+      "timeLimitSec": 45,
+      "basePoints": 1000,
+      "pairs": [
+        {
+          "left": {
+            "text": "Italie"
+          },
+          "right": {
+            "text": "La Befana"
+          }
+        },
+        {
+          "left": {
+            "text": "Russie"
+          },
+          "right": {
+            "text": "Ded Moroz (Grand-père Gel)"
+          }
+        },
+        {
+          "left": {
+            "text": "Pays-Bas"
+          },
+          "right": {
+            "text": "Sinterklaas"
+          }
+        },
+        {
+          "left": {
+            "text": "Islande"
+          },
+          "right": {
+            "text": "Les 13 garçons de Noël"
+          }
+        },
+        {
+          "left": {
+            "text": "Espagne"
+          },
+          "right": {
+            "text": "Les Rois mages"
+          }
+        }
+      ],
+      "explanation": "La Befana est une vieille sorcière qui passe la nuit du 5 au 6 janvier ; Ded Moroz vient avec sa petite-fille Snegourotchka ; Sinterklaas arrive en bateau début décembre ; en Espagne, les cadeaux arrivent le 6 janvier avec les Rois mages."
+    },
+    {
+      "type": "BLUFF",
+      "text": "Mytho ! 🤥 En Islande, l’un des 13 garçons de Noël s’appelle Kertasníkir. Qu’est-ce qu’il vole dans les maisons ?",
+      "timeLimitSec": 45,
+      "basePoints": 1000,
+      "truth": "Des bougies",
+      "voteTimeSec": 20,
+      "explanation": "Des bougies (son nom veut dire « le quémandeur de bougies »). Ses frères volent le skyr, les saucisses, raclent les casseroles ou espionnent par les fenêtres."
+    },
+    {
+      "type": "ORDER",
+      "text": "Remettez ces moments de l’histoire de Noël dans l’ordre chronologique.",
+      "timeLimitSec": 40,
+      "basePoints": 1000,
+      "items": [
+        "Le 25 décembre est noté comme fête de la Nativité à Rome",
+        "Des sapins de Noël sont mentionnés dans les comptes de Sélestat",
+        "Henry Cole fait imprimer la première carte de Noël",
+        "Premier sapin illuminé à l’électricité, à New York",
+        "Le NORAD suit le Père Noël pour la première fois"
+      ],
+      "explanation": "Rome en 336 (dans le calendrier dit « Chronographe de 354 »), Sélestat en 1521, la carte de Henry Cole en 1843, le sapin d’Edward H. Johnson, associé d’Edison, en 1882, et le NORAD (alors CONAD) en 1955, à cause d’une erreur de numéro de téléphone dans une publicité."
+    },
+    {
+      "type": "TYPE_ANSWER",
+      "text": "🔔 Buzzer ! Quel démon cornu, armé de verges, accompagne saint Nicolas en Autriche et en Bavière pour punir les enfants ?",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "acceptedAnswers": ["Krampus", "Le Krampus"],
+      "typoTolerance": true,
+      "buzzer": true,
+      "explanation": "Le Krampus. La veille de la Saint-Nicolas, le 5 décembre, des hommes déguisés en Krampus défilent dans les rues lors des « Krampuslauf »."
+    },
+    {
+      "type": "MCQ",
+      "text": "Lesquels de ces desserts font partie des 13 desserts de Noël en Provence ? (Plusieurs bonnes réponses)",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "choices": [
+        {
+          "text": "La pompe à l’huile",
+          "isCorrect": true
+        },
+        {
+          "text": "La bûche de Noël",
+          "isCorrect": false
+        },
+        {
+          "text": "Le nougat noir",
+          "isCorrect": true
+        },
+        {
+          "text": "La galette des rois",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "La pompe à l’huile et les nougats blanc et noir en font partie, avec les « mendiants » (figues, amandes, noix, raisins secs), les dattes et les fruits. La galette est pour l’Épiphanie, la bûche n’est pas provençale."
+    },
+    {
+      "type": "WAGER",
+      "text": "Paris 💰 Dans « The Twelve Days of Christmas », combien de cadeaux la bien-aimée reçoit-elle en tout ?",
+      "timeLimitSec": 30,
+      "basePoints": 1000,
+      "wager": {
+        "correct": 364,
+        "unit": "cadeaux"
+      },
+      "betTimeSec": 20,
+      "explanation": "364 : chaque jour, tous les cadeaux des jours d’avant reviennent (1 perdrix, puis 2 tourterelles et 1 perdrix…). Soit presque un cadeau par jour de l’année !"
+    },
+    {
+      "type": "BLUFF",
+      "text": "Mytho ! 🤥 En Norvège, quel objet cache-t-on la veille de Noël pour que les sorcières ne le volent pas ?",
+      "timeLimitSec": 45,
+      "basePoints": 1000,
+      "truth": "Les balais",
+      "voteTimeSec": 20,
+      "explanation": "Les balais ! Selon la vieille croyance, les sorcières sortaient la nuit de Noël et volaient les balais pour voler dessus. Beaucoup de Norvégiens les cachent encore."
+    },
+    {
+      "type": "POINTLESS",
+      "text": "Pas évident ! 💎 Citez un des rennes du Père Noël (le plus rare possible).",
+      "timeLimitSec": 30,
+      "basePoints": 1000,
+      "items": [
+        "Rudolph|Rodolphe|Rudolf",
+        "Dasher|Tornade|Fougueux",
+        "Dancer|Danseur|Danseuse",
+        "Prancer|Furie|Caracoleur",
+        "Vixen|Fringant|Fringante|Renarde",
+        "Comet|Comète",
+        "Cupid|Cupidon",
+        "Donner|Donder|Tonnerre",
+        "Blitzen|Éclair"
+      ],
+      "typoTolerance": true,
+      "explanation": "Les huit rennes du poème de 1823 sont Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donder et Blitzen. Rudolph, au nez rouge, n’arrive qu’en 1939, dans un livret des magasins Montgomery Ward."
+    },
+    {
+      "type": "MCQ",
+      "text": "« Douce nuit » a été joué pour la première fois en 1818 à Oberndorf, en Autriche. Avec quel instrument ?",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "choices": [
+        {
+          "text": "L’orgue",
+          "isCorrect": false
+        },
+        {
+          "text": "Le violon",
+          "isCorrect": false
+        },
+        {
+          "text": "La guitare",
+          "isCorrect": true
+        },
+        {
+          "text": "La harpe",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "La guitare : le prêtre Joseph Mohr avait écrit le texte, l’instituteur Franz Xaver Gruber composa la musique pour deux voix et guitare. La légende dit que l’orgue de l’église était en panne."
+    },
+    {
+      "type": "TRUE_FALSE",
+      "text": "Vrai ou faux : au XVIIe siècle, le Parlement anglais, dominé par les puritains, a interdit les fêtes de Noël.",
+      "timeLimitSec": 15,
+      "basePoints": 1000,
+      "choices": [
+        {
+          "text": "Vrai",
+          "isCorrect": true
+        },
+        {
+          "text": "Faux",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Vrai : une ordonnance de juin 1647 supprime Noël, jugé trop païen et trop festif. Il a fallu attendre le retour du roi Charles II, en 1660, pour que la fête revienne."
+    },
+    {
+      "type": "SLIDER",
+      "text": "En quelle année le bouc de Gävle, géant de paille dressé chaque année en Suède, est-il apparu pour la première fois ?",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "slider": {
+        "step": 1,
+        "min": 1930,
+        "max": 1980,
+        "correct": 1966,
+        "margin": 3
+      },
+      "explanation": "En 1966. Il a été brûlé dès la première année, et des dizaines de fois depuis : le voir survivre jusqu’au Nouvel An est devenu un événement."
+    },
+    {
+      "type": "PIN",
+      "text": "📍 Touchez sur la carte la ville où se trouve le « village officiel du Père Noël », sur le cercle polaire.",
+      "imageUrl": "images/world-map.jpg",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "zone": {
+        "x": 0.5714,
+        "y": 0.1306,
+        "radius": 0.025
+      },
+      "explanation": "Rovaniemi, en Laponie finlandaise. Le village du Père Noël est construit sur le cercle polaire arctique ; une ligne blanche au sol montre où il passe."
+    },
+    {
+      "type": "DRAW",
+      "text": "Dessine-moi ✏️ Une tradition de Noël (à faire deviner !)",
+      "timeLimitSec": 90,
+      "basePoints": 1000,
+      "words": [
+        "bûche",
+        "crèche",
+        "couronne de l’Avent",
+        "sabot",
+        "chaussette",
+        "gui",
+        "houx",
+        "traîneau",
+        "santon",
+        "calendrier de l’Avent",
+        "étoile",
+        "boule de Noël"
+      ]
+    },
+    {
+      "type": "MCQ",
+      "text": "Finale 🏆 Les 13 garçons de Noël islandais ont pour mère une ogresse mangeuse d’enfants. Comment s’appelle-t-elle ?",
+      "timeLimitSec": 25,
+      "basePoints": 2000,
+      "choices": [
+        {
+          "text": "Grýla",
+          "isCorrect": true
+        },
+        {
+          "text": "Leppalúði",
+          "isCorrect": false
+        },
+        {
+          "text": "Jólakötturinn",
+          "isCorrect": false
+        },
+        {
+          "text": "Perchta",
+          "isCorrect": false
+        }
+      ],
+      "auction": true,
+      "auctionTopic": "Les ogres de Noël",
+      "explanation": "Grýla. Leppalúði est son mari, Jólakötturinn son chat géant, qui mange ceux qui n’ont pas reçu de vêtement neuf pour Noël. Perchta est une sorcière des Alpes."
+    }
+  ]
+}

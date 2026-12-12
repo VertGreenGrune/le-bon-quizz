@@ -1,0 +1,404 @@
+{
+  "title": "Les grands films de Noël — classiques et histoires d’amour",
+  "description": "20 questions sur les grands films de Noël : Maman, j’ai raté l’avion, La vie est belle, Le Père Noël est une ordure, Elfe… et les histoires d’amour des fêtes, de Love Actually à The Holiday.",
+  "theme": "christmas",
+  "questions": [
+    {
+      "type": "MCQ",
+      "text": "Dans « Maman, j’ai raté l’avion » (1990), où la famille McCallister part-elle en vacances, en oubliant Kevin ?",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "choices": [
+        {
+          "text": "Londres",
+          "isCorrect": false
+        },
+        {
+          "text": "Paris",
+          "isCorrect": true
+        },
+        {
+          "text": "Rome",
+          "isCorrect": false
+        },
+        {
+          "text": "Miami",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "À Paris. Dans le deuxième film, en 1992, la famille part à Miami et Kevin se retrouve seul à New York."
+    },
+    {
+      "type": "TYPE_ANSWER",
+      "text": "Dans « Love Actually », Billy Mack chante « Christmas Is All Around ». Quel est le titre de la chanson d’origine ?",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "acceptedAnswers": ["Love Is All Around"],
+      "typoTolerance": true,
+      "explanation": "« Love Is All Around », des Troggs (1967), reprise par Wet Wet Wet en 1994 pour « Quatre mariages et un enterrement », un autre film de Richard Curtis."
+    },
+    {
+      "type": "MATCH",
+      "text": "Associer 💞 Reliez chaque comédie romantique des fêtes à son couple.",
+      "timeLimitSec": 45,
+      "basePoints": 1000,
+      "pairs": [
+        {
+          "left": {
+            "text": "Love Actually"
+          },
+          "right": {
+            "text": "Hugh Grant et Martine McCutcheon"
+          }
+        },
+        {
+          "left": {
+            "text": "The Holiday"
+          },
+          "right": {
+            "text": "Cameron Diaz et Jude Law"
+          }
+        },
+        {
+          "left": {
+            "text": "Un amour à New York"
+          },
+          "right": {
+            "text": "John Cusack et Kate Beckinsale"
+          }
+        },
+        {
+          "left": {
+            "text": "Last Christmas"
+          },
+          "right": {
+            "text": "Emilia Clarke et Henry Golding"
+          }
+        },
+        {
+          "left": {
+            "text": "Quand Harry rencontre Sally"
+          },
+          "right": {
+            "text": "Billy Crystal et Meg Ryan"
+          }
+        }
+      ],
+      "explanation": "Un amour à New York (« Serendipity », 2001) commence par une rencontre pendant les achats de Noël. Quand Harry rencontre Sally se termine sur la déclaration d’Harry le soir du Nouvel An."
+    },
+    {
+      "type": "SLIDER",
+      "text": "En quelle année est sorti « La vie est belle » (« It’s a Wonderful Life ») de Frank Capra, avec James Stewart ?",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "slider": {
+        "step": 1,
+        "min": 1930,
+        "max": 1990,
+        "correct": 1946,
+        "margin": 2
+      },
+      "explanation": "En 1946. Ce fut un échec au cinéma ; il est devenu un classique quand les télévisions américaines l’ont diffusé chaque Noël, à partir des années 1970."
+    },
+    {
+      "type": "MCQ",
+      "text": "Dans « La vie est belle », que se passe-t-il chaque fois qu’une cloche sonne ?",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "choices": [
+        {
+          "text": "Un vœu est exaucé",
+          "isCorrect": false
+        },
+        {
+          "text": "Un mort revient sur Terre",
+          "isCorrect": false
+        },
+        {
+          "text": "Il se met à neiger",
+          "isCorrect": false
+        },
+        {
+          "text": "Un ange gagne ses ailes",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Un ange gagne ses ailes, comme le dit la petite Zuzu à la fin. Clarence, l’ange gardien de George Bailey, gagne enfin les siennes."
+    },
+    {
+      "type": "BLUFF",
+      "text": "Mytho ! 🤥 Dans « Love Actually », quel instrument le petit Sam apprend-il pour impressionner Joanna ?",
+      "timeLimitSec": 45,
+      "basePoints": 1000,
+      "truth": "La batterie",
+      "voteTimeSec": 20,
+      "explanation": "La batterie : il joue avec Joanna, qui chante « All I Want for Christmas Is You », au spectacle de Noël de l’école."
+    },
+    {
+      "type": "TRUE_FALSE",
+      "text": "Vrai ou faux : « Piège de cristal » (« Die Hard ») se déroule pendant la fête de Noël d’une entreprise.",
+      "timeLimitSec": 15,
+      "basePoints": 1000,
+      "choices": [
+        {
+          "text": "Vrai",
+          "isCorrect": true
+        },
+        {
+          "text": "Faux",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Vrai : John McClane rejoint sa femme à la fête de Noël de la société Nakatomi, à Los Angeles, le 24 décembre. D’où le grand débat : est-ce un film de Noël ?"
+    },
+    {
+      "type": "ORDER",
+      "text": "Remettez ces films dans l’ordre de leur sortie.",
+      "timeLimitSec": 40,
+      "basePoints": 1000,
+      "items": [
+        "La vie est belle",
+        "Miracle sur la 34e rue",
+        "Le Père Noël est une ordure",
+        "Maman, j’ai raté l’avion",
+        "L’Étrange Noël de Monsieur Jack",
+        "Love Actually"
+      ],
+      "explanation": "1946, 1947, 1982, 1990, 1993 et 2003."
+    },
+    {
+      "type": "TYPE_ANSWER",
+      "text": "🔔 Buzzer ! Dans « Le Père Noël est une ordure », quel personnage joue Christian Clavier ?",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "acceptedAnswers": ["Katia"],
+      "typoTolerance": true,
+      "buzzer": true,
+      "explanation": "Katia, le travesti dépressif qui débarque à SOS Détresse Amitié. La pièce de la troupe du Splendid a été créée en 1979, le film est sorti en 1982."
+    },
+    {
+      "type": "MCQ",
+      "text": "Dans « Love Actually », comment Mark déclare-t-il son amour à Juliet, devant sa porte ?",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "choices": [
+        {
+          "text": "Avec des pancartes écrites à la main",
+          "isCorrect": true
+        },
+        {
+          "text": "Avec une chanson à la guitare",
+          "isCorrect": false
+        },
+        {
+          "text": "Avec une lettre glissée sous la porte",
+          "isCorrect": false
+        },
+        {
+          "text": "Avec une vidéo sur un ordinateur",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Avec des pancartes, pendant qu’une chorale de Noël joue sur un poste de radio, pour que le mari de Juliet, son meilleur ami, ne se doute de rien. « Pour moi, tu es parfaite. »"
+    },
+    {
+      "type": "PIN",
+      "text": "📍 Dans « The Holiday », Iris (Kate Winslet) prête sa maison. Touchez le pays où se trouve son cottage.",
+      "imageUrl": "images/world-map.jpg",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "zone": {
+        "x": 0.4989,
+        "y": 0.215,
+        "radius": 0.02
+      },
+      "explanation": "L’Angleterre : le petit cottage de Rosehill est dans le Surrey. Amanda, elle, vit à Los Angeles. Le cottage a été construit exprès pour le film."
+    },
+    {
+      "type": "WAGER",
+      "text": "Paris 💰 Combien de minutes dure « Love Actually » ?",
+      "timeLimitSec": 30,
+      "basePoints": 1000,
+      "wager": {
+        "correct": 135,
+        "unit": "minutes"
+      },
+      "betTimeSec": 20,
+      "explanation": "135 minutes, soit 2 h 15. Richard Curtis a dû couper plusieurs histoires au montage, dont une en Afrique."
+    },
+    {
+      "type": "POINTLESS",
+      "text": "Pas évident ! 💎 Citez un acteur ou une actrice de « Love Actually » (le plus rare possible).",
+      "timeLimitSec": 30,
+      "basePoints": 1000,
+      "items": [
+        "Hugh Grant|Grant",
+        "Colin Firth|Firth",
+        "Emma Thompson|Thompson",
+        "Alan Rickman|Rickman",
+        "Keira Knightley|Knightley",
+        "Liam Neeson|Neeson",
+        "Bill Nighy|Nighy",
+        "Laura Linney|Linney",
+        "Martine McCutcheon|McCutcheon",
+        "Andrew Lincoln|Lincoln",
+        "Chiwetel Ejiofor|Ejiofor",
+        "Rowan Atkinson|Atkinson",
+        "Thomas Brodie-Sangster|Thomas Sangster|Brodie-Sangster",
+        "Kris Marshall",
+        "Martin Freeman|Freeman",
+        "Joanna Page",
+        "Billy Bob Thornton|Thornton",
+        "Lúcia Moniz|Lucia Moniz|Moniz",
+        "Heike Makatsch|Makatsch",
+        "Rodrigo Santoro|Santoro",
+        "January Jones",
+        "Elisha Cuthbert|Cuthbert",
+        "Denise Richards",
+        "Claudia Schiffer|Schiffer",
+        "Gregor Fisher",
+        "Shannon Elizabeth"
+      ],
+      "typoTolerance": true,
+      "explanation": "Le film compte plus de 20 rôles importants. Rowan Atkinson y joue le vendeur de bijoux qui emballe le collier… beaucoup trop lentement."
+    },
+    {
+      "type": "MCQ",
+      "text": "Dans « Miracle sur la 34e rue » (1947), dans quel grand magasin Kris Kringle est-il embauché comme Père Noël ?",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "choices": [
+        {
+          "text": "Gimbels",
+          "isCorrect": false
+        },
+        {
+          "text": "Macy’s",
+          "isCorrect": true
+        },
+        {
+          "text": "Bloomingdale’s",
+          "isCorrect": false
+        },
+        {
+          "text": "Saks",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Chez Macy’s, à New York, après avoir remplacé un Père Noël ivre au défilé de Thanksgiving. Il envoie même des clients chez Gimbels, le grand concurrent !"
+    },
+    {
+      "type": "DRAW",
+      "text": "Dessine-moi ✏️ Quelque chose d’un film de Noël (à faire deviner !)",
+      "timeLimitSec": 90,
+      "basePoints": 1000,
+      "words": [
+        "Grinch",
+        "bonnet de lutin",
+        "renne au nez rouge",
+        "traîneau",
+        "boule à neige",
+        "chaussette de Noël",
+        "bonhomme de neige",
+        "pancartes",
+        "cloche",
+        "sucre d’orge",
+        "gui",
+        "sapin"
+      ]
+    },
+    {
+      "type": "SLIDER",
+      "text": "Quel âge a Kevin McCallister dans « Maman, j’ai raté l’avion » ?",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "slider": {
+        "step": 1,
+        "min": 2,
+        "max": 20,
+        "correct": 8,
+        "margin": 0,
+        "unit": "ans"
+      },
+      "explanation": "8 ans. Macaulay Culkin, lui, avait 9 ans et demi pendant le tournage, et 10 ans à la sortie du film."
+    },
+    {
+      "type": "TRUE_FALSE",
+      "text": "Vrai ou faux : dans « Fantômes en fête » (« Scrooged », 1988), Bill Murray joue un personnage nommé Ebenezer Scrooge.",
+      "timeLimitSec": 15,
+      "basePoints": 1000,
+      "choices": [
+        {
+          "text": "Vrai",
+          "isCorrect": false
+        },
+        {
+          "text": "Faux",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Faux : il joue Frank Cross, un patron de télévision odieux, version moderne de Scrooge, qui reçoit la visite de trois fantômes."
+    },
+    {
+      "type": "MCQ",
+      "text": "Le film « Last Christmas » (2019) est construit autour des chansons de quel artiste ?",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "choices": [
+        {
+          "text": "Elton John",
+          "isCorrect": false
+        },
+        {
+          "text": "Mariah Carey",
+          "isCorrect": false
+        },
+        {
+          "text": "George Michael",
+          "isCorrect": true
+        },
+        {
+          "text": "Michael Bublé",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "George Michael : le titre vient de « Last Christmas » de Wham! (1984). Emma Thompson, qui a coécrit le film, en avait parlé avec lui avant sa mort en 2016."
+    },
+    {
+      "type": "BLUFF",
+      "text": "Mytho ! 🤥 Dans « Elfe », que met Buddy sur ses spaghettis au petit-déjeuner ?",
+      "timeLimitSec": 45,
+      "basePoints": 1000,
+      "truth": "Du sirop d’érable",
+      "voteTimeSec": 20,
+      "explanation": "Du sirop d’érable, avec des bonbons, des marshmallows et des pâtes à tartiner. Les elfes, dit-il, s’en tiennent aux quatre groupes d’aliments : bonbons, cannes en sucre, sucreries et sirop."
+    },
+    {
+      "type": "MCQ",
+      "text": "Finale 🏆 Dans « Love Actually », dans quel quartier de Londres le Premier ministre retrouve-t-il Natalie ?",
+      "timeLimitSec": 25,
+      "basePoints": 2000,
+      "choices": [
+        {
+          "text": "Notting Hill",
+          "isCorrect": false
+        },
+        {
+          "text": "Camden",
+          "isCorrect": false
+        },
+        {
+          "text": "Wandsworth",
+          "isCorrect": true
+        },
+        {
+          "text": "Brixton",
+          "isCorrect": false
+        }
+      ],
+      "auction": true,
+      "auctionTopic": "Love Actually",
+      "explanation": "À Wandsworth, « le coin mal famé de Wandsworth », comme le dit Natalie. Notting Hill, c’est l’autre comédie romantique de Hugh Grant et Richard Curtis."
+    }
+  ]
+}
