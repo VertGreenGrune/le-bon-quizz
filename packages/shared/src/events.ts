@@ -113,6 +113,13 @@ export interface StandingsPayload {
 
 // ---------- Client → server payloads (validated with zod on the server) ----------
 
+/** T69: where the game is shown — a shared screen (TV), or only the phones (« 📱 Sans TV »). */
+export const GameScreen = z.enum(['tv', 'phones']);
+export type GameScreen = z.infer<typeof GameScreen>;
+/** T69, « Sans TV »: the players are in the same room, or play remotely. */
+export const PlayersWhere = z.enum(['room', 'remote']);
+export type PlayersWhere = z.infer<typeof PlayersWhere>;
+
 export const HostCreatePayload = z.object({
   quizId: z.string().min(1),
   /** Default `solo`. */
@@ -132,6 +139,13 @@ export const HostCreatePayload = z.object({
   test: z.literal(true).optional(),
   /** Only these questions (indexes in the quiz, played in this order), e.g. the one being tested. */
   questions: z.array(z.number().int().min(0)).min(1).max(200).optional(),
+  /**
+   * « 📱 Sans TV » (T69): `phones` = no shared screen, every phone shows the question and the
+   * host plays from their phone. Absent = `tv`. Kept by a chained game.
+   */
+  screen: GameScreen.optional(),
+  /** « Sans TV » only: players in the same room (default) or remote (sound on every phone). */
+  where: PlayersWhere.optional(),
 });
 /** Actions only the TV can do (`host:rejoin`, `host:remote`): its `hostToken`. */
 export const HostTokenPayload = z.object({ pin: Pin, hostToken: z.string().min(1) });
@@ -583,6 +597,13 @@ export interface GameStatePayload {
   /** -1 in LOBBY. */
   questionIndex: number;
   totalQuestions: number;
+  /**
+   * « 📱 Sans TV » (T69): every phone gets what the TV would show (`question:show`,
+   * `question:reveal`, `leaderboard`, `answer:count`, `lobby:players`…). Absent = a TV.
+   */
+  screen?: 'phones';
+  /** « Sans TV » only: `remote` = the players aren't in the same room (sound on every phone). */
+  where?: PlayersWhere;
   /** Title of the quiz being played (T47: lobby, phone lobby, remote header). */
   quizTitle?: string;
   /**

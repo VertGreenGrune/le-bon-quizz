@@ -79,6 +79,16 @@ LOBBY → QUESTION_INTRO → ANSWERING → REVEAL → LEADERBOARD ─┐
   `remoteToken`; it alone gets the answer (`remote:answer`, `answerText(q)` + explanation, PIN
   zone). « Déconnecter la télécommande » = new token, remotes told (`remote:revoked`) and dropped.
   In memory only (`Game.ts`), no DB.
+- **« 📱 Sans TV »** (T69, `host:create { screen: 'phones', where: 'room' | 'remote' }`,
+  `game/phones.ts`): no shared screen. The host's phone creates the game, then joins it as a
+  player and drives it with its `hostToken` (kept in `localStorage`, never attached as a TV: no
+  `hostMissing` pause). Every host-room event goes to the whole game — `question:show` without
+  « avant » once a « disparu » question's answers start —, the « Dessine-moi » strokes go to every
+  phone but the drawer's, a phone's resync re-sends them, and « Buzzer » questions are played as
+  normal questions. `game:state.screen: 'phones'` (+ `where`): each phone shows the question (intro,
+  then a strip above the answer screen, choice texts on the buttons), the reveal and the ranking;
+  the lobby has the QR code; sound clips play on the host's phone (`room`) or every phone
+  (`remote`). A chained game keeps the mode.
 - **« 🔁 Enchaîner un quiz »** (T48, `Game.handOver` / `takeOver`, `GameManager.chain`): at PODIUM
   or ENDED the TV and the remote pick another quiz (`host:quizzes`: own + shared quizzes of the
   host who created the room, + the demo) and its options; `host:chain` ends the current game (a
@@ -558,7 +568,7 @@ Every client → server event takes an ack callback receiving
 ### Host → server
 | Event | Payload | Notes |
 |---|---|---|
-| `host:create` | `{ quizId, mode?: 'solo' \| 'teams' \| 'survival', teamCount?: 2 \| 3 \| 4, jokers?: boolean, hearts?: 1–5, theme?: QuizTheme, test?: true, questions?: number[] }` | `test` / `questions`: « 🧪 Tester » (T66: not saved, only those question indexes, `INVALID_PAYLOAD` for an unknown one); default solo / 2 teams / no jokers / 3 hearts (« Survie » only) / the quiz's theme (T40); ack `{ pin, hostToken }`, then `game:state` + `lobby:players` (+ `lobby:teams`). Host = `lbq_session` cookie of the socket handshake (or handshake `auth.token`); own quizzes + quizzes shared with the host (T45) + other hosts' `PUBLIC` quizzes (`UNAUTHORIZED` / `QUIZ_NOT_FOUND`, also for another host's private quiz); `quizId: 'demo'` works without login |
+| `host:create` | `{ quizId, mode?: 'solo' \| 'teams' \| 'survival', teamCount?: 2 \| 3 \| 4, jokers?: boolean, hearts?: 1–5, theme?: QuizTheme, test?: true, questions?: number[], screen?: 'tv' \| 'phones', where?: 'room' \| 'remote' }` | `screen: 'phones'` = « 📱 Sans TV » (T69, §2): the socket is not attached as host, the host then sends `player:join`; `test` / `questions`: « 🧪 Tester » (T66: not saved, only those question indexes, `INVALID_PAYLOAD` for an unknown one); default solo / 2 teams / no jokers / 3 hearts (« Survie » only) / the quiz's theme (T40); ack `{ pin, hostToken }`, then `game:state` + `lobby:players` (+ `lobby:teams`). Host = `lbq_session` cookie of the socket handshake (or handshake `auth.token`); own quizzes + quizzes shared with the host (T45) + other hosts' `PUBLIC` quizzes (`UNAUTHORIZED` / `QUIZ_NOT_FOUND`, also for another host's private quiz); `quizId: 'demo'` works without login |
 | `host:start` | `{ pin, hostToken }` | LOBBY → QUESTION_INTRO. Team mode: `TEAMS_NOT_READY` unless every player has a team and ≥ 2 teams have players |
 | `host:next` | `{ pin, hostToken }` | advance phase |
 | `host:kick` | `{ pin, hostToken, playerId }` | |

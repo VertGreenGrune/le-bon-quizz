@@ -3582,7 +3582,7 @@ pnpm format:check` before finishing.
 
 ### T69 — « 📱 Sans TV » mode: phones only, the host plays too
 
-- **Status:** todo
+- **Status:** done
 - **Depends on:** — (everything merged). **Run alone**: it touches shared, server, host, phones,
   remote and the start dialog. Ports 3069 / 5269, test DB `lbq_test_t69`, e2e DB `lbq_e2e_t69`.
 - **User requirement (2026-12-18):** a way to play with **no TV at all**: each phone shows the
@@ -3657,6 +3657,40 @@ button text fit, host bar actions per phase, reducers with `screen: 'phones'`), 
 creates a « Sans TV » game on a Pixel 7, joins as a player, a 2nd phone (iPhone SE) joins from the
 QR URL, both play MCQ + réponse libre + « Dessine-moi » + a clip question to the podium; frames of
 both phones carry no answer before the reveal. Screenshots of every type on an iPhone SE.
+
+- **Summary:** shared: `GameScreen` / `PlayersWhere`, `host:create.screen?` / `where?`,
+  `game:state.screen?` / `where?`. Server: `GameSettings.screen` / `where`; in that mode
+  `game/phones.ts` wraps the transport so every host-room event goes to the whole game
+  (`question:show` without the picture « avant » once a « disparu » question's answers start,
+  `phonesShow`), strips the `buzzer` flag from the quiz (`withoutBuzzer`), the « Dessine-moi »
+  strokes go to every phone but the drawer's, and `Game.resync` also re-sends the screen events
+  (`resyncScreen`). Socket: `host:create` / `host:rejoin` / every `asHost` never attach a phone as
+  a TV in this mode (so no `hostMissing` pause); a chained game keeps the mode. Web: start dialog
+  « 📺 Avec une TV » / « 📱 Sans TV » + « Dans la même pièce » / « À distance » (hidden when
+  chaining), `screen=phones&where=remote` in the URL; `/host/new` creates the game, keeps the
+  `hostToken` in `localStorage` (`player/hostPhone.ts`) and goes to `/join?pin=…&host=1`
+  (« 📱 Partie sans TV créée ! »). Phone (`player/phoneScreen.tsx`, `player/screenStore.ts` = the
+  TV's `hostReducer` fed by the same events): lobby with the QR code, PIN, « 📤 Partager le lien »
+  and the players (the host taps one → Exclure); intro = the question big with its picture; answer =
+  a question strip (tap → whole question + picture) and the choice texts on the buttons (font
+  shrinks with the length); « Dessine-moi » guessers see the drawing; memo stages show the picture /
+  colored board; reveal = the result + the question, the choices with their counts (or the typed
+  answers, votes, words); ranking = the whole leaderboard with the gains; sound clips on the host's
+  phone (same room) or every phone (remote). Host bar at the bottom of the host's phone:
+  Commencer / Passer / Suivant / Voir le podium, ⏸, 🔀 Mélanger (teams), Terminer (confirmation),
+  🔁 Enchaîner; « ▶ Reprendre » / « Continuer sans … » on the pause screen. Tests:
+  `Game.phones.test.ts` (7), web `phoneScreen.test.ts`, `gameOptions.test.ts`; e2e
+  `e2e/phones.spec.ts` (host on a Pixel 7 + an iPhone SE, 3 questions, no answer in the 2nd
+  phone's frames before the reveal). Checked with screenshots (iPhone SE, Pixel 7).
+- **Deviations / notes:** (1) No `question:prompt.question`: the phones get the TV's own
+  `question:show` (public anyway), so no new prompt field; no `LobbyMember.isHost` (the host's
+  phone knows itself by its stored token). (2) Not done: `GameSession.screen` + the « 📱 Sans TV »
+  badge in the reports (no migration); the « 📱 Inviter » button during the game (the QR is in the
+  lobby); « ✅ Accepter » (T44) on the host's phone. (3) No TV to lose, so an abandoned game is only
+  ended by the 2-h idle sweep. (4) The phone reveal is detailed for choices, typed answers, votes
+  and words; the other types rely on the phone's own result screen. (5) The TV's music, effects and
+  theme radio are not played. Not tried on real phones (iOS may need a tap before the first clip
+  plays on the host's phone).
 
 ---
 
@@ -4136,3 +4170,6 @@ _(Append here: date, agent, what changed in `packages/shared` or outside your sc
   `RevealDetails.match?` (`MatchReveal`), `PlayerResultPayload.match?`;
   `QuizSchema.backgroundImageUrl?`, `GameStatePayload.background?`. Server `Answer.matchLinks`,
   `QuestionSetup.match`. Migrations `20261113100000_quiz_background`, `20261113110000_match`.
+- 2026-12-18, main agent (T69, additive): `GameScreen` / `PlayersWhere`, `HostCreatePayload.screen?`
+  / `where?`, `GameStatePayload.screen?` / `where?`. `Game`'s `quiz` and `transport` are no longer
+  constructor parameter properties (a « Sans TV » game wraps them); `GameSettings.screen` / `where`.

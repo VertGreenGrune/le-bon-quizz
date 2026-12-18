@@ -21,6 +21,7 @@ import {
   type PlayerState,
 } from './playerState';
 import { saveAvatarChoice } from './avatarChoice';
+import { attachScreen } from './screenStore';
 import { clearSession, loadSession, saveSession, type PlayerSession } from './session';
 
 /**
@@ -60,6 +61,7 @@ function attach() {
   if (attached) return;
   attached = true;
   const socket = getSocket();
+  attachScreen(socket); // « 📱 Sans TV » (T69): the TV's events, on the phone
 
   socket.on('connect', () => {
     dispatch({ type: 'connection', connected: true });
@@ -255,6 +257,11 @@ export function resumeSession(): PlayerSession | null {
   }
   rejoinIfNeeded();
   return session;
+}
+
+/** PIN of the game this phone plays (or just finished), null when none. */
+export function currentPin(): string | null {
+  return loadSession()?.pin ?? endedSession?.pin ?? null;
 }
 
 /** A shape tapped (choice questions), a typed text or a slider value. */

@@ -198,6 +198,8 @@ export function registerSocketHandlers(
     const asHost = (pin: string, hostToken: string): Game => {
       const game = games.get(pin);
       game.assertHost(hostToken);
+      // « 📱 Sans TV » (T69): the host's phone is a player socket — it never becomes a TV.
+      if (game.phones) return game;
       if (session?.pin !== pin || session.role !== 'host') attachHost(game);
       return game;
     };
@@ -222,7 +224,9 @@ export function registerSocketHandlers(
       handler(
         socket,
         HostCreatePayload,
-        async ({ quizId, mode = 'solo', teamCount, jokers, hearts, theme, test, questions }) => {
+        async (p) => {
+          const { quizId, mode = 'solo', teamCount, jokers, hearts, theme, test, questions } = p;
+          const phones = p.screen === 'phones';
           const token = handshakeToken(socket);
           const hostId = token ? await persistence.authenticate(token) : null;
           const loaded = await persistence.loadQuiz(quizId, hostId);
@@ -232,13 +236,27 @@ export function registerSocketHandlers(
             (pin) => makeTransport(io, pin),
             // « 🧪 Tester » (T66): a test game is never saved (so never counted as played).
             { onEnded: test ? undefined : saveOnEnd(hostId, loaded.dbQuizId) },
-            { mode, teamCount, jokers, jokerHand, hearts, theme, ownerId: hostId, test },
+            {
+              mode,
+              teamCount,
+              jokers,
+              jokerHand,
+              hearts,
+              theme,
+              ownerId: hostId,
+              test,
+              ...(phones && { screen: 'phones' as const, where: p.where ?? 'room' }),
+            },
           );
-          attachHost(game);
+          // « 📱 Sans TV » (T69): the host's phone then joins as a player (`player:join`).
+          if (!phones) attachHost(game);
           return { pin: game.pin, hostToken: game.hostToken };
         },
         // game:state + empty lobby (+ the empty teams in team mode).
-        ({ pin }) => games.find(pin)?.resyncHost(socket.id),
+        ({ pin }) => {
+          const game = games.find(pin);
+          if (game && !game.phones) game.resyncHost(socket.id);
+        },
       ),
     );
 
@@ -291,7 +309,7 @@ export function registerSocketHandlers(
           asHost(pin, hostToken);
           return {};
         },
-        // After the ack: re-send the current phase to this socket only.
+        // After the ack: re-send the current phase to this socket only (a TV, never a phone).
         () => {
           if (session?.role === 'host') games.find(session.pin)?.resyncHost(socket.id);
         },
@@ -378,7 +396,17 @@ export function registerSocketHandlers(
           quiz,
           (pin) => makeTransport(io, pin),
           { onEnded: saveOnEnd(game.ownerId, dbQuizId) },
-          { mode, teamCount, jokers, jokerHand, hearts, theme, ownerId: game.ownerId },
+          {
+            mode,
+            teamCount,
+            jokers,
+            jokerHand,
+            hearts,
+            theme,
+            ownerId: game.ownerId,
+            // « 📱 Sans TV » (T69): the room keeps its way of playing.
+            ...(game.phones && { screen: 'phones' as const, where: game.where }),
+          },
         );
         return {};
       }),

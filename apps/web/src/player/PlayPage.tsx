@@ -8,6 +8,7 @@ import {
   type JokerEffects,
   WORD_CLOUD_MAX_LENGTH,
   type QuestionPromptPayload,
+  type QuestionShowPayload,
   type SliderPrompt,
   type TeamId,
 } from '@lbq/shared';
@@ -60,6 +61,21 @@ import { getTheme, useTheme } from '../themes';
 import { ThemedMain } from '../themes/ThemedMain';
 import { ExplanationNote, MultiAnswerButtons, MultipleResultLine, ShapeList } from './multiAnswer';
 import { MovingButtons } from './MovingButtons';
+import {
+  ChoiceFace,
+  ClipLine,
+  HostBar,
+  HostPauseControls,
+  MemoPicture,
+  PhoneClipProvider,
+  PhoneDrawing,
+  PhoneLeaderboard,
+  PhoneLobby,
+  PhoneReveal,
+  QuestionIntro,
+  QuestionStrip,
+  usePhoneQuestion,
+} from './phoneScreen';
 import { AuctionResultLine, BidPad } from './auction';
 import { EliminatedOverlay, HauntBar, HeartsBadge, SurvivalResultLine } from './survival';
 import { heartsText, survivalLabel } from '../lib/survival';
@@ -77,53 +93,65 @@ export function PlayPage() {
   const [session] = useState(resumeSession);
   const s = usePlayerState();
   const screen = playerScreen(s);
+  // « 📱 Sans TV » (T69): the question as the TV would show it (null with a TV).
+  const q = usePhoneQuestion(s);
   useWakeLock(!!session && screen !== 'ended' && screen !== 'kicked' && screen !== 'lost');
 
   if (!session && screen !== 'kicked' && screen !== 'lost') return <Navigate to="/join" replace />;
 
   return (
     <MotionConfig reducedMotion="user">
-      <ThemedMain
-        theme={getTheme(s.theme)}
-        brand={false}
-        decorated={followsTheme(screen)}
-        background={s.background}
-        light
-        className="flex h-dvh select-none flex-col overflow-hidden"
-      >
-        <TopBar s={s} screen={screen} />
-        <FullscreenBanner />
-        <AnimatePresence mode="wait">
-          <motion.section
-            key={`${screen}-${s.questionIndex}`}
-            initial={{ opacity: 0, scale: 0.96 }}
-            animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 0.15 }}
-            className="flex min-h-0 flex-1 flex-col"
-          >
-            {renderScreen(screen, s)}
-          </motion.section>
-        </AnimatePresence>
-        <JokerBar s={s} screen={screen} />
-        <HauntBar s={s} screen={screen} />
-        <FrozenOverlay s={s} />
-        <EliminatedOverlay s={s} />
-        <JokerToast s={s} />
-        {!s.connected && screen !== 'kicked' && screen !== 'lost' && (
-          <div className="bg-black/70 py-2 text-center text-sm font-bold">Reconnexion…</div>
-        )}
-        <AnimatePresence>{s.paused && s.connected && <PauseOverlay s={s} />}</AnimatePresence>
-      </ThemedMain>
+      <PhoneClipProvider s={s}>
+        <ThemedMain
+          theme={getTheme(s.theme)}
+          brand={false}
+          decorated={followsTheme(screen)}
+          background={s.background}
+          light
+          className="flex h-dvh select-none flex-col overflow-hidden"
+        >
+          <TopBar s={s} screen={screen} />
+          <FullscreenBanner />
+          <AnimatePresence mode="wait">
+            <motion.section
+              key={`${screen}-${s.questionIndex}`}
+              initial={{ opacity: 0, scale: 0.96 }}
+              animate={{ opacity: 1, scale: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: 0.15 }}
+              className="flex min-h-0 flex-1 flex-col"
+            >
+              {renderScreen(screen, s, q)}
+            </motion.section>
+          </AnimatePresence>
+          <JokerBar s={s} screen={screen} />
+          <HauntBar s={s} screen={screen} />
+          <HostBar s={s} screen={screen} />
+          <FrozenOverlay s={s} />
+          <EliminatedOverlay s={s} />
+          <JokerToast s={s} />
+          {!s.connected && screen !== 'kicked' && screen !== 'lost' && (
+            <div className="bg-black/70 py-2 text-center text-sm font-bold">Reconnexion…</div>
+          )}
+          <AnimatePresence>{s.paused && s.connected && <PauseOverlay s={s} />}</AnimatePresence>
+        </ThemedMain>
+      </PhoneClipProvider>
     </MotionConfig>
   );
 }
 
-function renderScreen(screen: ReturnType<typeof playerScreen>, s: PlayerState) {
+function renderScreen(
+  screen: ReturnType<typeof playerScreen>,
+  s: PlayerState,
+  q: QuestionShowPayload | null,
+) {
   switch (screen) {
     case 'connecting':
       return <Message title="Connexion…" />;
     case 'lobby':
+      // « 📱 Sans TV »: the QR code and the players are on every phone.
+      if (s.phones)
+        return <PhoneLobby s={s}>{s.mode === 'teams' && <TeamPicker s={s} embedded />}</PhoneLobby>;
       if (s.mode === 'teams') return <TeamPicker s={s} />;
       return (
         <Message
@@ -167,6 +195,13 @@ function renderScreen(screen: ReturnType<typeof playerScreen>, s: PlayerState) {
     case 'bid':
       return <BidPad key={`${s.questionIndex}-${s.bid ? 1 : 0}`} s={s} />;
     case 'getReady':
+      if (q)
+        return (
+          <QuestionIntro q={q}>
+            <ClipLine q={q} />
+            <DrawGetReady s={s} />
+          </QuestionIntro>
+        );
       return (
         <Message
           title={`Question ${s.questionIndex + 1}`}
@@ -186,38 +221,31 @@ function renderScreen(screen: ReturnType<typeof playerScreen>, s: PlayerState) {
         </Message>
       );
     case 'answer': {
-      // Remounted when the hand changes: an old « X a buzzé avant toi » goes away.
-      if (s.prompt?.buzzer) return <BuzzerPad key={s.buzzer?.holder?.id ?? 'open'} s={s} />;
-      if (s.prompt?.type === 'HOT_POTATO' && s.prompt.potato)
-        return <PotatoPad prompt={s.prompt.potato} playerId={s.playerId} />;
-      const role = drawRole(s);
-      if (role === 'drawer')
-        return (
-          <DrawerPad s={s} timer={<Countdown endsAt={s.answeringEndsAt} frozenMs={s.frozenMs} />} />
-        );
-      if (role === 'guesser') return <GuessPad s={s} />;
-      if (s.prompt?.type === 'LIST' && s.prompt.list) return <ListPad s={s} />;
-      if (s.prompt?.type === 'COLORS' && s.prompt.colors)
-        return s.prompt.colors.stage === 'memo' ? (
-          <ColorsMemo />
-        ) : (
-          <ColorsPad
-            key={s.prompt.index}
-            board={s.prompt.colors.board}
-            palette={s.prompt.colors.palette ?? []}
-            hints={jokerEffects(s).colorHints}
-          />
-        );
-      if (s.prompt?.type === 'MISSING' && s.prompt.missing?.stage === 'memo')
-        return <MissingMemo />;
-      const copying = copyingTarget(s);
-      if (copying) return <CopyWaiting target={copying} />;
-      return <AnswerScreen s={s} prompt={s.prompt!} effects={jokerEffects(s)} />;
+      const answer = renderAnswer(s, q);
+      if (!q || drawRole(s) === 'drawer' || isMemo(s)) return answer;
+      return (
+        <>
+          <QuestionStrip q={q} />
+          {drawRole(s) === 'guesser' && <PhoneDrawing />}
+          {q.audio && !q.audioOnReveal && (
+            <div className="flex justify-center px-3 pt-2">
+              <ClipLine q={q} />
+            </div>
+          )}
+          {answer}
+        </>
+      );
     }
     case 'answered':
-      return <Answered s={s} />;
+      return (
+        <>
+          {q && drawRole(s) !== 'drawer' && <QuestionStrip q={q} />}
+          {q && drawRole(s) === 'guesser' && <PhoneDrawing />}
+          <Answered s={s} />
+        </>
+      );
     case 'waitingResult':
-      return <Message title="Résultat…" subtitle="Regarde l'écran !" />;
+      return <Message title="Résultat…" subtitle={s.phones ? undefined : "Regarde l'écran !"} />;
     case 'result':
       // The host accepted the answer (T44): the screen plays again with the new result.
       return <Result key={s.result?.accepted ? 'accepted' : 'judged'} s={s} />;
@@ -240,6 +268,46 @@ function renderScreen(screen: ReturnType<typeof playerScreen>, s: PlayerState) {
     case 'lost':
       return <End title="Partie introuvable" subtitle={errorMessage(s.lost!)} />;
   }
+}
+
+/** « Couleurs perdues » / « Qu'est-ce qui a disparu ? » while memorizing (nothing to answer yet). */
+function isMemo(s: PlayerState): boolean {
+  return s.prompt?.colors?.stage === 'memo' || s.prompt?.missing?.stage === 'memo';
+}
+
+/** The answer screen of the current question (`q`: « Sans TV », the question as on the TV). */
+function renderAnswer(s: PlayerState, q: QuestionShowPayload | null) {
+  // Remounted when the hand changes: an old « X a buzzé avant toi » goes away.
+  if (s.prompt?.buzzer) return <BuzzerPad key={s.buzzer?.holder?.id ?? 'open'} s={s} />;
+  if (s.prompt?.type === 'HOT_POTATO' && s.prompt.potato)
+    return <PotatoPad prompt={s.prompt.potato} playerId={s.playerId} />;
+  const role = drawRole(s);
+  if (role === 'drawer')
+    return (
+      <DrawerPad s={s} timer={<Countdown endsAt={s.answeringEndsAt} frozenMs={s.frozenMs} />} />
+    );
+  if (role === 'guesser') return <GuessPad s={s} />;
+  if (s.prompt?.type === 'LIST' && s.prompt.list) return <ListPad s={s} />;
+  if (s.prompt?.type === 'COLORS' && s.prompt.colors)
+    return s.prompt.colors.stage === 'memo' ? (
+      q ? (
+        <MemoPicture q={q} />
+      ) : (
+        <ColorsMemo />
+      )
+    ) : (
+      <ColorsPad
+        key={s.prompt.index}
+        board={s.prompt.colors.board}
+        palette={s.prompt.colors.palette ?? []}
+        hints={jokerEffects(s).colorHints}
+      />
+    );
+  if (s.prompt?.type === 'MISSING' && s.prompt.missing?.stage === 'memo')
+    return q ? <MemoPicture q={q} /> : <MissingMemo />;
+  const copying = copyingTarget(s);
+  if (copying) return <CopyWaiting target={copying} />;
+  return <AnswerScreen s={s} prompt={s.prompt!} effects={jokerEffects(s)} labels={q?.choices} />;
 }
 
 function TopBar({ s, screen }: { s: PlayerState; screen: ReturnType<typeof playerScreen> }) {
@@ -362,6 +430,7 @@ function PauseOverlay({ s }: { s: PlayerState }) {
             ))}
           </div>
           <p className="text-sm opacity-70">Le chrono est arrêté, personne ne perd de points.</p>
+          <HostPauseControls s={s} />
         </>
       )}
     </motion.div>
@@ -376,10 +445,13 @@ function AnswerScreen({
   s,
   prompt,
   effects = {},
+  labels,
 }: {
   s: PlayerState;
   prompt: QuestionPromptPayload;
   effects?: JokerEffects;
+  /** « 📱 Sans TV » (T69): the choice texts, written on the buttons. */
+  labels?: string[];
 }) {
   // After « Annuler ma réponse », the screen starts from the answer just cancelled.
   const previous = s.cancelled?.questionIndex === prompt.index ? s.cancelled : null;
@@ -488,10 +560,15 @@ function AnswerScreen({
         s={s}
         choiceCount={prompt.choiceCount ?? 4}
         hidden={effects.hiddenChoices ?? []}
+        labels={labels}
       />
     );
   return (
-    <AnswerButtons choiceCount={prompt.choiceCount ?? 4} hidden={effects.hiddenChoices ?? []} />
+    <AnswerButtons
+      choiceCount={prompt.choiceCount ?? 4}
+      hidden={effects.hiddenChoices ?? []}
+      labels={labels}
+    />
   );
 }
 
@@ -611,7 +688,15 @@ function SliderAnswer({ slider, narrowed }: { slider: SliderPrompt; narrowed?: b
   );
 }
 
-function AnswerButtons({ choiceCount, hidden }: { choiceCount: number; hidden: number[] }) {
+function AnswerButtons({
+  choiceCount,
+  hidden,
+  labels,
+}: {
+  choiceCount: number;
+  hidden: number[];
+  labels?: string[];
+}) {
   const shapes = SHAPES.slice(0, choiceCount);
   return (
     <div
@@ -640,10 +725,7 @@ function AnswerButtons({ choiceCount, hidden }: { choiceCount: number; hidden: n
             aria-label={`Réponse ${shape.symbol}`}
             className={`flex touch-manipulation items-center justify-center rounded-2xl shadow-[inset_0_-6px_0_rgba(0,0,0,0.25)] active:brightness-90 ${shapeBg[shape.color]}`}
           >
-            <ShapeIcon
-              shape={shape.shape}
-              className="size-1/2 max-h-32 max-w-32 fill-white drop-shadow"
-            />
+            <ChoiceFace index={shape.index} label={labels?.[shape.index]} />
           </motion.button>
         ),
       )}
@@ -874,6 +956,7 @@ function Result({ s }: { s: PlayerState }) {
         Tu es {formatRank(r.rank)}
       </motion.p>
       {r.team && <TeamLine {...r.team} />}
+      <PhoneReveal s={s} />
       {r.explanation && <ExplanationNote text={r.explanation} />}
     </div>
   );
@@ -890,7 +973,10 @@ function PollThanks({ s, voted }: { s: PlayerState; voted: boolean }) {
   const thanks = cloud ? 'Merci pour ta réponse !' : 'Merci pour ton vote !';
   const over = cloud ? 'Temps écoulé' : who ? 'Vote terminé' : 'Sondage terminé';
   return (
-    <Message title={voted ? thanks : over} subtitle="Regarde les résultats sur l'écran">
+    <Message
+      title={voted ? thanks : over}
+      subtitle={s.phones ? undefined : "Regarde les résultats sur l'écran"}
+    >
       <motion.p
         initial={{ scale: 0.3, rotate: -20 }}
         animate={{ scale: 1, rotate: 0 }}
@@ -918,6 +1004,7 @@ function PollThanks({ s, voted }: { s: PlayerState; voted: boolean }) {
       {r.streak >= 2 && <Streak streak={r.streak} bonus={0} />}
       <p className="text-lg font-bold">Tu es {formatRank(r.rank)}</p>
       {r.team && <TeamLine {...r.team} />}
+      <PhoneReveal s={s} />
       {r.explanation && <ExplanationNote text={r.explanation} />}
     </Message>
   );
@@ -940,10 +1027,14 @@ function TeamLine({ id, score, rank }: { id: TeamId; score: number; rank: number
 }
 
 /** Team mode, lobby: big team buttons with their members; tap to join / switch. */
-function TeamPicker({ s }: { s: PlayerState }) {
+function TeamPicker({ s, embedded = false }: { s: PlayerState; embedded?: boolean }) {
   const mine = myTeam(s);
   return (
-    <div className="flex flex-1 flex-col gap-3 overflow-y-auto p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
+    <div
+      className={`flex w-full flex-col gap-3 ${
+        embedded ? '' : 'flex-1 overflow-y-auto p-4 pb-[max(1rem,env(safe-area-inset-bottom))]'
+      }`}
+    >
       <h2 className="text-center text-2xl font-black">
         {mine ? `Tu es dans l'${mine.name.replace('Équipe', 'équipe')} !` : 'Choisis ton équipe'}
       </h2>
@@ -1022,7 +1113,7 @@ function Standings({ s }: { s: PlayerState }) {
   return (
     <Message
       title={s.result ? `Tu es ${formatRank(s.result.rank)}` : 'Classement'}
-      subtitle="Regarde le classement sur l'écran"
+      subtitle={s.phones ? undefined : "Regarde le classement sur l'écran"}
     >
       <motion.p
         initial={{ scale: 0.6, opacity: 0 }}
@@ -1039,6 +1130,7 @@ function Standings({ s }: { s: PlayerState }) {
             : '👻 Fantôme'}
         </p>
       )}
+      <PhoneLeaderboard s={s} />
     </Message>
   );
 }

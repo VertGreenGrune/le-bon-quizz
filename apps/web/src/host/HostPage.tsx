@@ -61,6 +61,8 @@ export function HostPage() {
   const themeParam = searchParams.get('theme');
   const testParam = searchParams.get('test');
   const questionParam = searchParams.get('question');
+  const screenParam = searchParams.get('screen');
+  const whereParam = searchParams.get('where');
   const isNew = pinParam === 'new';
   const pin = isNew ? undefined : pinParam;
   const [hostToken, setHostToken] = useState(() => (pin ? loadHostToken(pin) : null));
@@ -81,11 +83,18 @@ export function HostPage() {
         theme: themeParam ?? '',
         test: testParam ?? '',
         question: questionParam ?? '',
+        screen: screenParam ?? '',
+        where: whereParam ?? '',
       }),
     );
     createGame(quizId, options).then(
       (res) => {
         if (cancelled) return;
+        // « 📱 Sans TV » (T69): no TV screen — the host joins their own game as a player.
+        if (options.screen === 'phones') {
+          navigate(`/join?pin=${res.pin}&host=1`, { replace: true });
+          return;
+        }
         setHostToken(res.hostToken);
         navigate(`/host/${res.pin}`, { replace: true });
       },
@@ -94,7 +103,20 @@ export function HostPage() {
     return () => {
       cancelled = true;
     };
-  }, [isNew, quizId, mode, teams, hearts, jokers, themeParam, testParam, questionParam, navigate]);
+  }, [
+    isNew,
+    quizId,
+    mode,
+    teams,
+    hearts,
+    jokers,
+    themeParam,
+    testParam,
+    questionParam,
+    screenParam,
+    whereParam,
+    navigate,
+  ]);
 
   const timed = state.deadline != null;
   const now = useNow(timed || state.paused !== null || state.comebacks.length > 0);

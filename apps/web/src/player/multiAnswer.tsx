@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import { SHAPES } from '@lbq/shared';
 import { ShapeIcon, shapeBg } from '../components/shapes';
+import { ChoiceFace } from './phoneScreen';
 import { toggleChoice, validateChoices } from './playerStore';
 import { selectedChoices, type PlayerState } from './playerState';
 
@@ -12,10 +13,13 @@ export function MultiAnswerButtons({
   s,
   choiceCount,
   hidden,
+  labels,
 }: {
   s: PlayerState;
   choiceCount: number;
   hidden: number[];
+  /** « 📱 Sans TV » (T69): the choice texts, written on the buttons. */
+  labels?: string[];
 }) {
   const selected = selectedChoices(s);
   const shapes = SHAPES.slice(0, choiceCount);
@@ -49,10 +53,14 @@ export function MultiAnswerButtons({
                 shapeBg[shape.color]
               } ${on ? 'ring-[6px] ring-white' : 'opacity-80'}`}
             >
-              <ShapeIcon
-                shape={shape.shape}
-                className="size-1/2 max-h-28 max-w-28 fill-white drop-shadow"
-              />
+              {labels ? (
+                <ChoiceFace index={shape.index} label={labels[shape.index]} />
+              ) : (
+                <ShapeIcon
+                  shape={shape.shape}
+                  className="size-1/2 max-h-28 max-w-28 fill-white drop-shadow"
+                />
+              )}
               {on && (
                 <span
                   className="absolute top-2 right-2 flex size-9 items-center justify-center rounded-full bg-white text-xl font-black text-brand"

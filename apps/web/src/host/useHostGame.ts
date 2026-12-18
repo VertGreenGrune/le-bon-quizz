@@ -10,6 +10,7 @@ import { SOLO, type GameOptions } from '../lib/gameOptions';
 import { getSocket, type GameSocket } from '../lib/socket';
 import type { AcceptInput } from './accept';
 import { chainActions } from '../lib/chain';
+import { saveHostPhone } from '../player/hostPhone';
 import { hostReducer, initialHostState, type HostAction } from './hostReducer';
 
 const tokenKey = (pin: string) => `lbq:host:${pin}`;
@@ -50,6 +51,10 @@ export function createGame(
     ...(options.theme && { theme: options.theme }),
     ...(options.test && { test: true as const }),
     ...(options.question !== undefined && { questions: [options.question] }),
+    ...(options.screen === 'phones' && {
+      screen: 'phones' as const,
+      where: options.where ?? ('room' as const),
+    }),
   };
   pendingCreate ??= new Promise((resolve, reject) => {
     getSocket()
@@ -62,7 +67,8 @@ export function createGame(
             message: `Le serveur de jeu ne répond pas (${location.hostname}:3001). Vérifie qu'il est lancé avec « pnpm dev ».`,
           } satisfies ErrorPayload);
         } else if (res.ok) {
-          saveHostToken(res.pin, res.hostToken);
+          if (options.screen === 'phones') saveHostPhone(res.pin, res.hostToken);
+          else saveHostToken(res.pin, res.hostToken);
           resolve({ pin: res.pin, hostToken: res.hostToken });
         } else reject(res.error);
       });
