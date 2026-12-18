@@ -78,4 +78,20 @@ describe('game options in the host URL', () => {
     expect(parse('/host/new?quizId=abc&test=1')).toEqual({ mode: 'solo', test: true });
     expect(parse('/host/new?question=0')).toEqual({ mode: 'solo' });
   });
+
+  it('« 📱 Sans TV » (T69): same room by default, or remote', () => {
+    expect(hostUrl('abc', { mode: 'solo', screen: 'phones' })).toBe(
+      '/host/new?quizId=abc&screen=phones',
+    );
+    expect(hostUrl('abc', { mode: 'solo', screen: 'phones', where: 'remote' })).toBe(
+      '/host/new?quizId=abc&screen=phones&where=remote',
+    );
+    expect(parse('/host/new?screen=phones&where=remote')).toEqual({
+      mode: 'solo',
+      screen: 'phones',
+      where: 'remote',
+    });
+    expect(parse('/host/new?screen=phones')).toEqual({ mode: 'solo', screen: 'phones' });
+    expect(parse('/host/new?screen=tv&where=remote')).toEqual({ mode: 'solo' });
+  });
 });

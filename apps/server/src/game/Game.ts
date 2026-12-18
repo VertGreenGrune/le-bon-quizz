@@ -60,7 +60,10 @@ import {
   type StandingsPayload,
   type TeamCount,
   type TeamId,
+  type GameScreen,
+  type PlayersWhere,
 } from '@lbq/shared';
+import { phonesShow, phonesTransport, withoutBuzzer } from './phones.js';
 import {
   buzzerAnswerOf,
   buzzerResult,
@@ -289,6 +292,10 @@ export interface GameSettings {
   carry?: GameCarry;
   /** « 🧪 Tester » (T66): a test game from the editor (not saved; told to the clients). */
   test?: boolean;
+  /** « 📱 Sans TV » (T69): `phones` = no TV, the phones show everything. Default `tv`. */
+  screen?: GameScreen;
+  /** « Sans TV »: players in the same room (default) or remote. */
+  where?: PlayersWhere;
 }
 
 /**
@@ -394,6 +401,12 @@ export class Game {
   private allAnsweredTimer: ReturnType<typeof setTimeout> | null = null;
 
   readonly mode: GameMode;
+  readonly quiz: Quiz;
+  private readonly transport: GameTransport;
+  /** « 📱 Sans TV » (T69): no shared screen, every phone shows the question. */
+  readonly phones: boolean;
+  /** « Sans TV »: the players are in the same room, or remote. */
+  readonly where: PlayersWhere;
   /** TV theme (T40): the start dialog's override, else the quiz's theme. */
   readonly theme: QuizTheme;
   /** Team mode: the teams offered in the lobby, then (from the start) the ones that have players. */
@@ -429,12 +442,17 @@ export class Game {
 
   constructor(
     readonly pin: string,
-    readonly quiz: Quiz,
-    private readonly transport: GameTransport,
+    quiz: Quiz,
+    transport: GameTransport,
     private readonly hooks: GameHooks = {},
     settings: GameSettings = { mode: 'solo' },
   ) {
     this.mode = settings.mode;
+    this.phones = settings.screen === 'phones';
+    this.where = settings.where ?? 'room';
+    // « 📱 Sans TV » (T69): no buzzer (the host plays too), and the phones get the TV's events.
+    this.quiz = this.phones ? withoutBuzzer(quiz) : quiz;
+    this.transport = this.phones ? phonesTransport(transport) : transport;
     const carry = settings.carry;
     this.hostToken = carry?.hostToken ?? randomUUID();
     this.ownerId = settings.ownerId ?? null;
@@ -475,7 +493,7 @@ export class Game {
                 this.setup.colors ? colorsHints(this.setup.colors, this.jokerRandom.next) : null,
               bluffLies: (playerId) =>
                 this.setup.bluff?.stage === 'vote' ? otherLies(this.setup.bluff, playerId) : null,
-              transport,
+              transport: this.transport,
             },
             this.jokerRandom.next,
             settings.jokerHand,
@@ -490,7 +508,7 @@ export class Game {
               paused: () => this.paused,
               players: () => this.players,
               jokers: this.jokers,
-              transport,
+              transport: this.transport,
             },
             settings.hearts ?? SURVIVAL_DEFAULT_HEARTS,
           )
@@ -946,6 +964,23 @@ export class Game {
     } else if (this.phase === 'PODIUM') {
       this.transport.toSocket(sid, 'podium', this.standingsPayload('podium'));
     }
+    if (this.phones) this.resyncScreen(player, send);
+  }
+
+  /**
+   * « 📱 Sans TV » (T69): what the TV would show, to a phone that (re)joins — the same events as
+   * `resyncHost`, but never the « Dessine-moi » drawing to the drawer (their pad has it).
+   */
+  private resyncScreen(player: Player, send: Send): void {
+    this.sendLobbyPlayers(send);
+    const phase = this.phase;
+    if (this.currentQuestion && phase !== 'PODIUM' && phase !== 'ENDED' && !this.biddingNow())
+      send('question:show', phonesShow(this.showPayload()));
+    if (phase === 'ANSWERING' && this.setup.draw && !this.isDrawer(player))
+      send('draw:strokes', this.drawingPayload());
+    if (phase === 'ANSWERING' || phase === 'REVEAL') this.sendAnswerCount(send);
+    if (phase === 'REVEAL' && this.reveal) send('question:reveal', this.reveal);
+    if (phase === 'LEADERBOARD') send('leaderboard', this.standingsPayload('leaderboard'));
   }
 
   disconnect(socketId: string): void {
@@ -1102,11 +1137,17 @@ export class Game {
       throw new GameError('INVALID_PAYLOAD', 'Ce n’est pas toi qui dessines');
     const added = addStrokes(draw, strokes, clear);
     this.touch();
-    this.transport.toHost('draw:strokes', {
+    const chunk = {
       index: this.questionIndex,
       ...(clear && { clear: true as const }),
       strokes: added,
-    });
+    };
+    // « Sans TV » (T69): the guessers watch the drawing on their phones (never echoed back to the
+    // drawer, whose pad already has it).
+    if (this.phones) {
+      for (const p of this.players.values())
+        if (p.socketId && p !== player) this.transport.toSocket(p.socketId, 'draw:strokes', chunk);
+    } else this.transport.toHost('draw:strokes', chunk);
   }
 
   /**
@@ -1389,6 +1430,7 @@ export class Game {
       ...(this.theme !== 'classic' && { theme: this.theme }),
       ...(this.round > 1 && { round: this.round }),
       ...(this.test && { test: true as const }),
+      ...(this.phones && { screen: 'phones' as const, where: this.where }),
       ...(this.quiz.backgroundImageUrl && { background: this.quiz.backgroundImageUrl }),
     };
     const evening = this.eveningStandings();

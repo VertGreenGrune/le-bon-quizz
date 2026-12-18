@@ -27,12 +27,17 @@ export function StartGameDialog({
   onStart,
   onClose,
   quizTheme = 'classic',
+  withScreen = true,
 }: {
   onStart: (options: GameOptions) => void;
   onClose: () => void;
   /** The quiz's own theme (default choice). */
   quizTheme?: QuizTheme;
+  /** « Avec une TV » / « Sans TV » (T69); hidden when chaining (the room keeps its way). */
+  withScreen?: boolean;
 }) {
+  const [phones, setPhones] = useState(false);
+  const [remote, setRemote] = useState(false);
   const [mode, setMode] = useState<GameOptions['mode']>('solo');
   const [teamCount, setTeamCount] = useState<TeamCount>(2);
   const [hearts, setHearts] = useState(SURVIVAL_DEFAULT_HEARTS);
@@ -61,12 +66,76 @@ export function StartGameDialog({
         role="dialog"
         aria-modal="true"
         aria-labelledby="start-game-title"
-        className="w-full max-w-md rounded-2xl bg-white p-6 text-gray-900 shadow-2xl"
+        className="max-h-[92dvh] w-full max-w-md overflow-y-auto rounded-2xl bg-white p-6 text-gray-900 shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         <h2 id="start-game-title" className="mb-4 text-2xl font-black">
           Nouvelle partie
         </h2>
+        {withScreen && (
+          <fieldset className="mb-4">
+            <legend className="sr-only">Écran de jeu</legend>
+            <div className="flex gap-3">
+              <button
+                type="button"
+                className={choice(!phones)}
+                aria-pressed={!phones}
+                onClick={() => setPhones(false)}
+              >
+                <span className="text-3xl" aria-hidden="true">
+                  📺
+                </span>
+                <span className="text-lg font-black">Avec une TV</span>
+                <span className="text-sm text-gray-500">Les questions sur un grand écran</span>
+              </button>
+              <button
+                type="button"
+                className={choice(phones)}
+                aria-pressed={phones}
+                onClick={() => setPhones(true)}
+              >
+                <span className="text-3xl" aria-hidden="true">
+                  📱
+                </span>
+                <span className="text-lg font-black">Sans TV</span>
+                <span className="text-sm text-gray-500">
+                  Tout sur les téléphones, tu joues aussi
+                </span>
+              </button>
+            </div>
+            {phones && (
+              <div className="mt-3 flex flex-col gap-2">
+                <span className="font-bold">Où sont les joueurs ?</span>
+                <div className="flex gap-2">
+                  {(
+                    [
+                      [false, '🛋️ Dans la même pièce'],
+                      [true, '🌍 À distance'],
+                    ] as const
+                  ).map(([value, label]) => (
+                    <button
+                      key={label}
+                      type="button"
+                      aria-pressed={remote === value}
+                      onClick={() => setRemote(value)}
+                      className={`flex-1 rounded-lg border-2 px-2 py-2 font-bold ${
+                        remote === value ? 'border-brand bg-brand text-white' : 'border-gray-200'
+                      }`}
+                    >
+                      {label}
+                    </button>
+                  ))}
+                </div>
+                <p className="text-sm text-gray-500">
+                  {remote
+                    ? 'Chaque téléphone joue les extraits sonores. Partage le lien de la partie à tes amis.'
+                    : 'Les extraits sonores sortent de ton téléphone. Les autres scannent ton QR code.'}{' '}
+                  Les questions « Buzzer » sont jouées comme des questions normales.
+                </p>
+              </div>
+            )}
+          </fieldset>
+        )}
         <div className="mb-4 flex gap-3">
           <button
             type="button"
@@ -225,6 +294,11 @@ export function StartGameDialog({
                     : { mode }),
                 ...(jokers && { jokers: true }),
                 ...(theme && { theme }),
+                ...(withScreen &&
+                  phones && {
+                    screen: 'phones' as const,
+                    ...(remote && { where: 'remote' as const }),
+                  }),
               })
             }
             className="rounded-lg bg-answer-green px-5 py-2 font-black text-white"

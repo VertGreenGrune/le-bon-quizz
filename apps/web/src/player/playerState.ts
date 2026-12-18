@@ -44,6 +44,10 @@ export interface PlayerState {
   evening: EveningStanding[] | null;
   /** « 🧪 Tester » (T66): a test game from the editor, not saved. */
   test: boolean;
+  /** « 📱 Sans TV » (T69): no TV, this phone shows the question too. */
+  phones: boolean;
+  /** « Sans TV »: the players are remote (each phone plays the sound clips). */
+  remote: boolean;
   /** T68: the quiz's background picture, or null (the theme's background). */
   background: string | null;
   questionIndex: number;
@@ -150,6 +154,8 @@ export const initialPlayerState: PlayerState = {
   quizTitle: '',
   evening: null,
   test: false,
+  phones: false,
+  remote: false,
   background: null,
   questionIndex: -1,
   totalQuestions: 0,
@@ -242,6 +248,8 @@ export function playerReducer(state: PlayerState, action: PlayerAction): PlayerS
         jokerGame: !!action.payload.jokers,
         evening: action.payload.evening ?? null,
         test: !!action.payload.test,
+        phones: action.payload.screen === 'phones',
+        remote: action.payload.where === 'remote',
         background: action.payload.background ?? null,
         questionIndex,
         totalQuestions,

@@ -13,6 +13,7 @@ import { FullscreenButton } from '../components/FullscreenButton';
 import { initialAvatar } from './avatarChoice';
 import { errorMessage, normalizePin, reclaimErrorMessage } from './playerState';
 import { fetchJoinInfo, joinGame } from './playerStore';
+import { loadHostPhone } from './hostPhone';
 import { loadSession } from './session';
 import { primeWakeLock } from './useWakeLock';
 
@@ -123,6 +124,15 @@ export function JoinPage() {
       <Link to="/" className="text-4xl font-black tracking-tight">
         Le Bon Quizz
       </Link>
+      {pinValid && loadHostPhone(pin) && (
+        <p
+          data-testid="host-phone-hint"
+          className="max-w-sm rounded-2xl bg-white/15 px-4 py-3 text-center font-bold"
+        >
+          📱 Partie sans TV créée ! Choisis ton pseudo : tu joues aussi, et tu lances la partie
+          depuis ton téléphone.
+        </p>
+      )}
 
       <form
         onSubmit={onSubmit}

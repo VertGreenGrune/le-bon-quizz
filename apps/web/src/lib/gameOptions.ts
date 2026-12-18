@@ -22,6 +22,10 @@ export interface GameOptions {
   test?: true;
   /** Test of one question: its index in the quiz (0-based; `question=<n>` 1-based in the URL). */
   question?: number;
+  /** « 📱 Sans TV » (T69): no TV, every phone shows the question and the host plays too. */
+  screen?: 'phones';
+  /** « Sans TV » only: the players play remotely (default: in the same room). */
+  where?: 'remote';
 }
 
 export const SOLO: GameOptions = { mode: 'solo' };
@@ -46,6 +50,10 @@ export function hostUrl(quizId: string | undefined, options: GameOptions = SOLO)
   if (options.theme) params.set('theme', options.theme);
   if (options.test) params.set('test', '1');
   if (options.question !== undefined) params.set('question', String(options.question + 1));
+  if (options.screen === 'phones') {
+    params.set('screen', 'phones');
+    if (options.where === 'remote') params.set('where', 'remote');
+  }
   const query = params.toString();
   return query ? `/host/new?${query}` : '/host/new';
 }
@@ -62,6 +70,10 @@ export function parseGameOptions(params: URLSearchParams): GameOptions {
     ...(theme.success && { theme: theme.data }),
     ...(params.get('test') === '1' && { test: true as const }),
     ...(Number.isInteger(question) && question >= 1 && { question: question - 1 }),
+    ...(params.get('screen') === 'phones' && {
+      screen: 'phones' as const,
+      ...(params.get('where') === 'remote' && { where: 'remote' as const }),
+    }),
   };
   const mode = params.get('mode');
   if (mode === 'survival') {

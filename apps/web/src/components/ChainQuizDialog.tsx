@@ -45,6 +45,7 @@ export function ChainQuizDialog({
     return (
       <StartGameDialog
         quizTheme={picked.theme}
+        withScreen={false}
         onClose={() => (busy ? undefined : setPicked(null))}
         onStart={(options) => {
           if (busy) return;
