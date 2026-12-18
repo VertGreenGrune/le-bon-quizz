@@ -378,6 +378,108 @@ export function PhoneLeaderboard({ s }: { s: PlayerState }) {
   );
 }
 
+/** The QR code to `/join?pin=` and the PIN. */
+function InviteCard({ pin }: { pin: string }) {
+  return (
+    <div className="flex flex-col items-center gap-2 rounded-2xl bg-white p-4 text-gray-900 shadow-xl">
+      <QRCodeSVG
+        value={joinUrl(joinOrigins()[0]!, pin)}
+        size={180}
+        marginSize={1}
+        title="Scanner pour rejoindre"
+        data-testid="phone-qr"
+      />
+      <p className="text-sm font-bold text-gray-600">Code PIN</p>
+      <p className="text-4xl font-black tracking-[0.15em] tabular-nums" data-testid="phone-pin">
+        {pin}
+      </p>
+    </div>
+  );
+}
+
+/** « 📤 Partager le lien »: the phone's share sheet, else the link copied. */
+function ShareButton({ pin }: { pin: string }) {
+  const [copied, setCopied] = useState(false);
+  const share = async () => {
+    const link = joinUrl(joinOrigins()[0]!, pin);
+    try {
+      if (navigator.share)
+        await navigator.share({
+          title: 'Le Bon Quizz',
+          text: `Rejoins ma partie de Le Bon Quizz : ${link}`,
+          url: link,
+        });
+      else {
+        await navigator.clipboard.writeText(link);
+        setCopied(true);
+      }
+    } catch {
+      // cancelled
+    }
+  };
+  return (
+    <button
+      type="button"
+      onClick={() => void share()}
+      className="rounded-xl border-2 border-white px-4 py-2 font-black"
+    >
+      {copied ? '✅ Lien copié' : '📤 Partager le lien'}
+    </button>
+  );
+}
+
+/**
+ * « 📱 QR code » during the game (host): the QR code again, so a player whose phone died (or who
+ * closed the page) can come back on any phone with the same nickname.
+ */
+function InviteDialog({ pin, onClose }: { pin: string; onClose: () => void }) {
+  const screen = useScreen();
+  const offline = screen.players.filter((p) => p.offline);
+  return (
+    <motion.div
+      role="dialog"
+      aria-label="QR code de la partie"
+      data-testid="invite-dialog"
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
+      className="fixed inset-0 z-[60] flex flex-col items-center justify-center gap-4 overflow-y-auto bg-gray-950/95 p-5 text-center"
+      onClick={onClose}
+    >
+      <div onClick={(e) => e.stopPropagation()} className="flex flex-col items-center gap-4">
+        <InviteCard pin={pin} />
+        <p className="max-w-xs font-semibold">
+          La partie a commencé : un joueur qui a perdu la connexion scanne ce code et entre le même
+          pseudo pour reprendre sa place (score gardé).
+        </p>
+        {offline.length > 0 && (
+          <div className="flex flex-col items-center gap-2">
+            <p className="font-black">Hors ligne :</p>
+            <ul className="flex flex-wrap justify-center gap-2">
+              {offline.map((p) => (
+                <li
+                  key={p.id}
+                  className="flex items-center gap-1.5 rounded-full bg-white/15 py-1 pr-3 pl-1 font-bold"
+                >
+                  <Avatar id={p.avatar} size="sm" />
+                  {p.nickname}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+        <ShareButton pin={pin} />
+        <button
+          type="button"
+          onClick={onClose}
+          className="rounded-xl bg-white px-6 py-3 text-lg font-black text-brand"
+        >
+          Fermer
+        </button>
+      </div>
+    </motion.div>
+  );
+}
+
 /** Lobby: the QR code + PIN to invite the others, and who is there. */
 export function PhoneLobby({ s, children }: { s: PlayerState; children?: ReactNode }) {
   const screen = useScreen();
@@ -385,16 +487,6 @@ export function PhoneLobby({ s, children }: { s: PlayerState; children?: ReactNo
   const host = useHostToken(s);
   const [kicking, setKicking] = useState<string | null>(null);
   if (!pin) return null;
-  const link = joinUrl(joinOrigins()[0]!, pin);
-  const share = async () => {
-    const text = `Rejoins ma partie de Le Bon Quizz : ${link}`;
-    try {
-      if (navigator.share) await navigator.share({ title: 'Le Bon Quizz', text, url: link });
-      else await navigator.clipboard.writeText(link);
-    } catch {
-      // cancelled
-    }
-  };
   return (
     <div className="flex min-h-0 flex-1 flex-col items-center gap-4 overflow-y-auto p-5 text-center">
       {s.quizTitle && (
@@ -402,31 +494,13 @@ export function PhoneLobby({ s, children }: { s: PlayerState; children?: ReactNo
           {s.quizTitle}
         </h2>
       )}
-      <div className="flex flex-col items-center gap-2 rounded-2xl bg-white p-4 text-gray-900 shadow-xl">
-        <QRCodeSVG
-          value={link}
-          size={180}
-          marginSize={1}
-          title="Scanner pour rejoindre"
-          data-testid="phone-qr"
-        />
-        <p className="text-sm font-bold text-gray-600">Code PIN</p>
-        <p className="text-4xl font-black tracking-[0.15em] tabular-nums" data-testid="phone-pin">
-          {pin}
-        </p>
-      </div>
+      <InviteCard pin={pin} />
       <p className="font-semibold opacity-90">
         {s.remote
           ? 'Envoie le lien à tes amis pour qu’ils rejoignent la partie.'
           : 'Fais scanner ce QR code aux autres joueurs.'}
       </p>
-      <button
-        type="button"
-        onClick={() => void share()}
-        className="rounded-xl border-2 border-white px-4 py-2 font-black"
-      >
-        📤 Partager le lien
-      </button>
+      <ShareButton pin={pin} />
       <p className="font-black">
         {screen.players.length} joueur{screen.players.length > 1 ? 's' : ''}
       </p>
@@ -537,6 +611,7 @@ export function HostBar({ s, screen: phoneScreen }: { s: PlayerState; screen: Pl
   const [error, setError] = useState<string | null>(null);
   const [ending, setEnding] = useState(false);
   const [chaining, setChaining] = useState(false);
+  const [inviting, setInviting] = useState(false);
   useEffect(() => {
     reportError = setError;
     return () => {
@@ -590,6 +665,16 @@ export function HostBar({ s, screen: phoneScreen }: { s: PlayerState; screen: Pl
             🔀 Mélanger
           </button>
         )}
+        {phase !== 'LOBBY' && phase !== 'ENDED' && phase !== null && (
+          <button
+            type="button"
+            onClick={() => setInviting(true)}
+            className="rounded-lg border-2 border-white/60 px-2 py-1.5 text-sm font-bold"
+            aria-label="Montrer le QR code"
+          >
+            📱 QR
+          </button>
+        )}
         {timed && !screen.paused && (
           <button
             type="button"
@@ -641,6 +726,7 @@ export function HostBar({ s, screen: phoneScreen }: { s: PlayerState; screen: Pl
           onCancel={() => setEnding(false)}
         />
       )}
+      {inviting && <InviteDialog pin={host.pin} onClose={() => setInviting(false)} />}
       {chaining && (
         <ChainQuizDialog actions={chainActions(auth)} onClose={() => setChaining(false)} />
       )}
@@ -651,22 +737,33 @@ export function HostBar({ s, screen: phoneScreen }: { s: PlayerState; screen: Pl
 /** Over the pause screen, for the host: resume, or go on without the missing players. */
 export function HostPauseControls({ s }: { s: PlayerState }) {
   const host = useHostToken(s);
+  const [inviting, setInviting] = useState(false);
   if (!host || !s.paused || s.resumeAt !== null) return null;
-  const label =
-    s.paused.byHost && s.paused.waitingFor.length === 0
-      ? '▶ Reprendre'
-      : s.paused.byHost
-        ? '▶ Reprendre'
-        : `Continuer sans ${s.paused.waitingFor.map((p) => p.nickname).join(', ')}`;
+  const label = s.paused.byHost
+    ? '▶ Reprendre'
+    : `Continuer sans ${s.paused.waitingFor.map((p) => p.nickname).join(', ')}`;
   return (
-    <button
-      type="button"
-      data-testid="host-resume"
-      onClick={() => hostEmit(host, 'host:resume')}
-      className="rounded-xl bg-white px-5 py-3 text-lg font-black text-brand"
-    >
-      {label}
-    </button>
+    <div className="flex flex-col items-center gap-3">
+      {s.paused.waitingFor.length > 0 && (
+        // A phone that died: it comes back on any phone, with the QR code and the same nickname.
+        <button
+          type="button"
+          onClick={() => setInviting(true)}
+          className="rounded-xl border-2 border-white px-5 py-2 font-black"
+        >
+          📱 Montrer le QR code
+        </button>
+      )}
+      <button
+        type="button"
+        data-testid="host-resume"
+        onClick={() => hostEmit(host, 'host:resume')}
+        className="rounded-xl bg-white px-5 py-3 text-lg font-black text-brand"
+      >
+        {label}
+      </button>
+      {inviting && <InviteDialog pin={host.pin} onClose={() => setInviting(false)} />}
+    </div>
   );
 }
 

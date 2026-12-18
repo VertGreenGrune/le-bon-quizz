@@ -84,6 +84,15 @@ test('« Sans TV »: the host plays from a phone, a 2nd phone joins with the QR 
     await alice.getByTestId('host-main').click(); // Suivant → classement
     await expect(bob.getByTestId('phone-leaderboard')).toContainText('Alice');
     await expect(bob.getByTestId('phone-leaderboard')).toContainText('Bob');
+    if (q === 0) {
+      // The QR code again during the game (a player whose phone died comes back with it).
+      await alice.getByRole('button', { name: 'Montrer le QR code' }).click();
+      await expect(alice.getByTestId('invite-dialog').getByTestId('phone-pin')).toHaveText(pin);
+      await expect(alice.getByTestId('invite-dialog').getByTestId('phone-qr')).toBeVisible();
+      await alice.getByRole('button', { name: 'Fermer' }).click();
+      await expect(alice.getByTestId('invite-dialog')).toHaveCount(0);
+      await expect(bob.getByRole('button', { name: 'Montrer le QR code' })).toHaveCount(0);
+    }
     if (q < QUESTIONS - 1) await alice.getByTestId('host-main').click();
   }
 

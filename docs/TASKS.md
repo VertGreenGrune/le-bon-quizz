@@ -3685,8 +3685,10 @@ both phones carry no answer before the reveal. Screenshots of every type on an i
 - **Deviations / notes:** (1) No `question:prompt.question`: the phones get the TV's own
   `question:show` (public anyway), so no new prompt field; no `LobbyMember.isHost` (the host's
   phone knows itself by its stored token). (2) Not done: `GameSession.screen` + the « 📱 Sans TV »
-  badge in the reports (no migration); the « 📱 Inviter » button during the game (the QR is in the
-  lobby); « ✅ Accepter » (T44) on the host's phone. (3) No TV to lose, so an abandoned game is only
+  badge in the reports (no migration); « ✅ Accepter » (T44) on the host's phone. « 📱 QR » in the
+  host bar (and « 📱 Montrer le QR code » on the host's pause screen when someone is missing) shows
+  the QR code again during the game, with who is offline: only a disconnected player can come back
+  (same nickname), new players still can't join a started game. (3) No TV to lose, so an abandoned game is only
   ended by the 2-h idle sweep. (4) The phone reveal is detailed for choices, typed answers, votes
   and words; the other types rely on the phone's own result screen. (5) The TV's music, effects and
   theme radio are not played. Not tried on real phones (iOS may need a tap before the first clip
