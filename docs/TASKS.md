@@ -3578,6 +3578,88 @@ pnpm format:check` before finishing.
 
 ---
 
+## Phase 10 — Playing without a TV (2026-12-18)
+
+### T69 — « 📱 Sans TV » mode: phones only, the host plays too
+
+- **Status:** todo
+- **Depends on:** — (everything merged). **Run alone**: it touches shared, server, host, phones,
+  remote and the start dialog. Ports 3069 / 5269, test DB `lbq_test_t69`, e2e DB `lbq_e2e_t69`.
+- **User requirement (2026-12-18):** a way to play with **no TV at all**: each phone shows the
+  question **and** the way to answer. The **host plays too**. Mostly in the same room, but playing
+  **remotely** (video call, each at home) must stay possible. The host shows a **QR code** on their
+  phone so the others can join.
+
+**Design (decided with the user — note any deviation below):**
+
+- **Launching:** the start dialog (`components/StartGameDialog.tsx`: editor, library, home page,
+  « 🔁 Enchaîner ») gets « 📺 Avec une TV » (today) / « 📱 Sans TV ». « Sans TV » adds « Où sont les
+  joueurs ? » **Dans la même pièce** (default) / **À distance**. Combines with Solo / Équipes /
+  Survie, Jokers, theme, « 🧪 Tester ». URL `/host/new?…&screen=phones&where=room|remote` →
+  `host:create { screen: 'phones', where }`. « 📺 Afficher sur la TV » is not offered in this mode.
+- **The host is a player:** on the host's phone, `/host/new` creates the game, then asks the
+  nickname + avatar (remembered choice preselected) and joins it as a player (same socket, a normal
+  `player:join`; the host's player is flagged `isHost`). Their phone then runs the player screens
+  (`/play`) plus a **host bar** (Commencer, Suivant / Voir le podium, ⏸ Pause / ▶ Reprendre,
+  Exclure, Terminer behind a confirmation, Enchaîner at the podium), driven by the existing
+  `remoteToken` mechanism (a host action carries the token; one `host:*` path for all controllers).
+  The host's phone **never** gets anything the other phones don't before the reveal: no
+  `remote:answer`, no « 👁 Voir la réponse », no `question:show` host payloads.
+- **Joining (QR):** the host's lobby shows a big QR code to `<origin>/join?pin=` (LAN origins like
+  the TV lobby, `host/joinUrl.ts`) + the PIN + the players. « À distance »: also « 📤 Partager le
+  lien » (Web Share API, else copy to clipboard). A « 📱 Inviter » button in the host bar re-opens
+  the QR during the game (a disconnected player can take their place back with the T21 nickname
+  takeover; new players still can't join after the start).
+- **What every phone shows (this mode only):**
+  - **Intro:** the question alone, big (text, picture with its effect, type icon, « 🃏 Jouez vos
+    jokers ! » as today) — the intro length rule (`introDurationMs`) already gives reading time.
+  - **Answering:** a compact question strip at the top (2 lines, tap → full text + picture in a
+    sheet) above the usual answer screen; choice buttons carry their **text** next to the shape,
+    the font shrinks to fit (4 answers of up to ~75 characters must fit on an iPhone SE). Types that
+    need what only the TV had get it on every phone: ORDER items (already), « Mytho ! » vote options
+    (already), « Dessine-moi » — `draw:strokes` also to the guessers' phones (read-only canvas above
+    the guess field), « Couleurs perdues » / « Qu'est-ce qui a disparu ? » memo picture, WAGER slots
+    (already), WAVELENGTH clue + scale (already), MATCH columns (already), « Liste chrono » counters.
+  - **Reveal:** the right answer, the distribution / type details (the `question:reveal` payload,
+    sent to the game room in this mode: it is after the answers), the explanation, Voleur wheels,
+    « Enchères » bids, then the leaderboard (with `gained`) and the podium — a phone-sized version of
+    the TV screens (reuse the TV components where they scale, else simple lists).
+  - Joker announcements, pause overlay, 3-2-1, « Survie » eliminations: as toasts / overlays on
+    every phone.
+- **Server rules:** `game:state.screen: 'phones'` (+ `where`). The prompt carries the question in
+  this mode (`question:prompt.question`: text, picture, effect, choice texts — never the answer nor
+  the explanation). No TV, so **no `hostMissing` pause**: the host's phone is awaited as a player
+  like the others (offline → the usual pause), and the abandoned-game sweep watches the host's
+  player connection instead of a TV socket. Accept (T44) stays available to the host at the reveal.
+- **« Buzzer » questions:** the host would see their own judgement call and can't hold the hand
+  while judging → in this mode a buzzer question is **played as a normal question** (its `buzzer`
+  flag is ignored: choices shown, usual time points). Note it in the editor hint.
+- **Sound clips (blind tests):** « Même pièce » → the clip plays **on the host's phone only**
+  (loud, with « 🔊 Le son sort du téléphone de l'animateur » on the others); « À distance » → on
+  **every** phone (each player hears their own copy; no sync needed). `audioOnReveal` the same way.
+  The TV's other sounds and the theme radio are not played (a few light effects on the host's phone
+  at most). iOS needs a tap to unlock audio: the « Entrer » / « Prêt » tap in the lobby does it.
+- **Themes / background (T40 / T68):** applied to every phone's waiting and question-intro screens;
+  answer buttons keep the classic colors as today.
+
+**Contract (additive, PLAN.md §2–§4):** `HostCreatePayload.screen?: 'tv' | 'phones'` + `where?:
+'room' | 'remote'` (also on `host:chain`), `GameStatePayload.screen?` / `where?`,
+`QuestionPromptPayload.question?` (`PhoneQuestion`), `question:reveal` / `leaderboard` / `podium`
+also to the game room when `screen === 'phones'`, `draw:strokes` to guessers in that mode,
+`LobbyMember.isHost?`. Reports: `GameSession.screen` (migration) so the history shows « 📱 Sans
+TV ».
+
+**Tests:** server (prompt has the question but never the answer / explanation / zone / target —
+check every type; reveal + leaderboard to all phones; host player scores like the others; no
+`hostMissing` pause, host-phone drop pauses as a player; buzzer flag ignored; sound wish per
+`where`; sweep; chain keeps the mode; teams / Survie / jokers), web (question strip + sheet,
+button text fit, host bar actions per phase, reducers with `screen: 'phones'`), e2e: the host
+creates a « Sans TV » game on a Pixel 7, joins as a player, a 2nd phone (iPhone SE) joins from the
+QR URL, both play MCQ + réponse libre + « Dessine-moi » + a clip question to the podium; frames of
+both phones carry no answer before the reveal. Screenshots of every type on an iPhone SE.
+
+---
+
 ## Contract changes / cross-task notes
 _(Append here: date, agent, what changed in `packages/shared` or outside your scope, why.)_
 
