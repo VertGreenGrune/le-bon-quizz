@@ -1,7 +1,6 @@
 import os from 'node:os';
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
-import tailwindcss from '@tailwindcss/vite';
 
 /** Virtual adapters (Docker, WSL, VirtualBox, VPN…) that phones on the Wi-Fi can't reach. */
 const VIRTUAL_IFACE =
@@ -32,7 +31,10 @@ function lanHosts(): string[] {
 }
 
 export default defineConfig({
-  plugins: [react(), tailwindcss()],
+  plugins: [react()],
+  // Tailwind runs through PostCSS (`postcss.config.mjs`, layers flattened); the CSS minifier lowers
+  // modern colors and syntax so old TV browsers (Fire TV Silk, smart TVs) still get the design.
+  build: { cssTarget: ['chrome69', 'safari12', 'firefox68'] },
   envDir: '../..',
   server: { port: 5173 },
   define: { __LAN_HOSTS__: JSON.stringify(lanHosts()) },

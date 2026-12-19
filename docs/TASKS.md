@@ -4175,3 +4175,11 @@ _(Append here: date, agent, what changed in `packages/shared` or outside your sc
 - 2026-12-18, main agent (T69, additive): `GameScreen` / `PlayersWhere`, `HostCreatePayload.screen?`
   / `where?`, `GameStatePayload.screen?` / `where?`. `Game`'s `quiz` and `transport` are no longer
   constructor parameter properties (a « Sans TV » game wraps them); `GameSettings.screen` / `where`.
+- 2026-12-19, main agent (TV browsers, no contract change): an old TV browser (Chromium < 99:
+  Fire TV Silk, smart TVs) showed the site with no design at all — Tailwind v4 wraps every rule in
+  `@layer`, which those engines drop. `apps/web` now builds Tailwind through PostCSS
+  (`postcss.config.mjs`: `@tailwindcss/postcss`, the `@property` defaults applied everywhere,
+  `@csstools/postcss-cascade-layers` flattening the layers) instead of `@tailwindcss/vite`, and
+  `vite.config.ts` sets `build.cssTarget` (chrome69 / safari12 / firefox68) so oklch / nesting are
+  lowered. Don't put the Vite plugin back. A few minor `:where()` rules (`space-y-1`, group-hover
+  tooltips) still need Chromium 88.

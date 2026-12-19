@@ -814,6 +814,9 @@ reconnection are the hard parts.
 - **Image:** root `Dockerfile` (multi-stage, `pnpm deploy --prod`; Prisma CLI kept for
   `migrate deploy`). **Fly.io:** `fly.toml` — 1 machine (in-memory games), volume `/data` for
   uploads, `release_command` = `prisma migrate deploy`, Managed Postgres via `DATABASE_URL`.
+- **Old TV browsers:** the web CSS is built for Chromium 69+ / Safari 12+ (Tailwind through
+  PostCSS with the `@layer` blocks flattened, `build.cssTarget`): a TV browser without cascade
+  layers would otherwise get an unstyled page.
 - **Sentry:** server `src/instrument.ts` (`SENTRY_DSN`), web `src/lib/sentry.ts`
   (`VITE_SENTRY_DSN` at build time); both off when unset.
 - **Own server:** `deploy/docker-compose.yml` (app built from the `Dockerfile`, Postgres 17, Caddy
