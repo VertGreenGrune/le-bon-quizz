@@ -6,6 +6,8 @@ import {
   type Question,
   type TeamId,
   type TypedAnswerGroup,
+  allAcceptedAnswers,
+  itemsWithEnglish,
 } from '@lbq/shared';
 import { GameError } from './errors.js';
 import type { Answer, Player, QuestionStats } from './Game.js';
@@ -53,8 +55,8 @@ export function addAccept(
         throw invalid('Choisis une réponse à accepter');
       const right =
         q.type === 'TYPE_ANSWER'
-          ? matchesAnswer(text, q.acceptedAnswers, q.typoTolerance)
-          : matchItem(q.items, text, q.typoTolerance) >= 0;
+          ? matchesAnswer(text, allAcceptedAnswers(q), q.typoTolerance)
+          : matchItem(itemsWithEnglish(q.items, q.en?.items), text, q.typoTolerance) >= 0;
       if (right || matchesAnswer(text, accepted.texts ?? [], false)) return null;
       return { ...accepted, texts: [...(accepted.texts ?? []), text] };
     }

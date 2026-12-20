@@ -26,6 +26,8 @@ export interface GameOptions {
   screen?: 'phones';
   /** « Sans TV » only: the players play remotely (default: in the same room). */
   where?: 'remote';
+  /** « 🇬🇧 Bilingue FR / EN » (T70): the TV shows French and English. */
+  bilingual?: true;
 }
 
 export const SOLO: GameOptions = { mode: 'solo' };
@@ -50,6 +52,7 @@ export function hostUrl(quizId: string | undefined, options: GameOptions = SOLO)
   if (options.theme) params.set('theme', options.theme);
   if (options.test) params.set('test', '1');
   if (options.question !== undefined) params.set('question', String(options.question + 1));
+  if (options.bilingual) params.set('bi', '1');
   if (options.screen === 'phones') {
     params.set('screen', 'phones');
     if (options.where === 'remote') params.set('where', 'remote');
@@ -69,6 +72,7 @@ export function parseGameOptions(params: URLSearchParams): GameOptions {
     ...(params.get('jokers') === '1' && { jokers: true as const }),
     ...(theme.success && { theme: theme.data }),
     ...(params.get('test') === '1' && { test: true as const }),
+    ...(params.get('bi') === '1' && { bilingual: true as const }),
     ...(Number.isInteger(question) && question >= 1 && { question: question - 1 }),
     ...(params.get('screen') === 'phones' && {
       screen: 'phones' as const,

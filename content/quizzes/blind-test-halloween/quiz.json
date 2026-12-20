@@ -1,5 +1,6 @@
 {
   "title": "Blind test d'Halloween",
+  "titleEn": "Halloween blind test",
   "theme": "halloween",
   "description": "25 musiques de films de sorcières, de fantômes et de monstres : buzzer, choix multiples, réponses libres et une carte du monde. Ouvrez grand les oreilles !",
   "coverImageUrl": "images/world-map.jpg",
@@ -10,9 +11,16 @@
       "timeLimitSec": 30,
       "basePoints": 1000,
       "buzzer": true,
-      "audio": { "url": "audio/01-hotel-transylvanie.mp3", "startSec": 0, "durationSec": 20 },
+      "audio": {
+        "url": "audio/01-hotel-transylvanie.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
       "acceptedAnswers": ["Hôtel Transylvanie", "Hotel Transylvania", "Hôtel Transylvania"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "Buzzer blind test 🔔 Buzz and name this animated film!"
+      }
     },
     {
       "type": "MCQ",
@@ -20,35 +28,86 @@
       "timeLimitSec": 30,
       "basePoints": 1000,
       "buzzer": true,
-      "audio": { "url": "audio/02-magicien-d-oz.mp3", "startSec": 0, "durationSec": 20 },
+      "audio": {
+        "url": "audio/02-magicien-d-oz.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
       "choices": [
-        { "text": "La Méchante Sorcière de l'Ouest", "isCorrect": false },
-        { "text": "Glinda, la Bonne Sorcière du Nord", "isCorrect": false },
-        { "text": "La Méchante Sorcière de l'Est", "isCorrect": true },
-        { "text": "La Sorcière blanche de Narnia", "isCorrect": false }
-      ]
+        {
+          "text": "La Méchante Sorcière de l'Ouest",
+          "isCorrect": false
+        },
+        {
+          "text": "Glinda, la Bonne Sorcière du Nord",
+          "isCorrect": false
+        },
+        {
+          "text": "La Méchante Sorcière de l'Est",
+          "isCorrect": true
+        },
+        {
+          "text": "La Sorcière blanche de Narnia",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "Buzzer blind test 🔔 In this song's scene, a witch's death is celebrated. Which one?",
+        "choices": [
+          "The Wicked Witch of the West",
+          "Glinda, the Good Witch of the North",
+          "The Wicked Witch of the East",
+          "The White Witch of Narnia"
+        ]
+      }
     },
     {
       "type": "TYPE_ANSWER",
       "text": "🎵 Qui a écrit la musique et les paroles de cette chanson de comédie musicale ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
-      "audio": { "url": "audio/03-wicked.mp3", "startSec": 0, "durationSec": 20 },
+      "audio": {
+        "url": "audio/03-wicked.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
       "acceptedAnswers": ["Stephen Schwartz", "Schwartz"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "🎵 Who wrote the music and lyrics of this musical's song?"
+      }
     },
     {
       "type": "MCQ",
       "text": "🎵 En quelle année ce film culte est-il sorti au cinéma ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
-      "audio": { "url": "audio/04-rocky-horror.mp3", "startSec": 0, "durationSec": 20 },
+      "audio": {
+        "url": "audio/04-rocky-horror.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
       "choices": [
-        { "text": "1973", "isCorrect": false },
-        { "text": "1975", "isCorrect": true },
-        { "text": "1978", "isCorrect": false },
-        { "text": "1981", "isCorrect": false }
-      ]
+        {
+          "text": "1973",
+          "isCorrect": false
+        },
+        {
+          "text": "1975",
+          "isCorrect": true
+        },
+        {
+          "text": "1978",
+          "isCorrect": false
+        },
+        {
+          "text": "1981",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "🎵 In which year was this cult film released in cinemas?"
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -56,27 +115,49 @@
       "timeLimitSec": 30,
       "basePoints": 1000,
       "buzzer": true,
-      "audio": { "url": "audio/05-famille-addams.mp3", "startSec": 0, "durationSec": 20 },
+      "audio": {
+        "url": "audio/05-famille-addams.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
       "acceptedAnswers": ["MC Hammer", "Hammer", "M C Hammer"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "Buzzer blind test 🔔 Who performs this track, which won… a Razzie Award?"
+      }
     },
     {
       "type": "TYPE_ANSWER",
       "text": "🎵 Dans la version originale, qui prête sa voix chantée au héros de ce film ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
-      "audio": { "url": "audio/06-etrange-noel.mp3", "startSec": 0, "durationSec": 20 },
+      "audio": {
+        "url": "audio/06-etrange-noel.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
       "acceptedAnswers": ["Danny Elfman", "Elfman"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "🎵 In the original version, who provides the hero's singing voice in this film?"
+      }
     },
     {
       "type": "TYPE_ANSWER",
       "text": "🎵 Ce film d'animation a mis des images sur une œuvre classique. Qui en est le compositeur ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
-      "audio": { "url": "audio/07-fantasia.mp3", "startSec": 0, "durationSec": 20 },
+      "audio": {
+        "url": "audio/07-fantasia.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
       "acceptedAnswers": ["Moussorgski", "Modeste Moussorgski", "Mussorgsky"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "🎵 This animated film set pictures to a classical piece. Who is its composer?",
+        "acceptedAnswers": ["Modest Mussorgsky"]
+      }
     },
     {
       "type": "PIN",
@@ -84,8 +165,19 @@
       "imageUrl": "images/world-map.jpg",
       "timeLimitSec": 30,
       "basePoints": 1000,
-      "audio": { "url": "audio/08-coco.mp3", "startSec": 0, "durationSec": 20 },
-      "zone": { "x": 0.2153, "y": 0.3694, "radius": 0.04 }
+      "audio": {
+        "url": "audio/08-coco.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
+      "zone": {
+        "x": 0.2153,
+        "y": 0.3694,
+        "radius": 0.04
+      },
+      "en": {
+        "text": "📍 Listen! In which country is this film set? Tap it on the map."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -93,9 +185,16 @@
       "timeLimitSec": 30,
       "basePoints": 1000,
       "buzzer": true,
-      "audio": { "url": "audio/09-casper.mp3", "startSec": 0, "durationSec": 20 },
+      "audio": {
+        "url": "audio/09-casper.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
       "acceptedAnswers": ["Casper"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "Buzzer blind test 🔔 Buzz and name the film!"
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -103,9 +202,16 @@
       "timeLimitSec": 30,
       "basePoints": 1000,
       "buzzer": true,
-      "audio": { "url": "audio/10-fantome-de-l-opera.mp3", "startSec": 0, "durationSec": 20 },
+      "audio": {
+        "url": "audio/10-fantome-de-l-opera.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
       "acceptedAnswers": ["Andrew Lloyd Webber", "Lloyd Webber"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "Buzzer blind test 🔔 Buzz and name the composer of this music!"
+      }
     },
     {
       "type": "PIN",
@@ -113,47 +219,127 @@
       "imageUrl": "images/world-map.jpg",
       "timeLimitSec": 30,
       "basePoints": 1000,
-      "audio": { "url": "audio/11-hocus-pocus.mp3", "startSec": 0, "durationSec": 20 },
-      "zone": { "x": 0.3031, "y": 0.2638, "radius": 0.03 }
+      "audio": {
+        "url": "audio/11-hocus-pocus.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
+      "zone": {
+        "x": 0.3031,
+        "y": 0.2638,
+        "radius": 0.03
+      },
+      "en": {
+        "text": "📍 Listen! In which town is this film set? Tap it on the map."
+      }
     },
     {
       "type": "MCQ",
       "text": "🎵 De quel film de la saga vient ce morceau joué à la flûte à bec ?",
       "timeLimitSec": 20,
       "basePoints": 2000,
-      "audio": { "url": "audio/12-harry-potter-azkaban.mp3", "startSec": 0, "durationSec": 20 },
+      "audio": {
+        "url": "audio/12-harry-potter-azkaban.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
       "choices": [
-        { "text": "Harry Potter à l'école des sorciers", "isCorrect": false },
-        { "text": "Harry Potter et le Prisonnier d'Azkaban", "isCorrect": true },
-        { "text": "Harry Potter et la Chambre des secrets", "isCorrect": false },
-        { "text": "Harry Potter et la Coupe de feu", "isCorrect": false }
-      ]
+        {
+          "text": "Harry Potter à l'école des sorciers",
+          "isCorrect": false
+        },
+        {
+          "text": "Harry Potter et le Prisonnier d'Azkaban",
+          "isCorrect": true
+        },
+        {
+          "text": "Harry Potter et la Chambre des secrets",
+          "isCorrect": false
+        },
+        {
+          "text": "Harry Potter et la Coupe de feu",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "🎵 Which film in the saga is this recorder piece from?",
+        "choices": [
+          "Harry Potter and the Philosopher's Stone",
+          "Harry Potter and the Prisoner of Azkaban",
+          "Harry Potter and the Chamber of Secrets",
+          "Harry Potter and the Goblet of Fire"
+        ]
+      }
     },
     {
       "type": "MCQ",
       "text": "🎵 Ce thème accompagne l'arrivée de l'héroïne dans une ville au bord de la mer. Quel métier y exerce-t-elle ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "audio": { "url": "audio/13-kiki.mp3", "startSec": 0, "durationSec": 20 },
+      "audio": {
+        "url": "audio/13-kiki.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
       "choices": [
-        { "text": "Elle livre des colis sur son balai", "isCorrect": true },
-        { "text": "Elle tient une boulangerie", "isCorrect": false },
-        { "text": "Elle vend des potions au marché", "isCorrect": false },
-        { "text": "Elle est apprentie horlogère", "isCorrect": false }
-      ]
+        {
+          "text": "Elle livre des colis sur son balai",
+          "isCorrect": true
+        },
+        {
+          "text": "Elle tient une boulangerie",
+          "isCorrect": false
+        },
+        {
+          "text": "Elle vend des potions au marché",
+          "isCorrect": false
+        },
+        {
+          "text": "Elle est apprentie horlogère",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "🎵 This theme plays as the heroine arrives in a seaside town. What job does she do there?",
+        "choices": [
+          "She delivers parcels on her broom",
+          "She runs a bakery",
+          "She sells potions at the market",
+          "She's an apprentice clockmaker"
+        ]
+      }
     },
     {
       "type": "MCQ",
       "text": "🎵 Quelle actrice joue la Grande Sorcière dans ce film ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "audio": { "url": "audio/14-les-sorcieres.mp3", "startSec": 0, "durationSec": 20 },
+      "audio": {
+        "url": "audio/14-les-sorcieres.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
       "choices": [
-        { "text": "Meryl Streep", "isCorrect": false },
-        { "text": "Bette Midler", "isCorrect": false },
-        { "text": "Glenn Close", "isCorrect": false },
-        { "text": "Anjelica Huston", "isCorrect": true }
-      ]
+        {
+          "text": "Meryl Streep",
+          "isCorrect": false
+        },
+        {
+          "text": "Bette Midler",
+          "isCorrect": false
+        },
+        {
+          "text": "Glenn Close",
+          "isCorrect": false
+        },
+        {
+          "text": "Anjelica Huston",
+          "isCorrect": true
+        }
+      ],
+      "en": {
+        "text": "🎵 Which actress plays the Grand High Witch in this film?"
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -161,44 +347,96 @@
       "timeLimitSec": 30,
       "basePoints": 1000,
       "buzzer": true,
-      "audio": { "url": "audio/15-chateau-ambulant.mp3", "startSec": 0, "durationSec": 20 },
+      "audio": {
+        "url": "audio/15-chateau-ambulant.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
       "acceptedAnswers": ["Le Château ambulant", "Château ambulant", "Howl's Moving Castle"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "Buzzer blind test 🔔 Buzz and name the film!"
+      }
     },
     {
       "type": "TYPE_ANSWER",
       "text": "🎵 Qui a réalisé le film dont voici le générique ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "audio": { "url": "audio/16-sleepy-hollow.mp3", "startSec": 0, "durationSec": 20 },
+      "audio": {
+        "url": "audio/16-sleepy-hollow.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
       "acceptedAnswers": ["Tim Burton", "Burton"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "🎵 Who directed the film whose opening theme this is?"
+      }
     },
     {
       "type": "MCQ",
       "text": "🎵 Cette musique de film d'animation est signée par un compositeur français. Lequel ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
-      "audio": { "url": "audio/17-coraline.mp3", "startSec": 0, "durationSec": 20 },
+      "audio": {
+        "url": "audio/17-coraline.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
       "choices": [
-        { "text": "Alexandre Desplat", "isCorrect": false },
-        { "text": "Éric Serra", "isCorrect": false },
-        { "text": "Michel Legrand", "isCorrect": false },
-        { "text": "Bruno Coulais", "isCorrect": true }
-      ]
+        {
+          "text": "Alexandre Desplat",
+          "isCorrect": false
+        },
+        {
+          "text": "Éric Serra",
+          "isCorrect": false
+        },
+        {
+          "text": "Michel Legrand",
+          "isCorrect": false
+        },
+        {
+          "text": "Bruno Coulais",
+          "isCorrect": true
+        }
+      ],
+      "en": {
+        "text": "🎵 This animated film's score is by a French composer. Which one?"
+      }
     },
     {
       "type": "MCQ",
       "text": "🎵 Quel compositeur, deux fois oscarisé, signe cette musique ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
-      "audio": { "url": "audio/18-legende-de-manolo.mp3", "startSec": 0, "durationSec": 20 },
+      "audio": {
+        "url": "audio/18-legende-de-manolo.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
       "choices": [
-        { "text": "Michael Giacchino", "isCorrect": false },
-        { "text": "Alan Silvestri", "isCorrect": false },
-        { "text": "Gustavo Santaolalla", "isCorrect": true },
-        { "text": "Hans Zimmer", "isCorrect": false }
-      ]
+        {
+          "text": "Michael Giacchino",
+          "isCorrect": false
+        },
+        {
+          "text": "Alan Silvestri",
+          "isCorrect": false
+        },
+        {
+          "text": "Gustavo Santaolalla",
+          "isCorrect": true
+        },
+        {
+          "text": "Hans Zimmer",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "🎵 Which composer, a two-time Oscar winner, wrote this music?"
+      }
     },
     {
       "type": "PIN",
@@ -206,26 +444,51 @@
       "imageUrl": "images/world-map.jpg",
       "timeLimitSec": 30,
       "basePoints": 1000,
-      "audio": { "url": "audio/19-frankenstein-junior.mp3", "startSec": 0, "durationSec": 20 },
-      "zone": { "x": 0.5681, "y": 0.2417, "radius": 0.025 }
+      "audio": {
+        "url": "audio/19-frankenstein-junior.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
+      "zone": {
+        "x": 0.5681,
+        "y": 0.2417,
+        "radius": 0.025
+      },
+      "en": {
+        "text": "📍 Listen to this lullaby! In which region is this film set? Tap it on the map."
+      }
     },
     {
       "type": "TYPE_ANSWER",
       "text": "🎵 Qui a réalisé ce film ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
-      "audio": { "url": "audio/20-dracula.mp3", "startSec": 0, "durationSec": 20 },
+      "audio": {
+        "url": "audio/20-dracula.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
       "acceptedAnswers": ["Francis Ford Coppola", "Coppola"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "🎵 Who directed this film?"
+      }
     },
     {
       "type": "TYPE_ANSWER",
       "text": "🎵 Ce dessin animé Disney de 1949 est raconté et chanté par un célèbre crooner. Lequel ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
-      "audio": { "url": "audio/21-crapaud-maitre-d-ecole.mp3", "startSec": 0, "durationSec": 20 },
+      "audio": {
+        "url": "audio/21-crapaud-maitre-d-ecole.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
       "acceptedAnswers": ["Bing Crosby", "Crosby"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "🎵 This 1949 Disney cartoon is narrated and sung by a famous crooner. Which one?"
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -233,9 +496,16 @@
       "timeLimitSec": 30,
       "basePoints": 1000,
       "buzzer": true,
-      "audio": { "url": "audio/22-grande-citrouille.mp3", "startSec": 0, "durationSec": 20 },
+      "audio": {
+        "url": "audio/22-grande-citrouille.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
       "acceptedAnswers": ["Peanuts", "Snoopy", "Charlie Brown"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "Buzzer blind test 🔔 Which comic strip do this cartoon's characters come from?"
+      }
     },
     {
       "type": "PIN",
@@ -243,21 +513,51 @@
       "imageUrl": "images/world-map.jpg",
       "timeLimitSec": 30,
       "basePoints": 1000,
-      "audio": { "url": "audio/23-la-momie.mp3", "startSec": 0, "durationSec": 20 },
-      "zone": { "x": 0.5856, "y": 0.3511, "radius": 0.03 }
+      "audio": {
+        "url": "audio/23-la-momie.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
+      "zone": {
+        "x": 0.5856,
+        "y": 0.3511,
+        "radius": 0.03
+      },
+      "en": {
+        "text": "📍 Listen! In which country is this film set? Tap it on the map."
+      }
     },
     {
       "type": "MCQ",
       "text": "🎵 Dans quel État américain se déroule ce film ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
-      "audio": { "url": "audio/24-twilight.mp3", "startSec": 0, "durationSec": 20 },
+      "audio": {
+        "url": "audio/24-twilight.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
       "choices": [
-        { "text": "Oregon", "isCorrect": false },
-        { "text": "Washington", "isCorrect": true },
-        { "text": "Maine", "isCorrect": false },
-        { "text": "Alaska", "isCorrect": false }
-      ]
+        {
+          "text": "Oregon",
+          "isCorrect": false
+        },
+        {
+          "text": "Washington",
+          "isCorrect": true
+        },
+        {
+          "text": "Maine",
+          "isCorrect": false
+        },
+        {
+          "text": "Alaska",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "🎵 In which US state is this film set?"
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -265,9 +565,16 @@
       "timeLimitSec": 30,
       "basePoints": 2000,
       "buzzer": true,
-      "audio": { "url": "audio/25-labyrinthe.mp3", "startSec": 0, "durationSec": 20 },
+      "audio": {
+        "url": "audio/25-labyrinthe.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
       "acceptedAnswers": ["Labyrinthe", "Labyrinth"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "Grand final, buzzer 🔔 Buzz and name the film!"
+      }
     }
   ]
 }

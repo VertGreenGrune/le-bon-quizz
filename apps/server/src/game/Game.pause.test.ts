@@ -87,6 +87,7 @@ describe('Game pause (a player or the host screen loses the connection)', () => 
       questionIndex: 0,
       totalQuestions: CLASSIC_QUIZ.questions.length,
       quizTitle: CLASSIC_QUIZ.title,
+      quizTitleEn: CLASSIC_QUIZ.titleEn,
       remainingMs: 15_000, // the 2 s grace is given back
       paused: {
         waitingFor: [{ id: bob!.id, nickname: 'Bob', avatar: bob!.avatar }],

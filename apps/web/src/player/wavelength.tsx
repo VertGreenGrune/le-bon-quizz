@@ -9,6 +9,7 @@ import {
 import { Avatar } from '../components/Avatar';
 import { WavelengthScale } from '../components/WavelengthScale';
 import { sendAnswer, sendWavelengthClue } from './playerStore';
+import { tr } from '../lib/i18n';
 
 /**
  * « Sur la même longueur d'onde » (T62) on a phone. The psychic sees the target zone and types
@@ -51,9 +52,14 @@ function ClueWriter({ prompt }: { prompt: WavelengthPrompt }) {
       className={screen}
       data-testid="wavelength-clue-form"
     >
-      <h2 className="text-center text-2xl font-black">🔮 Toi seul vois la cible !</h2>
+      <h2 className="text-center text-2xl font-black">
+        {tr('🔮 Toi seul vois la cible !', '🔮 Only you can see the target!')}
+      </h2>
       <p className="-mt-2 text-center font-semibold opacity-85">
-        Donne un indice pour que les autres placent l’aiguille au bon endroit.
+        {tr(
+          'Donne un indice pour que les autres placent l’aiguille au bon endroit.',
+          'Give a clue so the others put the needle in the right place.',
+        )}
       </p>
       <WavelengthScale spectrum={prompt.spectrum} target={prompt.target} size="phone" hideTarget />
       <input
@@ -64,14 +70,15 @@ function ClueWriter({ prompt }: { prompt: WavelengthPrompt }) {
           setText(e.target.value);
           setError(null);
         }}
-        placeholder="Ton indice…"
-        aria-label="Ton indice"
+        placeholder={tr('Ton indice…', 'Your clue…')}
+        aria-label={tr('Ton indice', 'Your clue')}
         autoComplete="off"
         enterKeyHint="send"
         className="rounded-2xl bg-white px-4 py-4 text-center text-2xl font-black text-brand outline-none placeholder:text-brand/40"
       />
       <p className="-mt-2 text-center text-sm font-semibold opacity-80">
-        Un seul indice, sans les mots « {prompt.spectrum.left} » ni « {prompt.spectrum.right} ».
+        {tr('Un seul indice, sans les mots', 'One clue only, without the words')} «{' '}
+        {prompt.spectrum.left} » {tr('ni', 'or')} « {prompt.spectrum.right} ».
       </p>
       {error && (
         <p role="alert" className="rounded-xl bg-answer-red px-3 py-2 text-center font-black">
@@ -84,7 +91,7 @@ function ClueWriter({ prompt }: { prompt: WavelengthPrompt }) {
         whileTap={{ scale: 0.95 }}
         className="touch-manipulation rounded-2xl bg-answer-green py-4 text-2xl font-black shadow-[inset_0_-6px_0_rgba(0,0,0,0.25)] disabled:opacity-50"
       >
-        Envoyer l’indice
+        {tr('Envoyer l’indice', 'Send the clue')}
       </motion.button>
     </form>
   );
@@ -96,9 +103,12 @@ function WaitForClue({ prompt }: { prompt: WavelengthPrompt }) {
     <div className={`${screen} items-center justify-center text-center`}>
       {prompt.psychic && <Avatar id={prompt.psychic.avatar} size="xl" />}
       <h2 className="text-3xl font-black">
-        🔮 {prompt.psychic?.nickname ?? 'Le médium'} cherche un indice…
+        🔮 {prompt.psychic?.nickname ?? tr('Le médium', 'The psychic')}{' '}
+        {tr('cherche un indice…', 'is looking for a clue…')}
       </h2>
-      <p className="text-lg font-semibold opacity-85">Prépare-toi à placer l’aiguille !</p>
+      <p className="text-lg font-semibold opacity-85">
+        {tr('Prépare-toi à placer l’aiguille !', 'Get ready to place the needle!')}
+      </p>
       <WavelengthScale spectrum={prompt.spectrum} size="phone" />
     </div>
   );
@@ -108,7 +118,9 @@ function WaitForClue({ prompt }: { prompt: WavelengthPrompt }) {
 function PsychicWaits({ prompt }: { prompt: WavelengthPrompt }) {
   return (
     <div className={`${screen} items-center justify-center text-center`}>
-      <h2 className="text-3xl font-black">Les autres cherchent…</h2>
+      <h2 className="text-3xl font-black">
+        {tr('Les autres cherchent…', 'The others are guessing…')}
+      </h2>
       {prompt.stage === 'guess' && (
         <p className="rounded-2xl bg-white px-5 py-3 text-2xl font-black break-words text-brand">
           « {prompt.clue} »
@@ -116,7 +128,10 @@ function PsychicWaits({ prompt }: { prompt: WavelengthPrompt }) {
       )}
       <WavelengthScale spectrum={prompt.spectrum} target={prompt.target} size="phone" hideTarget />
       <p className="font-semibold opacity-85">
-        Tu gagnes la moyenne de leurs points : croise les doigts !
+        {tr(
+          'Tu gagnes la moyenne de leurs points : croise les doigts !',
+          'You win the average of their points: fingers crossed!',
+        )}
       </p>
     </div>
   );
@@ -133,7 +148,10 @@ function Needle({ prompt, initial }: { prompt: WavelengthPrompt; initial?: numbe
       <div className="flex flex-col items-center gap-1 text-center">
         <span className="flex items-center gap-2 font-bold opacity-90">
           {prompt.psychic && <Avatar id={prompt.psychic.avatar} size="xs" />}
-          L’indice de {prompt.psychic?.nickname ?? 'du médium'} :
+          {prompt.psychic
+            ? tr(`L’indice de ${prompt.psychic.nickname}`, `${prompt.psychic.nickname}’s clue`)
+            : tr('L’indice du médium', 'The psychic’s clue')}{' '}
+          :
         </span>
         <span
           className="max-w-full rounded-2xl bg-white px-5 py-3 text-2xl font-black break-words text-brand"
@@ -147,7 +165,7 @@ function Needle({ prompt, initial }: { prompt: WavelengthPrompt; initial?: numbe
         <div className="flex w-full items-center gap-3">
           <button
             type="button"
-            aria-label="Vers la gauche"
+            aria-label={tr('Vers la gauche', 'To the left')}
             onClick={() => nudge(-1)}
             className={nudgeClass}
           >
@@ -160,12 +178,12 @@ function Needle({ prompt, initial }: { prompt: WavelengthPrompt; initial?: numbe
             step={1}
             value={value}
             onChange={(e) => setValue(Number(e.target.value))}
-            aria-label="Ton aiguille"
+            aria-label={tr('Ton aiguille', 'Your needle')}
             className="slider-big min-w-0 flex-1"
           />
           <button
             type="button"
-            aria-label="Vers la droite"
+            aria-label={tr('Vers la droite', 'To the right')}
             onClick={() => nudge(1)}
             className={nudgeClass}
           >
@@ -179,7 +197,7 @@ function Needle({ prompt, initial }: { prompt: WavelengthPrompt; initial?: numbe
         onClick={() => sendAnswer({ value })}
         className="w-full touch-manipulation rounded-2xl bg-answer-green py-4 text-2xl font-black shadow-[inset_0_-6px_0_rgba(0,0,0,0.25)]"
       >
-        Valider
+        {tr('Valider', 'Submit')}
       </motion.button>
     </div>
   );
@@ -205,19 +223,28 @@ export function WavelengthResultLines({
     <div className="flex w-full flex-col items-center gap-3" data-testid="wavelength-result">
       {w.clue !== null && (
         <p className="font-semibold">
-          {w.psychic ? 'Ton indice' : `L’indice de ${w.psychicName ?? 'du médium'}`} :{' '}
-          <strong>« {w.clue} »</strong>
+          {w.psychic
+            ? tr('Ton indice', 'Your clue')
+            : w.psychicName
+              ? tr(`L’indice de ${w.psychicName}`, `${w.psychicName}’s clue`)
+              : tr('L’indice du médium', 'The psychic’s clue')}{' '}
+          : <strong>« {w.clue} »</strong>
         </p>
       )}
       <WavelengthScale spectrum={w.spectrum} target={w.target} value={w.yours} size="phone" />
       {w.yours !== undefined && (
         <p className="font-semibold">
-          Ton aiguille : <strong className="tabular-nums">{w.yours}</strong> · la cible :{' '}
-          <strong className="tabular-nums">{w.target}</strong>
+          {tr('Ton aiguille', 'Your needle')} : <strong className="tabular-nums">{w.yours}</strong>{' '}
+          · {tr('la cible', 'the target')} : <strong className="tabular-nums">{w.target}</strong>
         </p>
       )}
       {w.psychic && w.clue !== null && (
-        <p className="font-semibold">🔮 Tu gagnes la moyenne des points des autres.</p>
+        <p className="font-semibold">
+          {tr(
+            '🔮 Tu gagnes la moyenne des points des autres.',
+            '🔮 You win the average of the others’ points.',
+          )}
+        </p>
       )}
     </div>
   );

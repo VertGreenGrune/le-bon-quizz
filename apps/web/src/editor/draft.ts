@@ -34,6 +34,7 @@ import {
   type QuizDetail,
   MATCH_DEFAULT_SEC,
   MATCH_MIN_PAIRS,
+  type QuestionEn,
 } from '@lbq/shared';
 import { blankKey } from '../lib/paintBucket';
 import { validate, type FieldErrors, type Validation } from '../api/validation';
@@ -124,6 +125,117 @@ export interface DraftQuestion {
   auctionTopic: string;
   /** « 💡 Le saviez-vous ? » (T37), any type; empty = none. */
   explanation: string;
+  /** Bilingual mode (T70): the English texts, empty = the French one. */
+  en: DraftEn;
+}
+
+/**
+ * T70: the English texts of a question being edited. Arrays follow the draft's own lists
+ * (`choices`, `items`, `listItems`, `matchPairs`); `acceptedAnswers` = more accepted answers.
+ */
+export interface DraftEn {
+  text: string;
+  choices: string[];
+  acceptedAnswers: string[];
+  items: string[];
+  listItems: string[];
+  pairs: { left: string; right: string }[];
+  truth: string;
+  unit: string;
+  auctionTopic: string;
+  explanation: string;
+}
+
+export function emptyEn(): DraftEn {
+  return {
+    text: '',
+    choices: [],
+    acceptedAnswers: [],
+    items: [],
+    listItems: [],
+    pairs: [],
+    truth: '',
+    unit: '',
+    auctionTopic: '',
+    explanation: '',
+  };
+}
+
+/** T70: the draft's English texts (saved question → editor). */
+function toDraftEn(q: Question): DraftEn {
+  const en = q.en;
+  if (!en) return emptyEn();
+  const list = q.type === 'LIST' || q.type === 'POINTLESS';
+  return {
+    text: en.text ?? '',
+    choices: en.choices ?? [],
+    acceptedAnswers: en.acceptedAnswers ?? [],
+    items: list ? [] : (en.items ?? []),
+    listItems: list ? (en.items ?? []) : [],
+    pairs: (en.pairs ?? []).map((p) => ({ left: p.left ?? '', right: p.right ?? '' })),
+    truth: en.truth ?? '',
+    unit: en.unit ?? '',
+    auctionTopic: en.auctionTopic ?? '',
+    explanation: en.explanation ?? '',
+  };
+}
+
+/** T70: the English texts sent for `q` (lists follow the kept French entries), none = undefined. */
+function enBody(q: DraftQuestion, kept: Kept): QuestionEn | undefined {
+  const en = q.en;
+  const at = (list: string[], indexes: number[]) => indexes.map((i) => list[i]?.trim() ?? '');
+  const some = (list: string[]) => (list.some((t) => t) ? list : undefined);
+  const body: QuestionEn = {
+    text: en.text.trim() || undefined,
+    explanation: en.explanation.trim() || undefined,
+    auctionTopic: (isAuctionDraft(q) && en.auctionTopic.trim()) || undefined,
+  };
+  switch (q.type) {
+    case 'MCQ':
+    case 'TRUE_FALSE':
+    case 'POLL':
+      body.choices = some(at(en.choices, kept.choices));
+      break;
+    case 'TYPE_ANSWER': {
+      const extra = en.acceptedAnswers.map((a) => a.trim()).filter(Boolean);
+      body.acceptedAnswers = extra.length > 0 ? extra : undefined;
+      break;
+    }
+    case 'ORDER':
+      body.items = some(at(en.items, kept.items));
+      break;
+    case 'LIST':
+    case 'POINTLESS':
+      body.items = some(at(en.listItems, kept.listItems));
+      break;
+    case 'MATCH': {
+      const pairs = q.matchPairs.map((_, i) => ({
+        left: en.pairs[i]?.left.trim() || undefined,
+        right: en.pairs[i]?.right.trim() || undefined,
+      }));
+      body.pairs = pairs.some((p) => p.left || p.right) ? pairs : undefined;
+      break;
+    }
+    case 'BLUFF':
+      body.truth = en.truth.trim() || undefined;
+      break;
+    case 'SLIDER':
+    case 'WAGER':
+      body.unit = en.unit.trim() || undefined;
+      break;
+  }
+  const clean = Object.fromEntries(Object.entries(body).filter(([, v]) => v !== undefined));
+  return Object.keys(clean).length > 0 ? (clean as QuestionEn) : undefined;
+}
+
+/** T70: the question has an English text somewhere (editor badge). */
+export function hasEnglishDraft(q: DraftQuestion): boolean {
+  const en = q.en;
+  return (
+    [en.text, en.truth, en.unit, en.auctionTopic, en.explanation].some((t) => t.trim()) ||
+    [en.choices, en.acceptedAnswers, en.items, en.listItems].some((l) => l.some((t) => t.trim())) ||
+    en.pairs.some((p) => p.left.trim() || p.right.trim())
+  );
 }
 
 /** « Patate chaude »: one sub-question being edited. */
@@ -324,6 +436,7 @@ export function newQuestion(): DraftQuestion {
     auction: false,
     auctionTopic: '',
     explanation: '',
+    en: emptyEn(),
   };
 }
 
@@ -350,6 +463,7 @@ export function toDraftQuestion(q: Question): DraftQuestion {
   draft.auction = q.auction ?? false;
   draft.auctionTopic = q.auctionTopic ?? '';
   draft.explanation = q.explanation ?? '';
+  draft.en = toDraftEn(q);
   switch (q.type) {
     case 'TYPE_ANSWER':
       return { ...draft, acceptedAnswers: q.acceptedAnswers, typoTolerance: q.typoTolerance };
@@ -508,6 +622,7 @@ function questionBody(q: DraftQuestion, kept: Kept): unknown {
       ...(q.auctionTopic.trim() && { auctionTopic: q.auctionTopic.trim() }),
     }),
     explanation: q.explanation.trim() || undefined,
+    en: enBody(q, kept),
   };
   switch (q.type) {
     case 'TYPE_ANSWER':
@@ -615,6 +730,7 @@ export function validateDraft(draft: QuizDraft): Validation<QuizInput> {
   const result = validate(QuizInput, {
     ...draft,
     description: description ? description : undefined,
+    titleEn: draft.titleEn?.trim() || undefined,
     questions: draft.questions.map((q, qi) => questionBody(q, kept[qi]!)),
   });
   if (result.ok) return result;
@@ -694,6 +810,7 @@ export function duplicateQuestion(draft: QuizDraft, index: number): QuizDraft {
     spectraLines: [...q.spectraLines],
     potatoQuestions: q.potatoQuestions.map((s) => ({ ...s, choices: [...s.choices] })),
     matchPairs: q.matchPairs.map((p) => ({ left: { ...p.left }, right: { ...p.right } })),
+    en: structuredClone(q.en),
     colorZones: q.colorZones.map((z) => ({ ...z })),
   });
   return { ...draft, questions };

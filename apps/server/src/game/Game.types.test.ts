@@ -268,6 +268,10 @@ describe('Game with every question type', () => {
       correct: 50,
       margin: 10,
       guesses: [50, 55, 40, 61], // same response time: join order
+      guessers: ['Alice', 'Bob', 'Chloé', 'Dan'].map((nickname) => ({
+        nickname,
+        avatar: expect.any(String),
+      })),
       closest: { nickname: 'Alice', avatar: expect.any(String), value: 50 },
     });
     expect(result(alice!)).toMatchObject({

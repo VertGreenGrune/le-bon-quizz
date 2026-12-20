@@ -8,44 +8,144 @@ import {
   type LobbyMember,
   type PlayerJokersPayload,
 } from '@lbq/shared';
+import { tr } from './i18n';
+
+/** T70: the jokers in English (the French ones are `JOKERS` in shared). */
+const JOKERS_EN: Record<JokerType, { name: string; description: string }> = {
+  fifty: {
+    name: '50/50',
+    description:
+      'Hides half of the wrong answers (slider: narrower range; typed answer: first letter).',
+  },
+  copy: {
+    name: 'Copycat',
+    description: 'Automatically gives the chosen player’s answer (their time + 1 s).',
+  },
+  freeze: {
+    name: 'Freeze',
+    description:
+      'Blocks the chosen player’s answers for 5 s on this question (if they haven’t answered).',
+  },
+  scramble: {
+    name: 'Scramble',
+    description:
+      'Makes the chosen player’s buttons move all over the screen: hard to hit the right one! (multiple choice, if they haven’t answered)',
+  },
+  double: {
+    name: 'Double or nothing',
+    description: 'Right answer: points ×2. Wrong: −500 points.',
+  },
+  shield: {
+    name: 'Shield',
+    description: 'Blocks the next attack against you and keeps your streak if you are wrong.',
+  },
+  thief: {
+    name: 'Thief',
+    description:
+      'At the answer, a wheel picks a random player: you steal 10 % of their points. If it lands on you, you lose 10 %!',
+  },
+  hourglass: {
+    name: 'Hourglass',
+    description: 'Your speed points count as if you had answered twice as fast.',
+  },
+};
+
+/** A joker's name in the phone's language. */
+export function jokerName(joker: JokerType): string {
+  return tr(JOKERS[joker].name, JOKERS_EN[joker].name);
+}
+
+/** A joker's description in the phone's language. */
+export function jokerDescription(joker: JokerType): string {
+  return tr(JOKERS[joker].description, JOKERS_EN[joker].description);
+}
+
+/** Why a joker can't be played, in the phone's language. */
+const REFUSALS_EN: Record<string, string> = {
+  'Pas de joker sur une question au buzzer': 'No joker on a buzzer question',
+  'Pas de joker sur cette question': 'No joker on this question',
+  'Le Brouilleur ne marche que sur les questions à choix multiple':
+    'Scramble only works on multiple-choice questions',
+  'Ce joker ne marche pas sur cette question': 'This joker doesn’t work on this question',
+  'Seulement avant de répondre': 'Only before answering',
+};
 
 /** TV / phone announcement of a played joker: a big line + a smaller detail. */
 export function announcement(p: JokerUsedPayload): { title: string; detail: string } {
   const by = p.by.nickname;
   const target = p.target?.nickname ?? '';
-  const name = JOKERS[p.joker].name;
+  const name = jokerName(p.joker);
   if (p.blocked)
-    return { title: `🛡️ ${target} bloque le ${name} de ${by} !`, detail: 'Bouclier !' };
+    return {
+      title: tr(
+        `🛡️ ${target} bloque le ${name} de ${by} !`,
+        `🛡️ ${target} blocks ${by}’s ${name}!`,
+      ),
+      detail: tr('Bouclier !', 'Shield!'),
+    };
   if (p.haunt)
     return p.joker === 'freeze'
-      ? { title: `👻 ${by} hante ${target} : Gel !`, detail: 'Bloqué 5 s à sa prochaine question' }
+      ? {
+          title: tr(`👻 ${by} hante ${target} : Gel !`, `👻 ${by} haunts ${target}: Freeze!`),
+          detail: tr('Bloqué 5 s à sa prochaine question', 'Blocked 5 s on their next question'),
+        }
       : {
-          title: `👻 ${by} hante ${target} : Brouilleur !`,
-          detail: 'Boutons mélangés à sa prochaine question',
+          title: tr(
+            `👻 ${by} hante ${target} : Brouilleur !`,
+            `👻 ${by} haunts ${target}: Scramble!`,
+          ),
+          detail: tr(
+            'Boutons mélangés à sa prochaine question',
+            'Moving buttons on their next question',
+          ),
         };
   switch (p.joker) {
     case 'fifty':
-      return { title: `🎯 ${by} joue le 50/50 !`, detail: 'La moitié des pièges disparaît' };
+      return {
+        title: tr(`🎯 ${by} joue le 50/50 !`, `🎯 ${by} plays the 50/50!`),
+        detail: tr('La moitié des pièges disparaît', 'Half of the traps disappear'),
+      };
     case 'copy':
-      return { title: `🦜 ${by} copie quelqu'un…`, detail: 'Mais qui ?' };
+      return {
+        title: tr(`🦜 ${by} copie quelqu'un…`, `🦜 ${by} copies someone…`),
+        detail: tr('Mais qui ?', 'But who?'),
+      };
     case 'freeze':
-      return { title: `🥶 ${by} a gelé ${target} !`, detail: 'Bloqué 5 s sur cette question' };
+      return {
+        title: tr(`🥶 ${by} a gelé ${target} !`, `🥶 ${by} froze ${target}!`),
+        detail: tr('Bloqué 5 s sur cette question', 'Blocked 5 s on this question'),
+      };
     case 'scramble':
       return {
-        title: `🌀 ${by} brouille ${target} !`,
-        detail: 'Ses boutons bougent dans tout l’écran !',
+        title: tr(`🌀 ${by} brouille ${target} !`, `🌀 ${by} scrambles ${target}!`),
+        detail: tr(
+          'Ses boutons bougent dans tout l’écran !',
+          'Their buttons move all over the screen!',
+        ),
       };
     case 'double':
-      return { title: `✖️2 ${by} joue Double ou rien !`, detail: 'Points ×2… ou −500' };
+      return {
+        title: tr(`✖️2 ${by} joue Double ou rien !`, `✖️2 ${by} plays Double or nothing!`),
+        detail: tr('Points ×2… ou −500', 'Points ×2… or −500'),
+      };
     case 'shield':
-      return { title: `🛡️ ${by} sort son Bouclier !`, detail: 'Attaques bloquées, série protégée' };
+      return {
+        title: tr(`🛡️ ${by} sort son Bouclier !`, `🛡️ ${by} raises a Shield!`),
+        detail: tr('Attaques bloquées, série protégée', 'Attacks blocked, streak protected'),
+      };
     case 'thief':
       return {
-        title: `🦹 ${by} lance la roue du Voleur !`,
-        detail: 'Réponse à la révélation : qui va perdre 10 % ?',
+        title: tr(`🦹 ${by} lance la roue du Voleur !`, `🦹 ${by} spins the Thief’s wheel!`),
+        detail: tr(
+          'Réponse à la révélation : qui va perdre 10 % ?',
+          'Result at the reveal: who will lose 10 %?',
+        ),
       };
     case 'hourglass':
-      return { title: `⏳ ${by} retourne le Sablier !`, detail: 'Rapidité comptée ×2' };
+      return {
+        title: tr(`⏳ ${by} retourne le Sablier !`, `⏳ ${by} turns the Hourglass!`),
+        detail: tr('Rapidité comptée ×2', 'Speed counted ×2'),
+      };
   }
 }
 
@@ -53,29 +153,59 @@ export function announcement(p: JokerUsedPayload): { title: string; detail: stri
 export function resultLine(r: JokerResult): string {
   switch (r.kind) {
     case 'double':
-      return `✖️2 Double ou rien : + ${r.points} pts en plus !`;
+      return tr(
+        `✖️2 Double ou rien : + ${r.points} pts en plus !`,
+        `✖️2 Double or nothing: + ${r.points} extra pts!`,
+      );
     case 'doubleLost':
-      return `✖️2 Double ou rien : − ${r.points} pts`;
+      return tr(
+        `✖️2 Double ou rien : − ${r.points} pts`,
+        `✖️2 Double or nothing: − ${r.points} pts`,
+      );
     case 'shieldSaved':
-      return '🛡️ Bouclier : ta série est sauvée';
+      return tr('🛡️ Bouclier : ta série est sauvée', '🛡️ Shield: your streak is saved');
     case 'stole':
-      return `🦹 Tu as volé ${r.points} pts à ${r.player.nickname} !`;
+      return tr(
+        `🦹 Tu as volé ${r.points} pts à ${r.player.nickname} !`,
+        `🦹 You stole ${r.points} pts from ${r.player.nickname}!`,
+      );
     case 'stolen':
-      return `🦹 La roue de ${r.player.nickname} t'a désigné : − ${r.points} pts`;
+      return tr(
+        `🦹 La roue de ${r.player.nickname} t'a désigné : − ${r.points} pts`,
+        `🦹 ${r.player.nickname}’s wheel picked you: − ${r.points} pts`,
+      );
     case 'selfRobbed':
-      return `🦹 Pas de chance, ta roue est tombée sur toi : − ${r.points} pts`;
+      return tr(
+        `🦹 Pas de chance, ta roue est tombée sur toi : − ${r.points} pts`,
+        `🦹 Bad luck, your wheel landed on you: − ${r.points} pts`,
+      );
     case 'stealBlocked':
-      return `🦹 Ta roue a désigné ${r.player.nickname}… protégé par son Bouclier !`;
+      return tr(
+        `🦹 Ta roue a désigné ${r.player.nickname}… protégé par son Bouclier !`,
+        `🦹 Your wheel picked ${r.player.nickname}… protected by a Shield!`,
+      );
     case 'wheelShielded':
-      return `🛡️ La roue de ${r.player.nickname} t'a désigné, ton Bouclier t'a protégé`;
+      return tr(
+        `🛡️ La roue de ${r.player.nickname} t'a désigné, ton Bouclier t'a protégé`,
+        `🛡️ ${r.player.nickname}’s wheel picked you, your Shield protected you`,
+      );
     case 'copied':
-      return `🦜 Réponse copiée sur ${r.player.nickname}`;
+      return tr(
+        `🦜 Réponse copiée sur ${r.player.nickname}`,
+        `🦜 Answer copied from ${r.player.nickname}`,
+      );
     case 'copyMissed':
-      return `🦜 ${r.player.nickname} n'a pas répondu : rien à copier`;
+      return tr(
+        `🦜 ${r.player.nickname} n'a pas répondu : rien à copier`,
+        `🦜 ${r.player.nickname} didn't answer: nothing to copy`,
+      );
     case 'hourglass':
-      return `⏳ Sablier : + ${r.points} pts de rapidité`;
+      return tr(
+        `⏳ Sablier : + ${r.points} pts de rapidité`,
+        `⏳ Hourglass: + ${r.points} speed pts`,
+      );
     case 'earned':
-      return `🎁 Nouveau joker : ${JOKERS[r.joker].icon} ${JOKERS[r.joker].name}`;
+      return `${tr('🎁 Nouveau joker', '🎁 New joker')} : ${JOKERS[r.joker].icon} ${jokerName(r.joker)}`;
   }
 }
 
@@ -94,7 +224,8 @@ export function jokerBlocked(
   answered = false,
 ): string | null {
   if (!state.questionType) return null;
-  return jokerRefusal(state.questionType, joker, { buzzer: !!state.buzzer, answered });
+  const reason = jokerRefusal(state.questionType, joker, { buzzer: !!state.buzzer, answered });
+  return reason && tr(reason, REFUSALS_EN[reason] ?? reason);
 }
 
 /** Can this joker be played now (question type known)? Without a type: yes (server decides). */

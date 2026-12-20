@@ -24,6 +24,7 @@ import {
   errorMessage,
   foundTheWord,
   formatRank,
+  teamName,
   jokerEffects,
   myTeam,
   pauseWaitingText,
@@ -87,9 +88,11 @@ import {
   JokerResultLines,
   JokerToast,
 } from './jokers';
+import { LangSwitch, isEnglish, pickLang, tr, usePlayerLanguage } from '../lib/i18n';
 
 /** /play — phone controller. Question text is only on the shared screen. */
 export function PlayPage() {
+  usePlayerLanguage();
   const [session] = useState(resumeSession);
   const s = usePlayerState();
   const screen = playerScreen(s);
@@ -131,7 +134,9 @@ export function PlayPage() {
           <EliminatedOverlay s={s} />
           <JokerToast s={s} />
           {!s.connected && screen !== 'kicked' && screen !== 'lost' && (
-            <div className="bg-black/70 py-2 text-center text-sm font-bold">Reconnexion…</div>
+            <div className="bg-black/70 py-2 text-center text-sm font-bold">
+              {tr('Reconnexion…', 'Reconnecting…')}
+            </div>
           )}
           <AnimatePresence>{s.paused && s.connected && <PauseOverlay s={s} />}</AnimatePresence>
         </ThemedMain>
@@ -147,7 +152,7 @@ function renderScreen(
 ) {
   switch (screen) {
     case 'connecting':
-      return <Message title="Connexion…" />;
+      return <Message title={tr('Connexion…', 'Connecting…')} />;
     case 'lobby':
       // « 📱 Sans TV »: the QR code and the players are on every phone.
       if (s.phones)
@@ -155,27 +160,34 @@ function renderScreen(
       if (s.mode === 'teams') return <TeamPicker s={s} />;
       return (
         <Message
-          title="Tu es dans la partie !"
-          subtitle="Ton pseudo apparaît sur l'écran. On attend les autres…"
+          title={tr('Tu es dans la partie !', "You're in!")}
+          subtitle={tr(
+            "Ton pseudo apparaît sur l'écran. On attend les autres…",
+            'Your nickname is on the screen. Waiting for the others…',
+          )}
         >
           {s.quizTitle && (
             <p
               className="rounded-2xl bg-black/25 px-4 py-2 text-lg font-bold"
               data-testid="phone-quiz-title"
             >
-              Quiz : {s.quizTitle}
+              Quiz : {pickLang(s.quizTitle, s.quizTitleEn)}
             </p>
           )}
           <EveningLine evening={s.evening} nickname={s.nickname} />
           {s.test && (
             <p className="rounded-2xl bg-white px-4 py-2 font-black text-brand">
-              🧪 Partie de test : rien n’est enregistré
+              {tr('🧪 Partie de test : rien n’est enregistré', '🧪 Test game: nothing is saved')}
             </p>
           )}
           {s.survival && (
             <p className="rounded-2xl bg-black/25 px-4 py-2 font-bold">
-              💀 Survie : {heartsText(s.survival.hearts, s.survival.hearts)} — une erreur coûte un
-              cœur, le dernier en vie gagne !
+              {tr('💀 Survie', '💀 Survival')} : {heartsText(s.survival.hearts, s.survival.hearts)}{' '}
+              —{' '}
+              {tr(
+                'une erreur coûte un cœur, le dernier en vie gagne !',
+                'a mistake costs a heart, the last one alive wins!',
+              )}
             </p>
           )}
           {s.avatar && (
@@ -205,7 +217,7 @@ function renderScreen(
       return (
         <Message
           title={`Question ${s.questionIndex + 1}`}
-          subtitle="Prépare-toi… regarde l'écran !"
+          subtitle={tr("Prépare-toi… regarde l'écran !", 'Get ready… look at the screen!')}
         >
           <motion.p
             className="text-8xl font-black"
@@ -245,7 +257,12 @@ function renderScreen(
         </>
       );
     case 'waitingResult':
-      return <Message title="Résultat…" subtitle={s.phones ? undefined : "Regarde l'écran !"} />;
+      return (
+        <Message
+          title={tr('Résultat…', 'Result…')}
+          subtitle={s.phones ? undefined : tr("Regarde l'écran !", 'Look at the screen!')}
+        />
+      );
     case 'result':
       // The host accepted the answer (T44): the screen plays again with the new result.
       return <Result key={s.result?.accepted ? 'accepted' : 'judged'} s={s} />;
@@ -256,17 +273,22 @@ function renderScreen(
     case 'ended':
       return (
         <End
-          title="Partie terminée"
-          subtitle={`Score final : ${s.totalScore} pts`}
-          hint="Reste ici : si l’animateur enchaîne un autre quiz, tu y seras automatiquement."
+          title={tr('Partie terminée', 'Game over')}
+          subtitle={`${tr('Score final', 'Final score')} : ${s.totalScore} pts`}
+          hint={tr(
+            'Reste ici : si l’animateur enchaîne un autre quiz, tu y seras automatiquement.',
+            "Stay here: if the host starts another quiz, you'll be in it automatically.",
+          )}
         >
           <EveningLine evening={s.evening} nickname={s.nickname} />
         </End>
       );
     case 'kicked':
-      return <End title="Tu as été exclu de la partie" />;
+      return <End title={tr('Tu as été exclu de la partie', 'You were removed from the game')} />;
     case 'lost':
-      return <End title="Partie introuvable" subtitle={errorMessage(s.lost!)} />;
+      return (
+        <End title={tr('Partie introuvable', 'Game not found')} subtitle={errorMessage(s.lost!)} />
+      );
   }
 }
 
@@ -328,7 +350,7 @@ function TopBar({ s, screen }: { s: PlayerState; screen: ReturnType<typeof playe
         {shape && <ShapeIcon shape={shape.shape} className="size-4 shrink-0 fill-white" />}
         <span className="truncate">
           {s.nickname}
-          {team && <span className="opacity-85"> · {team.name}</span>}
+          {team && <span className="opacity-85"> · {teamName(team.id)}</span>}
         </span>
         <HeartsBadge s={s} />
       </span>
@@ -352,6 +374,7 @@ function TopBar({ s, screen }: { s: PlayerState; screen: ReturnType<typeof playe
         >
           {s.totalScore}
         </motion.span>
+        <LangSwitch compact />
         <FullscreenButton variant="icon" />
       </span>
     </header>
@@ -407,7 +430,7 @@ function PauseOverlay({ s }: { s: PlayerState }) {
     >
       {count !== null ? (
         <>
-          <p className="text-2xl font-black">Ça reprend !</p>
+          <p className="text-2xl font-black">{tr('Ça reprend !', 'Here we go again!')}</p>
           <motion.p
             key={count}
             initial={{ scale: 2, opacity: 0 }}
@@ -422,14 +445,19 @@ function PauseOverlay({ s }: { s: PlayerState }) {
           <p className="text-6xl" aria-hidden="true">
             ⏸
           </p>
-          <h2 className="text-3xl font-black">Partie en pause</h2>
+          <h2 className="text-3xl font-black">{tr('Partie en pause', 'Game paused')}</h2>
           <p className="text-xl font-semibold opacity-90">{pauseWaitingText(s.paused!)}</p>
           <div className="flex flex-wrap justify-center gap-3">
             {s.paused!.waitingFor.map((p) => (
               <Avatar key={p.id} id={p.avatar} size="lg" className="opacity-70 grayscale" />
             ))}
           </div>
-          <p className="text-sm opacity-70">Le chrono est arrêté, personne ne perd de points.</p>
+          <p className="text-sm opacity-70">
+            {tr(
+              'Le chrono est arrêté, personne ne perd de points.',
+              'The timer is stopped, nobody loses points.',
+            )}
+          </p>
           <HostPauseControls s={s} />
         </>
       )}
@@ -470,9 +498,15 @@ function AnswerScreen({
         maxLength={prompt.maxLength ?? TYPE_ANSWER_MAX_LENGTH}
         firstLetter={effects.firstLetter}
         initial={previousText}
-        title="Une seule réponse"
-        hint="💎 Moins il y a de joueurs qui la donnent, plus elle rapporte !"
-        firstLetterText="Une des bonnes réponses commence par"
+        title={tr('Une seule réponse', 'One answer only')}
+        hint={tr(
+          '💎 Moins il y a de joueurs qui la donnent, plus elle rapporte !',
+          "💎 The fewer players give it, the more it's worth!",
+        )}
+        firstLetterText={tr(
+          'Une des bonnes réponses commence par',
+          'One of the right answers starts with',
+        )}
       />
     );
   if (prompt.type === 'WORD_CLOUD')
@@ -480,8 +514,8 @@ function AnswerScreen({
       <TextAnswer
         initial={previousText}
         maxLength={prompt.maxLength ?? WORD_CLOUD_MAX_LENGTH}
-        title="Un mot ou deux"
-        placeholder="Ton mot…"
+        title={tr('Un mot ou deux', 'A word or two')}
+        placeholder={tr('Ton mot…', 'Your word…')}
       />
     );
   if (prompt.type === 'SLIDER' && prompt.slider) {
@@ -491,6 +525,7 @@ function AnswerScreen({
         key={range ? 'narrowed' : 'full'}
         slider={{
           ...prompt.slider,
+          ...(isEnglish() && prompt.en?.slider?.unit && { unit: prompt.en.slider.unit }),
           ...range,
           ...(previous && 'value' in previous && { start: previous.value }),
         }}
@@ -501,14 +536,14 @@ function AnswerScreen({
   if (prompt.type === 'MATCH' && prompt.match)
     return (
       <MatchAnswer
-        columns={prompt.match}
+        columns={pickLang(prompt.match, prompt.en?.match)}
         initial={previous && 'matches' in previous ? previous.matches : undefined}
       />
     );
   if (prompt.type === 'ORDER' && prompt.items)
     return (
       <OrderAnswer
-        items={prompt.items}
+        items={pickLang(prompt.items, prompt.en?.items)}
         initial={previous && 'order' in previous ? previous.order : undefined}
       />
     );
@@ -576,11 +611,11 @@ function AnswerScreen({
 function TextAnswer({
   maxLength,
   firstLetter,
-  title = 'Écris ta réponse',
-  placeholder = 'Ta réponse…',
+  title = tr('Écris ta réponse', 'Type your answer'),
+  placeholder = tr('Ta réponse…', 'Your answer…'),
   initial = '',
   hint,
-  firstLetterText = 'Commence par',
+  firstLetterText = tr('Commence par', 'Starts with'),
 }: {
   initial?: string;
   /** A line under the title (« Pas évident ! »: the rarer, the better). */
@@ -616,7 +651,7 @@ function TextAnswer({
         maxLength={maxLength}
         onChange={(e) => setText(e.target.value)}
         placeholder={placeholder}
-        aria-label="Ta réponse"
+        aria-label={tr('Ta réponse', 'Your answer')}
         autoComplete="off"
         autoCorrect="off"
         autoCapitalize="none"
@@ -633,7 +668,7 @@ function TextAnswer({
         whileTap={{ scale: 0.95 }}
         className="touch-manipulation rounded-2xl bg-answer-green py-4 text-2xl font-black shadow-[inset_0_-6px_0_rgba(0,0,0,0.25)] disabled:opacity-50"
       >
-        Valider
+        {tr('Valider', 'Submit')}
       </motion.button>
     </form>
   );
@@ -649,13 +684,22 @@ function SliderAnswer({ slider, narrowed }: { slider: SliderPrompt; narrowed?: b
     'flex size-14 shrink-0 touch-manipulation items-center justify-center rounded-full bg-white/20 text-3xl font-black active:bg-white/40';
   return (
     <div className="flex flex-1 flex-col items-center justify-center gap-6 p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
-      <h2 className="text-2xl font-black">Choisis ta valeur</h2>
-      {narrowed && <p className="-mt-4 font-black">🎯 50/50 : plage réduite</p>}
+      <h2 className="text-2xl font-black">{tr('Choisis ta valeur', 'Pick your value')}</h2>
+      {narrowed && (
+        <p className="-mt-4 font-black">
+          {tr('🎯 50/50 : plage réduite', '🎯 50/50: narrower range')}
+        </p>
+      )}
       <p className="text-6xl font-black tabular-nums" aria-live="polite">
         {formatValue(value, unit)}
       </p>
       <div className="flex w-full items-center gap-3">
-        <button type="button" aria-label="Moins" onClick={() => nudge(-1)} className={nudgeClass}>
+        <button
+          type="button"
+          aria-label={tr('Moins', 'Less')}
+          onClick={() => nudge(-1)}
+          className={nudgeClass}
+        >
           −
         </button>
         <input
@@ -665,10 +709,15 @@ function SliderAnswer({ slider, narrowed }: { slider: SliderPrompt; narrowed?: b
           step={step}
           value={value}
           onChange={(e) => setValue(snapToStep(Number(e.target.value), min, max, step))}
-          aria-label="Ta valeur"
+          aria-label={tr('Ta valeur', 'Your value')}
           className="slider-big min-w-0 flex-1"
         />
-        <button type="button" aria-label="Plus" onClick={() => nudge(1)} className={nudgeClass}>
+        <button
+          type="button"
+          aria-label={tr('Plus', 'More')}
+          onClick={() => nudge(1)}
+          className={nudgeClass}
+        >
           +
         </button>
       </div>
@@ -682,7 +731,7 @@ function SliderAnswer({ slider, narrowed }: { slider: SliderPrompt; narrowed?: b
         onClick={() => sendAnswer({ value })}
         className="w-full touch-manipulation rounded-2xl bg-answer-green py-4 text-2xl font-black shadow-[inset_0_-6px_0_rgba(0,0,0,0.25)]"
       >
-        Valider
+        {tr('Valider', 'Submit')}
       </motion.button>
     </div>
   );
@@ -722,7 +771,7 @@ function AnswerButtons({
               sendAnswer({ choiceIndex: shape.index });
             }}
             onClick={() => sendAnswer({ choiceIndex: shape.index })}
-            aria-label={`Réponse ${shape.symbol}`}
+            aria-label={`${tr('Réponse', 'Answer')} ${shape.symbol}`}
             className={`flex touch-manipulation items-center justify-center rounded-2xl shadow-[inset_0_-6px_0_rgba(0,0,0,0.25)] active:brightness-90 ${shapeBg[shape.color]}`}
           >
             <ChoiceFace index={shape.index} label={labels?.[shape.index]} />
@@ -747,7 +796,10 @@ function Answered({ s }: { s: PlayerState }) {
   if (s.prompt?.type === 'WAGER') return <WagerAnswered s={s} />;
   if (s.prompt?.type === 'DRAW' || foundTheWord(s)) return <DrawFound s={s} />;
   return (
-    <Message title="Réponse envoyée !" subtitle="On attend les autres…">
+    <Message
+      title={tr('Réponse envoyée !', 'Answer sent!')}
+      subtitle={tr('On attend les autres…', 'Waiting for the others…')}
+    >
       <AnsweredValue s={s} />
       <CancelAnswerButton s={s} />
     </Message>
@@ -761,7 +813,9 @@ function AnsweredValue({ s }: { s: PlayerState }) {
   const a = s.myAnswer;
   if (a && ('order' in a || 'point' in a || 'playerId' in a)) return <MoreAnswered s={s} />;
   if (a && 'matches' in a && s.prompt?.match)
-    return <MatchAnswered columns={s.prompt.match} links={a.matches} />;
+    return (
+      <MatchAnswered columns={pickLang(s.prompt.match, s.prompt.en?.match)} links={a.matches} />
+    );
   if (a && 'colors' in a && s.prompt?.colors?.stage === 'answer')
     return (
       <ColorsAnswered
@@ -838,17 +892,17 @@ function Result({ s }: { s: PlayerState }) {
                 ? drawResultTitle(r.draw)
                 : r.bluff
                   ? r.bluff.found
-                    ? 'Vérité trouvée !'
+                    ? tr('Vérité trouvée !', 'Truth found!')
                     : partial
-                      ? 'Bien mythoné !'
-                      : 'Piégé !'
+                      ? tr('Bien mythoné !', 'Nice fib!')
+                      : tr('Piégé !', 'Fooled!')
                   : r.correct
-                    ? 'Correct !'
+                    ? tr('Correct !', 'Correct!')
                     : partial
-                      ? 'Presque !'
+                      ? tr('Presque !', 'Almost!')
                       : answered
-                        ? 'Raté !'
-                        : 'Temps écoulé !';
+                        ? tr('Raté !', 'Wrong!')
+                        : tr('Temps écoulé !', "Time's up!");
   const unit = s.prompt?.slider?.unit;
   return (
     <div
@@ -889,11 +943,13 @@ function Result({ s }: { s: PlayerState }) {
           className="rounded-xl bg-white px-4 py-2 text-lg font-black text-answer-green shadow"
           data-testid="accepted-note"
         >
-          ✅ Réponse acceptée par l’animateur{'\u00a0'}!
+          {tr('✅ Réponse acceptée par l’animateur\u00a0!', '✅ Answer accepted by the host!')}
         </motion.p>
       )}
       {r.buzzer && r.buzzer.answer.length > 0 && (
-        <p className="font-bold">Bonne réponse : {r.buzzer.answer.join(' / ')}</p>
+        <p className="font-bold">
+          {tr('Bonne réponse', 'Right answer')} : {r.buzzer.answer.join(' / ')}
+        </p>
       )}
       <motion.p
         initial={{ y: 20, opacity: 0 }}
@@ -914,21 +970,35 @@ function Result({ s }: { s: PlayerState }) {
       {r.multiple && !r.correct && (
         <MultipleResultLine correctIndexes={r.multiple.correctIndexes} />
       )}
-      {r.match && <MatchResult match={r.match} columns={s.prompt?.match} />}
+      {r.match && (
+        <MatchResult
+          match={r.match}
+          columns={s.prompt?.match && pickLang(s.prompt.match, s.prompt.en?.match)}
+        />
+      )}
       {r.placed && (
         <p className="font-bold">
-          {r.placed.correct} / {r.placed.total} bien placé{r.placed.correct > 1 ? 's' : ''}
+          {r.placed.correct} / {r.placed.total}{' '}
+          {tr(`bien placé${r.placed.correct > 1 ? 's' : ''}`, 'in the right place')}
         </p>
       )}
       {r.correctValue !== undefined ? (
         <p className="font-bold">
-          {r.yourValue !== undefined && <>Ta réponse : {formatValue(r.yourValue, unit)} · </>}
-          Bonne réponse : {formatValue(r.correctValue, unit)}
+          {r.yourValue !== undefined && (
+            <>
+              {tr('Ta réponse', 'Your answer')} : {formatValue(r.yourValue, unit)} ·{' '}
+            </>
+          )}
+          {tr('Bonne réponse', 'Right answer')} : {formatValue(r.correctValue, unit)}
         </p>
       ) : (
         answered &&
         !r.wavelength &&
-        answerLabel(s) && <p className="font-bold">Ta réponse : {answerLabel(s)}</p>
+        answerLabel(s) && (
+          <p className="font-bold">
+            {tr('Ta réponse', 'Your answer')} : {answerLabel(s)}
+          </p>
+        )
       )}
       {r.survival && <SurvivalResultLine survival={r.survival} max={s.survival?.hearts ?? 0} />}
       {r.streak >= 2 && <Streak streak={r.streak} bonus={r.streakBonus} />}
@@ -953,11 +1023,11 @@ function Result({ s }: { s: PlayerState }) {
         transition={{ delay: 0.5 }}
         className="text-lg font-bold"
       >
-        Tu es {formatRank(r.rank)}
+        {tr('Tu es', 'You are')} {formatRank(r.rank)}
       </motion.p>
       {r.team && <TeamLine {...r.team} />}
       <PhoneReveal s={s} />
-      {r.explanation && <ExplanationNote text={r.explanation} />}
+      {r.explanation && <ExplanationNote text={pickLang(r.explanation, r.explanationEn)} />}
     </div>
   );
 }
@@ -970,12 +1040,22 @@ function PollThanks({ s, voted }: { s: PlayerState; voted: boolean }) {
   const r = s.result!;
   const who = r.votesReceived !== undefined;
   const cloud = s.prompt?.type === 'WORD_CLOUD';
-  const thanks = cloud ? 'Merci pour ta réponse !' : 'Merci pour ton vote !';
-  const over = cloud ? 'Temps écoulé' : who ? 'Vote terminé' : 'Sondage terminé';
+  const thanks = cloud
+    ? tr('Merci pour ta réponse !', 'Thanks for your answer!')
+    : tr('Merci pour ton vote !', 'Thanks for your vote!');
+  const over = cloud
+    ? tr('Temps écoulé', "Time's up")
+    : who
+      ? tr('Vote terminé', 'Vote over')
+      : tr('Sondage terminé', 'Poll over');
   return (
     <Message
       title={voted ? thanks : over}
-      subtitle={s.phones ? undefined : "Regarde les résultats sur l'écran"}
+      subtitle={
+        s.phones
+          ? undefined
+          : tr("Regarde les résultats sur l'écran", 'Look at the results on the screen')
+      }
     >
       <motion.p
         initial={{ scale: 0.3, rotate: -20 }}
@@ -989,23 +1069,29 @@ function PollThanks({ s, voted }: { s: PlayerState; voted: boolean }) {
       {who && (
         <p className="text-xl font-black">
           {r.votesReceived === 0
-            ? 'Personne n’a voté pour toi'
-            : `${r.votesReceived} vote${r.votesReceived! > 1 ? 's' : ''} pour toi !`}
+            ? tr('Personne n’a voté pour toi', 'Nobody voted for you')
+            : tr(
+                `${r.votesReceived} vote${r.votesReceived! > 1 ? 's' : ''} pour toi !`,
+                `${r.votesReceived} vote${r.votesReceived! > 1 ? 's' : ''} for you!`,
+              )}
         </p>
       )}
       {r.pointsEarned > 0 && (
         <p className="rounded-lg bg-black/25 px-5 py-2 text-xl font-black tabular-nums">
-          + {r.pointsEarned} pts : tu as voté comme la majorité !
+          + {r.pointsEarned} pts :{' '}
+          {tr('tu as voté comme la majorité !', 'you voted with the majority!')}
         </p>
       )}
       {r.survival?.ghost && (
         <SurvivalResultLine survival={r.survival} max={s.survival?.hearts ?? 0} />
       )}
       {r.streak >= 2 && <Streak streak={r.streak} bonus={0} />}
-      <p className="text-lg font-bold">Tu es {formatRank(r.rank)}</p>
+      <p className="text-lg font-bold">
+        {tr('Tu es', 'You are')} {formatRank(r.rank)}
+      </p>
       {r.team && <TeamLine {...r.team} />}
       <PhoneReveal s={s} />
-      {r.explanation && <ExplanationNote text={r.explanation} />}
+      {r.explanation && <ExplanationNote text={pickLang(r.explanation, r.explanationEn)} />}
     </Message>
   );
 }
@@ -1036,12 +1122,20 @@ function TeamPicker({ s, embedded = false }: { s: PlayerState; embedded?: boolea
       }`}
     >
       <h2 className="text-center text-2xl font-black">
-        {mine ? `Tu es dans l'${mine.name.replace('Équipe', 'équipe')} !` : 'Choisis ton équipe'}
+        {mine
+          ? tr(
+              `Tu es dans l'${mine.name.replace('Équipe', 'équipe')} !`,
+              `You're in the ${teamName(mine.id)}!`,
+            )
+          : tr('Choisis ton équipe', 'Pick your team')}
       </h2>
       <p className="text-center text-sm font-semibold opacity-85">
         {mine
-          ? 'Tu peux changer jusqu’au début de la partie.'
-          : 'Touche une équipe pour la rejoindre.'}
+          ? tr(
+              'Tu peux changer jusqu’au début de la partie.',
+              'You can change until the game starts.',
+            )
+          : tr('Touche une équipe pour la rejoindre.', 'Tap a team to join it.')}
       </p>
       {s.teams.map((t) => {
         const shape = SHAPES[t.id];
@@ -1060,11 +1154,13 @@ function TeamPicker({ s, embedded = false }: { s: PlayerState; embedded?: boolea
             <ShapeIcon shape={shape.shape} className="size-12 shrink-0 fill-white drop-shadow" />
             <span className="flex min-w-0 flex-1 flex-col">
               <span className="text-xl font-black">
-                {t.name}
+                {teamName(t.id)}
                 {selected && ' ✓'}
               </span>
               {t.members.length === 0 ? (
-                <span className="text-sm font-semibold opacity-90">Personne pour l’instant</span>
+                <span className="text-sm font-semibold opacity-90">
+                  {tr('Personne pour l’instant', 'Nobody yet')}
+                </span>
               ) : (
                 <span className="flex flex-wrap gap-x-2 gap-y-1 text-sm font-semibold">
                   {t.members.map((m) => (
@@ -1103,7 +1199,7 @@ function Streak({ streak, bonus }: { streak: number; bonus: number }) {
       >
         🔥
       </motion.span>
-      Série de {streak}
+      {tr('Série de', 'Streak of')} {streak}
       {bonus > 0 && <span className="text-amber-200"> · bonus + {bonus}</span>}
     </motion.div>
   );
@@ -1112,8 +1208,16 @@ function Streak({ streak, bonus }: { streak: number; bonus: number }) {
 function Standings({ s }: { s: PlayerState }) {
   return (
     <Message
-      title={s.result ? `Tu es ${formatRank(s.result.rank)}` : 'Classement'}
-      subtitle={s.phones ? undefined : "Regarde le classement sur l'écran"}
+      title={
+        s.result
+          ? `${tr('Tu es', 'You are')} ${formatRank(s.result.rank)}`
+          : tr('Classement', 'Ranking')
+      }
+      subtitle={
+        s.phones
+          ? undefined
+          : tr("Regarde le classement sur l'écran", 'Look at the ranking on the screen')
+      }
     >
       <motion.p
         initial={{ scale: 0.6, opacity: 0 }}
@@ -1127,7 +1231,7 @@ function Standings({ s }: { s: PlayerState }) {
         <p className="text-2xl font-black">
           {s.result.survival.hearts > 0
             ? heartsText(s.result.survival.hearts, s.survival.hearts)
-            : '👻 Fantôme'}
+            : tr('👻 Fantôme', '👻 Ghost')}
         </p>
       )}
       <PhoneLeaderboard s={s} />
@@ -1145,12 +1249,18 @@ function Podium({ s }: { s: PlayerState }) {
   const myPlace = index < 3 ? index : -1;
   const survivor = myPlace === 0 && (s.podium?.[0]?.survival?.hearts ?? 0) > 0;
   const title = survivor
-    ? '🏆 Tu es le dernier survivant !'
+    ? tr('🏆 Tu es le dernier survivant !', "🏆 You're the last survivor!")
     : myPlace >= 0
-      ? `${medals[myPlace]} Bravo, tu es ${formatRank(myPlace + 1)} !`
+      ? tr(
+          `${medals[myPlace]} Bravo, tu es ${formatRank(myPlace + 1)} !`,
+          `${medals[myPlace]} Well done, you're ${formatRank(myPlace + 1)}!`,
+        )
       : s.result || index >= 0
-        ? `Tu termines ${formatRank(s.result?.rank ?? index + 1)}`
-        : 'Podium';
+        ? tr(
+            `Tu termines ${formatRank(s.result?.rank ?? index + 1)}`,
+            `You finish ${formatRank(s.result?.rank ?? index + 1)}`,
+          )
+        : tr('Podium', 'Podium');
   return (
     <Message title={title} subtitle={`${s.totalScore} pts`}>
       {myPlace === 0 && <Confetti count={60} />}
@@ -1197,12 +1307,15 @@ function TeamPodium({ s }: { s: PlayerState }) {
   const teamRank = index >= 0 ? ranks[index]! : null;
   const title =
     teamRank === 1
-      ? '🏆 Ton équipe gagne !'
+      ? tr('🏆 Ton équipe gagne !', '🏆 Your team wins!')
       : teamRank
-        ? `Ton équipe termine ${formatRank(teamRank, true)}`
-        : 'Podium des équipes';
+        ? tr(
+            `Ton équipe termine ${formatRank(teamRank, true)}`,
+            `Your team finishes ${formatRank(teamRank, true)}`,
+          )
+        : tr('Podium des équipes', 'Team podium');
   const subtitle = s.result
-    ? `Tu termines ${formatRank(s.result.rank)} · ${s.totalScore} pts`
+    ? `${tr('Tu termines', 'You finish')} ${formatRank(s.result.rank)} · ${s.totalScore} pts`
     : `${s.totalScore} pts`;
   return (
     <Message title={title} subtitle={subtitle}>
@@ -1219,7 +1332,7 @@ function TeamPodium({ s }: { s: PlayerState }) {
             }`}
           >
             <span className="truncate">
-              {formatRank(ranks[i]!, true)} · {t.name}
+              {formatRank(ranks[i]!, true)} · {teamName(t.id)}
             </span>
             <span className="tabular-nums">{t.score}</span>
           </motion.li>
@@ -1253,10 +1366,10 @@ function End({
         }}
         className="touch-manipulation rounded-lg bg-white px-6 py-4 text-lg font-black text-brand active:scale-95"
       >
-        Rejoindre une autre partie
+        {tr('Rejoindre une autre partie', 'Join another game')}
       </button>
       <Link to="/" onClick={leaveGame} className="font-bold underline underline-offset-4">
-        Accueil
+        {tr('Accueil', 'Home')}
       </Link>
     </Message>
   );

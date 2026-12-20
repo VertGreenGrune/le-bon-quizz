@@ -1,5 +1,6 @@
 import { AnimatePresence, motion } from 'framer-motion';
 import { useFullscreen } from '../lib/fullscreen';
+import { tr } from '../lib/i18n';
 
 /**
  * Phone full screen (T41). `big`: join screen / lobby — « ⛶ Plein écran », or on iPhone the
@@ -10,12 +11,18 @@ export function FullscreenButton({ variant }: { variant: 'big' | 'icon' }) {
   if (fs.support === 'homeScreen' && variant === 'big')
     return (
       <p className="max-w-sm text-center text-sm font-semibold opacity-85">
-        📱 Sur iPhone, pour jouer sans les barres du navigateur : <b>Partager</b> ⬆︎ puis{' '}
-        <b>« Sur l'écran d'accueil »</b>.
+        {tr(
+          '📱 Sur iPhone, pour jouer sans les barres du navigateur :',
+          '📱 On iPhone, to play without the browser bars:',
+        )}{' '}
+        <b>{tr('Partager', 'Share')}</b> ⬆︎ {tr('puis', 'then')}{' '}
+        <b>{tr("« Sur l'écran d'accueil »", '“Add to Home Screen”')}</b>.
       </p>
     );
   if (fs.support !== 'api') return null;
-  const label = fs.active ? 'Quitter le plein écran' : 'Plein écran';
+  const label = fs.active
+    ? tr('Quitter le plein écran', 'Exit full screen')
+    : tr('Plein écran', 'Full screen');
   if (variant === 'icon')
     return (
       <button
@@ -36,7 +43,7 @@ export function FullscreenButton({ variant }: { variant: 'big' | 'icon' }) {
       data-testid="fullscreen-button"
       className="touch-manipulation rounded-lg border-2 border-white/70 px-4 py-2 font-bold active:scale-95"
     >
-      {fs.active ? '🗗 Quitter le plein écran' : '⛶ Plein écran'}
+      {fs.active ? `🗗 ${label}` : `⛶ ${label}`}
     </button>
   );
 }
@@ -58,7 +65,7 @@ export function FullscreenBanner() {
             onClick={() => void fs.enter()}
             className="rounded-full bg-white px-3 py-0.5 text-brand"
           >
-            ⛶ Revenir en plein écran
+            {tr('⛶ Revenir en plein écran', '⛶ Back to full screen')}
           </button>
           <button
             type="button"

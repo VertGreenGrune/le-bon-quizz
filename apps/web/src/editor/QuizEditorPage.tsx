@@ -313,6 +313,18 @@ export function QuizEditorPage() {
                 )}
               </label>
               <label className="flex flex-col gap-1">
+                <span className="text-sm font-bold text-gray-600">
+                  🇬🇧 Titre en anglais (facultatif)
+                </span>
+                <input
+                  value={draft.titleEn ?? ''}
+                  maxLength={95}
+                  onChange={(e) => setDraft((d) => ({ ...d, titleEn: e.target.value }))}
+                  placeholder={draft.title || 'The quiz title in English'}
+                  className="rounded-lg border-2 border-gray-300 px-3 py-2 font-bold outline-none focus:border-brand"
+                />
+              </label>
+              <label className="flex flex-col gap-1">
                 <span className="text-sm font-bold text-gray-600">Description (facultative)</span>
                 <textarea
                   value={draft.description ?? ''}

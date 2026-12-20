@@ -1,12 +1,15 @@
 import { WAGER_MAX_ABS, type PlayerResultPayload } from '@lbq/shared';
 import { formatValue } from './numbers';
+import { tr } from './i18n';
 
 /** « Paris sur les réponses » (T61): the first slot, below every guess. */
-export const SMALLER_THAN_ALL = 'Plus petit que tout';
+export const SMALLER_THAN_ALL = 'Toutes les estimations sont trop hautes';
 
-/** A slot in words: « 1 789 km »-style value, or « Plus petit que tout ». */
+/** A slot in words: « 1 789 km »-style value, or « Toutes les estimations sont trop hautes ». */
 export function slotLabel(value: number | null, unit?: string): string {
-  return value === null ? SMALLER_THAN_ALL : formatValue(value, unit);
+  return value === null
+    ? tr(SMALLER_THAN_ALL, 'Every guess is too high')
+    : formatValue(value, unit);
 }
 
 /** First and last slots: the riskier bets (+50 %). */
@@ -40,7 +43,9 @@ export function linePositions(values: readonly number[]): (v: number) => number 
 /** Phone result title: bet won, winning guess only, lost, or no bet. */
 export function wagerResultTitle(r: PlayerResultPayload): string {
   const w = r.wager;
-  if (r.correct) return 'Pari gagné !';
-  if (w?.author) return 'Bien estimé !';
-  return w?.bet !== undefined ? 'Pari perdu !' : 'Temps écoulé !';
+  if (r.correct) return tr('Pari gagné !', 'Bet won!');
+  if (w?.author) return tr('Bien estimé !', 'Good guess!');
+  return w?.bet !== undefined
+    ? tr('Pari perdu !', 'Bet lost!')
+    : tr('Temps écoulé !', "Time's up!");
 }

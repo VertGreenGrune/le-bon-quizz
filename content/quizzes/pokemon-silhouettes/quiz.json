@@ -1,5 +1,6 @@
 {
   "title": "Pokémon — Qui est cette silhouette ? (difficile)",
+  "titleEn": "Pokémon — Who's that silhouette? (hard)",
   "description": "30 questions difficiles : 14 silhouettes à reconnaître, de la 1re à la 9e génération, et 16 questions de types, de statistiques et d'évolutions. Deux silhouettes se jouent au buzzer.",
   "coverImageUrl": "images/cover-silhouette.png",
   "theme": "classic",
@@ -11,20 +12,47 @@
       "basePoints": 1000,
       "imageUrl": "images/115-kangaskhan.png",
       "choices": [
-        { "text": "Rhinoféros", "isCorrect": false },
-        { "text": "Flagadoss", "isCorrect": false },
-        { "text": "Kangourex", "isCorrect": true },
-        { "text": "Ronflex", "isCorrect": false }
+        {
+          "text": "Rhinoféros",
+          "isCorrect": false
+        },
+        {
+          "text": "Flagadoss",
+          "isCorrect": false
+        },
+        {
+          "text": "Kangourex",
+          "isCorrect": true
+        },
+        {
+          "text": "Ronflex",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Kangourex (n° 115, 1re génération), le Pokémon Maternel. Le bébé dans la poche ventrale est le détail qui trahit la silhouette."
+      "explanation": "Kangourex (n° 115, 1re génération), le Pokémon Maternel. Le bébé dans la poche ventrale est le détail qui trahit la silhouette.",
+      "en": {
+        "text": "Silhouette 1 — Who's that Pokémon?",
+        "choices": ["Rhyhorn", "Slowbro", "Kangaskhan", "Snorlax"],
+        "explanation": "Kangaskhan (#115, Gen 1), the Parent Pokémon. The baby in the belly pouch is the detail that gives the silhouette away."
+      }
     },
     {
       "type": "SLIDER",
       "text": "Combien d'espèces la première génération a-t-elle introduites ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "slider": { "min": 50, "max": 400, "step": 1, "correct": 151, "margin": 3 },
-      "explanation": "151, de Bulbizarre à Mew. C'est la quatrième plus grosse fournée : la 5e génération en a introduit 156."
+      "slider": {
+        "min": 50,
+        "max": 400,
+        "step": 1,
+        "correct": 151,
+        "margin": 3
+      },
+      "explanation": "151, de Bulbizarre à Mew. C'est la quatrième plus grosse fournée : la 5e génération en a introduit 156.",
+      "en": {
+        "text": "How many species did the first generation introduce?",
+        "explanation": "151, from Bulbasaur to Mew. It's the fourth biggest batch: Gen 5 introduced 156."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -34,7 +62,11 @@
       "imageUrl": "images/142-aerodactyl.png",
       "acceptedAnswers": ["Ptéra", "Ptera", "Aerodactyl"],
       "typoTolerance": true,
-      "explanation": "Ptéra (n° 142, 1re génération), le Pokémon Fossile, ressuscité à partir d'un ambre. Types Roche et Vol."
+      "explanation": "Ptéra (n° 142, 1re génération), le Pokémon Fossile, ressuscité à partir d'un ambre. Types Roche et Vol.",
+      "en": {
+        "text": "Silhouette 2 — Who's that Pokémon?",
+        "explanation": "Aerodactyl (Ptéra in French, #142, Gen 1), the Fossil Pokémon, brought back to life from amber. Rock and Flying types."
+      }
     },
     {
       "type": "MCQ",
@@ -42,12 +74,29 @@
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
-        { "text": "Fée", "isCorrect": true },
-        { "text": "Acier", "isCorrect": false },
-        { "text": "Spectre", "isCorrect": false },
-        { "text": "Ténèbres", "isCorrect": false }
+        {
+          "text": "Fée",
+          "isCorrect": true
+        },
+        {
+          "text": "Acier",
+          "isCorrect": false
+        },
+        {
+          "text": "Spectre",
+          "isCorrect": false
+        },
+        {
+          "text": "Ténèbres",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Le type Fée, arrivé à la 6e génération précisément pour contenir les Dragons : une attaque Dragon lui inflige zéro dégât. L'Acier, lui, résiste sans être immunisé."
+      "explanation": "Le type Fée, arrivé à la 6e génération précisément pour contenir les Dragons : une attaque Dragon lui inflige zéro dégât. L'Acier, lui, résiste sans être immunisé.",
+      "en": {
+        "text": "Which type is completely immune to Dragon-type attacks?",
+        "choices": ["Fairy", "Steel", "Ghost", "Dark"],
+        "explanation": "Fairy, added in Gen 6 precisely to keep Dragons in check: a Dragon move deals it zero damage. Steel resists without being immune."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -57,7 +106,11 @@
       "imageUrl": "images/203-girafarig.png",
       "acceptedAnswers": ["Girafarig"],
       "typoTolerance": true,
-      "explanation": "Girafarig (n° 203, 2e génération), le Pokémon Long-Cou. Son nom est un palindrome, à l'image de sa queue qui possède sa propre tête."
+      "explanation": "Girafarig (n° 203, 2e génération), le Pokémon Long-Cou. Son nom est un palindrome, à l'image de sa queue qui possède sa propre tête.",
+      "en": {
+        "text": "Silhouette 3 — Who's that Pokémon?",
+        "explanation": "Girafarig (#203, Gen 2), the Long Neck Pokémon. Its name is a palindrome, just like its tail has its own head."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -65,10 +118,21 @@
       "timeLimitSec": 20,
       "basePoints": 2000,
       "choices": [
-        { "text": "Vrai", "isCorrect": true },
-        { "text": "Faux", "isCorrect": false }
+        {
+          "text": "Vrai",
+          "isCorrect": true
+        },
+        {
+          "text": "Faux",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Les deux, en effet. Et la réciproque est vraie : une attaque Spectre n'inflige aucun dégât à un Pokémon de type Normal."
+      "explanation": "Les deux, en effet. Et la réciproque est vraie : une attaque Spectre n'inflige aucun dégât à un Pokémon de type Normal.",
+      "en": {
+        "text": "The Ghost type is immune to both Normal-type and Fighting-type attacks.",
+        "choices": ["True", "False"],
+        "explanation": "Both, indeed. And the reverse is true: a Ghost move deals no damage to a Normal-type Pokémon."
+      }
     },
     {
       "type": "MCQ",
@@ -77,20 +141,47 @@
       "basePoints": 1000,
       "imageUrl": "images/227-skarmory.png",
       "choices": [
-        { "text": "Rapasdepic", "isCorrect": false },
-        { "text": "Étouraptor", "isCorrect": false },
-        { "text": "Corvaillus", "isCorrect": false },
-        { "text": "Airmure", "isCorrect": true }
+        {
+          "text": "Rapasdepic",
+          "isCorrect": false
+        },
+        {
+          "text": "Étouraptor",
+          "isCorrect": false
+        },
+        {
+          "text": "Corvaillus",
+          "isCorrect": false
+        },
+        {
+          "text": "Airmure",
+          "isCorrect": true
+        }
       ],
-      "explanation": "Airmure (n° 227, 2e génération), le Pokémon Armoiseau, types Acier et Vol. Corvaillus, le corbeau d'acier de la 8e génération, est le piège de la question."
+      "explanation": "Airmure (n° 227, 2e génération), le Pokémon Armoiseau, types Acier et Vol. Corvaillus, le corbeau d'acier de la 8e génération, est le piège de la question.",
+      "en": {
+        "text": "Silhouette 4 — Who's that Pokémon?",
+        "choices": ["Fearow", "Staraptor", "Corviknight", "Skarmory"],
+        "explanation": "Skarmory (#227, Gen 2), the Armor Bird Pokémon, Steel and Flying types. Corviknight, Gen 8's steel crow, is the trap in this question."
+      }
     },
     {
       "type": "SLIDER",
       "text": "Quelle est la statistique de Défense de base de Caratroc, la plus haute du jeu ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
-      "slider": { "min": 5, "max": 300, "step": 1, "correct": 230, "margin": 10 },
-      "explanation": "230 en Défense — et autant en Défense Spéciale. En échange, Caratroc n'a que 20 PV, 10 d'Attaque et 5 de Vitesse."
+      "slider": {
+        "min": 5,
+        "max": 300,
+        "step": 1,
+        "correct": 230,
+        "margin": 10
+      },
+      "explanation": "230 en Défense — et autant en Défense Spéciale. En échange, Caratroc n'a que 20 PV, 10 d'Attaque et 5 de Vitesse.",
+      "en": {
+        "text": "What is Shuckle's base Defense stat, the highest in the game?",
+        "explanation": "230 Defense — and the same in Special Defense. In exchange, Shuckle has only 20 HP, 10 Attack and 5 Speed."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -100,7 +191,11 @@
       "imageUrl": "images/302-sableye.png",
       "acceptedAnswers": ["Ténéfix", "Tenefix", "Sableye"],
       "typoTolerance": true,
-      "explanation": "Ténéfix (n° 302, 3e génération), le Pokémon Obscurité. Il fut longtemps le seul Pokémon Spectre et Ténèbres, une combinaison sans aucune faiblesse avant l'arrivée du type Fée."
+      "explanation": "Ténéfix (n° 302, 3e génération), le Pokémon Obscurité. Il fut longtemps le seul Pokémon Spectre et Ténèbres, une combinaison sans aucune faiblesse avant l'arrivée du type Fée.",
+      "en": {
+        "text": "Silhouette 5 — Who's that Pokémon?",
+        "explanation": "Sableye (Ténéfix in French, #302, Gen 3), the Darkness Pokémon. For a long time it was the only Ghost/Dark Pokémon, a combination with no weakness before the Fairy type arrived."
+      }
     },
     {
       "type": "MCQ",
@@ -108,12 +203,29 @@
       "timeLimitSec": 30,
       "basePoints": 2000,
       "choices": [
-        { "text": "Poison", "isCorrect": true },
-        { "text": "Acier", "isCorrect": true },
-        { "text": "Dragon", "isCorrect": false },
-        { "text": "Combat", "isCorrect": false }
+        {
+          "text": "Poison",
+          "isCorrect": true
+        },
+        {
+          "text": "Acier",
+          "isCorrect": true
+        },
+        {
+          "text": "Dragon",
+          "isCorrect": false
+        },
+        {
+          "text": "Combat",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Poison et Acier, et eux seuls. Le Dragon est le contre-exemple parfait : ses attaques n'infligent aucun dégât aux Fées."
+      "explanation": "Poison et Acier, et eux seuls. Le Dragon est le contre-exemple parfait : ses attaques n'infligent aucun dégât aux Fées.",
+      "en": {
+        "text": "Which types deal double damage to the Fairy type? Tick them all!",
+        "choices": ["Poison", "Steel", "Dragon", "Fighting"],
+        "explanation": "Poison and Steel, and only those. Dragon is the perfect counter-example: its moves deal no damage to Fairies."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -124,7 +236,11 @@
       "imageUrl": "images/357-tropius.png",
       "acceptedAnswers": ["Tropius"],
       "typoTolerance": true,
-      "explanation": "Tropius (n° 357, 3e génération), le Pokémon Fruit, types Plante et Vol. Les régimes de fruits sous son cou poussent quand il mange beaucoup."
+      "explanation": "Tropius (n° 357, 3e génération), le Pokémon Fruit, types Plante et Vol. Les régimes de fruits sous son cou poussent quand il mange beaucoup.",
+      "en": {
+        "text": "Silhouette 6 — Who's that Pokémon? Buzz and say it out loud!",
+        "explanation": "Tropius (#357, Gen 3), the Fruit Pokémon, Grass and Flying types. The bunches of fruit under its neck grow when it eats a lot."
+      }
     },
     {
       "type": "ORDER",
@@ -132,7 +248,12 @@
       "timeLimitSec": 50,
       "basePoints": 2000,
       "items": ["Leveinard", "Caratroc", "Ronflex", "Monaflèmit", "Arceus"],
-      "explanation": "450, 505, 540, 670 et 720. Arceus détient le record des Pokémon de la liste, avec 120 dans chacune de ses six statistiques."
+      "explanation": "450, 505, 540, 670 et 720. Arceus détient le record des Pokémon de la liste, avec 120 dans chacune de ses six statistiques.",
+      "en": {
+        "text": "Rank these Pokémon from lowest to highest base stat total.",
+        "items": ["Chansey", "Shuckle", "Snorlax", "Slaking", "Arceus"],
+        "explanation": "450, 505, 540, 670 and 720. Arceus holds the record among these, with 120 in each of its six stats."
+      }
     },
     {
       "type": "MCQ",
@@ -141,12 +262,29 @@
       "basePoints": 2000,
       "imageUrl": "images/426-drifblim.png",
       "choices": [
-        { "text": "Branette", "isCorrect": false },
-        { "text": "Grodrive", "isCorrect": true },
-        { "text": "Momartik", "isCorrect": false },
-        { "text": "Baudrive", "isCorrect": false }
+        {
+          "text": "Branette",
+          "isCorrect": false
+        },
+        {
+          "text": "Grodrive",
+          "isCorrect": true
+        },
+        {
+          "text": "Momartik",
+          "isCorrect": false
+        },
+        {
+          "text": "Baudrive",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Grodrive (n° 426, 4e génération), le Pokémon Ballon. Baudrive est sa pré-évolution : c'est la taille et les quatre bras qui tranchent."
+      "explanation": "Grodrive (n° 426, 4e génération), le Pokémon Ballon. Baudrive est sa pré-évolution : c'est la taille et les quatre bras qui tranchent.",
+      "en": {
+        "text": "Silhouette 7 — Who's that Pokémon?",
+        "choices": ["Banette", "Drifblim", "Froslass", "Drifloon"],
+        "explanation": "Drifblim (#426, Gen 4), the Blimp Pokémon. Drifloon is its pre-evolution: the size and the four arms settle it."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -155,7 +293,11 @@
       "basePoints": 2000,
       "acceptedAnswers": ["Leuphorie", "Blissey"],
       "typoTolerance": true,
-      "explanation": "Leuphorie, avec 255 PV — devant sa pré-évolution Leveinard et ses 250. En échange, 10 d'Attaque et 10 de Défense."
+      "explanation": "Leuphorie, avec 255 PV — devant sa pré-évolution Leveinard et ses 250. En échange, 10 d'Attaque et 10 de Défense.",
+      "en": {
+        "text": "Which Pokémon has the highest base HP stat in the game, at 255?",
+        "explanation": "Blissey (Leuphorie in French), with 255 HP — ahead of its pre-evolution Chansey and its 250. In exchange, 10 Attack and 10 Defense."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -165,7 +307,11 @@
       "imageUrl": "images/472-gliscor.png",
       "acceptedAnswers": ["Scorvol", "Gliscor"],
       "typoTolerance": true,
-      "explanation": "Scorvol (n° 472, 4e génération), le Pokémon Scorpicroc, types Sol et Vol. Il évolue de Scorplane en tenant un Croc Rapace, de nuit."
+      "explanation": "Scorvol (n° 472, 4e génération), le Pokémon Scorpicroc, types Sol et Vol. Il évolue de Scorplane en tenant un Croc Rapace, de nuit.",
+      "en": {
+        "text": "Silhouette 8 — Who's that Pokémon?",
+        "explanation": "Gliscor (Scorvol in French, #472, Gen 4), the Fang Scorpion Pokémon, Ground and Flying types. It evolves from Gligar holding a Razor Fang, at night."
+      }
     },
     {
       "type": "MCQ",
@@ -173,12 +319,29 @@
       "timeLimitSec": 25,
       "basePoints": 2000,
       "choices": [
-        { "text": "La 1re génération", "isCorrect": false },
-        { "text": "La 3e génération", "isCorrect": false },
-        { "text": "La 5e génération", "isCorrect": true },
-        { "text": "La 9e génération", "isCorrect": false }
+        {
+          "text": "La 1re génération",
+          "isCorrect": false
+        },
+        {
+          "text": "La 3e génération",
+          "isCorrect": false
+        },
+        {
+          "text": "La 5e génération",
+          "isCorrect": true
+        },
+        {
+          "text": "La 9e génération",
+          "isCorrect": false
+        }
       ],
-      "explanation": "La 5e, avec 156 espèces — cinq de plus que la 1re. Une génération qui n'avait réutilisé aucun ancien Pokémon avant la fin de l'aventure."
+      "explanation": "La 5e, avec 156 espèces — cinq de plus que la 1re. Une génération qui n'avait réutilisé aucun ancien Pokémon avant la fin de l'aventure.",
+      "en": {
+        "text": "Which generation introduced the most new species?",
+        "choices": ["Gen 1", "Gen 3", "Gen 5", "Gen 9"],
+        "explanation": "Gen 5, with 156 species — five more than Gen 1. A generation that reused no old Pokémon before the end of the adventure."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -188,15 +351,29 @@
       "imageUrl": "images/563-cofagrigus.png",
       "acceptedAnswers": ["Tutankafer", "Cofagrigus"],
       "typoTolerance": true,
-      "explanation": "Tutankafer (n° 563, 5e génération), le Pokémon Cercueil. Sa pré-évolution, Tutafeh, est le petit masque qui se promène en portant son propre visage."
+      "explanation": "Tutankafer (n° 563, 5e génération), le Pokémon Cercueil. Sa pré-évolution, Tutafeh, est le petit masque qui se promène en portant son propre visage.",
+      "en": {
+        "text": "Silhouette 9 — Who's that Pokémon?",
+        "explanation": "Cofagrigus (Tutankafer in French, #563, Gen 5), the Coffin Pokémon. Its pre-evolution, Yamask, is the little mask wandering around carrying its own face."
+      }
     },
     {
       "type": "SLIDER",
       "text": "Combien d'espèces la 6e génération a-t-elle introduites ? C'est la plus petite fournée.",
       "timeLimitSec": 30,
       "basePoints": 2000,
-      "slider": { "min": 20, "max": 300, "step": 1, "correct": 72, "margin": 5 },
-      "explanation": "72 seulement, contre 156 pour la 5e. C'est aussi la génération qui a ajouté le type Fée et les Méga-Évolutions."
+      "slider": {
+        "min": 20,
+        "max": 300,
+        "step": 1,
+        "correct": 72,
+        "margin": 5
+      },
+      "explanation": "72 seulement, contre 156 pour la 5e. C'est aussi la génération qui a ajouté le type Fée et les Méga-Évolutions.",
+      "en": {
+        "text": "How many species did Gen 6 introduce? It's the smallest batch.",
+        "explanation": "Only 72, against 156 for Gen 5. It's also the generation that added the Fairy type and Mega Evolutions."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -207,7 +384,11 @@
       "imageUrl": "images/623-golurk.png",
       "acceptedAnswers": ["Golemastoc", "Golurk"],
       "typoTolerance": true,
-      "explanation": "Golemastoc (n° 623, 5e génération), le Pokémon Golem Ancien, types Sol et Spectre. Il évolue de Gringolem grâce à une Plaque Mémorielle."
+      "explanation": "Golemastoc (n° 623, 5e génération), le Pokémon Golem Ancien, types Sol et Spectre. Il évolue de Gringolem grâce à une Plaque Mémorielle.",
+      "en": {
+        "text": "Silhouette 10 — Who's that Pokémon? Buzz and say it out loud!",
+        "explanation": "Golurk (Golemastoc in French, #623, Gen 5), the Automaton Pokémon, Ground and Ghost types. It evolves from Golett at level 43."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -215,10 +396,21 @@
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
-        { "text": "Vrai", "isCorrect": true },
-        { "text": "Faux", "isCorrect": false }
+        {
+          "text": "Vrai",
+          "isCorrect": true
+        },
+        {
+          "text": "Faux",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Huit : Aquali, Voltali, Pyroli, Mentali, Noctali, Phyllali, Givrali et Nymphali. Aucun autre Pokémon n'a autant de branches."
+      "explanation": "Huit : Aquali, Voltali, Pyroli, Mentali, Noctali, Phyllali, Givrali et Nymphali. Aucun autre Pokémon n'a autant de branches.",
+      "en": {
+        "text": "Eevee has eight different evolutions.",
+        "choices": ["True", "False"],
+        "explanation": "Eight: Vaporeon, Jolteon, Flareon, Espeon, Umbreon, Leafeon, Glaceon and Sylveon. No other Pokémon has so many branches."
+      }
     },
     {
       "type": "MCQ",
@@ -227,12 +419,29 @@
       "basePoints": 2000,
       "imageUrl": "images/681-aegislash.png",
       "choices": [
-        { "text": "Monorpale", "isCorrect": false },
-        { "text": "Dimoclès", "isCorrect": false },
-        { "text": "Trousselin", "isCorrect": false },
-        { "text": "Exagide", "isCorrect": true }
+        {
+          "text": "Monorpale",
+          "isCorrect": false
+        },
+        {
+          "text": "Dimoclès",
+          "isCorrect": false
+        },
+        {
+          "text": "Trousselin",
+          "isCorrect": false
+        },
+        {
+          "text": "Exagide",
+          "isCorrect": true
+        }
       ],
-      "explanation": "Exagide (n° 681, 6e génération), le Pokémon Noble Lame, en forme Parade : le bouclier est déployé derrière la lame. Monorpale et Dimoclès sont ses deux stades précédents."
+      "explanation": "Exagide (n° 681, 6e génération), le Pokémon Noble Lame, en forme Parade : le bouclier est déployé derrière la lame. Monorpale et Dimoclès sont ses deux stades précédents.",
+      "en": {
+        "text": "Silhouette 11 — Who's that Pokémon?",
+        "choices": ["Honedge", "Doublade", "Klefki", "Aegislash"],
+        "explanation": "Aegislash (#681, Gen 6), the Royal Sword Pokémon, in Shield Forme: the shield is spread out behind the blade. Honedge and Doublade are its two earlier stages."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -241,7 +450,11 @@
       "basePoints": 2000,
       "acceptedAnswers": ["Arceus"],
       "typoTolerance": true,
-      "explanation": "Arceus, et son total de 720 réparti en parts parfaitement égales. Le Pokémon réputé avoir créé l'univers des jeux."
+      "explanation": "Arceus, et son total de 720 réparti en parts parfaitement égales. Le Pokémon réputé avoir créé l'univers des jeux.",
+      "en": {
+        "text": "Which Pokémon has exactly 120 in each of its six base stats?",
+        "explanation": "Arceus, with its 720 total split into perfectly equal parts. The Pokémon said to have created the games' universe."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -251,7 +464,11 @@
       "imageUrl": "images/778-mimikyu.png",
       "acceptedAnswers": ["Mimiqui", "Mimikyu"],
       "typoTolerance": true,
-      "explanation": "Mimiqui (n° 778, 7e génération), le Pokémon Fantômasque. Ce qu'on voit n'est qu'un déguisement en chiffon : personne ne sait à quoi il ressemble vraiment."
+      "explanation": "Mimiqui (n° 778, 7e génération), le Pokémon Fantômasque. Ce qu'on voit n'est qu'un déguisement en chiffon : personne ne sait à quoi il ressemble vraiment.",
+      "en": {
+        "text": "Silhouette 12 — Who's that Pokémon?",
+        "explanation": "Mimikyu (Mimiqui in French, #778, Gen 7), the Disguise Pokémon. What you see is only a rag costume: nobody knows what it really looks like."
+      }
     },
     {
       "type": "MCQ",
@@ -259,12 +476,29 @@
       "timeLimitSec": 25,
       "basePoints": 2000,
       "choices": [
-        { "text": "Poison", "isCorrect": true },
-        { "text": "Roche", "isCorrect": false },
-        { "text": "Feu", "isCorrect": false },
-        { "text": "Glace", "isCorrect": false }
+        {
+          "text": "Poison",
+          "isCorrect": true
+        },
+        {
+          "text": "Roche",
+          "isCorrect": false
+        },
+        {
+          "text": "Feu",
+          "isCorrect": false
+        },
+        {
+          "text": "Glace",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Le Poison : l'acier ne s'empoisonne pas. Le Feu, lui, est au contraire super efficace contre l'Acier, avec le Combat et le Sol."
+      "explanation": "Le Poison : l'acier ne s'empoisonne pas. Le Feu, lui, est au contraire super efficace contre l'Acier, avec le Combat et le Sol.",
+      "en": {
+        "text": "Which type deals no damage to the Steel type?",
+        "choices": ["Poison", "Rock", "Fire", "Ice"],
+        "explanation": "Poison: steel can't be poisoned. Fire, on the contrary, is super effective against Steel, along with Fighting and Ground."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -274,7 +508,11 @@
       "imageUrl": "images/887-dragapult.png",
       "acceptedAnswers": ["Lanssorien", "Dragapult"],
       "typoTolerance": true,
-      "explanation": "Lanssorien (n° 887, 8e génération), le Pokémon Furtif, types Dragon et Spectre. Avec 142 de Vitesse, il loge ses deux Fantyrm dans ses cornes pour les lancer."
+      "explanation": "Lanssorien (n° 887, 8e génération), le Pokémon Furtif, types Dragon et Spectre. Avec 142 de Vitesse, il loge ses deux Fantyrm dans ses cornes pour les lancer.",
+      "en": {
+        "text": "Silhouette 13 — Who's that Pokémon?",
+        "explanation": "Dragapult (Lanssorien in French, #887, Gen 8), the Stealth Pokémon, Dragon and Ghost types. With 142 Speed, it keeps its two Dreepy in its horns to launch them."
+      }
     },
     {
       "type": "ORDER",
@@ -282,7 +520,12 @@
       "timeLimitSec": 40,
       "basePoints": 1000,
       "items": ["Terhal", "Métang", "Métalosse"],
-      "explanation": "Terhal, Métang puis Métalosse : à chaque étape, deux individus fusionnent — un pseudo-légendaire de la 3e génération."
+      "explanation": "Terhal, Métang puis Métalosse : à chaque étape, deux individus fusionnent — un pseudo-légendaire de la 3e génération.",
+      "en": {
+        "text": "Put this evolution line in order.",
+        "items": ["Beldum", "Metang", "Metagross"],
+        "explanation": "Beldum, Metang then Metagross: at each stage, two individuals merge — a Gen 3 pseudo-legendary."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -292,7 +535,11 @@
       "imageUrl": "images/959-tinkaton.png",
       "acceptedAnswers": ["Forgelina", "Tinkaton"],
       "typoTolerance": true,
-      "explanation": "Forgelina (n° 959, 9e génération), types Fée et Acier. Elle agrandit son marteau à chaque évolution : Forgerette, puis Forgella, puis elle."
+      "explanation": "Forgelina (n° 959, 9e génération), types Fée et Acier. Elle agrandit son marteau à chaque évolution : Forgerette, puis Forgella, puis elle.",
+      "en": {
+        "text": "Silhouette 14 — Who's that Pokémon? Careful, the hammer is a clue.",
+        "explanation": "Tinkaton (Forgelina in French, #959, Gen 9), Fairy and Steel types. It grows its hammer at each evolution: Tinkatink, then Tinkatuff, then Tinkaton."
+      }
     },
     {
       "type": "BLUFF",
@@ -301,7 +548,11 @@
       "voteTimeSec": 25,
       "basePoints": 2000,
       "truth": "Métamorph",
-      "explanation": "Métamorph (Ditto en anglais). Sa capacité Morphing copie l'apparence et les statistiques de l'adversaire — mais pas ses PV."
+      "explanation": "Métamorph (Ditto en anglais). Sa capacité Morphing copie l'apparence et les statistiques de l'adversaire — mais pas ses PV.",
+      "en": {
+        "text": "What is the French name of Pokémon #132, which can take the shape of any other?",
+        "explanation": "Métamorph (Ditto in English). Its Transform move copies the opponent's appearance and stats — but not its HP."
+      }
     },
     {
       "type": "MCQ",
@@ -309,12 +560,29 @@
       "timeLimitSec": 25,
       "basePoints": 2000,
       "choices": [
-        { "text": "Roche et Sol", "isCorrect": false },
-        { "text": "Insecte et Roche", "isCorrect": true },
-        { "text": "Insecte et Acier", "isCorrect": false },
-        { "text": "Roche et Acier", "isCorrect": false }
+        {
+          "text": "Roche et Sol",
+          "isCorrect": false
+        },
+        {
+          "text": "Insecte et Roche",
+          "isCorrect": true
+        },
+        {
+          "text": "Insecte et Acier",
+          "isCorrect": false
+        },
+        {
+          "text": "Roche et Acier",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Insecte et Roche — une combinaison qui lui vaut une quadruple faiblesse au type Roche, malgré ses 230 de Défense."
+      "explanation": "Insecte et Roche — une combinaison qui lui vaut une quadruple faiblesse au type Roche, malgré ses 230 de Défense.",
+      "en": {
+        "text": "What are Shuckle's two types?",
+        "choices": ["Rock and Ground", "Bug and Rock", "Bug and Steel", "Rock and Steel"],
+        "explanation": "Bug and Rock — a combination that gives it a double weakness to Rock, despite its 230 Defense."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -323,7 +591,11 @@
       "basePoints": 2000,
       "acceptedAnswers": ["Rayquaza"],
       "typoTolerance": true,
-      "explanation": "Rayquaza, le gardien de la couche d'ozone de la 3e génération : 150 en Attaque et 150 en Attaque Spéciale."
+      "explanation": "Rayquaza, le gardien de la couche d'ozone de la 3e génération : 150 en Attaque et 150 en Attaque Spéciale.",
+      "en": {
+        "text": "Which Dragon/Flying legendary Pokémon has a base stat total of 680?",
+        "explanation": "Rayquaza, Gen 3's guardian of the ozone layer: 150 Attack and 150 Special Attack."
+      }
     }
   ]
 }

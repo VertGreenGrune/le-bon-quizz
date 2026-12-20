@@ -226,6 +226,7 @@ export function registerSocketHandlers(
         HostCreatePayload,
         async (p) => {
           const { quizId, mode = 'solo', teamCount, jokers, hearts, theme, test, questions } = p;
+          const { bilingual } = p;
           const phones = p.screen === 'phones';
           const token = handshakeToken(socket);
           const hostId = token ? await persistence.authenticate(token) : null;
@@ -245,6 +246,7 @@ export function registerSocketHandlers(
               theme,
               ownerId: hostId,
               test,
+              bilingual,
               ...(phones && { screen: 'phones' as const, where: p.where ?? 'room' }),
             },
           );
@@ -404,6 +406,7 @@ export function registerSocketHandlers(
             hearts,
             theme,
             ownerId: game.ownerId,
+            bilingual: p.bilingual ?? false,
             // « 📱 Sans TV » (T69): the room keeps its way of playing.
             ...(game.phones && { screen: 'phones' as const, where: game.where }),
           },

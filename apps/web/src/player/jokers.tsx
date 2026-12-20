@@ -17,6 +17,8 @@ import {
   jokerPlayable,
   noJokersHere,
   resultLine,
+  jokerDescription,
+  jokerName,
 } from '../lib/jokers';
 import { playJoker } from './playerStore';
 import {
@@ -29,6 +31,7 @@ import {
   type PlayerScreen,
   type PlayerState,
 } from './playerState';
+import { tr } from '../lib/i18n';
 
 /**
  * Answer screens that need the whole height (picture to tap, list to order, slider, text field,
@@ -111,7 +114,12 @@ export function JokerBar({ s, screen }: { s: PlayerState; screen: PlayerScreen }
       >
         {(big || answered) && j.hand.length > 0 && (
           <p className={`text-center font-black ${big ? 'text-xl' : 'text-xs opacity-90'}`}>
-            {big ? '🃏 Joue tes jokers !' : '🃏 Encore un joker en attendant les autres ?'}
+            {big
+              ? tr('🃏 Joue tes jokers !', '🃏 Play your jokers!')
+              : tr(
+                  '🃏 Encore un joker en attendant les autres ?',
+                  '🃏 Another joker while you wait?',
+                )}
           </p>
         )}
         <div className={`flex items-center overflow-x-auto ${big ? 'gap-3' : 'gap-2'}`}>
@@ -160,7 +168,11 @@ export function JokerChip({ s, screen }: { s: PlayerState; screen: PlayerScreen 
         type="button"
         whileTap={{ scale: 0.9 }}
         onClick={() => setHandOpen(true)}
-        aria-label={j.played ? `Joker joué : ${JOKERS[j.played.joker].name}` : 'Mes jokers'}
+        aria-label={
+          j.played
+            ? `${tr('Joker joué', 'Joker played')} : ${jokerName(j.played.joker)}`
+            : tr('Mes jokers', 'My jokers')
+        }
         data-testid="joker-chip"
         className={`flex items-center gap-1 rounded-full px-2 py-0.5 font-black ${
           playable ? 'bg-white text-brand shadow' : 'bg-white/25'
@@ -171,8 +183,11 @@ export function JokerChip({ s, screen }: { s: PlayerState; screen: PlayerScreen 
       </motion.button>
       <AnimatePresence>
         {handOpen && (
-          <BottomSheet label="Mes jokers" onClose={() => setHandOpen(false)}>
-            <h2 className="text-center text-2xl font-black">🃏 Mes jokers{j.shield && ' · 🛡️'}</h2>
+          <BottomSheet label={tr('Mes jokers', 'My jokers')} onClose={() => setHandOpen(false)}>
+            <h2 className="text-center text-2xl font-black">
+              🃏 {tr('Mes jokers', 'My jokers')}
+              {j.shield && ' · 🛡️'}
+            </h2>
             {j.played ? (
               <p className="text-center font-bold">
                 <PlayedJoker s={s} />
@@ -194,7 +209,7 @@ export function JokerChip({ s, screen }: { s: PlayerState; screen: PlayerScreen 
               onClick={() => setHandOpen(false)}
               className="py-2 font-bold text-gray-500"
             >
-              Fermer
+              {tr('Fermer', 'Close')}
             </button>
           </BottomSheet>
         )}
@@ -220,7 +235,7 @@ function PlayedJoker({ s }: { s: PlayerState }) {
       <span className="text-xl" aria-hidden="true">
         {info.icon}
       </span>{' '}
-      Joker joué : {info.name}
+      {tr('Joker joué', 'Joker played')} : {jokerName(played.joker)}
       {played.target && <> → {played.target.nickname}</>}
     </>
   );
@@ -245,7 +260,10 @@ function JokerHand({
   if (j.hand.length === 0)
     return (
       <span className="text-xs font-semibold opacity-80">
-        Plus de joker : {JOKER_STREAK_STEP} bonnes réponses d'affilée pour en gagner un
+        {tr(
+          `Plus de joker : ${JOKER_STREAK_STEP} bonnes réponses d'affilée pour en gagner un`,
+          `No more jokers: ${JOKER_STREAK_STEP} right answers in a row to win one`,
+        )}
       </span>
     );
   return (
@@ -268,7 +286,7 @@ function JokerHand({
               {JOKERS[joker].icon}
             </span>
             <span className={`font-black ${big ? 'text-xs' : 'text-[0.65rem]'}`}>
-              {JOKERS[joker].name}
+              {jokerName(joker)}
             </span>
           </motion.button>
         );
@@ -335,12 +353,12 @@ function JokerSheet({
     else onClose();
   };
   return (
-    <BottomSheet label={`Joker ${info.name}`} onClose={onClose}>
+    <BottomSheet label={`Joker ${jokerName(joker)}`} onClose={onClose}>
       <p className="text-center text-5xl" aria-hidden="true">
         {info.icon}
       </p>
-      <h2 className="text-center text-2xl font-black">{info.name}</h2>
-      <p className="text-center font-semibold text-gray-600">{info.description}</p>
+      <h2 className="text-center text-2xl font-black">{jokerName(joker)}</h2>
+      <p className="text-center font-semibold text-gray-600">{jokerDescription(joker)}</p>
       {blocked ? (
         <p
           data-testid="joker-blocked"
@@ -350,9 +368,13 @@ function JokerSheet({
         </p>
       ) : info.target ? (
         <>
-          <p className="font-black">{joker === 'copy' ? 'Qui copier ?' : 'Sur qui ?'}</p>
+          <p className="font-black">
+            {joker === 'copy' ? tr('Qui copier ?', 'Copy whom?') : tr('Sur qui ?', 'On whom?')}
+          </p>
           {targets.length === 0 && (
-            <p className="text-sm text-gray-500">Personne à viser sur cette question.</p>
+            <p className="text-sm text-gray-500">
+              {tr('Personne à viser sur cette question.', 'Nobody to target on this question.')}
+            </p>
           )}
           <div className="grid grid-cols-3 gap-2">
             {targets.map((t) => (
@@ -376,12 +398,12 @@ function JokerSheet({
           onClick={() => void play()}
           className="touch-manipulation rounded-2xl bg-answer-green py-4 text-2xl font-black text-white shadow-[inset_0_-6px_0_rgba(0,0,0,0.25)]"
         >
-          Jouer
+          {tr('Jouer', 'Play')}
         </button>
       )}
       {error && <p className="text-center font-bold text-answer-red">{error}</p>}
       <button type="button" onClick={onClose} className="py-2 font-bold text-gray-500">
-        Annuler
+        {tr('Annuler', 'Cancel')}
       </button>
     </BottomSheet>
   );
@@ -428,7 +450,9 @@ export function FrozenOverlay({ s }: { s: PlayerState }) {
       >
         🥶
       </motion.p>
-      <h2 className="text-3xl font-black">Gelé par {frozen.by.nickname} !</h2>
+      <h2 className="text-3xl font-black">
+        {tr(`Gelé par ${frozen.by.nickname} !`, `Frozen by ${frozen.by.nickname}!`)}
+      </h2>
       <p className="text-7xl font-black tabular-nums">{Math.ceil(frozenLeft / 1000)}</p>
     </div>
   );
@@ -441,9 +465,13 @@ export function CopyWaiting({ target }: { target: LobbyMember }) {
       <p className="text-7xl" aria-hidden="true">
         🦜
       </p>
-      <h2 className="text-3xl font-black">Tu copies {target.nickname}</h2>
+      <h2 className="text-3xl font-black">
+        {tr('Tu copies', 'You copy')} {target.nickname}
+      </h2>
       <Avatar id={target.avatar} size="xl" className="ring-4 ring-white" />
-      <p className="text-lg font-semibold opacity-85">Sa réponse sera la tienne, 1 s plus tard…</p>
+      <p className="text-lg font-semibold opacity-85">
+        {tr('Sa réponse sera la tienne, 1 s plus tard…', 'Their answer will be yours, 1 s later…')}
+      </p>
     </div>
   );
 }

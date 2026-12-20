@@ -16,7 +16,7 @@ describe('« Paris sur les réponses » helpers', () => {
   });
 
   it('labels slots, outer slots', () => {
-    expect(slotLabel(null)).toBe('Plus petit que tout');
+    expect(slotLabel(null)).toBe('Toutes les estimations sont trop hautes');
     expect(slotLabel(2.5, 'km')).toBe('2,5 km');
     expect([0, 1, 2, 3].map((i) => isOuterSlot(i, 4))).toEqual([true, false, false, true]);
     expect(isOuterSlot(0, 1)).toBe(true);

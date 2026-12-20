@@ -45,6 +45,8 @@ export function StartGameDialog({
   const [jokers, setJokers] = useState(true);
   // '' = the quiz's theme (no override sent).
   const [theme, setTheme] = useState<QuizTheme | ''>('');
+  // « 🇬🇧 Bilingue FR / EN » (T70): the last choice of this browser.
+  const [bilingual, setBilingual] = useState(loadBilingualChoice);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
@@ -257,6 +259,23 @@ export function StartGameDialog({
           </span>
         </label>
 
+        <label className="mb-4 flex cursor-pointer items-start gap-3 rounded-xl border-2 border-gray-200 p-3 hover:border-brand/50">
+          <input
+            type="checkbox"
+            checked={bilingual}
+            onChange={(e) => setBilingual(e.target.checked)}
+            className="mt-1 size-5 accent-brand"
+            data-testid="bilingual-option"
+          />
+          <span>
+            <span className="font-black">🇬🇧 Bilingue FR / EN</span>
+            <span className="block text-sm text-gray-500">
+              La TV montre les questions en français et en anglais (textes anglais du quiz). Les
+              joueurs choisissent leur langue sur leur téléphone.
+            </span>
+          </span>
+        </label>
+
         <label className="mb-4 flex items-center gap-3">
           <span className="font-bold">🎨 Thème</span>
           <select
@@ -285,7 +304,8 @@ export function StartGameDialog({
           </button>
           <button
             type="button"
-            onClick={() =>
+            onClick={() => {
+              saveBilingualChoice(bilingual);
               onStart({
                 ...(mode === 'teams'
                   ? { mode, teamCount }
@@ -294,13 +314,14 @@ export function StartGameDialog({
                     : { mode }),
                 ...(jokers && { jokers: true }),
                 ...(theme && { theme }),
+                ...(bilingual && { bilingual: true as const }),
                 ...(withScreen &&
                   phones && {
                     screen: 'phones' as const,
                     ...(remote && { where: 'remote' as const }),
                   }),
-              })
-            }
+              });
+            }}
             className="rounded-lg bg-answer-green px-5 py-2 font-black text-white"
           >
             ▶ Lancer
@@ -309,4 +330,22 @@ export function StartGameDialog({
       </div>
     </div>
   );
+}
+
+const BILINGUAL_KEY = 'lbq:host:bilingual';
+
+function loadBilingualChoice(): boolean {
+  try {
+    return localStorage.getItem(BILINGUAL_KEY) === '1';
+  } catch {
+    return false;
+  }
+}
+
+function saveBilingualChoice(on: boolean): void {
+  try {
+    localStorage.setItem(BILINGUAL_KEY, on ? '1' : '0');
+  } catch {
+    // ignore
+  }
 }

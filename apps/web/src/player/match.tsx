@@ -3,11 +3,14 @@ import { useState } from 'react';
 import type { MatchColumns, PlayerResultPayload } from '@lbq/shared';
 import { WireBoard, type WireSide } from '../components/WireBoard';
 import { sendAnswer } from './playerStore';
+import { useAutoSubmit } from './autoSubmit';
+import { tr } from '../lib/i18n';
 
 /**
  * « Associer » (T67) on the phone: like repairing wires, drag a cable from an item to its partner
  * on the other side (or tap one, then the other). A plugged cable pulled out and dropped in the
- * middle, or a tap on a plugged item, unplugs it. « Valider » once every item is plugged.
+ * middle, or a tap on a plugged item, unplugs it. « Valider » once every item is plugged; the
+ * cables plugged so far are sent by themselves just before the end of the time.
  */
 
 /** `links[left]` = right linked to it (-1): links `left` to `right`, moving whatever was there. */
@@ -22,6 +25,8 @@ export function MatchAnswer({ columns, initial }: { columns: MatchColumns; initi
   );
   const [selected, setSelected] = useState<{ side: WireSide; index: number } | null>(null);
   const linkedCount = links.filter((r) => r >= 0).length;
+  // Time running out: the cables plugged so far are sent (partial points).
+  useAutoSubmit(() => sendAnswer({ matches: links }), linkedCount > 0);
 
   const connect = (left: number, right: number) => {
     setLinks((ls) => linkPair(ls, left, right));
@@ -40,9 +45,14 @@ export function MatchAnswer({ columns, initial }: { columns: MatchColumns; initi
 
   return (
     <div className="flex min-h-0 flex-1 flex-col gap-3 p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
-      <h2 className="text-center text-2xl font-black">Relie les paires</h2>
+      <h2 className="text-center text-2xl font-black">
+        {tr('Relie les paires', 'Link the pairs')}
+      </h2>
       <p className="-mt-2 text-center text-sm font-semibold opacity-80">
-        Tire un câble de chaque élément jusqu’à son partenaire
+        {tr(
+          'Tire un câble de chaque élément jusqu’à son partenaire',
+          'Drag a cable from each item to its partner',
+        )}
       </p>
       <div className="min-h-0 overflow-y-auto px-0.5 py-1" data-testid="match-pad">
         <WireBoard
@@ -61,7 +71,7 @@ export function MatchAnswer({ columns, initial }: { columns: MatchColumns; initi
         onClick={() => sendAnswer({ matches: links })}
         className="mt-auto w-full shrink-0 touch-manipulation rounded-2xl bg-answer-green py-4 text-2xl font-black shadow-[inset_0_-6px_0_rgba(0,0,0,0.25)] disabled:opacity-50"
       >
-        Valider ({linkedCount}/{n})
+        {tr('Valider', 'Submit')} ({linkedCount}/{n})
       </motion.button>
     </div>
   );

@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { tr } from '../lib/i18n';
 
 /**
  * « Qu'est-ce qui a disparu ? » (T59), phone, while the TV shows the picture « avant »: nothing of
@@ -16,10 +17,13 @@ export function MissingMemo() {
         👀
       </motion.p>
       <h2 className="text-3xl leading-tight font-black" data-testid="missing-memo">
-        Regarde bien l’image sur l’écran…
+        {tr('Regarde bien l’image sur l’écran…', 'Look closely at the picture on the screen…')}
       </h2>
       <p className="text-lg font-semibold opacity-85">
-        Un élément va disparaître : il faudra toucher l’endroit où il était.
+        {tr(
+          'Un élément va disparaître : il faudra toucher l’endroit où il était.',
+          'Something will disappear: you will have to tap where it was.',
+        )}
       </p>
     </div>
   );

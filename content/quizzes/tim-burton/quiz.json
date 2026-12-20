@@ -1,5 +1,6 @@
 {
   "title": "L'étrange quiz de Tim Burton",
+  "titleEn": "Tim Burton's strange quiz",
   "description": "Rébus, blind tests, photos floutées et citations : 20 questions sur l'univers de Tim Burton, de Beetlejuice à Mercredi.",
   "coverImageUrl": "images/tim-burton.jpg",
   "questions": [
@@ -9,11 +10,27 @@
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
-        { "text": "Les Noces funèbres", "isCorrect": false },
-        { "text": "Dark Shadows", "isCorrect": false },
-        { "text": "Sleepy Hollow", "isCorrect": true },
-        { "text": "Beetlejuice", "isCorrect": false }
-      ]
+        {
+          "text": "Les Noces funèbres",
+          "isCorrect": false
+        },
+        {
+          "text": "Dark Shadows",
+          "isCorrect": false
+        },
+        {
+          "text": "Sleepy Hollow",
+          "isCorrect": true
+        },
+        {
+          "text": "Beetlejuice",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "Rebus 🎬: 😴 + 🕳️ + 🎃🐴 = which Tim Burton film?",
+        "choices": ["Corpse Bride", "Dark Shadows", "Sleepy Hollow", "Beetlejuice"]
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -22,22 +39,52 @@
       "timeLimitSec": 15,
       "basePoints": 1000,
       "choices": [
-        { "text": "Vrai", "isCorrect": true },
-        { "text": "Faux", "isCorrect": false }
-      ]
+        {
+          "text": "Vrai",
+          "isCorrect": true
+        },
+        {
+          "text": "Faux",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "True or false: before becoming a director, Tim Burton was an animator at Disney.",
+        "choices": ["True", "False"]
+      }
     },
     {
       "type": "MCQ",
       "text": "Blind test 🎵 De quel film vient cette chanson ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
-      "audio": { "url": "audio/this-is-halloween.mp3", "startSec": 18, "durationSec": 15 },
+      "audio": {
+        "url": "audio/this-is-halloween.mp3",
+        "startSec": 18,
+        "durationSec": 15
+      },
       "choices": [
-        { "text": "L'Étrange Noël de monsieur Jack", "isCorrect": true },
-        { "text": "Les Noces funèbres", "isCorrect": false },
-        { "text": "Frankenweenie", "isCorrect": false },
-        { "text": "Coraline", "isCorrect": false }
-      ]
+        {
+          "text": "L'Étrange Noël de monsieur Jack",
+          "isCorrect": true
+        },
+        {
+          "text": "Les Noces funèbres",
+          "isCorrect": false
+        },
+        {
+          "text": "Frankenweenie",
+          "isCorrect": false
+        },
+        {
+          "text": "Coraline",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "Blind test 🎵 Which film is this song from?",
+        "choices": ["The Nightmare Before Christmas", "Corpse Bride", "Frankenweenie", "Coraline"]
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -45,9 +92,19 @@
       "timeLimitSec": 15,
       "basePoints": 2000,
       "choices": [
-        { "text": "Vrai", "isCorrect": false },
-        { "text": "Faux", "isCorrect": true }
-      ]
+        {
+          "text": "Vrai",
+          "isCorrect": false
+        },
+        {
+          "text": "Faux",
+          "isCorrect": true
+        }
+      ],
+      "en": {
+        "text": "True or false: Tim Burton himself directed The Nightmare Before Christmas (1993).",
+        "choices": ["True", "False"]
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -57,7 +114,10 @@
       "timeLimitSec": 30,
       "basePoints": 1000,
       "acceptedAnswers": ["Michael Keaton", "Keaton"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "Zoom 🔍 Who is this actor, both Beetlejuice and Batman for Burton?"
+      }
     },
     {
       "type": "MCQ",
@@ -65,18 +125,43 @@
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
-        { "text": "Batman", "isCorrect": false },
-        { "text": "Le Joker", "isCorrect": true },
-        { "text": "Le Pingouin", "isCorrect": false },
-        { "text": "Beetlejuice", "isCorrect": false }
-      ]
+        {
+          "text": "Batman",
+          "isCorrect": false
+        },
+        {
+          "text": "Le Joker",
+          "isCorrect": true
+        },
+        {
+          "text": "Le Pingouin",
+          "isCorrect": false
+        },
+        {
+          "text": "Beetlejuice",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "Who said it? \"You ever dance with the devil in the pale moonlight?\"",
+        "choices": ["Batman", "The Joker", "The Penguin", "Beetlejuice"]
+      }
     },
     {
       "type": "SLIDER",
       "text": "En quelle année est sorti le Batman de Tim Burton, avec Jack Nicholson en Joker ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
-      "slider": { "min": 1980, "max": 2020, "step": 1, "correct": 1989, "margin": 2 }
+      "slider": {
+        "min": 1980,
+        "max": 2020,
+        "step": 1,
+        "correct": 1989,
+        "margin": 2
+      },
+      "en": {
+        "text": "In which year was Tim Burton's Batman, with Jack Nicholson as the Joker, released?"
+      }
     },
     {
       "type": "POLL",
@@ -84,11 +169,28 @@
       "timeLimitSec": 20,
       "basePoints": 0,
       "choices": [
-        { "text": "Beetlejuice" },
-        { "text": "Edward aux mains d'argent" },
-        { "text": "Charlie et la Chocolaterie" },
-        { "text": "Les Noces funèbres" }
-      ]
+        {
+          "text": "Beetlejuice"
+        },
+        {
+          "text": "Edward aux mains d'argent"
+        },
+        {
+          "text": "Charlie et la Chocolaterie"
+        },
+        {
+          "text": "Les Noces funèbres"
+        }
+      ],
+      "en": {
+        "text": "Poll 🗳️ Your favourite Tim Burton film?",
+        "choices": [
+          "Beetlejuice",
+          "Edward Scissorhands",
+          "Charlie and the Chocolate Factory",
+          "Corpse Bride"
+        ]
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -98,20 +200,43 @@
       "timeLimitSec": 30,
       "basePoints": 2000,
       "acceptedAnswers": ["Danny Elfman", "Elfman"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "Pixels 👾 This composer scores almost all of Burton's films. Who is he?"
+      }
     },
     {
       "type": "MCQ",
       "text": "Blind test 🎵 Pour quel film de Burton Danny Elfman a-t-il composé ce thème ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
-      "audio": { "url": "audio/batman-theme.mp3", "startSec": 0, "durationSec": 20 },
+      "audio": {
+        "url": "audio/batman-theme.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
       "choices": [
-        { "text": "Beetlejuice", "isCorrect": false },
-        { "text": "Edward aux mains d'argent", "isCorrect": false },
-        { "text": "Mars Attacks!", "isCorrect": false },
-        { "text": "Batman", "isCorrect": true }
-      ]
+        {
+          "text": "Beetlejuice",
+          "isCorrect": false
+        },
+        {
+          "text": "Edward aux mains d'argent",
+          "isCorrect": false
+        },
+        {
+          "text": "Mars Attacks!",
+          "isCorrect": false
+        },
+        {
+          "text": "Batman",
+          "isCorrect": true
+        }
+      ],
+      "en": {
+        "text": "Blind test 🎵 For which Burton film did Danny Elfman compose this theme?",
+        "choices": ["Beetlejuice", "Edward Scissorhands", "Mars Attacks!", "Batman"]
+      }
     },
     {
       "type": "MCQ",
@@ -119,27 +244,60 @@
       "timeLimitSec": 20,
       "basePoints": 2000,
       "choices": [
-        { "text": "Ed Wood", "isCorrect": false },
-        { "text": "Big Fish", "isCorrect": true },
-        { "text": "Sleepy Hollow", "isCorrect": false },
-        { "text": "Edward aux mains d'argent", "isCorrect": false }
-      ]
+        {
+          "text": "Ed Wood",
+          "isCorrect": false
+        },
+        {
+          "text": "Big Fish",
+          "isCorrect": true
+        },
+        {
+          "text": "Sleepy Hollow",
+          "isCorrect": false
+        },
+        {
+          "text": "Edward aux mains d'argent",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "Odd one out 🕵️ In which of these Burton films does Johnny Depp NOT appear?",
+        "choices": ["Ed Wood", "Big Fish", "Sleepy Hollow", "Edward Scissorhands"]
+      }
     },
     {
       "type": "SLIDER",
       "text": "Combien de films de Tim Burton Johnny Depp a-t-il tournés (rôles vocaux compris) ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "slider": { "min": 0, "max": 25, "step": 1, "correct": 8, "margin": 1, "unit": "films" }
+      "slider": {
+        "min": 0,
+        "max": 25,
+        "step": 1,
+        "correct": 8,
+        "margin": 1,
+        "unit": "films"
+      },
+      "en": {
+        "text": "How many Tim Burton films has Johnny Depp made (voice roles included)?"
+      }
     },
     {
       "type": "TYPE_ANSWER",
       "text": "Blind test 🎵 Pendant un dîner, des invités possédés dansent sur ce tube. Quel film ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "audio": { "url": "audio/day-o.mp3", "startSec": 0, "durationSec": 15 },
+      "audio": {
+        "url": "audio/day-o.mp3",
+        "startSec": 0,
+        "durationSec": 15
+      },
       "acceptedAnswers": ["Beetlejuice", "Beetle Juice"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "Blind test 🎵 At a dinner party, possessed guests dance to this hit. Which film?"
+      }
     },
     {
       "type": "MCQ",
@@ -149,11 +307,26 @@
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
-        { "text": "Helena Bonham Carter", "isCorrect": true },
-        { "text": "Winona Ryder", "isCorrect": false },
-        { "text": "Eva Green", "isCorrect": false },
-        { "text": "Christina Ricci", "isCorrect": false }
-      ]
+        {
+          "text": "Helena Bonham Carter",
+          "isCorrect": true
+        },
+        {
+          "text": "Winona Ryder",
+          "isCorrect": false
+        },
+        {
+          "text": "Eva Green",
+          "isCorrect": false
+        },
+        {
+          "text": "Christina Ricci",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "Blur 🌫️ This actress played Mrs Lovett in Sweeney Todd. Who is she?"
+      }
     },
     {
       "type": "MCQ",
@@ -161,11 +334,27 @@
       "timeLimitSec": 15,
       "basePoints": 1000,
       "choices": [
-        { "text": "La Reine Blanche", "isCorrect": false },
-        { "text": "Le Chapelier fou", "isCorrect": false },
-        { "text": "La Reine Rouge", "isCorrect": true },
-        { "text": "Le Valet de cœur", "isCorrect": false }
-      ]
+        {
+          "text": "La Reine Blanche",
+          "isCorrect": false
+        },
+        {
+          "text": "Le Chapelier fou",
+          "isCorrect": false
+        },
+        {
+          "text": "La Reine Rouge",
+          "isCorrect": true
+        },
+        {
+          "text": "Le Valet de cœur",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "Who said it? \"Off with his head!\" (Alice in Wonderland, 2010)",
+        "choices": ["The White Queen", "The Mad Hatter", "The Red Queen", "The Knave of Hearts"]
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -177,7 +366,10 @@
         "Charlie and the Chocolate Factory",
         "Charlie"
       ],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "Rebus 🎬: 🍫 + 🏭 + 🎫✨ = which Burton film released in 2005?"
+      }
     },
     {
       "type": "MCQ",
@@ -187,39 +379,95 @@
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
-        { "text": "Christina Ricci", "isCorrect": false },
-        { "text": "Emma Myers", "isCorrect": false },
-        { "text": "Winona Ryder", "isCorrect": false },
-        { "text": "Jenna Ortega", "isCorrect": true }
-      ]
+        {
+          "text": "Christina Ricci",
+          "isCorrect": false
+        },
+        {
+          "text": "Emma Myers",
+          "isCorrect": false
+        },
+        {
+          "text": "Winona Ryder",
+          "isCorrect": false
+        },
+        {
+          "text": "Jenna Ortega",
+          "isCorrect": true
+        }
+      ],
+      "en": {
+        "text": "Zoom 🔍 Who plays Wednesday Addams in Tim Burton's series Wednesday?"
+      }
     },
     {
       "type": "MCQ",
       "text": "Sur quel titre des Cramps Mercredi danse-t-elle au bal ? (écoutez la réponse 🎵)",
       "timeLimitSec": 20,
       "basePoints": 1000,
-      "audio": { "url": "audio/goo-goo-muck.mp3", "startSec": 0, "durationSec": 20 },
+      "audio": {
+        "url": "audio/goo-goo-muck.mp3",
+        "startSec": 0,
+        "durationSec": 20
+      },
       "audioOnReveal": true,
       "choices": [
-        { "text": "Human Fly", "isCorrect": false },
-        { "text": "Surfin' Bird", "isCorrect": false },
-        { "text": "Fever", "isCorrect": false },
-        { "text": "Goo Goo Muck", "isCorrect": true }
-      ]
+        {
+          "text": "Human Fly",
+          "isCorrect": false
+        },
+        {
+          "text": "Surfin' Bird",
+          "isCorrect": false
+        },
+        {
+          "text": "Fever",
+          "isCorrect": false
+        },
+        {
+          "text": "Goo Goo Muck",
+          "isCorrect": true
+        }
+      ],
+      "en": {
+        "text": "To which Cramps song does Wednesday dance at the ball? (listen to the answer 🎵)"
+      }
     },
     {
       "type": "SLIDER",
       "text": "Alice au pays des merveilles (2010), son plus gros succès, a rapporté combien dans le monde ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
-      "slider": { "min": 0, "max": 1400, "step": 25, "correct": 1025, "margin": 150, "unit": "M$" }
+      "slider": {
+        "min": 0,
+        "max": 1400,
+        "step": 25,
+        "correct": 1025,
+        "margin": 150,
+        "unit": "M$"
+      },
+      "en": {
+        "text": "Alice in Wonderland (2010), his biggest hit, made how much worldwide?",
+        "unit": "$M"
+      }
     },
     {
       "type": "SLIDER",
       "text": "Dernière ! Combien de fois faut-il dire son nom pour invoquer Beetlejuice ?",
       "timeLimitSec": 15,
       "basePoints": 1000,
-      "slider": { "min": 1, "max": 10, "step": 1, "correct": 3, "margin": 0, "unit": "fois" }
+      "slider": {
+        "min": 1,
+        "max": 10,
+        "step": 1,
+        "correct": 3,
+        "margin": 0,
+        "unit": "fois"
+      },
+      "en": {
+        "text": "Last one! How many times do you have to say his name to summon Beetlejuice?",
+        "unit": "times"
+      }
     }
   ]
 }

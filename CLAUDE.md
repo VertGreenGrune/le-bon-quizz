@@ -69,11 +69,15 @@ Several Claude agents work on this repo in parallel. To avoid conflicts:
 
 ## Conventions
 
-- Code, identifiers, commits in English; UI text in **French only** (user
-  decision: no English version, no i18n library — write strings directly in French).
+- Code, identifiers, commits in English; UI text in **French**, written directly in the code.
+  Exception (T70, user decision 2026-12-20): the **player pages** (`/join`, `/play`) can be in
+  English — wrap their texts as `tr('Texte', 'Text')` (`apps/web/src/lib/i18n.tsx`, no i18n
+  library); the TV shows question content in French + English in a « Bilingue FR / EN » game
+  (`<Bi>`, `useBi`). Every other page (editor, TV labels, reports…) stays French only.
 - Validate every incoming socket payload / HTTP body with the zod schemas from `packages/shared`.
 - Socket event names: `domain:action` (e.g. `player:join`, `game:state`).
 - Tests: Vitest (unit), Playwright (e2e, phone + host flows).
-- Quiz content (`content/quizzes`): spread the right answer over the 4 choice slots (never mostly
+- Quiz content (`content/quizzes`): give each question its English texts (`en`, and `titleEn`
+  for the quiz) — see `docs/PLAN.md` « Bilingual mode »; spread the right answer over the 4 choice slots (never mostly
   the first / red one) and keep slider answers away from the middle of their range — checked by
   `apps/server/scripts/contentQuizzes.test.ts`.

@@ -11,6 +11,7 @@ import {
   type LobbyMember,
   type PlayerResultPayload,
   type QuestionPromptPayload,
+  itemsWithEnglish,
 } from '@lbq/shared';
 import { matchItem } from '../matching.js';
 import type { Answer, Player } from '../Game.js';
@@ -39,7 +40,7 @@ const foundBy = (state: ListState, playerId: string) => state.found.get(playerId
 
 /** The item a guess names (`matchItem` of `matching.ts`, shared with « Pas évident ! »). */
 const matchListItem = (q: ListQuestion, guess: string, skip: ReadonlySet<number>) =>
-  matchItem(q.items, guess, q.typoTolerance, skip);
+  matchItem(itemsWithEnglish(q.items, q.en?.items), guess, q.typoTolerance, skip);
 
 /** Checks one guess and, when it names a new item, adds it to what the player found. */
 export function checkListGuess(

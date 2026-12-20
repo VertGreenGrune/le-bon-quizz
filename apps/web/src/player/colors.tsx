@@ -17,6 +17,8 @@ import {
   textOn,
 } from '../lib/colors';
 import { sendAnswer } from './playerStore';
+import { useAutoSubmit } from './autoSubmit';
+import { tr } from '../lib/i18n';
 
 /** « Couleurs perdues » (T58), stage 1: the phone has nothing of the board — look at the TV. */
 export function ColorsMemo() {
@@ -31,10 +33,16 @@ export function ColorsMemo() {
         👀
       </motion.p>
       <h2 className="text-3xl leading-tight font-black" data-testid="colors-memo">
-        Regarde l’écran et retiens les couleurs&nbsp;!
+        {tr(
+          'Regarde l’écran et retiens les couleurs\u00a0!',
+          'Look at the screen and remember the colors!',
+        )}
       </h2>
       <p className="text-lg font-semibold opacity-85">
-        Tout à l’heure, il faudra les remettre à leur place.
+        {tr(
+          'Tout à l’heure, il faudra les remettre à leur place.',
+          'Soon you will have to put them back.',
+        )}
       </p>
     </div>
   );
@@ -43,7 +51,8 @@ export function ColorsMemo() {
 /**
  * Stage 2: tap a zone of the board (a paint-bucket picture: anywhere, the nearest marker), then a
  * color of the offered palette (T65: only the board's colors; the next empty zone is selected).
- * 50/50: some zones come already colored and locked. « Valider » sends the palette indexes.
+ * 50/50: some zones come already colored and locked. « Valider » sends the palette indexes; the
+ * zones colored so far are sent by themselves just before the end of the time.
  */
 export function ColorsPad({
   board,
@@ -61,6 +70,8 @@ export function ColorsPad({
   const [colors, setColors] = useState(() => initialColors(zones, hints, palette, initial));
   const [selected, setSelected] = useState(() => firstZone(colors, locked));
   const done = colors.filter((c) => c >= 0).length;
+  // Time running out: the zones colored so far are sent (partial points).
+  useAutoSubmit(() => sendAnswer({ colors }), done > 0);
   const current = colors[selected];
   const pick = (color: number) => {
     if (locked.has(selected)) return;
@@ -72,7 +83,7 @@ export function ColorsPad({
   return (
     <div className="flex min-h-0 flex-1 flex-col gap-2 p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
       <p className="text-center text-lg leading-tight font-black">
-        🎨 Touche une zone, puis sa couleur
+        {tr('🎨 Touche une zone, puis sa couleur', '🎨 Tap a zone, then its color')}
       </p>
       <ColorBoardView
         board={board}
@@ -85,7 +96,7 @@ export function ColorsPad({
       />
       <p className="text-center font-bold" data-testid="colors-zone">
         Zone {selected + 1}
-        {locked.has(selected) ? ' 🎯 déjà trouvée' : ''}
+        {locked.has(selected) ? tr(' 🎯 déjà trouvée', ' 🎯 already found') : ''}
       </p>
       <div
         className={`grid gap-2 ${palette.length > 8 ? 'grid-cols-6' : 'grid-cols-4'}`}
@@ -117,7 +128,7 @@ export function ColorsPad({
         onClick={() => sendAnswer({ colors })}
         className="touch-manipulation rounded-2xl bg-answer-green py-3 text-2xl font-black shadow-[inset_0_-6px_0_rgba(0,0,0,0.25)] disabled:opacity-50"
       >
-        Valider ({done}/{zones})
+        {tr('Valider', 'Submit')} ({done}/{zones})
       </motion.button>
     </div>
   );

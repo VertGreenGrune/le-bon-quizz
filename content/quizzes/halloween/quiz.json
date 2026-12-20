@@ -1,5 +1,6 @@
 {
   "title": "Halloween — les secrets les mieux gardés",
+  "titleEn": "Halloween — its best-kept secrets",
   "theme": "halloween",
   "description": "25 questions très difficiles sur ce qu'on ne sait pas d'Halloween : fêtes des morts du monde entier, légendes et fantômes, vraies chasses aux sorcières. Avec deux « Mytho ! », deux dessins et un tableau de Bruegel à fouiller.",
   "coverImageUrl": "images/triomphe-de-la-mort.jpg",
@@ -27,7 +28,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Dans Macbeth (acte IV, scène 1), les trois sorcières y jettent aussi un orteil de grenouille, de la laine de chauve-souris et une langue de chien, en chantant « Double, double toil and trouble; Fire burn and cauldron bubble »."
+      "explanation": "Dans Macbeth (acte IV, scène 1), les trois sorcières y jettent aussi un orteil de grenouille, de la laine de chauve-souris et une langue de chien, en chantant « Double, double toil and trouble; Fire burn and cauldron bubble ».",
+      "en": {
+        "text": "Rebus 🧩: 🔥 + ⭕ = ? Clue: Macbeth's three witches throw an eye of newt into it.",
+        "choices": ["Broom", "Cauldron", "Spell book", "Candlestick"],
+        "explanation": "In Macbeth (Act IV, Scene 1), the three witches also throw in a toe of frog, wool of bat and tongue of dog, chanting \"Double, double toil and trouble; Fire burn and cauldron bubble\"."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -36,7 +42,12 @@
       "basePoints": 1000,
       "acceptedAnswers": ["Navet", "Rutabaga"],
       "typoTolerance": true,
-      "explanation": "Refusé au paradis comme en enfer, Jack erre depuis avec sa lanterne : d'où « Jack-o'-lantern ». En Amérique, les émigrés irlandais et écossais ont remplacé le navet par la citrouille, plus grosse et bien plus facile à creuser."
+      "explanation": "Refusé au paradis comme en enfer, Jack erre depuis avec sa lanterne : d'où « Jack-o'-lantern ». En Amérique, les émigrés irlandais et écossais ont remplacé le navet par la citrouille, plus grosse et bien plus facile à creuser.",
+      "en": {
+        "text": "Irish legend 🎃: in which vegetable does Stingy Jack put the devil's ember to light his way?",
+        "acceptedAnswers": ["Turnip", "Swede", "Rutabaga"],
+        "explanation": "Turned away from both heaven and hell, Jack has wandered ever since with his lantern: hence « Jack-o'-lantern ». In America, Irish and Scottish emigrants replaced the turnip with the pumpkin, bigger and much easier to carve."
+      }
     },
     {
       "type": "MCQ",
@@ -61,7 +72,17 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Au Japon, Obon s'achève souvent par des lanternes posées sur l'eau (tōrō nagashi) pour raccompagner les esprits. Holi, elle, fête le printemps et la victoire du bien sur le mal, à coups de poudres colorées."
+      "explanation": "Au Japon, Obon s'achève souvent par des lanternes posées sur l'eau (tōrō nagashi) pour raccompagner les esprits. Holi, elle, fête le printemps et la victoire du bien sur le mal, à coups de poudres colorées.",
+      "en": {
+        "text": "Which of these festivals welcome the spirits of the dead? (several answers)",
+        "choices": [
+          "Obon (Japan)",
+          "Holi (India)",
+          "Zhongyuan, the Ghost Festival (China)",
+          "Fèt Gede (Haiti)"
+        ],
+        "explanation": "In Japan, Obon often ends with lanterns floated on water (tōrō nagashi) to see the spirits home. Holi celebrates spring and the victory of good over evil, with coloured powders."
+      }
     },
     {
       "type": "BLUFF",
@@ -70,7 +91,11 @@
       "basePoints": 1000,
       "truth": "Cempasúchil",
       "voteTimeSec": 20,
-      "explanation": "Son nom vient du nahuatl cempōhualxōchitl, « fleur vingt ». Sa couleur vive et son parfum attireraient les âmes : on en couvre les autels (ofrendas) et l'on sème parfois ses pétales en chemin depuis la tombe."
+      "explanation": "Son nom vient du nahuatl cempōhualxōchitl, « fleur vingt ». Sa couleur vive et son parfum attireraient les âmes : on en couvre les autels (ofrendas) et l'on sème parfois ses pétales en chemin depuis la tombe.",
+      "en": {
+        "text": "Bluff! 🤥 In Mexico, what is the name of the orange flower that guides the dead to the altars?",
+        "explanation": "Its name comes from the Nahuatl cempōhualxōchitl, « twenty flower ». Its bright colour and scent are said to attract souls: altars (ofrendas) are covered in it, and its petals are sometimes scattered along the path from the grave."
+      }
     },
     {
       "type": "SLIDER",
@@ -84,7 +109,11 @@
         "correct": 7,
         "margin": 0
       },
-      "explanation": "Tout le 7e mois lunaire est le « mois des fantômes » : les portes de l'enfer s'ouvrent. À Taïwan, on évite alors de nager, de déménager, de se marier, de siffler ou de sortir la nuit."
+      "explanation": "Tout le 7e mois lunaire est le « mois des fantômes » : les portes de l'enfer s'ouvrent. À Taïwan, on évite alors de nager, de déménager, de se marier, de siffler ou de sortir la nuit.",
+      "en": {
+        "text": "The Chinese Hungry Ghost Festival falls on the 15th day of which lunar month?",
+        "explanation": "The whole 7th lunar month is « Ghost Month »: the gates of hell open. In Taiwan, people then avoid swimming, moving house, marrying, whistling or going out at night."
+      }
     },
     {
       "type": "PIN",
@@ -97,7 +126,11 @@
         "y": 0.655,
         "radius": 0.045
       },
-      "explanation": "Bruegel peint une armée de squelettes qui emporte tous les vivants, rois et paysans : une « danse macabre » géante. Sur la charrette pleine de crânes, ce squelette musicien parodie les joies humaines. Le tableau est au musée du Prado."
+      "explanation": "Bruegel peint une armée de squelettes qui emporte tous les vivants, rois et paysans : une « danse macabre » géante. Sur la charrette pleine de crânes, ce squelette musicien parodie les joies humaines. Le tableau est au musée du Prado.",
+      "en": {
+        "text": "Pin it 📍 \"The Triumph of Death\" (Bruegel, around 1562): find the skeleton playing the hurdy-gurdy.",
+        "explanation": "Bruegel paints an army of skeletons carrying off all the living, kings and peasants: a giant « danse macabre ». On the cart full of skulls, this musician skeleton mocks human joys. The painting is in the Prado."
+      }
     },
     {
       "type": "MCQ",
@@ -122,7 +155,11 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Dans La Sorcière (1862), l'historien Jules Michelet voit dans la sorcière une femme révoltée et une guérisseuse, née de la misère du Moyen Âge, plutôt qu'une servante du diable."
+      "explanation": "Dans La Sorcière (1862), l'historien Jules Michelet voit dans la sorcière une femme révoltée et une guérisseuse, née de la misère du Moyen Âge, plutôt qu'une servante du diable.",
+      "en": {
+        "text": "Who said it? 🗣️ \"Nature makes them witches. — It is woman's own genius and temperament.\"",
+        "explanation": "In La Sorcière (1862), historian Jules Michelet sees the witch as a rebellious woman and a healer, born of medieval poverty, rather than a servant of the devil."
+      }
     },
     {
       "type": "ORDER",
@@ -136,7 +173,18 @@
         "Robert Burns écrit son poème « Halloween »",
         "« Trick or treat » apparaît pour la première fois dans un journal"
       ],
-      "explanation": "« Halloween » vient de « All Hallows' Eve », la veille de la Toussaint. L'expression « trick or treat » n'apparaît dans un journal qu'en 1917, au Canada, dans le Sault Daily Star."
+      "explanation": "« Halloween » vient de « All Hallows' Eve », la veille de la Toussaint. L'expression « trick or treat » n'apparaît dans un journal qu'en 1917, au Canada, dans le Sault Daily Star.",
+      "en": {
+        "text": "From All Saints' Day to Halloween: put these events in order, oldest first.",
+        "items": [
+          "Boniface IV dedicates the Pantheon to all martyrs",
+          "Gregory III dedicates a chapel to all saints",
+          "Odilo of Cluny sets All Souls' Day on 2 November",
+          "Robert Burns writes his poem \"Halloween\"",
+          "\"Trick or treat\" first appears in a newspaper"
+        ],
+        "explanation": "« Halloween » comes from « All Hallows' Eve », the eve of All Saints' Day. The phrase « trick or treat » only appears in a newspaper in 1917, in Canada, in the Sault Daily Star."
+      }
     },
     {
       "type": "DRAW",
@@ -156,7 +204,11 @@
         "Zombie",
         "Sorcière"
       ],
-      "explanation": "Pour les Celtes, Samhain marquait la fin des récoltes et le début de l'hiver : la frontière avec l'Autre Monde s'amincissait, laissant passer esprits et fées. D'où, peut-être, notre goût pour les créatures de la nuit."
+      "explanation": "Pour les Celtes, Samhain marquait la fin des récoltes et le début de l'hiver : la frontière avec l'Autre Monde s'amincissait, laissant passer esprits et fées. D'où, peut-être, notre goût pour les créatures de la nuit.",
+      "en": {
+        "text": "Draw it ✏️ One player secretly draws a creature of the night, the others guess by typing!",
+        "explanation": "For the Celts, Samhain marked the end of the harvest and the start of winter: the border with the Otherworld grew thin, letting spirits and fairies through. Perhaps that's where our taste for night creatures comes from."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -165,7 +217,12 @@
       "basePoints": 1000,
       "acceptedAnswers": ["Malleus Maleficarum", "Le Marteau des sorcières", "Malleus"],
       "typoTolerance": true,
-      "explanation": "Le Malleus a connu 28 éditions entre 1486 et 1600 grâce à l'imprimerie. Il affirme que la sorcellerie est surtout le fait des femmes. Dès 1490, les théologiens de Cologne le condamnaient pour ses procédures illégales."
+      "explanation": "Le Malleus a connu 28 éditions entre 1486 et 1600 grâce à l'imprimerie. Il affirme que la sorcellerie est surtout le fait des femmes. Dès 1490, les théologiens de Cologne le condamnaient pour ses procédures illégales.",
+      "en": {
+        "text": "What is the name of the witch-hunting treatise published in 1486 by the inquisitor Heinrich Kramer?",
+        "acceptedAnswers": ["The Hammer of Witches", "Hammer of Witches"],
+        "explanation": "The Malleus went through 28 editions between 1486 and 1600 thanks to printing. It claims witchcraft is mostly done by women. As early as 1490, Cologne's theologians condemned it for its illegal procedures."
+      }
     },
     {
       "type": "MCQ",
@@ -190,7 +247,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Les getai sont joués la nuit et très fort : le bruit attirerait et réjouirait les fantômes. Le premier rang leur est réservé : un vivant ne s'y assoit pas."
+      "explanation": "Les getai sont joués la nuit et très fort : le bruit attirerait et réjouirait les fantômes. Le premier rang leur est réservé : un vivant ne s'y assoit pas.",
+      "en": {
+        "text": "In Singapore, during Ghost Month, which seats are left empty at getai shows?",
+        "choices": ["The front row", "The back row", "The seats near the exit", "Every other seat"],
+        "explanation": "Getai shows are performed at night and very loud: the noise is said to attract and please the ghosts. The front row is reserved for them: no living person sits there."
+      }
     },
     {
       "type": "SLIDER",
@@ -205,7 +267,12 @@
         "margin": 2,
         "unit": "pendus"
       },
-      "explanation": "Il faut y ajouter Giles Corey, écrasé sous des pierres, et au moins 5 morts en prison. En 1711, la colonie réhabilita les condamnés et indemnisa leurs familles ; la dernière, Elizabeth Johnson Jr., n'a été innocentée qu'en 2022."
+      "explanation": "Il faut y ajouter Giles Corey, écrasé sous des pierres, et au moins 5 morts en prison. En 1711, la colonie réhabilita les condamnés et indemnisa leurs familles ; la dernière, Elizabeth Johnson Jr., n'a été innocentée qu'en 2022.",
+      "en": {
+        "text": "How many people were hanged for witchcraft in Salem in 1692?",
+        "unit": "hanged",
+        "explanation": "Add Giles Corey, crushed under stones, and at least 5 deaths in prison. In 1711 the colony cleared the convicted and compensated their families; the last one, Elizabeth Johnson Jr., was only exonerated in 2022."
+      }
     },
     {
       "type": "BLUFF",
@@ -214,7 +281,12 @@
       "basePoints": 1000,
       "truth": "Le dernier mort de l'année",
       "voteTimeSec": 20,
-      "explanation": "L'Ankou, serviteur de la Mort en Bretagne, parcourt la nuit les chemins avec sa charrette qui grince (karrigell an Ankou) : entendre ce grincement annoncerait une mort prochaine."
+      "explanation": "L'Ankou, serviteur de la Mort en Bretagne, parcourt la nuit les chemins avec sa charrette qui grince (karrigell an Ankou) : entendre ce grincement annoncerait une mort prochaine.",
+      "en": {
+        "text": "Bluff! 🤥 In Brittany, according to Anatole Le Braz, who becomes the parish's Ankou for the following year?",
+        "truth": "The last person to die that year",
+        "explanation": "The Ankou, Death's servant in Brittany, travels the roads at night with his creaking cart (karrigell an Ankou): hearing that creak would announce a coming death."
+      }
     },
     {
       "type": "MCQ",
@@ -239,7 +311,11 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Les parrains et marraines l'offrent pour la Toussaint. On rattache la coutume à d'anciens rites de deuil, où l'on se coupait les cheveux tressés pour exprimer son chagrin."
+      "explanation": "Les parrains et marraines l'offrent pour la Toussaint. On rattache la coutume à d'anciens rites de deuil, où l'on se coupait les cheveux tressés pour exprimer son chagrin.",
+      "en": {
+        "text": "In Austria and Bavaria, which braided bun do godparents give their godchildren on All Saints' Day?",
+        "explanation": "Godparents give it for All Saints' Day. The custom is linked to old mourning rites, when people cut off their braided hair to show their grief."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -248,7 +324,11 @@
       "basePoints": 1000,
       "acceptedAnswers": ["Baron Samedi", "Bawon Samdi", "Baron Samdi"],
       "typoTolerance": true,
-      "explanation": "Baron Samedi garde le seuil entre les vivants et les morts ; on lui prête un goût pour le rhum pimenté et les cigares. Pendant la Fèt Gede, les fidèles vont au cimetière, souvent vêtus de violet et de noir, les couleurs des Guédé."
+      "explanation": "Baron Samedi garde le seuil entre les vivants et les morts ; on lui prête un goût pour le rhum pimenté et les cigares. Pendant la Fèt Gede, les fidèles vont au cimetière, souvent vêtus de violet et de noir, les couleurs des Guédé.",
+      "en": {
+        "text": "Haiti 💀 Chief of the Gede, in a top hat and dark glasses, he rules over the Fèt Gede. Which lwa is he?",
+        "explanation": "Baron Samedi guards the threshold between the living and the dead; he's said to love spiced rum and cigars. During the Fèt Gede, believers go to the cemetery, often dressed in purple and black, the Gede's colours."
+      }
     },
     {
       "type": "ORDER",
@@ -262,7 +342,18 @@
         "Andrzejki, la Saint-André polonaise",
         "Krampusnacht"
       ],
-      "explanation": "Pendant les Lémuries, fêtes romaines des morts, le père de famille jetait des fèves noires derrière lui à minuit pour chasser les lémures, les esprits malveillants (Ovide, Les Fastes, livre V)."
+      "explanation": "Pendant les Lémuries, fêtes romaines des morts, le père de famille jetait des fèves noires derrière lui à minuit pour chasser les lémures, les esprits malveillants (Ovide, Les Fastes, livre V).",
+      "en": {
+        "text": "Put these nights and festivals in calendar order, from January to December.",
+        "items": [
+          "Walpurgis Night",
+          "The Roman Lemuria",
+          "Día de Muertos",
+          "Andrzejki, Polish St Andrew's Eve",
+          "Krampusnacht"
+        ],
+        "explanation": "During the Lemuria, Roman festivals of the dead, the head of the household threw black beans behind him at midnight to drive away the lemures, the evil spirits (Ovid, Fasti, Book V)."
+      }
     },
     {
       "type": "PIN",
@@ -275,7 +366,11 @@
         "y": 0.858,
         "radius": 0.05
       },
-      "explanation": "C'est le bouffon du banquet, réfugié sous la table : même lui n'échappera pas à la Mort. Autour, l'armée de squelettes avance à l'abri de boucliers faits de couvercles de cercueils."
+      "explanation": "C'est le bouffon du banquet, réfugié sous la table : même lui n'échappera pas à la Mort. Autour, l'armée de squelettes avance à l'abri de boucliers faits de couvercles de cercueils.",
+      "en": {
+        "text": "Pin it 📍 Same painting: find the man in a red-and-white checked outfit hiding under the table.",
+        "explanation": "He's the jester of the banquet, hiding under the table: even he won't escape Death. All around, the army of skeletons advances behind shields made from coffin lids."
+      }
     },
     {
       "type": "MCQ",
@@ -300,7 +395,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Dziady (Les Aïeux) est devenu un symbole patriotique polonais : en 1968, l'interdiction de sa mise en scène à Varsovie par le pouvoir communiste déclencha des manifestations étudiantes."
+      "explanation": "Dziady (Les Aïeux) est devenu un symbole patriotique polonais : en 1968, l'interdiction de sa mise en scène à Varsovie par le pouvoir communiste déclencha des manifestations étudiantes.",
+      "en": {
+        "text": "Which poet turned the \"Dziady\", the Slavic feast of the ancestors, into a great Romantic drama?",
+        "choices": ["Juliusz Słowacki", "Adam Mickiewicz", "Alexander Pushkin", "Taras Shevchenko"],
+        "explanation": "Dziady (Forefathers' Eve) became a Polish patriotic symbol: in 1968, the communist authorities' ban on its staging in Warsaw sparked student protests."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -309,7 +409,11 @@
       "basePoints": 1000,
       "acceptedAnswers": ["Arthur Miller", "Miller"],
       "typoTolerance": true,
-      "explanation": "Miller écrit la pièce en plein maccarthysme : les procès de 1692 y deviennent une allégorie de la « chasse aux sorcières » anticommuniste. Lui-même fut convoqué devant la commission parlementaire en 1956."
+      "explanation": "Miller écrit la pièce en plein maccarthysme : les procès de 1692 y deviennent une allégorie de la « chasse aux sorcières » anticommuniste. Lui-même fut convoqué devant la commission parlementaire en 1956.",
+      "en": {
+        "text": "Which playwright based \"The Crucible\" (1953) on the 1692 trials?",
+        "explanation": "Miller wrote the play at the height of McCarthyism: the 1692 trials become an allegory of the anti-communist « witch hunt ». He himself was summoned before the congressional committee in 1956."
+      }
     },
     {
       "type": "DRAW",
@@ -329,7 +433,11 @@
         "Grimoire",
         "Bonbon"
       ],
-      "explanation": "Au Día de Muertos, les crânes en sucre (calaveras) portent souvent un prénom écrit sur le front : celui d'un défunt, ou de la personne à qui on l'offre."
+      "explanation": "Au Día de Muertos, les crânes en sucre (calaveras) portent souvent un prénom écrit sur le front : celui d'un défunt, ou de la personne à qui on l'offre.",
+      "en": {
+        "text": "Draw it ✏️ This time, a Halloween object to guess!",
+        "explanation": "On Día de Muertos, sugar skulls (calaveras) often have a first name written on the forehead: that of a dead person, or of the person it's given to."
+      }
     },
     {
       "type": "SLIDER",
@@ -343,7 +451,11 @@
         "correct": 1926,
         "margin": 3
       },
-      "explanation": "Houdini meurt d'une péritonite après une appendicite. Grand chasseur de faux médiums, il avait promis à sa femme Bess de lui envoyer un message de l'au-delà : elle tint une séance de spiritisme chaque Halloween pendant dix ans, en vain."
+      "explanation": "Houdini meurt d'une péritonite après une appendicite. Grand chasseur de faux médiums, il avait promis à sa femme Bess de lui envoyer un message de l'au-delà : elle tint une séance de spiritisme chaque Halloween pendant dix ans, en vain.",
+      "en": {
+        "text": "In which year did the illusionist Harry Houdini die… on 31 October?",
+        "explanation": "Houdini died of peritonitis after appendicitis. A great debunker of fake mediums, he had promised his wife Bess to send her a message from beyond: she held a séance every Halloween for ten years, in vain."
+      }
     },
     {
       "type": "BLUFF",
@@ -352,7 +464,12 @@
       "basePoints": 2000,
       "truth": "Plus de poids",
       "voteTimeSec": 20,
-      "explanation": "Corey refusa de plaider : sans plaidoyer, pas de procès possible. Il fut écrasé pendant deux à trois jours et mourut sans avoir été jugé ; ses biens revinrent ainsi à ses fils au lieu d'être saisis."
+      "explanation": "Corey refusa de plaider : sans plaidoyer, pas de procès possible. Il fut écrasé pendant deux à trois jours et mourut sans avoir été jugé ; ses biens revinrent ainsi à ses fils au lieu d'être saisis.",
+      "en": {
+        "text": "Bluff! 🤥 Crushed under stones in Salem in 1692, Giles Corey supposedly answered only two words. Which ones?",
+        "truth": "More weight",
+        "explanation": "Corey refused to plead: without a plea, no trial was possible. He was crushed for two to three days and died without being tried; his property thus went to his sons instead of being seized."
+      }
     },
     {
       "type": "MCQ",
@@ -377,7 +494,11 @@
           "isCorrect": false
         }
       ],
-      "explanation": "En 1609, Pierre de Lancre affirme que tout le Labourd est infesté de sorciers ; sa mission envoie de nombreuses personnes au bûcher, dont des prêtres. Il raconte le sabbat dans son Tableau de l'inconstance des mauvais anges et démons (1612)."
+      "explanation": "En 1609, Pierre de Lancre affirme que tout le Labourd est infesté de sorciers ; sa mission envoie de nombreuses personnes au bûcher, dont des prêtres. Il raconte le sabbat dans son Tableau de l'inconstance des mauvais anges et démons (1612).",
+      "en": {
+        "text": "In 1609, which Bordeaux magistrate led a bloody witch hunt in the Basque Labourd?",
+        "explanation": "In 1609, Pierre de Lancre claimed the whole Labourd was infested with witches; his mission sent many people to the stake, including priests. He described the sabbath in his Tableau de l'inconstance des mauvais anges et démons (1612)."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -386,7 +507,12 @@
       "basePoints": 1000,
       "acceptedAnswers": ["La Llorona", "Llorona", "La Pleureuse"],
       "typoTolerance": true,
-      "explanation": "Selon la légende, elle noya ses enfants et cherche leurs âmes pour l'éternité. La chanson traditionnelle « La Llorona » a été reprise par Chavela Vargas, et on l'entend dans le film Coco."
+      "explanation": "Selon la légende, elle noya ses enfants et cherche leurs âmes pour l'éternité. La chanson traditionnelle « La Llorona » a été reprise par Chavela Vargas, et on l'entend dans le film Coco.",
+      "en": {
+        "text": "Which ghost of Mexican folklore wanders along rivers wailing \"¡Ay, mis hijos!\"?",
+        "acceptedAnswers": ["The Weeping Woman", "The Llorona"],
+        "explanation": "According to legend, she drowned her children and searches for their souls for eternity. The traditional song « La Llorona » was covered by Chavela Vargas, and you can hear it in the film Coco."
+      }
     },
     {
       "type": "ORDER",
@@ -400,7 +526,18 @@
         "Procès de Salem (Massachusetts)",
         "Anna Göldi décapitée à Glaris"
       ],
-      "explanation": "Anna Göldi, servante accusée d'avoir ensorcelé la fille de son maître, est souvent présentée comme la dernière « sorcière » exécutée en Europe. Le canton de Glaris l'a réhabilitée en 2008."
+      "explanation": "Anna Göldi, servante accusée d'avoir ensorcelé la fille de son maître, est souvent présentée comme la dernière « sorcière » exécutée en Europe. Le canton de Glaris l'a réhabilitée en 2008.",
+      "en": {
+        "text": "Final 🏆 Put these witch trials in chronological order.",
+        "items": [
+          "Auto-da-fé of Logroño (witches of Zugarramurdi)",
+          "Pendle witch trials (Lancashire)",
+          "Urbain Grandier burned at Loudun",
+          "Salem trials (Massachusetts)",
+          "Anna Göldi beheaded in Glarus"
+        ],
+        "explanation": "Anna Göldi, a maid accused of bewitching her master's daughter, is often called the last « witch » executed in Europe. The canton of Glarus cleared her name in 2008."
+      }
     }
   ]
 }

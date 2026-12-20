@@ -26,6 +26,8 @@ describe('game options in the host URL', () => {
   it('carries the jokers option', () => {
     expect(hostUrl('abc', { mode: 'solo', jokers: true })).toBe('/host/new?quizId=abc&jokers=1');
     expect(parse('/host/new?jokers=1')).toEqual({ mode: 'solo', jokers: true });
+    expect(hostUrl('abc', { mode: 'solo', bilingual: true })).toBe('/host/new?quizId=abc&bi=1');
+    expect(parse('/host/new?bi=1')).toEqual({ mode: 'solo', bilingual: true });
     expect(parse(hostUrl(undefined, { mode: 'teams', teamCount: 3, jokers: true }))).toEqual({
       mode: 'teams',
       teamCount: 3,

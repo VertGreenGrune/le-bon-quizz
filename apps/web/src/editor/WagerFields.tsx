@@ -25,10 +25,10 @@ export function WagerFields({ q, err, onChange }: FieldProps) {
     <div className="flex flex-col gap-3">
       <p className="text-sm text-gray-500">
         Chaque joueur estime d’abord un nombre, puis tout le monde parie sur l’estimation la plus
-        proche de la bonne réponse <strong>sans la dépasser</strong> (ou sur « Plus petit que tout
-        »). Pari gagnant : {q.basePoints} pts ({wagerBetPoints(q.basePoints, true)} pts sur la plus
-        petite ou la plus grande case) ; auteur de l’estimation gagnante :{' '}
-        {wagerAuthorPoints(q.basePoints)} pts.
+        proche de la bonne réponse <strong>sans la dépasser</strong> (ou sur « Toutes les
+        estimations sont trop hautes »). Pari gagnant : {q.basePoints} pts (
+        {wagerBetPoints(q.basePoints, true)} pts sur la plus petite ou la plus grande case) ; auteur
+        de l’estimation gagnante : {wagerAuthorPoints(q.basePoints)} pts.
       </p>
       <div className="flex flex-wrap gap-3">
         <label className="flex flex-col gap-1">

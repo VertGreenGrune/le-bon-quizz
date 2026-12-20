@@ -1,5 +1,6 @@
 {
   "title": "Les années 80 : walkman, Minitel et coupe mulet",
+  "titleEn": "The 80s: Walkman, Minitel and mullets",
   "description": "20 questions de nostalgie : tubes, dessins animés, jeux vidéo, séries et grands moments des années 80. Avec un « Associer » de tubes, deux « Mytho ! » et un « Dessine-moi ».",
   "theme": "retro",
   "questions": [
@@ -22,7 +23,17 @@
           "text": "Je n'étais pas né(e)"
         }
       ],
-      "explanation": "Le Walkman de Sony, sorti en 1979, a été vendu à plus de 200 millions d'exemplaires toutes versions confondues."
+      "explanation": "Le Walkman de Sony, sorti en 1979, a été vendu à plus de 200 millions d'exemplaires toutes versions confondues.",
+      "en": {
+        "text": "Poll 📼 Your 80s were more…",
+        "choices": [
+          "Walkman and cassettes",
+          "Minitel and 3615",
+          "Rubik's Cube",
+          "I wasn't born yet"
+        ],
+        "explanation": "Sony's Walkman, released in 1979, sold over 200 million units across all models."
+      }
     },
     {
       "type": "MCQ",
@@ -47,7 +58,17 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Les Chevaliers du Zodiaque (Saint Seiya), diffusés en France à partir de 1988. Pégase, Dragon, Cygne, Andromède et Phénix !"
+      "explanation": "Les Chevaliers du Zodiaque (Saint Seiya), diffusés en France à partir de 1988. Pégase, Dragon, Cygne, Andromède et Phénix !",
+      "en": {
+        "text": "Which 80s Japanese cartoon features armoured knights protecting the goddess Athena?",
+        "choices": [
+          "Grendizer",
+          "Dragon Ball",
+          "Saint Seiya (Knights of the Zodiac)",
+          "Captain Harlock"
+        ],
+        "explanation": "Saint Seiya, shown in France from 1988 as « Les Chevaliers du Zodiaque ». Pegasus, Dragon, Cygnus, Andromeda and Phoenix!"
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -62,7 +83,11 @@
         "Le Rubik's Cube"
       ],
       "typoTolerance": true,
-      "explanation": "Le Rubik's Cube, inventé en 1974 par le Hongrois Ernő Rubik. Il a plus de 43 milliards de milliards de combinaisons possibles."
+      "explanation": "Le Rubik's Cube, inventé en 1974 par le Hongrois Ernő Rubik. Il a plus de 43 milliards de milliards de combinaisons possibles.",
+      "en": {
+        "text": "Which Hungarian six-coloured puzzle was all the rage in the early 80s?",
+        "explanation": "The Rubik's Cube, invented in 1974 by Hungarian Ernő Rubik. It has over 43 quintillion possible combinations."
+      }
     },
     {
       "type": "SLIDER",
@@ -76,7 +101,11 @@
         "correct": 1989,
         "margin": 0
       },
-      "explanation": "Le 9 novembre 1989. Mstislav Rostropovitch est venu jouer du violoncelle au pied du mur deux jours plus tard."
+      "explanation": "Le 9 novembre 1989. Mstislav Rostropovitch est venu jouer du violoncelle au pied du mur deux jours plus tard.",
+      "en": {
+        "text": "In which year did the Berlin Wall fall?",
+        "explanation": "On 9 November 1989. Mstislav Rostropovich came to play the cello at the foot of the wall two days later."
+      }
     },
     {
       "type": "MATCH",
@@ -125,7 +154,11 @@
           }
         }
       ],
-      "explanation": "1986, 1986, 1982, 1984 et 1982. Voyage, voyage s'est classé dans les hit-parades de toute l'Europe."
+      "explanation": "1986, 1986, 1982, 1984 et 1982. Voyage, voyage s'est classé dans les hit-parades de toute l'Europe.",
+      "en": {
+        "text": "Match 🎤 Link each artist to their 80s hit.",
+        "explanation": "1986, 1986, 1982, 1984 and 1982. Voyage, voyage climbed the charts all over Europe."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -142,7 +175,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Vrai : testé dès 1980, il se répand dans tout le pays à partir de 1983. Il n'a été arrêté qu'en 2012 !"
+      "explanation": "Vrai : testé dès 1980, il se répand dans tout le pays à partir de 1983. Il n'a été arrêté qu'en 2012 !",
+      "en": {
+        "text": "True or false: the Minitel was launched in France in the 80s.",
+        "choices": ["True", "False"],
+        "explanation": "True: trialled from 1980, it spread across the country from 1983. It was only switched off in 2012!"
+      }
     },
     {
       "type": "BLUFF",
@@ -151,7 +189,11 @@
       "basePoints": 1000,
       "truth": "Marc Toesca",
       "voteTimeSec": 20,
-      "explanation": "Marc Toesca, avec son célèbre « Salut les petits clous ! ». Le Top 50 a été le premier classement officiel des ventes de disques en France."
+      "explanation": "Marc Toesca, avec son célèbre « Salut les petits clous ! ». Le Top 50 a été le premier classement officiel des ventes de disques en France.",
+      "en": {
+        "text": "Bluff! 🤥 Who hosted the Top 50 when it started on Canal+ in 1984?",
+        "explanation": "Marc Toesca, with his famous « Salut les petits clous ! ». The Top 50 was France's first official record sales chart."
+      }
     },
     {
       "type": "MCQ",
@@ -176,7 +218,11 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Pac-Man, de Namco. Son créateur, Tōru Iwatani, se serait inspiré d'une pizza à laquelle il manquait une part."
+      "explanation": "Pac-Man, de Namco. Son créateur, Tōru Iwatani, se serait inspiré d'une pizza à laquelle il manquait une part.",
+      "en": {
+        "text": "Which 1980 video game features a yellow circle eating dots while running from ghosts?",
+        "explanation": "Pac-Man, by Namco. Its creator, Tōru Iwatani, was supposedly inspired by a pizza with a slice missing."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -186,7 +232,11 @@
       "acceptedAnswers": ["François Mitterrand", "Mitterrand"],
       "typoTolerance": true,
       "buzzer": true,
-      "explanation": "François Mitterrand, premier président de gauche de la Ve République, réélu en 1988."
+      "explanation": "François Mitterrand, premier président de gauche de la Ve République, réélu en 1988.",
+      "en": {
+        "text": "Buzzer 🔔 Which French president was elected in May 1981?",
+        "explanation": "François Mitterrand, the first left-wing president of the Fifth Republic, re-elected in 1988."
+      }
     },
     {
       "type": "ORDER",
@@ -199,7 +249,17 @@
         "Catastrophe de Tchernobyl",
         "Chute du mur de Berlin"
       ],
-      "explanation": "1981, 1984, 1986, 1989."
+      "explanation": "1981, 1984, 1986, 1989.",
+      "en": {
+        "text": "Put these 80s events in order.",
+        "items": [
+          "François Mitterrand elected",
+          "Canal+ launched",
+          "Chernobyl disaster",
+          "Fall of the Berlin Wall"
+        ],
+        "explanation": "1981, 1984, 1986, 1989."
+      }
     },
     {
       "type": "MCQ",
@@ -224,7 +284,12 @@
           "isCorrect": true
         }
       ],
-      "explanation": "E.T. de Steven Spielberg, et sa scène culte du vélo devant la Lune."
+      "explanation": "E.T. de Steven Spielberg, et sa scène culte du vélo devant la Lune.",
+      "en": {
+        "text": "Which 1982 film tells the story of an alien who wants to \"phone home\"?",
+        "choices": ["Gremlins", "Alien", "The Goonies", "E.T. the Extra-Terrestrial"],
+        "explanation": "Steven Spielberg's E.T., with its iconic bike scene in front of the Moon."
+      }
     },
     {
       "type": "WHO_OF_US",
@@ -232,7 +297,11 @@
       "timeLimitSec": 20,
       "basePoints": 0,
       "majorityBonus": true,
-      "explanation": "Court devant, long derrière : la coupe mulet a régné sur les années 80, des stades de foot aux plateaux télé."
+      "explanation": "Court devant, long derrière : la coupe mulet a régné sur les années 80, des stades de foot aux plateaux télé.",
+      "en": {
+        "text": "Who of us? 💇 Who would have had the best mullet?",
+        "explanation": "Business in the front, party in the back: the mullet ruled the 80s, from football pitches to TV studios."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -249,7 +318,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Vrai, en 1985. L'hymne, La Chanson des Restos, a été écrit par Jean-Jacques Goldman."
+      "explanation": "Vrai, en 1985. L'hymne, La Chanson des Restos, a été écrit par Jean-Jacques Goldman.",
+      "en": {
+        "text": "True or false: the Restos du Cœur charity was founded by Coluche.",
+        "choices": ["True", "False"],
+        "explanation": "True, in 1985. Its anthem, La Chanson des Restos, was written by Jean-Jacques Goldman."
+      }
     },
     {
       "type": "SLIDER",
@@ -263,7 +337,11 @@
         "correct": 1982,
         "margin": 1
       },
-      "explanation": "En 1982. C'est l'album le plus vendu de tous les temps, et le clip de Thriller, près de 14 minutes, a révolutionné MTV."
+      "explanation": "En 1982. C'est l'album le plus vendu de tous les temps, et le clip de Thriller, près de 14 minutes, a révolutionné MTV.",
+      "en": {
+        "text": "In which year did Michael Jackson release the album Thriller?",
+        "explanation": "In 1982. It's the best-selling album of all time, and the nearly 14-minute Thriller video revolutionised MTV."
+      }
     },
     {
       "type": "MCQ",
@@ -288,7 +366,11 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Le Club Dorothée, avec Jacky, Corbier, Ariane et Patrick. Avant, Dorothée animait Récré A2 sur Antenne 2."
+      "explanation": "Le Club Dorothée, avec Jacky, Corbier, Ariane et Patrick. Avant, Dorothée animait Récré A2 sur Antenne 2.",
+      "en": {
+        "text": "Which TF1 kids' show, hosted by Dorothée, ran from 1987 to 1997?",
+        "explanation": "Le Club Dorothée, with Jacky, Corbier, Ariane and Patrick. Before that, Dorothée hosted Récré A2 on Antenne 2."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -297,7 +379,11 @@
       "basePoints": 1000,
       "acceptedAnswers": ["Les Rita Mitsouko", "Rita Mitsouko"],
       "typoTolerance": true,
-      "explanation": "Les Rita Mitsouko, Catherine Ringer et Fred Chichin. La chanson rend hommage à la chorégraphe Marcia Moretto."
+      "explanation": "Les Rita Mitsouko, Catherine Ringer et Fred Chichin. La chanson rend hommage à la chorégraphe Marcia Moretto.",
+      "en": {
+        "text": "Which duo sang \"Marcia Baila\" (1984)?",
+        "explanation": "Les Rita Mitsouko, Catherine Ringer and Fred Chichin. The song pays tribute to choreographer Marcia Moretto."
+      }
     },
     {
       "type": "DRAW",
@@ -315,7 +401,10 @@
         "console de jeu",
         "coupe mulet",
         "disque vinyle"
-      ]
+      ],
+      "en": {
+        "text": "Draw it ✏️ An 80s object (make them guess!)"
+      }
     },
     {
       "type": "MCQ",
@@ -340,7 +429,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "K 2000 (Knight Rider), avec David Hasselhoff. KITT, une Pontiac Firebird, a un scanner rouge qui va et vient."
+      "explanation": "K 2000 (Knight Rider), avec David Hasselhoff. KITT, une Pontiac Firebird, a un scanner rouge qui va et vient.",
+      "en": {
+        "text": "Which series stars Michael Knight and KITT, a talking car?",
+        "choices": ["The A-Team", "Knight Rider", "MacGyver", "Airwolf"],
+        "explanation": "Knight Rider (K 2000 in French), with David Hasselhoff. KITT, a Pontiac Firebird, has a red scanner sweeping back and forth."
+      }
     },
     {
       "type": "BLUFF",
@@ -349,7 +443,11 @@
       "basePoints": 1000,
       "truth": "Angus",
       "voteTimeSec": 20,
-      "explanation": "Angus ! Il préférait qu'on l'appelle MacGyver… ou Mac. Son arme : un couteau suisse et du ruban adhésif."
+      "explanation": "Angus ! Il préférait qu'on l'appelle MacGyver… ou Mac. Son arme : un couteau suisse et du ruban adhésif.",
+      "en": {
+        "text": "Bluff! 🤥 What is MacGyver's first name, only revealed in the last season?",
+        "explanation": "Angus! He preferred to be called MacGyver… or Mac. His weapons: a Swiss Army knife and duct tape."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -358,7 +456,11 @@
       "basePoints": 2000,
       "acceptedAnswers": ["a-ha", "aha", "a ha"],
       "typoTolerance": true,
-      "explanation": "a-ha, un groupe norvégien, et non britannique. Le clip mélangeant dessin et images réelles a mis plusieurs mois à être réalisé."
+      "explanation": "a-ha, un groupe norvégien, et non britannique. Le clip mélangeant dessin et images réelles a mis plusieurs mois à être réalisé.",
+      "en": {
+        "text": "Final 🏆 Which band sang \"Take On Me\" (1985)?",
+        "explanation": "a-ha, a Norwegian band, not a British one. The video mixing drawings and live action took months to make."
+      }
     }
   ]
 }

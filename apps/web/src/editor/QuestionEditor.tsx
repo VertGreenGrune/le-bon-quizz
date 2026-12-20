@@ -48,6 +48,7 @@ import {
   type DraftQuestion,
   type QuizDraft,
 } from './draft';
+import { EnglishFields } from './EnglishFields';
 
 const selectClass =
   'rounded-lg border-2 border-gray-300 bg-white px-3 py-2 font-semibold outline-none focus:border-brand';
@@ -415,6 +416,7 @@ export function QuestionEditor({
       ) : (
         <ChoicesField q={q} err={err} onChange={onChange} />
       )}
+      <EnglishFields q={q} onChange={onChange} />
     </section>
   );
 }

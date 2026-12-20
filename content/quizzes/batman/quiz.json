@@ -1,5 +1,6 @@
 {
   "title": "Batman, la série animée — niveau expert",
+  "titleEn": "Batman: The Animated Series — expert level",
   "description": "25 questions pour vrais habitants de Gotham : Batman, la série animée (1992), ses suites et ses films. Doublage, coulisses, méchants, bluffs, dessins et une foule à fouiller.",
   "coverImageUrl": "images/mosaique.jpg",
   "questions": [
@@ -9,11 +10,32 @@
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
-        { "text": "Batman et Mr. Freeze : SubZero", "isCorrect": false },
-        { "text": "La Mystérieuse Batwoman (Mystery of the Batwoman)", "isCorrect": false },
-        { "text": "Le Retour du Joker (Return of the Joker)", "isCorrect": false },
-        { "text": "Batman contre le fantôme masqué (Mask of the Phantasm)", "isCorrect": true }
-      ]
+        {
+          "text": "Batman et Mr. Freeze : SubZero",
+          "isCorrect": false
+        },
+        {
+          "text": "La Mystérieuse Batwoman (Mystery of the Batwoman)",
+          "isCorrect": false
+        },
+        {
+          "text": "Le Retour du Joker (Return of the Joker)",
+          "isCorrect": false
+        },
+        {
+          "text": "Batman contre le fantôme masqué (Mask of the Phantasm)",
+          "isCorrect": true
+        }
+      ],
+      "en": {
+        "text": "Rebus 🎬: 🎭 + 👻 = which film from the series' universe?",
+        "choices": [
+          "Batman & Mr. Freeze: SubZero",
+          "Batman: Mystery of the Batwoman",
+          "Batman Beyond: Return of the Joker",
+          "Batman: Mask of the Phantasm"
+        ]
+      }
     },
     {
       "type": "MCQ",
@@ -21,11 +43,26 @@
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
-        { "text": "Danny Elfman", "isCorrect": true },
-        { "text": "Shirley Walker", "isCorrect": false },
-        { "text": "Hans Zimmer", "isCorrect": false },
-        { "text": "John Williams", "isCorrect": false }
-      ]
+        {
+          "text": "Danny Elfman",
+          "isCorrect": true
+        },
+        {
+          "text": "Shirley Walker",
+          "isCorrect": false
+        },
+        {
+          "text": "Hans Zimmer",
+          "isCorrect": false
+        },
+        {
+          "text": "John Williams",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "The series' opening uses the theme from the 1989 Batman film. Who composed it?"
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -33,14 +70,28 @@
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Richard Darbois", "Darbois"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "Which actor, also the French voice of Buzz Lightyear, voices Batman in the French dub of the series?"
+      }
     },
     {
       "type": "SLIDER",
       "text": "Combien d'épisodes compte Batman, la série animée (1992–1995), sans les « New Batman Adventures » ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
-      "slider": { "min": 0, "max": 120, "step": 1, "correct": 85, "margin": 5, "unit": "épisodes" }
+      "slider": {
+        "min": 0,
+        "max": 120,
+        "step": 1,
+        "correct": 85,
+        "margin": 5,
+        "unit": "épisodes"
+      },
+      "en": {
+        "text": "How many episodes does Batman: The Animated Series (1992–1995) have, without \"The New Batman Adventures\"?",
+        "unit": "episodes"
+      }
     },
     {
       "type": "DRAW",
@@ -58,7 +109,10 @@
         "Ceinture utilitaire",
         "Grappin",
         "Masque de Batman"
-      ]
+      ],
+      "en": {
+        "text": "Draw it ✏️ One player secretly draws an object from Gotham, the others guess by typing!"
+      }
     },
     {
       "type": "MCQ",
@@ -66,11 +120,27 @@
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
-        { "text": "Harley and Ivy", "isCorrect": false },
-        { "text": "Joker's Favor (« Chantage à crédit »)", "isCorrect": true },
-        { "text": "Mad Love", "isCorrect": false },
-        { "text": "Harlequinade", "isCorrect": false }
-      ]
+        {
+          "text": "Harley and Ivy",
+          "isCorrect": false
+        },
+        {
+          "text": "Joker's Favor (« Chantage à crédit »)",
+          "isCorrect": true
+        },
+        {
+          "text": "Mad Love",
+          "isCorrect": false
+        },
+        {
+          "text": "Harlequinade",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "In which episode does Harley Quinn first appear (September 1992)?",
+        "choices": ["Harley and Ivy", "Joker's Favor", "Mad Love", "Harlequinade"]
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -78,7 +148,10 @@
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Harleen Quinzel", "Quinzel", "Harleen Frances Quinzel"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "Before falling for the Joker, Harley Quinn was a psychiatrist at Arkham. What is her real name?"
+      }
     },
     {
       "type": "BLUFF",
@@ -86,7 +159,11 @@
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "Bud et Lou",
-      "voteTimeSec": 20
+      "voteTimeSec": 20,
+      "en": {
+        "text": "Bluff! 🤥 What are the names of Harley Quinn's two hyenas?",
+        "truth": "Bud and Lou"
+      }
     },
     {
       "type": "PIN",
@@ -94,7 +171,14 @@
       "imageUrl": "images/mosaique.jpg",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "zone": { "x": 0.698, "y": 0.376, "radius": 0.085 }
+      "zone": {
+        "x": 0.698,
+        "y": 0.376,
+        "radius": 0.085
+      },
+      "en": {
+        "text": "Pin it 📍 Find the villain whose episode \"Heart of Ice\" won its writer an Emmy."
+      }
     },
     {
       "type": "MCQ",
@@ -102,11 +186,27 @@
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
-        { "text": "Du papier blanc", "isCorrect": false },
-        { "text": "Du celluloïd bleu", "isCorrect": false },
-        { "text": "Du papier noir", "isCorrect": true },
-        { "text": "Du papier kraft", "isCorrect": false }
-      ]
+        {
+          "text": "Du papier blanc",
+          "isCorrect": false
+        },
+        {
+          "text": "Du celluloïd bleu",
+          "isCorrect": false
+        },
+        {
+          "text": "Du papier noir",
+          "isCorrect": true
+        },
+        {
+          "text": "Du papier kraft",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "The series' \"Dark Deco\" style: what were the backgrounds painted on?",
+        "choices": ["White paper", "Blue celluloid", "Black paper", "Brown kraft paper"]
+      }
     },
     {
       "type": "ORDER",
@@ -119,7 +219,17 @@
         "The New Batman Adventures",
         "Batman, la relève (Batman Beyond)",
         "La Ligue des justiciers (Justice League)"
-      ]
+      ],
+      "en": {
+        "text": "Put these series in order of their first US broadcast, oldest first.",
+        "items": [
+          "Batman: The Animated Series",
+          "Superman: The Animated Series",
+          "The New Batman Adventures",
+          "Batman Beyond",
+          "Justice League"
+        ]
+      }
     },
     {
       "type": "MCQ",
@@ -127,11 +237,27 @@
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
-        { "text": "Le Chapelier fou", "isCorrect": false },
-        { "text": "Poison Ivy", "isCorrect": false },
-        { "text": "L'Épouvantail", "isCorrect": true },
-        { "text": "Le Joker", "isCorrect": false }
-      ]
+        {
+          "text": "Le Chapelier fou",
+          "isCorrect": false
+        },
+        {
+          "text": "Poison Ivy",
+          "isCorrect": false
+        },
+        {
+          "text": "L'Épouvantail",
+          "isCorrect": true
+        },
+        {
+          "text": "Le Joker",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "Who said it? \"I am vengeance! I am the night! I am Batman!\" — Batman, but drugged by which villain?",
+        "choices": ["The Mad Hatter", "Poison Ivy", "The Scarecrow", "The Joker"]
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -139,7 +265,10 @@
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Oswald Cobblepot", "Cobblepot", "Oswald Chesterfield Cobblepot"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "What are the Penguin's first name and surname?"
+      }
     },
     {
       "type": "BLUFF",
@@ -147,7 +276,10 @@
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "Arnold Wesker",
-      "voteTimeSec": 20
+      "voteTimeSec": 20,
+      "en": {
+        "text": "Bluff! 🤥 What is the real name of the Ventriloquist, the master of the puppet Scarface?"
+      }
     },
     {
       "type": "MCQ",
@@ -155,18 +287,43 @@
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
-        { "text": "Renee Montoya", "isCorrect": true },
-        { "text": "Lock-Up (Double Tour)", "isCorrect": true },
-        { "text": "Killer Croc", "isCorrect": false },
-        { "text": "Harley Quinn", "isCorrect": true }
-      ]
+        {
+          "text": "Renee Montoya",
+          "isCorrect": true
+        },
+        {
+          "text": "Lock-Up (Double Tour)",
+          "isCorrect": true
+        },
+        {
+          "text": "Killer Croc",
+          "isCorrect": false
+        },
+        {
+          "text": "Harley Quinn",
+          "isCorrect": true
+        }
+      ],
+      "en": {
+        "text": "Several answers ✅ Which of these characters were created for the series (not in the comics)?",
+        "choices": ["Renee Montoya", "Lock-Up", "Killer Croc", "Harley Quinn"]
+      }
     },
     {
       "type": "SLIDER",
       "text": "En quelle année « Batman contre le fantôme masqué » est-il sorti au cinéma aux États-Unis ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
-      "slider": { "min": 1970, "max": 2000, "step": 1, "correct": 1993, "margin": 1 }
+      "slider": {
+        "min": 1970,
+        "max": 2000,
+        "step": 1,
+        "correct": 1993,
+        "margin": 1
+      },
+      "en": {
+        "text": "In which year was \"Mask of the Phantasm\" released in US cinemas?"
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -174,7 +331,10 @@
       "timeLimitSec": 30,
       "basePoints": 1000,
       "acceptedAnswers": ["Andrea Beaumont", "Beaumont", "Andrea"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "In \"Mask of the Phantasm\", who is Bruce Wayne's former fiancée (first name and surname)?"
+      }
     },
     {
       "type": "ORDER",
@@ -186,7 +346,16 @@
         "Batman et Mr. Freeze : SubZero",
         "Batman, la relève : Le Retour du Joker",
         "La Mystérieuse Batwoman"
-      ]
+      ],
+      "en": {
+        "text": "Put these films in release order, oldest first.",
+        "items": [
+          "Batman: Mask of the Phantasm",
+          "Batman & Mr. Freeze: SubZero",
+          "Batman Beyond: Return of the Joker",
+          "Batman: Mystery of the Batwoman"
+        ]
+      }
     },
     {
       "type": "PIN",
@@ -194,7 +363,14 @@
       "imageUrl": "images/mosaique.jpg",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "zone": { "x": 0.302, "y": 0.624, "radius": 0.085 }
+      "zone": {
+        "x": 0.302,
+        "y": 0.624,
+        "radius": 0.085
+      },
+      "en": {
+        "text": "Pin it 📍 Find the police officer created for the series by Bruce Timm, Paul Dini and Mitch Brian."
+      }
     },
     {
       "type": "DRAW",
@@ -212,7 +388,10 @@
         "Dirigeable",
         "Pingouin",
         "Gratte-ciel"
-      ]
+      ],
+      "en": {
+        "text": "Draw it ✏️ This time, a place or a creature from Gotham. Get your pencils!"
+      }
     },
     {
       "type": "MCQ",
@@ -220,11 +399,26 @@
       "timeLimitSec": 20,
       "basePoints": 2000,
       "choices": [
-        { "text": "Ron Perlman", "isCorrect": false },
-        { "text": "Roddy McDowall", "isCorrect": false },
-        { "text": "John Glover", "isCorrect": false },
-        { "text": "Michael Ansara", "isCorrect": true }
-      ]
+        {
+          "text": "Ron Perlman",
+          "isCorrect": false
+        },
+        {
+          "text": "Roddy McDowall",
+          "isCorrect": false
+        },
+        {
+          "text": "John Glover",
+          "isCorrect": false
+        },
+        {
+          "text": "Michael Ansara",
+          "isCorrect": true
+        }
+      ],
+      "en": {
+        "text": "Who voices Mr. Freeze (original English version) in the series?"
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -232,7 +426,10 @@
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Gueule d'argile"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "In the French dub of the series, what is Clayface's French name?"
+      }
     },
     {
       "type": "BLUFF",
@@ -240,14 +437,27 @@
       "timeLimitSec": 45,
       "basePoints": 2000,
       "truth": "Lyle Bolton",
-      "voteTimeSec": 20
+      "voteTimeSec": 20,
+      "en": {
+        "text": "Bluff! 🤥 What is the real name of Lock-Up, the Arkham guard turned vigilante?"
+      }
     },
     {
       "type": "SLIDER",
       "text": "Combien de minutes dure « Batman contre le fantôme masqué » ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
-      "slider": { "min": 60, "max": 180, "step": 1, "correct": 76, "margin": 4, "unit": "min" }
+      "slider": {
+        "min": 60,
+        "max": 180,
+        "step": 1,
+        "correct": 76,
+        "margin": 4,
+        "unit": "min"
+      },
+      "en": {
+        "text": "How many minutes does \"Mask of the Phantasm\" last?"
+      }
     },
     {
       "type": "ORDER",
@@ -261,7 +471,18 @@
         "Tim Drake devient Robin",
         "Le Joker enlève Tim Drake",
         "Terry McGinnis devient Batman"
-      ]
+      ],
+      "en": {
+        "text": "Final 🏆 Put the Bat-family timeline in order, oldest first.",
+        "items": [
+          "Bruce Wayne's parents are murdered",
+          "Dick Grayson becomes Robin",
+          "Dick Grayson gives up the Robin costume",
+          "Tim Drake becomes Robin",
+          "The Joker kidnaps Tim Drake",
+          "Terry McGinnis becomes Batman"
+        ]
+      }
     }
   ]
 }

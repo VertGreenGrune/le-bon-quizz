@@ -26,7 +26,9 @@ import {
   type SurvivalPlayer,
   type SurvivalStatePayload,
   type EveningStanding,
+  TEAM_NAMES,
 } from '@lbq/shared';
+import { isEnglish, tr } from '../lib/i18n';
 
 /** Everything the phone knows about the game. Pure data, driven by server events. */
 export interface PlayerState {
@@ -40,6 +42,8 @@ export interface PlayerState {
   theme: QuizTheme;
   /** Title of the quiz (T47, `game:state.quizTitle`), '' until known. */
   quizTitle: string;
+  /** T70: the title in English ('' = none). */
+  quizTitleEn: string;
   /** « 🌙 Classement de la soirée » (T66): 2nd chained quiz on, lobby and podium only. */
   evening: EveningStanding[] | null;
   /** « 🧪 Tester » (T66): a test game from the editor, not saved. */
@@ -152,6 +156,7 @@ export const initialPlayerState: PlayerState = {
   mode: 'solo',
   theme: 'classic',
   quizTitle: '',
+  quizTitleEn: '',
   evening: null,
   test: false,
   phones: false,
@@ -245,6 +250,7 @@ export function playerReducer(state: PlayerState, action: PlayerAction): PlayerS
         mode,
         theme: action.payload.theme ?? 'classic',
         quizTitle: action.payload.quizTitle ?? state.quizTitle,
+        quizTitleEn: action.payload.quizTitleEn ?? state.quizTitleEn,
         jokerGame: !!action.payload.jokers,
         evening: action.payload.evening ?? null,
         test: !!action.payload.test,
@@ -556,39 +562,52 @@ export function colorsStage(s: PlayerState): 'memo' | 'answer' | null {
   return s.prompt?.index === s.questionIndex ? (s.prompt.colors?.stage ?? null) : null;
 }
 
-const errorMessages: Partial<Record<ErrorCode, string>> = {
-  GAME_NOT_FOUND: 'Aucune partie avec ce code PIN.',
-  GAME_ALREADY_STARTED: 'La partie a déjà commencé.',
-  GAME_FULL: 'La partie est complète.',
-  NICKNAME_TAKEN: 'Ce pseudo est déjà pris, choisis-en un autre.',
-  INVALID_PAYLOAD: 'Code PIN ou pseudo invalide.',
-  SESSION_NOT_FOUND: 'Ta session a expiré.',
-  GAME_PAUSED: 'Partie en pause : attends la reprise.',
+const errorMessages: Partial<Record<ErrorCode, [string, string]>> = {
+  GAME_NOT_FOUND: ['Aucune partie avec ce code PIN.', 'No game with this PIN.'],
+  GAME_ALREADY_STARTED: ['La partie a déjà commencé.', 'The game has already started.'],
+  GAME_FULL: ['La partie est complète.', 'The game is full.'],
+  NICKNAME_TAKEN: [
+    'Ce pseudo est déjà pris, choisis-en un autre.',
+    'This nickname is taken, pick another one.',
+  ],
+  INVALID_PAYLOAD: ['Code PIN ou pseudo invalide.', 'Invalid PIN or nickname.'],
+  SESSION_NOT_FOUND: ['Ta session a expiré.', 'Your session has expired.'],
+  GAME_PAUSED: ['Partie en pause : attends la reprise.', 'Game paused: wait for it to resume.'],
 };
 
 /** Join screen, game already started: only a disconnected player's place can be taken. */
 export function reclaimErrorMessage(code: ErrorCode | 'TIMEOUT'): string {
   if (code === 'GAME_ALREADY_STARTED')
-    return 'Aucun joueur déconnecté ne porte ce pseudo dans cette partie. Vérifie l’orthographe.';
-  if (code === 'NICKNAME_TAKEN') return 'Ce joueur est encore connecté à la partie.';
+    return tr(
+      'Aucun joueur déconnecté ne porte ce pseudo dans cette partie. Vérifie l’orthographe.',
+      'No disconnected player has this nickname in this game. Check the spelling.',
+    );
+  if (code === 'NICKNAME_TAKEN')
+    return tr('Ce joueur est encore connecté à la partie.', 'This player is still connected.');
   return errorMessage(code);
 }
 
 /** Pause screen text: who the game is waiting for. */
 export function pauseWaitingText(paused: GamePause): string {
-  if (paused.byHost) return "⏸ Pause demandée par l'animateur";
+  if (paused.byHost) return tr("⏸ Pause demandée par l'animateur", '⏸ The host paused the game');
   const names = paused.waitingFor.map((p) => p.nickname);
-  if (paused.hostMissing) names.push("l'écran de l'animateur");
-  if (names.length === 0) return 'Tout le monde est là !';
+  if (paused.hostMissing) names.push(tr("l'écran de l'animateur", "the host's screen"));
+  if (names.length === 0) return tr('Tout le monde est là !', 'Everyone is here!');
+  const and = tr('et', 'and');
   const list =
-    names.length === 1 ? names[0] : `${names.slice(0, -1).join(', ')} et ${names.at(-1)}`;
-  return `On attend ${list}…`;
+    names.length === 1 ? names[0] : `${names.slice(0, -1).join(', ')} ${and} ${names.at(-1)}`;
+  return tr(`On attend ${list}…`, `Waiting for ${list}…`);
 }
 
-/** French UI message for a server error code. */
+/** UI message for a server error code (in the phone's language). */
 export function errorMessage(code: ErrorCode | 'TIMEOUT'): string {
-  if (code === 'TIMEOUT') return 'Le serveur ne répond pas. Vérifie ta connexion.';
-  return errorMessages[code] ?? 'Une erreur est survenue.';
+  if (code === 'TIMEOUT')
+    return tr(
+      'Le serveur ne répond pas. Vérifie ta connexion.',
+      'The server does not answer. Check your connection.',
+    );
+  const m = errorMessages[code];
+  return m ? tr(m[0], m[1]) : tr('Une erreur est survenue.', 'Something went wrong.');
 }
 
 /** Keeps only digits, capped at the PIN length. */
@@ -598,5 +617,20 @@ export function normalizePin(input: string, length: number): string {
 
 /** "1er", "2e", "3e"… — `feminine` for a team (« l'équipe est 1re »). */
 export function formatRank(rank: number, feminine = false): string {
+  if (isEnglish()) return englishOrdinal(rank);
   return rank === 1 ? (feminine ? '1re' : '1er') : `${rank}e`;
 }
+
+/** 1st, 2nd, 3rd, 4th… 11th, 21st. */
+export function englishOrdinal(n: number): string {
+  const tens = n % 100;
+  const suffix = tens >= 11 && tens <= 13 ? 'th' : (['th', 'st', 'nd', 'rd'][n % 10] ?? 'th');
+  return `${n}${suffix}`;
+}
+
+/** A team's name in the phone's language. */
+export function teamName(id: number): string {
+  return tr(TEAM_NAMES[id] ?? '', TEAM_NAMES_EN[id] ?? '');
+}
+
+const TEAM_NAMES_EN = ['Red team', 'Blue team', 'Yellow team', 'Green team'];

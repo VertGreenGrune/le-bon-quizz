@@ -4,6 +4,7 @@ import type { BluffPrompt, PlayerResultPayload } from '@lbq/shared';
 import { Avatar } from '../components/Avatar';
 import { editLie, sendAnswer, sendLie } from './playerStore';
 import type { PlayerState } from './playerState';
+import { tr } from '../lib/i18n';
 
 /** Option letters, the same as on the TV. */
 export const optionLetter = (i: number) => String.fromCharCode(65 + i);
@@ -28,9 +29,14 @@ export function BluffWrite({ maxLength }: { maxLength: number }) {
       }}
       className="flex flex-1 flex-col gap-4 p-4 pb-[max(1rem,env(safe-area-inset-bottom))]"
     >
-      <h2 className="text-center text-2xl font-black">🤥 Invente un mytho</h2>
+      <h2 className="text-center text-2xl font-black">
+        {tr('🤥 Invente un mytho', '🤥 Make up a fib')}
+      </h2>
       <p className="-mt-2 text-center font-semibold opacity-85">
-        Une fausse réponse assez crédible pour piéger les autres (la question est sur l’écran).
+        {tr(
+          'Une fausse réponse assez crédible pour piéger les autres (la question est sur l’écran).',
+          'A fake answer believable enough to fool the others (the question is on the screen).',
+        )}
       </p>
       <input
         ref={input}
@@ -40,8 +46,8 @@ export function BluffWrite({ maxLength }: { maxLength: number }) {
           setText(e.target.value);
           setError(null);
         }}
-        placeholder="Ton mytho…"
-        aria-label="Ton mytho"
+        placeholder={tr('Ton mytho…', 'Your fib…')}
+        aria-label={tr('Ton mytho', 'Your fib')}
         autoComplete="off"
         autoCorrect="off"
         spellCheck={false}
@@ -59,7 +65,7 @@ export function BluffWrite({ maxLength }: { maxLength: number }) {
         whileTap={{ scale: 0.95 }}
         className="touch-manipulation rounded-2xl bg-answer-green py-4 text-2xl font-black shadow-[inset_0_-6px_0_rgba(0,0,0,0.25)] disabled:opacity-50"
       >
-        Valider
+        {tr('Valider', 'Submit')}
       </motion.button>
     </form>
   );
@@ -78,7 +84,9 @@ export function BluffVote({
 }) {
   return (
     <div className="flex flex-1 flex-col gap-2 overflow-y-auto p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
-      <h2 className="text-center text-2xl font-black">Laquelle est vraie ?</h2>
+      <h2 className="text-center text-2xl font-black">
+        {tr('Laquelle est vraie ?', 'Which one is true?')}
+      </h2>
       {prompt.options.map((text, i) => {
         const own = prompt.own === i;
         const gone = hidden.includes(i);
@@ -92,7 +100,7 @@ export function BluffVote({
             whileTap={own || gone ? undefined : { scale: 0.95 }}
             disabled={own || gone}
             onClick={() => sendAnswer({ choiceIndex: i })}
-            aria-label={`Réponse ${optionLetter(i)} : ${text}`}
+            aria-label={`${tr('Réponse', 'Answer')} ${optionLetter(i)} : ${text}`}
             className={`flex min-h-14 flex-1 touch-manipulation items-center gap-3 rounded-2xl px-4 py-2 text-left text-xl font-black shadow-[inset_0_-5px_0_rgba(0,0,0,0.2)] ${
               own
                 ? 'bg-white/10 opacity-60'
@@ -105,7 +113,7 @@ export function BluffVote({
               {optionLetter(i)}
             </span>
             <span className="min-w-0 flex-1 break-words">{text}</span>
-            {own && <span className="shrink-0 text-sm">Ton mytho</span>}
+            {own && <span className="shrink-0 text-sm">{tr('Ton mytho', 'Your fib')}</span>}
           </motion.button>
         );
       })}
@@ -119,7 +127,10 @@ export function BluffAnswered({ s }: { s: PlayerState }) {
   const vote = s.myAnswer && 'choiceIndex' in s.myAnswer ? s.myAnswer.choiceIndex : null;
   if (prompt?.stage === 'vote') {
     return (
-      <Box title="Vote enregistré !" subtitle="On attend les autres…">
+      <Box
+        title={tr('Vote enregistré !', 'Vote saved!')}
+        subtitle={tr('On attend les autres…', 'Waiting for the others…')}
+      >
         {vote !== null && (
           <p className="rounded-2xl bg-white px-6 py-4 text-2xl font-black text-brand">
             {optionLetter(vote)} · {prompt.options[vote]}
@@ -129,7 +140,10 @@ export function BluffAnswered({ s }: { s: PlayerState }) {
     );
   }
   return (
-    <Box title="Mytho enregistré !" subtitle="On attend les mythos des autres…">
+    <Box
+      title={tr('Mytho enregistré !', 'Fib saved!')}
+      subtitle={tr('On attend les mythos des autres…', 'Waiting for the others’ fibs…')}
+    >
       <motion.p
         initial={{ scale: 1.4, rotate: -6 }}
         animate={{ scale: 1, rotate: 0 }}
@@ -139,7 +153,7 @@ export function BluffAnswered({ s }: { s: PlayerState }) {
         « {s.lie?.text} »
       </motion.p>
       <button type="button" onClick={editLie} className="font-bold underline underline-offset-4">
-        Changer mon mytho
+        {tr('Changer mon mytho', 'Change my fib')}
       </button>
     </Box>
   );
@@ -151,10 +165,13 @@ export function BluffResultLines({ bluff }: { bluff: NonNullable<PlayerResultPay
   return (
     <div className="flex flex-col items-center gap-2 font-bold" data-testid="bluff-result">
       <p>
-        La vérité : <span className="rounded bg-black/25 px-2">{bluff.truth}</span>
+        {tr('La vérité', 'The truth')} :{' '}
+        <span className="rounded bg-black/25 px-2">{bluff.truth}</span>
       </p>
       {bluff.fellFor && bluff.fellFor.length > 0 && (
-        <p>😵 Piégé par le mytho de {names(bluff.fellFor)}</p>
+        <p>
+          😵 {tr('Piégé par le mytho de', 'Fooled by the fib of')} {names(bluff.fellFor)}
+        </p>
       )}
       {bluff.lie && (
         <motion.div
@@ -163,12 +180,18 @@ export function BluffResultLines({ bluff }: { bluff: NonNullable<PlayerResultPay
           transition={{ delay: 0.4 }}
           className="flex flex-col items-center gap-1 rounded-2xl bg-black/25 px-4 py-2"
         >
-          <span>Ton mytho « {bluff.lie} »</span>
+          <span>
+            {tr('Ton mytho', 'Your fib')} « {bluff.lie} »
+          </span>
           {bluff.fooled.length > 0 ? (
             <>
               <span>
-                🤥 a piégé {bluff.fooled.length} joueur{bluff.fooled.length > 1 ? 's' : ''} : +{' '}
-                {bluff.fooledPoints} pts
+                🤥{' '}
+                {tr(
+                  `a piégé ${bluff.fooled.length} joueur${bluff.fooled.length > 1 ? 's' : ''}`,
+                  `fooled ${bluff.fooled.length} player${bluff.fooled.length > 1 ? 's' : ''}`,
+                )}{' '}
+                : + {bluff.fooledPoints} pts
               </span>
               <span className="flex gap-1">
                 {bluff.fooled.map((p) => (
@@ -177,7 +200,7 @@ export function BluffResultLines({ bluff }: { bluff: NonNullable<PlayerResultPay
               </span>
             </>
           ) : (
-            <span className="opacity-80">n’a piégé personne</span>
+            <span className="opacity-80">{tr('n’a piégé personne', 'fooled nobody')}</span>
           )}
         </motion.div>
       )}

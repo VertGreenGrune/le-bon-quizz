@@ -8,6 +8,7 @@ import {
   type PlayerResultPayload,
   type PointlessQuestion,
   type PointlessReveal,
+  itemsWithEnglish,
 } from '@lbq/shared';
 import { GameError } from '../errors.js';
 import type { Answer, Player } from '../Game.js';
@@ -32,7 +33,7 @@ export function judgePointless(
   if (!('text' in given))
     throw new GameError('INVALID_PAYLOAD', 'Cette question attend une réponse écrite');
   const text = given.text.trim().slice(0, TYPE_ANSWER_MAX_LENGTH);
-  const item = matchItem(q.items, text, q.typoTolerance);
+  const item = matchItem(itemsWithEnglish(q.items, q.en?.items), text, q.typoTolerance);
   // Provisional points (never sent before the reveal): `settlePointless` divides them.
   return item >= 0
     ? { text, item, correct: true, points: q.basePoints }

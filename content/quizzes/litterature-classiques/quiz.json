@@ -1,5 +1,6 @@
 {
   "title": "Les classiques sans se prendre la tête",
+  "titleEn": "The classics, without the headache",
   "description": "20 questions sur les grands livres qu'on a (presque) tous lus au lycée : Hugo, Molière, Dumas, Saint-Exupéry, Camus… Avec un « Associer » des héros et de leurs auteurs, deux « Mytho ! » et un « Dessine-moi » (un mouton ?).",
   "questions": [
     {
@@ -21,7 +22,12 @@
           "text": "Faisais semblant"
         }
       ],
-      "explanation": "Pas de jugement ici… mais Les Misérables font plus de 1 500 pages dans leur version intégrale, alors on comprend."
+      "explanation": "Pas de jugement ici… mais Les Misérables font plus de 1 500 pages dans leur version intégrale, alors on comprend.",
+      "en": {
+        "text": "Poll 📚 At school, the set books, you…",
+        "choices": ["Read them in full", "Read the summary", "Watched the film", "Pretended"],
+        "explanation": "No judgement here… but Les Misérables runs to over 1,500 pages unabridged, so we understand."
+      }
     },
     {
       "type": "MCQ",
@@ -46,7 +52,11 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Victor Hugo, alors en exil à Guernesey. Le roman suit Jean Valjean, ancien forçat condamné pour avoir volé un pain."
+      "explanation": "Victor Hugo, alors en exil à Guernesey. Le roman suit Jean Valjean, ancien forçat condamné pour avoir volé un pain.",
+      "en": {
+        "text": "Who wrote Les Misérables (1862)?",
+        "explanation": "Victor Hugo, then in exile on Guernsey. The novel follows Jean Valjean, a former convict sentenced for stealing a loaf of bread."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -55,7 +65,12 @@
       "basePoints": 1000,
       "acceptedAnswers": ["Renard", "Le renard"],
       "typoTolerance": true,
-      "explanation": "Le renard, qui lui confie : « On ne voit bien qu'avec le cœur. L'essentiel est invisible pour les yeux. »"
+      "explanation": "Le renard, qui lui confie : « On ne voit bien qu'avec le cœur. L'essentiel est invisible pour les yeux. »",
+      "en": {
+        "text": "The Little Prince 🦊 Which animal asks the Little Prince to tame it?",
+        "acceptedAnswers": ["Fox", "The fox"],
+        "explanation": "The fox, who tells him: « One sees clearly only with the heart. What is essential is invisible to the eye. »"
+      }
     },
     {
       "type": "MATCH",
@@ -112,7 +127,11 @@
           }
         }
       ],
-      "explanation": "Les Misérables, Les Trois Mousquetaires, Madame Bovary, L'Assommoir, Le Rouge et le Noir et Le Père Goriot : six classiques du XIXe siècle."
+      "explanation": "Les Misérables, Les Trois Mousquetaires, Madame Bovary, L'Assommoir, Le Rouge et le Noir et Le Père Goriot : six classiques du XIXe siècle.",
+      "en": {
+        "text": "Match 📖 Link each hero to their author.",
+        "explanation": "Les Misérables, The Three Musketeers, Madame Bovary, L'Assommoir, The Red and the Black and Père Goriot: six 19th-century classics."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -129,7 +148,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Vrai, en 1872. Phileas Fogg gagne son pari grâce au décalage horaire : en voyageant vers l'est, il a « gagné » un jour sans s'en rendre compte."
+      "explanation": "Vrai, en 1872. Phileas Fogg gagne son pari grâce au décalage horaire : en voyageant vers l'est, il a « gagné » un jour sans s'en rendre compte.",
+      "en": {
+        "text": "True or false: Jules Verne wrote Around the World in Eighty Days.",
+        "choices": ["True", "False"],
+        "explanation": "True, in 1872. Phileas Fogg wins his bet thanks to time zones: travelling east, he « gained » a day without realising."
+      }
     },
     {
       "type": "SLIDER",
@@ -144,7 +168,12 @@
         "margin": 0,
         "unit": "lieues"
       },
-      "explanation": "20 000 lieues, soit environ 80 000 km : c'est la distance parcourue par le Nautilus du capitaine Nemo, pas la profondeur !"
+      "explanation": "20 000 lieues, soit environ 80 000 km : c'est la distance parcourue par le Nautilus du capitaine Nemo, pas la profondeur !",
+      "en": {
+        "text": "Jules Verne 🐙 Twenty Thousand Leagues Under the Sea… how many leagues, exactly?",
+        "unit": "leagues",
+        "explanation": "20,000 leagues, about 80,000 km: that's the distance travelled by Captain Nemo's Nautilus, not the depth!"
+      }
     },
     {
       "type": "BLUFF",
@@ -153,7 +182,11 @@
       "basePoints": 1000,
       "truth": "François-Marie Arouet",
       "voteTimeSec": 20,
-      "explanation": "François-Marie Arouet. Il prend le nom de Voltaire vers 1718, en sortant de la Bastille, où il avait été enfermé pour des vers insolents contre le Régent."
+      "explanation": "François-Marie Arouet. Il prend le nom de Voltaire vers 1718, en sortant de la Bastille, où il avait été enfermé pour des vers insolents contre le Régent.",
+      "en": {
+        "text": "Bluff! 🤥 What is Voltaire's real name?",
+        "explanation": "François-Marie Arouet. He took the name Voltaire around 1718, on leaving the Bastille, where he'd been locked up for cheeky verses against the Regent."
+      }
     },
     {
       "type": "MCQ",
@@ -178,7 +211,11 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Quatre : Athos, Porthos, Aramis… et d'Artagnan, qui ne devient mousquetaire qu'au cours du roman. « Tous pour un, un pour tous ! »"
+      "explanation": "Quatre : Athos, Porthos, Aramis… et d'Artagnan, qui ne devient mousquetaire qu'au cours du roman. « Tous pour un, un pour tous ! »",
+      "en": {
+        "text": "The Three Musketeers ⚔️ How many are there really, counting d'Artagnan?",
+        "explanation": "Four: Athos, Porthos, Aramis… and d'Artagnan, who only becomes a musketeer during the novel. « All for one, one for all! »"
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -188,7 +225,11 @@
       "acceptedAnswers": ["Antoine de Saint-Exupéry", "Saint-Exupéry", "Saint Exupery"],
       "typoTolerance": true,
       "buzzer": true,
-      "explanation": "Antoine de Saint-Exupéry, aviateur, en 1943 à New York. C'est l'un des livres les plus traduits au monde."
+      "explanation": "Antoine de Saint-Exupéry, aviateur, en 1943 à New York. C'est l'un des livres les plus traduits au monde.",
+      "en": {
+        "text": "Buzzer 🔔 Who wrote The Little Prince?",
+        "explanation": "Antoine de Saint-Exupéry, an aviator, in 1943 in New York. It's one of the most translated books in the world."
+      }
     },
     {
       "type": "ORDER",
@@ -196,7 +237,11 @@
       "timeLimitSec": 40,
       "basePoints": 1000,
       "items": ["Molière", "Voltaire", "Victor Hugo", "Émile Zola", "Marcel Pagnol"],
-      "explanation": "Molière (1622), Voltaire (1694), Victor Hugo (1802), Émile Zola (1840), Marcel Pagnol (1895)."
+      "explanation": "Molière (1622), Voltaire (1694), Victor Hugo (1802), Émile Zola (1840), Marcel Pagnol (1895).",
+      "en": {
+        "text": "Put these authors in order of birth, oldest first.",
+        "explanation": "Molière (1622), Voltaire (1694), Victor Hugo (1802), Émile Zola (1840), Marcel Pagnol (1895)."
+      }
     },
     {
       "type": "MCQ",
@@ -221,7 +266,12 @@
           "isCorrect": true
         }
       ],
-      "explanation": "L'Étranger d'Albert Camus (1942) : « Aujourd'hui, maman est morte. Ou peut-être hier, je ne sais pas. » La Nausée est de Sartre, Bonjour tristesse de Françoise Sagan."
+      "explanation": "L'Étranger d'Albert Camus (1942) : « Aujourd'hui, maman est morte. Ou peut-être hier, je ne sais pas. » La Nausée est de Sartre, Bonjour tristesse de Françoise Sagan.",
+      "en": {
+        "text": "Which novel begins \"Mother died today\" (« Aujourd'hui, maman est morte »)?",
+        "choices": ["The Plague", "Nausea", "Bonjour Tristesse", "The Stranger"],
+        "explanation": "Albert Camus's The Stranger (1942): « Mother died today. Or maybe yesterday, I don't know. » Nausea is by Sartre, Bonjour Tristesse by Françoise Sagan."
+      }
     },
     {
       "type": "WHO_OF_US",
@@ -229,7 +279,11 @@
       "timeLimitSec": 20,
       "basePoints": 0,
       "majorityBonus": true,
-      "explanation": "Arsène Lupin vole les riches avec élégance et laisse souvent sa carte de visite sur les lieux du « crime »."
+      "explanation": "Arsène Lupin vole les riches avec élégance et laisse souvent sa carte de visite sur les lieux du « crime ».",
+      "en": {
+        "text": "Who of us? 🎩 Who would make the best gentleman thief, Arsène Lupin style?",
+        "explanation": "Arsène Lupin robs the rich with elegance and often leaves his calling card at the scene of the « crime »."
+      }
     },
     {
       "type": "MCQ",
@@ -254,7 +308,11 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Maurice Leblanc, en 1905. Il l'a même opposé à « Herlock Sholmès », clin d'œil peu discret au détective de Conan Doyle. Gaston Leroux, lui, a créé Rouletabille."
+      "explanation": "Maurice Leblanc, en 1905. Il l'a même opposé à « Herlock Sholmès », clin d'œil peu discret au détective de Conan Doyle. Gaston Leroux, lui, a créé Rouletabille.",
+      "en": {
+        "text": "Which writer created Arsène Lupin?",
+        "explanation": "Maurice Leblanc, in 1905. He even pitted him against « Herlock Sholmes », a not-so-subtle nod to Conan Doyle's detective. Gaston Leroux created Rouletabille."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -271,7 +329,12 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Faux, même si c'est une légende tenace : pris d'un malaise sur scène lors de la 4e représentation, il est mort quelques heures plus tard chez lui, rue de Richelieu."
+      "explanation": "Faux, même si c'est une légende tenace : pris d'un malaise sur scène lors de la 4e représentation, il est mort quelques heures plus tard chez lui, rue de Richelieu.",
+      "en": {
+        "text": "True or false: Molière died on stage, playing The Imaginary Invalid.",
+        "choices": ["True", "False"],
+        "explanation": "False, though it's a stubborn legend: taken ill on stage at the 4th performance, he died a few hours later at home, rue de Richelieu."
+      }
     },
     {
       "type": "SLIDER",
@@ -285,7 +348,11 @@
         "correct": 1862,
         "margin": 2
       },
-      "explanation": "En 1862, simultanément à Paris et à Bruxelles. Hugo aurait envoyé à son éditeur le télégramme « ? » et reçu en réponse « ! » pour savoir si le livre se vendait."
+      "explanation": "En 1862, simultanément à Paris et à Bruxelles. Hugo aurait envoyé à son éditeur le télégramme « ? » et reçu en réponse « ! » pour savoir si le livre se vendait.",
+      "en": {
+        "text": "In which year was Les Misérables published?",
+        "explanation": "In 1862, in Paris and Brussels at the same time. Hugo supposedly sent his publisher the telegram « ? » and got « ! » back, to find out if the book was selling."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -294,7 +361,11 @@
       "basePoints": 1000,
       "acceptedAnswers": ["Cyrano de Bergerac", "Cyrano"],
       "typoTolerance": true,
-      "explanation": "Cyrano de Bergerac (1897), avec sa célèbre « tirade du nez ». Le personnage s'inspire d'un vrai écrivain du XVIIe siècle, Savinien de Cyrano de Bergerac."
+      "explanation": "Cyrano de Bergerac (1897), avec sa célèbre « tirade du nez ». Le personnage s'inspire d'un vrai écrivain du XVIIe siècle, Savinien de Cyrano de Bergerac.",
+      "en": {
+        "text": "Which Edmond Rostand hero is known for his very long nose?",
+        "explanation": "Cyrano de Bergerac (1897), with his famous « nose speech ». The character is based on a real 17th-century writer, Savinien de Cyrano de Bergerac."
+      }
     },
     {
       "type": "DRAW",
@@ -312,7 +383,10 @@
         "chandelier",
         "bibliothèque",
         "nez de Cyrano"
-      ]
+      ],
+      "en": {
+        "text": "Draw me… a sheep 🐑 Or rather one of these words (make them guess!)"
+      }
     },
     {
       "type": "MCQ",
@@ -337,7 +411,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Vengeance : Edmond Dantès, emprisonné à tort au château d'If, s'évade, trouve un trésor sur l'île de Monte-Cristo et punit un à un ceux qui l'ont trahi."
+      "explanation": "Vengeance : Edmond Dantès, emprisonné à tort au château d'If, s'évade, trouve un trésor sur l'île de Monte-Cristo et punit un à un ceux qui l'ont trahi.",
+      "en": {
+        "text": "Alexandre Dumas's The Count of Monte Cristo is above all a novel about…",
+        "choices": ["piracy", "revenge", "science fiction", "chivalry"],
+        "explanation": "Revenge: Edmond Dantès, wrongly imprisoned in the Château d'If, escapes, finds a treasure on the island of Monte Cristo and punishes those who betrayed him one by one."
+      }
     },
     {
       "type": "BLUFF",
@@ -346,7 +425,11 @@
       "basePoints": 1000,
       "truth": "Aurore",
       "voteTimeSec": 20,
-      "explanation": "Aurore Dupin, baronne Dudevant. Elle prend un pseudonyme masculin pour être publiée et lue sérieusement, et fait scandale en portant le pantalon."
+      "explanation": "Aurore Dupin, baronne Dudevant. Elle prend un pseudonyme masculin pour être publiée et lue sérieusement, et fait scandale en portant le pantalon.",
+      "en": {
+        "text": "Bluff! 🤥 George Sand was a woman. What was her real first name (the one she went by)?",
+        "explanation": "Aurore Dupin, Baroness Dudevant. She took a male pen name to be published and taken seriously, and caused a scandal by wearing trousers."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -355,7 +438,12 @@
       "basePoints": 2000,
       "acceptedAnswers": ["Les Fleurs du mal", "Fleurs du mal"],
       "typoTolerance": true,
-      "explanation": "Les Fleurs du mal. Six poèmes furent censurés ; la condamnation n'a été annulée qu'en 1949, près d'un siècle plus tard."
+      "explanation": "Les Fleurs du mal. Six poèmes furent censurés ; la condamnation n'a été annulée qu'en 1949, près d'un siècle plus tard.",
+      "en": {
+        "text": "Final 🏆 Which Baudelaire collection, published in 1857, was condemned for \"offence to public morals\"?",
+        "acceptedAnswers": ["The Flowers of Evil", "Flowers of Evil"],
+        "explanation": "Les Fleurs du mal (The Flowers of Evil). Six poems were banned; the conviction was only overturned in 1949, almost a century later."
+      }
     }
   ]
 }

@@ -1,5 +1,6 @@
 {
   "title": "Les grands films de Noël — classiques et histoires d’amour",
+  "titleEn": "Great Christmas films — classics and love stories",
   "description": "20 questions sur les grands films de Noël : Maman, j’ai raté l’avion, La vie est belle, Le Père Noël est une ordure, Elfe… et les histoires d’amour des fêtes, de Love Actually à The Holiday.",
   "theme": "christmas",
   "questions": [
@@ -26,7 +27,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "À Paris. Dans le deuxième film, en 1992, la famille part à Miami et Kevin se retrouve seul à New York."
+      "explanation": "À Paris. Dans le deuxième film, en 1992, la famille part à Miami et Kevin se retrouve seul à New York.",
+      "en": {
+        "text": "In \"Home Alone\" (1990), where do the McCallisters go on holiday, forgetting Kevin?",
+        "choices": ["London", "Paris", "Rome", "Miami"],
+        "explanation": "Paris. In the second film, in 1992, the family goes to Miami and Kevin ends up alone in New York."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -35,7 +41,11 @@
       "basePoints": 1000,
       "acceptedAnswers": ["Love Is All Around"],
       "typoTolerance": true,
-      "explanation": "« Love Is All Around », des Troggs (1967), reprise par Wet Wet Wet en 1994 pour « Quatre mariages et un enterrement », un autre film de Richard Curtis."
+      "explanation": "« Love Is All Around », des Troggs (1967), reprise par Wet Wet Wet en 1994 pour « Quatre mariages et un enterrement », un autre film de Richard Curtis.",
+      "en": {
+        "text": "In \"Love Actually\", Billy Mack sings \"Christmas Is All Around\". What is the title of the original song?",
+        "explanation": "« Love Is All Around », by the Troggs (1967), covered by Wet Wet Wet in 1994 for « Four Weddings and a Funeral », another Richard Curtis film."
+      }
     },
     {
       "type": "MATCH",
@@ -84,7 +94,30 @@
           }
         }
       ],
-      "explanation": "Un amour à New York (« Serendipity », 2001) commence par une rencontre pendant les achats de Noël. Quand Harry rencontre Sally se termine sur la déclaration d’Harry le soir du Nouvel An."
+      "explanation": "Un amour à New York (« Serendipity », 2001) commence par une rencontre pendant les achats de Noël. Quand Harry rencontre Sally se termine sur la déclaration d’Harry le soir du Nouvel An.",
+      "en": {
+        "text": "Match 💞 Link each holiday rom-com to its couple.",
+        "explanation": "Serendipity (2001) starts with a meeting during the Christmas shopping. When Harry Met Sally ends with Harry's declaration on New Year's Eve.",
+        "pairs": [
+          {
+            "right": "Hugh Grant and Martine McCutcheon"
+          },
+          {
+            "right": "Cameron Diaz and Jude Law"
+          },
+          {
+            "left": "Serendipity",
+            "right": "John Cusack and Kate Beckinsale"
+          },
+          {
+            "right": "Emilia Clarke and Henry Golding"
+          },
+          {
+            "left": "When Harry Met Sally",
+            "right": "Billy Crystal and Meg Ryan"
+          }
+        ]
+      }
     },
     {
       "type": "SLIDER",
@@ -98,7 +131,11 @@
         "correct": 1946,
         "margin": 2
       },
-      "explanation": "En 1946. Ce fut un échec au cinéma ; il est devenu un classique quand les télévisions américaines l’ont diffusé chaque Noël, à partir des années 1970."
+      "explanation": "En 1946. Ce fut un échec au cinéma ; il est devenu un classique quand les télévisions américaines l’ont diffusé chaque Noël, à partir des années 1970.",
+      "en": {
+        "text": "In which year was Frank Capra's \"It's a Wonderful Life\", with James Stewart, released?",
+        "explanation": "In 1946. It flopped in cinemas; it became a classic when American TV channels showed it every Christmas, from the 1970s."
+      }
     },
     {
       "type": "MCQ",
@@ -123,7 +160,17 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Un ange gagne ses ailes, comme le dit la petite Zuzu à la fin. Clarence, l’ange gardien de George Bailey, gagne enfin les siennes."
+      "explanation": "Un ange gagne ses ailes, comme le dit la petite Zuzu à la fin. Clarence, l’ange gardien de George Bailey, gagne enfin les siennes.",
+      "en": {
+        "text": "In \"It's a Wonderful Life\", what happens every time a bell rings?",
+        "choices": [
+          "A wish comes true",
+          "A dead person returns to Earth",
+          "It starts to snow",
+          "An angel gets his wings"
+        ],
+        "explanation": "An angel gets his wings, as little Zuzu says at the end. Clarence, George Bailey's guardian angel, finally gets his."
+      }
     },
     {
       "type": "BLUFF",
@@ -132,7 +179,12 @@
       "basePoints": 1000,
       "truth": "La batterie",
       "voteTimeSec": 20,
-      "explanation": "La batterie : il joue avec Joanna, qui chante « All I Want for Christmas Is You », au spectacle de Noël de l’école."
+      "explanation": "La batterie : il joue avec Joanna, qui chante « All I Want for Christmas Is You », au spectacle de Noël de l’école.",
+      "en": {
+        "text": "Bluff! 🤥 In \"Love Actually\", which instrument does little Sam learn to impress Joanna?",
+        "truth": "The drums",
+        "explanation": "The drums: he plays with Joanna, who sings « All I Want for Christmas Is You », at the school Christmas show."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -149,7 +201,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Vrai : John McClane rejoint sa femme à la fête de Noël de la société Nakatomi, à Los Angeles, le 24 décembre. D’où le grand débat : est-ce un film de Noël ?"
+      "explanation": "Vrai : John McClane rejoint sa femme à la fête de Noël de la société Nakatomi, à Los Angeles, le 24 décembre. D’où le grand débat : est-ce un film de Noël ?",
+      "en": {
+        "text": "True or false: \"Die Hard\" takes place during a company Christmas party.",
+        "choices": ["True", "False"],
+        "explanation": "True: John McClane joins his wife at the Nakatomi Christmas party, in Los Angeles, on 24 December. Hence the great debate: is it a Christmas film?"
+      }
     },
     {
       "type": "ORDER",
@@ -164,7 +221,19 @@
         "L’Étrange Noël de Monsieur Jack",
         "Love Actually"
       ],
-      "explanation": "1946, 1947, 1982, 1990, 1993 et 2003."
+      "explanation": "1946, 1947, 1982, 1990, 1993 et 2003.",
+      "en": {
+        "text": "Put these films in release order.",
+        "items": [
+          "It's a Wonderful Life",
+          "Miracle on 34th Street",
+          "Santa Claus Is a Stinker (Le Père Noël est une ordure)",
+          "Home Alone",
+          "The Nightmare Before Christmas",
+          "Love Actually"
+        ],
+        "explanation": "1946, 1947, 1982, 1990, 1993 and 2003."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -174,7 +243,11 @@
       "acceptedAnswers": ["Katia"],
       "typoTolerance": true,
       "buzzer": true,
-      "explanation": "Katia, le travesti dépressif qui débarque à SOS Détresse Amitié. La pièce de la troupe du Splendid a été créée en 1979, le film est sorti en 1982."
+      "explanation": "Katia, le travesti dépressif qui débarque à SOS Détresse Amitié. La pièce de la troupe du Splendid a été créée en 1979, le film est sorti en 1982.",
+      "en": {
+        "text": "🔔 Buzzer! In \"Le Père Noël est une ordure\" (Santa Claus Is a Stinker), which character does Christian Clavier play?",
+        "explanation": "Katia, the depressed cross-dresser who turns up at the SOS Détresse Amitié helpline. The Splendid troupe's play premiered in 1979, the film came out in 1982."
+      }
     },
     {
       "type": "MCQ",
@@ -199,7 +272,17 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Avec des pancartes, pendant qu’une chorale de Noël joue sur un poste de radio, pour que le mari de Juliet, son meilleur ami, ne se doute de rien. « Pour moi, tu es parfaite. »"
+      "explanation": "Avec des pancartes, pendant qu’une chorale de Noël joue sur un poste de radio, pour que le mari de Juliet, son meilleur ami, ne se doute de rien. « Pour moi, tu es parfaite. »",
+      "en": {
+        "text": "In \"Love Actually\", how does Mark declare his love to Juliet, at her door?",
+        "choices": [
+          "With handwritten cards",
+          "With a song on the guitar",
+          "With a letter slipped under the door",
+          "With a video on a computer"
+        ],
+        "explanation": "With cards, while a Christmas choir plays on a radio, so that Juliet's husband, his best friend, suspects nothing. « To me, you are perfect. »"
+      }
     },
     {
       "type": "PIN",
@@ -212,7 +295,11 @@
         "y": 0.215,
         "radius": 0.02
       },
-      "explanation": "L’Angleterre : le petit cottage de Rosehill est dans le Surrey. Amanda, elle, vit à Los Angeles. Le cottage a été construit exprès pour le film."
+      "explanation": "L’Angleterre : le petit cottage de Rosehill est dans le Surrey. Amanda, elle, vit à Los Angeles. Le cottage a été construit exprès pour le film.",
+      "en": {
+        "text": "📍 In \"The Holiday\", Iris (Kate Winslet) lends her house. Tap the country where her cottage is.",
+        "explanation": "England: the little Rosehill cottage is in Surrey. Amanda lives in Los Angeles. The cottage was built especially for the film."
+      }
     },
     {
       "type": "WAGER",
@@ -224,7 +311,11 @@
         "unit": "minutes"
       },
       "betTimeSec": 20,
-      "explanation": "135 minutes, soit 2 h 15. Richard Curtis a dû couper plusieurs histoires au montage, dont une en Afrique."
+      "explanation": "135 minutes, soit 2 h 15. Richard Curtis a dû couper plusieurs histoires au montage, dont une en Afrique.",
+      "en": {
+        "text": "Bets 💰 How many minutes does \"Love Actually\" last?",
+        "explanation": "135 minutes, i.e. 2 h 15. Richard Curtis had to cut several stories in the edit, including one in Africa."
+      }
     },
     {
       "type": "POINTLESS",
@@ -260,7 +351,11 @@
         "Shannon Elizabeth"
       ],
       "typoTolerance": true,
-      "explanation": "Le film compte plus de 20 rôles importants. Rowan Atkinson y joue le vendeur de bijoux qui emballe le collier… beaucoup trop lentement."
+      "explanation": "Le film compte plus de 20 rôles importants. Rowan Atkinson y joue le vendeur de bijoux qui emballe le collier… beaucoup trop lentement.",
+      "en": {
+        "text": "Pointless 💎 Name an actor or actress from \"Love Actually\" (as rare as possible).",
+        "explanation": "The film has more than 20 major roles. Rowan Atkinson plays the jewellery salesman who wraps the necklace… far too slowly."
+      }
     },
     {
       "type": "MCQ",
@@ -285,7 +380,11 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Chez Macy’s, à New York, après avoir remplacé un Père Noël ivre au défilé de Thanksgiving. Il envoie même des clients chez Gimbels, le grand concurrent !"
+      "explanation": "Chez Macy’s, à New York, après avoir remplacé un Père Noël ivre au défilé de Thanksgiving. Il envoie même des clients chez Gimbels, le grand concurrent !",
+      "en": {
+        "text": "In \"Miracle on 34th Street\" (1947), which department store hires Kris Kringle as Santa?",
+        "explanation": "Macy's, in New York, after he replaced a drunk Santa at the Thanksgiving parade. He even sends customers to Gimbels, the big rival!"
+      }
     },
     {
       "type": "DRAW",
@@ -305,7 +404,10 @@
         "sucre d’orge",
         "gui",
         "sapin"
-      ]
+      ],
+      "en": {
+        "text": "Draw it ✏️ Something from a Christmas film (make them guess!)"
+      }
     },
     {
       "type": "SLIDER",
@@ -320,7 +422,12 @@
         "margin": 0,
         "unit": "ans"
       },
-      "explanation": "8 ans. Macaulay Culkin, lui, avait 9 ans et demi pendant le tournage, et 10 ans à la sortie du film."
+      "explanation": "8 ans. Macaulay Culkin, lui, avait 9 ans et demi pendant le tournage, et 10 ans à la sortie du film.",
+      "en": {
+        "text": "How old is Kevin McCallister in \"Home Alone\"?",
+        "unit": "years",
+        "explanation": "8. Macaulay Culkin was nine and a half during filming, and 10 when the film came out."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -337,7 +444,12 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Faux : il joue Frank Cross, un patron de télévision odieux, version moderne de Scrooge, qui reçoit la visite de trois fantômes."
+      "explanation": "Faux : il joue Frank Cross, un patron de télévision odieux, version moderne de Scrooge, qui reçoit la visite de trois fantômes.",
+      "en": {
+        "text": "True or false: in \"Scrooged\" (1988), Bill Murray plays a character named Ebenezer Scrooge.",
+        "choices": ["True", "False"],
+        "explanation": "False: he plays Frank Cross, a nasty TV executive, a modern Scrooge, who is visited by three ghosts."
+      }
     },
     {
       "type": "MCQ",
@@ -362,7 +474,11 @@
           "isCorrect": false
         }
       ],
-      "explanation": "George Michael : le titre vient de « Last Christmas » de Wham! (1984). Emma Thompson, qui a coécrit le film, en avait parlé avec lui avant sa mort en 2016."
+      "explanation": "George Michael : le titre vient de « Last Christmas » de Wham! (1984). Emma Thompson, qui a coécrit le film, en avait parlé avec lui avant sa mort en 2016.",
+      "en": {
+        "text": "The film \"Last Christmas\" (2019) is built around the songs of which artist?",
+        "explanation": "George Michael: the title comes from Wham!'s « Last Christmas » (1984). Emma Thompson, who co-wrote the film, had talked about it with him before his death in 2016."
+      }
     },
     {
       "type": "BLUFF",
@@ -371,7 +487,12 @@
       "basePoints": 1000,
       "truth": "Du sirop d’érable",
       "voteTimeSec": 20,
-      "explanation": "Du sirop d’érable, avec des bonbons, des marshmallows et des pâtes à tartiner. Les elfes, dit-il, s’en tiennent aux quatre groupes d’aliments : bonbons, cannes en sucre, sucreries et sirop."
+      "explanation": "Du sirop d’érable, avec des bonbons, des marshmallows et des pâtes à tartiner. Les elfes, dit-il, s’en tiennent aux quatre groupes d’aliments : bonbons, cannes en sucre, sucreries et sirop.",
+      "en": {
+        "text": "Bluff! 🤥 In \"Elf\", what does Buddy put on his spaghetti at breakfast?",
+        "truth": "Maple syrup",
+        "explanation": "Maple syrup, with sweets, marshmallows and spreads. Elves, he says, stick to the four main food groups: candy, candy canes, candy corn and syrup."
+      }
     },
     {
       "type": "MCQ",
@@ -398,7 +519,12 @@
       ],
       "auction": true,
       "auctionTopic": "Love Actually",
-      "explanation": "À Wandsworth, « le coin mal famé de Wandsworth », comme le dit Natalie. Notting Hill, c’est l’autre comédie romantique de Hugh Grant et Richard Curtis."
+      "explanation": "À Wandsworth, « le coin mal famé de Wandsworth », comme le dit Natalie. Notting Hill, c’est l’autre comédie romantique de Hugh Grant et Richard Curtis.",
+      "en": {
+        "text": "Final 🏆 In \"Love Actually\", in which part of London does the Prime Minister find Natalie?",
+        "auctionTopic": "Love Actually",
+        "explanation": "Wandsworth, « the dodgy end of Wandsworth », as Natalie says. Notting Hill is Hugh Grant and Richard Curtis's other rom-com."
+      }
     }
   ]
 }

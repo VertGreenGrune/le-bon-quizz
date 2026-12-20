@@ -238,6 +238,34 @@ export type QuestionAudio = z.infer<typeof QuestionAudioSchema>;
 export const ImageEffect = z.enum(['none', 'blur', 'zoom', 'pixelate']);
 export type ImageEffect = z.infer<typeof ImageEffect>;
 
+/**
+ * Bilingual mode (T70): the English version of a question's texts, written in the editor. Every
+ * field is optional and an empty / missing one falls back to the French: `englishQuestion(q)`.
+ * Arrays follow the French ones (same index); an empty entry = the French one.
+ */
+const enText = (max: number) => z.string().trim().max(max);
+export const QuestionEnSchema = z.object({
+  text: enText(120).optional(),
+  /** MCQ / TRUE_FALSE / POLL: one per choice. */
+  choices: z.array(enText(75)).max(4).optional(),
+  /** TYPE_ANSWER: more accepted answers (the French ones stay accepted). */
+  acceptedAnswers: z.array(enText(TYPE_ANSWER_MAX_LENGTH)).max(MAX_ACCEPTED_ANSWERS).optional(),
+  /** ORDER / LIST / POINTLESS: one per item (LIST / POINTLESS: more spellings after « | »). */
+  items: z.array(enText(120)).max(100).optional(),
+  /** MATCH: one per pair. */
+  pairs: z
+    .array(z.object({ left: enText(60).optional(), right: enText(60).optional() }))
+    .max(6)
+    .optional(),
+  /** BLUFF: the true answer in English (also refused as a lie). */
+  truth: enText(40).optional(),
+  /** SLIDER / WAGER unit. */
+  unit: enText(10).optional(),
+  auctionTopic: enText(AUCTION_TOPIC_MAX_LENGTH).optional(),
+  explanation: enText(EXPLANATION_MAX_LENGTH).optional(),
+});
+export type QuestionEn = z.infer<typeof QuestionEnSchema>;
+
 const questionBase = {
   text: z.string().trim().min(1).max(120),
   imageUrl: z.string().url().optional(),
@@ -264,6 +292,8 @@ const questionBase = {
    * gives the answer away). Empty = none.
    */
   explanation: z.string().trim().max(EXPLANATION_MAX_LENGTH).optional(),
+  /** Bilingual mode (T70): the English texts (missing = the French). */
+  en: QuestionEnSchema.optional(),
 };
 
 const hasCorrectChoice: [
@@ -914,6 +944,97 @@ export const QuizSchema = z.object({
   backgroundImageUrl: z.string().url().optional(),
   /** Absent = `classic` (or unchanged on a quiz update). */
   theme: QuizTheme.optional(),
+  /** Bilingual mode (T70): the title in English (missing = the French one). */
+  titleEn: z.string().trim().max(95).optional(),
   questions: z.array(QuestionSchema).min(1).max(100),
 });
 export type Quiz = z.infer<typeof QuizSchema>;
+
+// ---------- Bilingual mode (T70) ----------
+
+const pick = (en: string | undefined, fr: string): string => en?.trim() || fr;
+
+/** The question has at least one English text. */
+export function hasEnglish(q: Question): boolean {
+  const en = q.en;
+  if (!en) return false;
+  const filled = (v: unknown): boolean =>
+    typeof v === 'string'
+      ? v.trim() !== ''
+      : Array.isArray(v)
+        ? v.some(filled)
+        : !!v && typeof v === 'object' && Object.values(v).some(filled);
+  return Object.values(en).some(filled);
+}
+
+/** LIST / POINTLESS items with each item's English spellings added after « | » (matching). */
+export function itemsWithEnglish(items: readonly string[], en?: readonly string[]): string[] {
+  return items.map((item, i) => {
+    const extra = en?.[i]?.trim();
+    return extra ? `${item}|${extra}` : item;
+  });
+}
+
+/** Every accepted answer of a typed question: the French ones, then the English ones. */
+export function allAcceptedAnswers(q: { acceptedAnswers: string[]; en?: QuestionEn }): string[] {
+  const extra = (q.en?.acceptedAnswers ?? []).map((a) => a.trim()).filter(Boolean);
+  return [...q.acceptedAnswers, ...extra.filter((a) => !q.acceptedAnswers.includes(a))];
+}
+
+/**
+ * The question as an English-speaking player reads it: every text replaced by its English
+ * version, the French one where there is none. Settings, answers and pictures are unchanged.
+ */
+export function englishQuestion<Q extends Question>(q: Q): Q {
+  const en = q.en;
+  if (!en) return q;
+  const out = { ...q, text: pick(en.text, q.text) } as Question;
+  if (en.explanation?.trim()) out.explanation = en.explanation.trim();
+  if (en.auctionTopic?.trim()) out.auctionTopic = en.auctionTopic.trim();
+  switch (out.type) {
+    case 'MCQ':
+    case 'TRUE_FALSE':
+      out.choices = out.choices.map((c, i) => ({ ...c, text: pick(en.choices?.[i], c.text) }));
+      break;
+    case 'POLL':
+      out.choices = out.choices.map((c, i) => ({ ...c, text: pick(en.choices?.[i], c.text) }));
+      break;
+    case 'TYPE_ANSWER': {
+      const extra = (en.acceptedAnswers ?? []).map((a) => a.trim()).filter(Boolean);
+      if (extra.length > 0) out.acceptedAnswers = [...extra, ...out.acceptedAnswers];
+      break;
+    }
+    case 'ORDER':
+      out.items = out.items.map((item, i) => pick(en.items?.[i], item));
+      break;
+    case 'LIST':
+    case 'POINTLESS':
+      out.items = out.items.map((item, i) => {
+        const extra = en.items?.[i]?.trim();
+        return extra ? `${extra}|${item}` : item;
+      });
+      break;
+    case 'MATCH':
+      out.pairs = out.pairs.map((p, i) => ({
+        left: {
+          ...p.left,
+          ...(en.pairs?.[i]?.left?.trim() && { text: en.pairs[i]!.left!.trim() }),
+        },
+        right: {
+          ...p.right,
+          ...(en.pairs?.[i]?.right?.trim() && { text: en.pairs[i]!.right!.trim() }),
+        },
+      }));
+      break;
+    case 'BLUFF':
+      out.truth = pick(en.truth, out.truth);
+      break;
+    case 'SLIDER':
+      if (en.unit?.trim()) out.slider = { ...out.slider, unit: en.unit.trim() };
+      break;
+    case 'WAGER':
+      if (en.unit?.trim()) out.wager = { ...out.wager, unit: en.unit.trim() };
+      break;
+  }
+  return out as Q;
+}

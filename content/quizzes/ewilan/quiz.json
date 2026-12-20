@@ -1,5 +1,6 @@
 {
   "title": "La Quête d'Ewilan — niveau confirmé",
+  "titleEn": "Ewilan's Quest — advanced level",
   "description": "30 questions intermédiaires et difficiles sur la saga de Pierre Bottero : Gwendalavir, le Dessin, les Sentinelles, les Marchombres et l'auteur. Choix multiples, réponses libres, curseurs, ordres, « Mytho ! », buzzers et un « Dessine-moi ».",
   "coverImageUrl": "images/cover-paysage.jpg",
   "theme": "classic",
@@ -10,12 +11,28 @@
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
-        { "text": "Valingaï", "isCorrect": false },
-        { "text": "Gwendalavir", "isCorrect": true },
-        { "text": "Al-Jeit", "isCorrect": false },
-        { "text": "Otolep", "isCorrect": false }
+        {
+          "text": "Valingaï",
+          "isCorrect": false
+        },
+        {
+          "text": "Gwendalavir",
+          "isCorrect": true
+        },
+        {
+          "text": "Al-Jeit",
+          "isCorrect": false
+        },
+        {
+          "text": "Otolep",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Gwendalavir est l'empire humain du monde imaginé par Pierre Bottero. Al-Jeit en est la capitale, Valingaï un empire lointain et Otolep un lac mythique : trois lieux du même univers."
+      "explanation": "Gwendalavir est l'empire humain du monde imaginé par Pierre Bottero. Al-Jeit en est la capitale, Valingaï un empire lointain et Otolep un lac mythique : trois lieux du même univers.",
+      "en": {
+        "text": "Into which world is Camille Duciel thrown by taking a step sideways?",
+        "explanation": "Gwendalavir is the human empire of the world imagined by Pierre Bottero. Al-Jeit is its capital, Valingaï a distant empire and Otolep a mythical lake: three places in the same universe."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -24,7 +41,11 @@
       "basePoints": 1000,
       "acceptedAnswers": ["Camille Duciel", "Camille", "Duciel"],
       "typoTolerance": true,
-      "explanation": "Confiée à la famille Duciel, Camille ignore tout de ses origines. Elle est en réalité la fille d'Altan et Élicia Gil' Sayan, deux Sentinelles de l'Empire."
+      "explanation": "Confiée à la famille Duciel, Camille ignore tout de ses origines. Elle est en réalité la fille d'Altan et Élicia Gil' Sayan, deux Sentinelles de l'Empire.",
+      "en": {
+        "text": "Under which name did Ewilan Gil' Sayan grow up in our world?",
+        "explanation": "Placed with the Duciel family, Camille knows nothing of her origins. She is actually the daughter of Altan and Élicia Gil' Sayan, two Sentinels of the Empire."
+      }
     },
     {
       "type": "MCQ",
@@ -32,12 +53,29 @@
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
-        { "text": "Dorés", "isCorrect": false },
-        { "text": "Verts", "isCorrect": false },
-        { "text": "Violets", "isCorrect": true },
-        { "text": "Un de chaque couleur", "isCorrect": false }
+        {
+          "text": "Dorés",
+          "isCorrect": false
+        },
+        {
+          "text": "Verts",
+          "isCorrect": false
+        },
+        {
+          "text": "Violets",
+          "isCorrect": true
+        },
+        {
+          "text": "Un de chaque couleur",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Pierre Bottero décrit Camille avec des cheveux bruns et de grands yeux violets — un détail que les lecteurs retiennent bien avant toute adaptation."
+      "explanation": "Pierre Bottero décrit Camille avec des cheveux bruns et de grands yeux violets — un détail que les lecteurs retiennent bien avant toute adaptation.",
+      "en": {
+        "text": "What colour are Camille's eyes?",
+        "choices": ["Golden", "Green", "Violet", "One of each colour"],
+        "explanation": "Pierre Bottero describes Camille with brown hair and big violet eyes — a detail readers remember long before any adaptation."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -52,7 +90,12 @@
         "pas de côté"
       ],
       "typoTolerance": true,
-      "explanation": "Le « pas sur le côté » est réservé aux dessinateurs les plus puissants. Le frère de Camille en est un maître reconnu."
+      "explanation": "Le « pas sur le côté » est réservé aux dessinateurs les plus puissants. Le frère de Camille en est un maître reconnu.",
+      "en": {
+        "text": "What is the move that lets you jump instantly from one world to the other called?",
+        "acceptedAnswers": ["the step sideways", "step sideways", "a step sideways", "side step"],
+        "explanation": "The « pas sur le côté » (step sideways) is reserved for the most powerful Drawers. Camille's brother is a recognised master of it."
+      }
     },
     {
       "type": "MCQ",
@@ -60,12 +103,29 @@
       "timeLimitSec": 30,
       "basePoints": 2000,
       "choices": [
-        { "text": "La Volonté", "isCorrect": true },
-        { "text": "La Créativité", "isCorrect": true },
-        { "text": "Le Pouvoir", "isCorrect": true },
-        { "text": "La Mémoire", "isCorrect": false }
+        {
+          "text": "La Volonté",
+          "isCorrect": true
+        },
+        {
+          "text": "La Créativité",
+          "isCorrect": true
+        },
+        {
+          "text": "Le Pouvoir",
+          "isCorrect": true
+        },
+        {
+          "text": "La Mémoire",
+          "isCorrect": false
+        }
       ],
-      "explanation": "L'analyste les mesure avec des cercles de couleur : rouge pour la Volonté, bleu pour la Créativité, jaune pour le Pouvoir. L'Empereur, lui, manque de Créativité."
+      "explanation": "L'analyste les mesure avec des cercles de couleur : rouge pour la Volonté, bleu pour la Créativité, jaune pour le Pouvoir. L'Empereur, lui, manque de Créativité.",
+      "en": {
+        "text": "A Drawer's Gift is measured by three traits. Tick them all!",
+        "choices": ["Will", "Creativity", "Power", "Memory"],
+        "explanation": "The analyst measures them with coloured circles: red for Will, blue for Creativity, yellow for Power. The Emperor, for his part, lacks Creativity."
+      }
     },
     {
       "type": "MCQ",
@@ -73,12 +133,28 @@
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
-        { "text": "Artis Valpierre", "isCorrect": false },
-        { "text": "Edwin Til' Illan", "isCorrect": false },
-        { "text": "Bjorn Wil' Wayard", "isCorrect": false },
-        { "text": "Duom Nil' Erg", "isCorrect": true }
+        {
+          "text": "Artis Valpierre",
+          "isCorrect": false
+        },
+        {
+          "text": "Edwin Til' Illan",
+          "isCorrect": false
+        },
+        {
+          "text": "Bjorn Wil' Wayard",
+          "isCorrect": false
+        },
+        {
+          "text": "Duom Nil' Erg",
+          "isCorrect": true
+        }
       ],
-      "explanation": "Duom Nil' Erg découvre que Camille est une dessinatrice parfaite. Artis Valpierre est un rêveur qui soigne, Bjorn un chevalier et Edwin un guerrier."
+      "explanation": "Duom Nil' Erg découvre que Camille est une dessinatrice parfaite. Artis Valpierre est un rêveur qui soigne, Bjorn un chevalier et Edwin un guerrier.",
+      "en": {
+        "text": "Which prickly old analyst tests Camille's Gift?",
+        "explanation": "Duom Nil' Erg discovers that Camille is a perfect Drawer. Artis Valpierre is a healing dreamer, Bjorn a knight and Edwin a warrior."
+      }
     },
     {
       "type": "MCQ",
@@ -87,20 +163,52 @@
       "basePoints": 1000,
       "buzzer": true,
       "choices": [
-        { "text": "À un croisement entre un lézard et une mante religieuse", "isCorrect": true },
-        { "text": "À des loups géants au pelage blanc", "isCorrect": false },
-        { "text": "À des hommes-oiseaux aux ailes de cuir", "isCorrect": false },
-        { "text": "À des serpents de mer à six têtes", "isCorrect": false }
+        {
+          "text": "À un croisement entre un lézard et une mante religieuse",
+          "isCorrect": true
+        },
+        {
+          "text": "À des loups géants au pelage blanc",
+          "isCorrect": false
+        },
+        {
+          "text": "À des hommes-oiseaux aux ailes de cuir",
+          "isCorrect": false
+        },
+        {
+          "text": "À des serpents de mer à six têtes",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Les Ts'liches dépassent les deux mètres, parlent, réfléchissent et manient le Dessin. Ce sont eux qui tiennent Gwendalavir sous leur emprise."
+      "explanation": "Les Ts'liches dépassent les deux mètres, parlent, réfléchissent et manient le Dessin. Ce sont eux qui tiennent Gwendalavir sous leur emprise.",
+      "en": {
+        "text": "What do the Ts'liches look like?",
+        "choices": [
+          "A cross between a lizard and a praying mantis",
+          "Giant wolves with white fur",
+          "Bird-men with leather wings",
+          "Six-headed sea serpents"
+        ],
+        "explanation": "The Ts'liches are over two metres tall, speak, think and use the Drawing. They hold Gwendalavir in their grip."
+      }
     },
     {
       "type": "SLIDER",
       "text": "Combien de Sentinelles veillaient sur l'Empire avant d'être figées ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "slider": { "min": 5, "max": 50, "step": 1, "correct": 12, "margin": 1 },
-      "explanation": "Douze Sentinelles, les dessinateurs les plus puissants de Gwendalavir — dont les parents d'Ewilan, et deux traîtres."
+      "slider": {
+        "min": 5,
+        "max": 50,
+        "step": 1,
+        "correct": 12,
+        "margin": 1
+      },
+      "explanation": "Douze Sentinelles, les dessinateurs les plus puissants de Gwendalavir — dont les parents d'Ewilan, et deux traîtres.",
+      "en": {
+        "text": "How many Sentinels watched over the Empire before being frozen?",
+        "explanation": "Twelve Sentinels, the most powerful Drawers in Gwendalavir — including Ewilan's parents, and two traitors."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -109,7 +217,11 @@
       "basePoints": 2000,
       "acceptedAnswers": ["Eléa Ril' Morienval", "Elea Ril Morienval", "Morienval", "Eléa"],
       "typoTolerance": true,
-      "explanation": "Éléa Ril' Morienval poursuit Ewilan sur plusieurs trilogies. Elle dirige l'Institution de La Forêt des captifs et meurt dans Les Tentacules du mal."
+      "explanation": "Éléa Ril' Morienval poursuit Ewilan sur plusieurs trilogies. Elle dirige l'Institution de La Forêt des captifs et meurt dans Les Tentacules du mal.",
+      "en": {
+        "text": "Which Sentinel betrayed the Empire and becomes Ewilan's great enemy?",
+        "explanation": "Éléa Ril' Morienval hunts Ewilan across several trilogies. She runs the Institution in La Forêt des captifs and dies in Les Tentacules du mal."
+      }
     },
     {
       "type": "MCQ",
@@ -117,12 +229,29 @@
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
-        { "text": "Les Faëls", "isCorrect": false },
-        { "text": "Les Petits", "isCorrect": false },
-        { "text": "Les Raïs", "isCorrect": true },
-        { "text": "Les Mentaïs", "isCorrect": false }
+        {
+          "text": "Les Faëls",
+          "isCorrect": false
+        },
+        {
+          "text": "Les Petits",
+          "isCorrect": false
+        },
+        {
+          "text": "Les Raïs",
+          "isCorrect": true
+        },
+        {
+          "text": "Les Mentaïs",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Les Raïs sont des humanoïdes verts jetés au combat par milliers. Les Mentaïs, eux, sont les tueurs d'élite des Mercenaires du Chaos."
+      "explanation": "Les Raïs sont des humanoïdes verts jetés au combat par milliers. Les Mentaïs, eux, sont les tueurs d'élite des Mercenaires du Chaos.",
+      "en": {
+        "text": "Which people, manipulated by the Ts'liches, make up most of their armies?",
+        "choices": ["The Faëls", "The Little Ones (Petits)", "The Raïs", "The Mentaïs"],
+        "explanation": "The Raïs are green humanoids thrown into battle by the thousands. The Mentaïs are the elite killers of the Mercenaries of Chaos."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -130,10 +259,21 @@
       "timeLimitSec": 15,
       "basePoints": 1000,
       "choices": [
-        { "text": "Vrai", "isCorrect": false },
-        { "text": "Faux", "isCorrect": true }
+        {
+          "text": "Vrai",
+          "isCorrect": false
+        },
+        {
+          "text": "Faux",
+          "isCorrect": true
+        }
       ],
-      "explanation": "C'est l'inverse : les Faëls sont justement les alliés que la petite troupe part chercher pour résister aux Ts'liches."
+      "explanation": "C'est l'inverse : les Faëls sont justement les alliés que la petite troupe part chercher pour résister aux Ts'liches.",
+      "en": {
+        "text": "The Faëls are allies of the Ts'liches.",
+        "choices": ["True", "False"],
+        "explanation": "It's the opposite: the Faëls are exactly the allies the small group sets out to find to resist the Ts'liches."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -143,7 +283,11 @@
       "buzzer": true,
       "acceptedAnswers": ["Al-Jeit", "Al Jeit", "Aljeit"],
       "typoTolerance": true,
-      "explanation": "Al-Jeit, la cité de l'Empereur. Al-Vor et Al-Far sont d'autres villes alaviriennes."
+      "explanation": "Al-Jeit, la cité de l'Empereur. Al-Vor et Al-Far sont d'autres villes alaviriennes.",
+      "en": {
+        "text": "What is the name of Gwendalavir's capital?",
+        "explanation": "Al-Jeit, the Emperor's city. Al-Vor and Al-Far are other Alavirian towns."
+      }
     },
     {
       "type": "MCQ",
@@ -151,12 +295,34 @@
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
-        { "text": "Grand druide de l'Empire", "isCorrect": false },
-        { "text": "Maître d'armes de l'Empereur et chef de la Légion noire", "isCorrect": true },
-        { "text": "Premier marchombre du Conseil", "isCorrect": false },
-        { "text": "Ambassadeur de l'Empire auprès des Faëls", "isCorrect": false }
+        {
+          "text": "Grand druide de l'Empire",
+          "isCorrect": false
+        },
+        {
+          "text": "Maître d'armes de l'Empereur et chef de la Légion noire",
+          "isCorrect": true
+        },
+        {
+          "text": "Premier marchombre du Conseil",
+          "isCorrect": false
+        },
+        {
+          "text": "Ambassadeur de l'Empire auprès des Faëls",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Edwin Til' Illan est considéré comme le plus grand guerrier de Gwendalavir. Il devient le protecteur de la petite troupe."
+      "explanation": "Edwin Til' Illan est considéré comme le plus grand guerrier de Gwendalavir. Il devient le protecteur de la petite troupe.",
+      "en": {
+        "text": "What are Edwin Til' Illan's roles?",
+        "choices": [
+          "Grand druid of the Empire",
+          "The Emperor's weapons master and head of the Black Legion",
+          "First Marchombre of the Council",
+          "The Empire's ambassador to the Faëls"
+        ],
+        "explanation": "Edwin Til' Illan is seen as the greatest warrior in Gwendalavir. He becomes the small group's protector."
+      }
     },
     {
       "type": "ORDER",
@@ -164,7 +330,11 @@
       "timeLimitSec": 40,
       "basePoints": 2000,
       "items": ["D'un monde à l'autre", "Les Frontières de glace", "L'Île du destin"],
-      "explanation": "Les trois tomes ont paru la même année, en 2003 : mars, mai et novembre. Pierre Bottero écrivait vite."
+      "explanation": "Les trois tomes ont paru la même année, en 2003 : mars, mai et novembre. Pierre Bottero écrivait vite.",
+      "en": {
+        "text": "Put the three books of Ewilan's Quest in reading order.",
+        "explanation": "All three came out the same year, 2003: March, May and November. Pierre Bottero wrote fast."
+      }
     },
     {
       "type": "MCQ",
@@ -172,12 +342,28 @@
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
-        { "text": "Altan Gil' Sayan", "isCorrect": false },
-        { "text": "Sayanel Lyyant", "isCorrect": false },
-        { "text": "Chiam Vite", "isCorrect": false },
-        { "text": "Akiro Gil' Sayan", "isCorrect": true }
+        {
+          "text": "Altan Gil' Sayan",
+          "isCorrect": false
+        },
+        {
+          "text": "Sayanel Lyyant",
+          "isCorrect": false
+        },
+        {
+          "text": "Chiam Vite",
+          "isCorrect": false
+        },
+        {
+          "text": "Akiro Gil' Sayan",
+          "isCorrect": true
+        }
       ],
-      "explanation": "Akiro a été adopté séparément, à onze ans. Camille le retrouve dans une école d'art à Paris, où son Don se limite à changer la couleur des peintures."
+      "explanation": "Akiro a été adopté séparément, à onze ans. Camille le retrouve dans une école d'art à Paris, où son Don se limite à changer la couleur des peintures.",
+      "en": {
+        "text": "Mathieu Boulanger, Camille's brother, has which name in Gwendalavir?",
+        "explanation": "Akiro was adopted separately, at eleven. Camille finds him at an art school in Paris, where his Gift is limited to changing the colour of paint."
+      }
     },
     {
       "type": "BLUFF",
@@ -186,7 +372,11 @@
       "voteTimeSec": 25,
       "basePoints": 2000,
       "truth": "Ipiutiminelle",
-      "explanation": "Ipiutiminelle — « Ipiu » pour les intimes — est le nom que lui donnent les Petits. C'est une fillette, Nahis, qui l'appellera Ellana."
+      "explanation": "Ipiutiminelle — « Ipiu » pour les intimes — est le nom que lui donnent les Petits. C'est une fillette, Nahis, qui l'appellera Ellana.",
+      "en": {
+        "text": "Before being renamed Ellana, the future Marchombre had a very different first name. Which one?",
+        "explanation": "Ipiutiminelle — « Ipiu » to her friends — is the name the Little Ones give her. A little girl, Nahis, will call her Ellana."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -195,7 +385,12 @@
       "basePoints": 1000,
       "acceptedAnswers": ["les Petits", "Petits"],
       "typoTolerance": true,
-      "explanation": "Les Petits sont de minuscules humanoïdes farceurs. Ils recueillent la fillette après la mort de ses parents, tués lors d'une attaque de Raïs."
+      "explanation": "Les Petits sont de minuscules humanoïdes farceurs. Ils recueillent la fillette après la mort de ses parents, tués lors d'une attaque de Raïs.",
+      "en": {
+        "text": "Which people took in and raised the orphan Ellana, in Le Pacte des Marchombres?",
+        "acceptedAnswers": ["the Little Ones", "Little Ones"],
+        "explanation": "The Little Ones (Petits) are tiny, mischievous humanoids. They take in the girl after her parents are killed in a Raï attack."
+      }
     },
     {
       "type": "MCQ",
@@ -203,20 +398,48 @@
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
-        { "text": "Jilano Alhuïn", "isCorrect": true },
-        { "text": "Sayanel Lyyant", "isCorrect": false },
-        { "text": "Duom Nil' Erg", "isCorrect": false },
-        { "text": "Edwin Til' Illan", "isCorrect": false }
+        {
+          "text": "Jilano Alhuïn",
+          "isCorrect": true
+        },
+        {
+          "text": "Sayanel Lyyant",
+          "isCorrect": false
+        },
+        {
+          "text": "Duom Nil' Erg",
+          "isCorrect": false
+        },
+        {
+          "text": "Edwin Til' Illan",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Jilano Alhuïn prend Ellana comme élève. Sayanel Lyyant, autre maître marchombre, est son ami — et le maître de l'apprenti Nillem."
+      "explanation": "Jilano Alhuïn prend Ellana comme élève. Sayanel Lyyant, autre maître marchombre, est son ami — et le maître de l'apprenti Nillem.",
+      "en": {
+        "text": "Who is Ellana's Marchombre master, known as the best teacher of the way?",
+        "explanation": "Jilano Alhuïn takes Ellana as his pupil. Sayanel Lyyant, another Marchombre master, is his friend — and the master of the apprentice Nillem."
+      }
     },
     {
       "type": "SLIDER",
       "text": "À quel âge Ellana a-t-elle perdu ses parents, tués en la protégeant ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "slider": { "min": 1, "max": 25, "step": 1, "correct": 5, "margin": 1, "unit": "ans" },
-      "explanation": "Cinq ans. Ses parents meurent lors d'une attaque de Raïs ; la fillette survit et sera élevée par les Petits."
+      "slider": {
+        "min": 1,
+        "max": 25,
+        "step": 1,
+        "correct": 5,
+        "margin": 1,
+        "unit": "ans"
+      },
+      "explanation": "Cinq ans. Ses parents meurent lors d'une attaque de Raïs ; la fillette survit et sera élevée par les Petits.",
+      "en": {
+        "text": "How old was Ellana when she lost her parents, killed protecting her?",
+        "unit": "years",
+        "explanation": "Five. Her parents die in a Raï attack; the girl survives and is raised by the Little Ones."
+      }
     },
     {
       "type": "MCQ",
@@ -224,12 +447,34 @@
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
-        { "text": "Un Ts'lich repenti", "isCorrect": false },
-        { "text": "Le fils d'Éléa Ril' Morienval", "isCorrect": false },
-        { "text": "Un garçon de huit ans au pouvoir étonnant", "isCorrect": true },
-        { "text": "Un marchombre siégeant au Conseil", "isCorrect": false }
+        {
+          "text": "Un Ts'lich repenti",
+          "isCorrect": false
+        },
+        {
+          "text": "Le fils d'Éléa Ril' Morienval",
+          "isCorrect": false
+        },
+        {
+          "text": "Un garçon de huit ans au pouvoir étonnant",
+          "isCorrect": true
+        },
+        {
+          "text": "Un marchombre siégeant au Conseil",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Ewilan rencontre Illian dans La Forêt des captifs. Son pouvoir, dérivé du Dessin, est si particulier que la troupe l'escorte jusqu'à sa famille."
+      "explanation": "Ewilan rencontre Illian dans La Forêt des captifs. Son pouvoir, dérivé du Dessin, est si particulier que la troupe l'escorte jusqu'à sa famille.",
+      "en": {
+        "text": "In Les Mondes d'Ewilan, who is Illian?",
+        "choices": [
+          "A repentant Ts'lich",
+          "Éléa Ril' Morienval's son",
+          "An eight-year-old boy with an astonishing power",
+          "A Marchombre sitting on the Council"
+        ],
+        "explanation": "Ewilan meets Illian in La Forêt des captifs. His power, derived from the Drawing, is so special that the group escorts him to his family."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -240,7 +485,12 @@
       "imageEffect": "blur",
       "acceptedAnswers": ["Otolep", "le lac Otolep", "lac Otolep"],
       "typoTolerance": true,
-      "explanation": "Le lac Otolep donne son titre au deuxième tome des Mondes d'Ewilan, L'Œil d'Otolep."
+      "explanation": "Le lac Otolep donne son titre au deuxième tome des Mondes d'Ewilan, L'Œil d'Otolep.",
+      "en": {
+        "text": "Which mythical lake heals Ewilan and protects her from the threat of the second cycle?",
+        "acceptedAnswers": ["Lake Otolep"],
+        "explanation": "Lake Otolep gives its name to the second book of Les Mondes d'Ewilan, L'Œil d'Otolep."
+      }
     },
     {
       "type": "MCQ",
@@ -248,12 +498,28 @@
       "timeLimitSec": 25,
       "basePoints": 2000,
       "choices": [
-        { "text": "Le Rentaï", "isCorrect": false },
-        { "text": "Ahmour", "isCorrect": true },
-        { "text": "Merwyn", "isCorrect": false },
-        { "text": "Valingaï", "isCorrect": false }
+        {
+          "text": "Le Rentaï",
+          "isCorrect": false
+        },
+        {
+          "text": "Ahmour",
+          "isCorrect": true
+        },
+        {
+          "text": "Merwyn",
+          "isCorrect": false
+        },
+        {
+          "text": "Valingaï",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Ahmour et ses tentacules donnent leur titre au tome Les Tentacules du mal. L'affrontement final se déroule dans les arènes de Valingaï."
+      "explanation": "Ahmour et ses tentacules donnent leur titre au tome Les Tentacules du mal. L'affrontement final se déroule dans les arènes de Valingaï.",
+      "en": {
+        "text": "Which creature, nicknamed \"the jellyfish\", tries to invade the Imagination?",
+        "explanation": "Ahmour and its tentacles give their title to Les Tentacules du mal. The final battle takes place in the arenas of Valingaï."
+      }
     },
     {
       "type": "ORDER",
@@ -261,7 +527,11 @@
       "timeLimitSec": 40,
       "basePoints": 2000,
       "items": ["La Forêt des captifs", "L'Œil d'Otolep", "Les Tentacules du mal"],
-      "explanation": "La deuxième trilogie paraît en 2004 et 2005, juste après La Quête d'Ewilan."
+      "explanation": "La deuxième trilogie paraît en 2004 et 2005, juste après La Quête d'Ewilan.",
+      "en": {
+        "text": "Put the three books of Les Mondes d'Ewilan in order.",
+        "explanation": "The second trilogy came out in 2004 and 2005, right after Ewilan's Quest."
+      }
     },
     {
       "type": "BLUFF",
@@ -270,7 +540,12 @@
       "voteTimeSec": 25,
       "basePoints": 2000,
       "truth": "Oukilip et Pilipip",
-      "explanation": "Oukilip et Pilipip. Les noms des Petits sonnent tous un peu pareil — ce qui rend les mythos particulièrement crédibles."
+      "explanation": "Oukilip et Pilipip. Les noms des Petits sonnent tous un peu pareil — ce qui rend les mythos particulièrement crédibles.",
+      "en": {
+        "text": "What are the names of the two Little Ones who took in the child Ellana?",
+        "truth": "Oukilip and Pilipip",
+        "explanation": "Oukilip and Pilipip. The Little Ones' names all sound alike — which makes the bluffs especially believable."
+      }
     },
     {
       "type": "MCQ",
@@ -278,12 +553,34 @@
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
-        { "text": "L'Empereur de Gwendalavir", "isCorrect": false },
-        { "text": "Le chef des Mercenaires du Chaos", "isCorrect": false },
-        { "text": "Un Ts'lich légendaire", "isCorrect": false },
-        { "text": "Le plus grand dessinateur de l'histoire", "isCorrect": true }
+        {
+          "text": "L'Empereur de Gwendalavir",
+          "isCorrect": false
+        },
+        {
+          "text": "Le chef des Mercenaires du Chaos",
+          "isCorrect": false
+        },
+        {
+          "text": "Un Ts'lich légendaire",
+          "isCorrect": false
+        },
+        {
+          "text": "Le plus grand dessinateur de l'histoire",
+          "isCorrect": true
+        }
       ],
-      "explanation": "Merwyn fut le plus grand espoir des hommes lors de la première guerre contre les Ts'liches. Sa légende traverse tout l'univers de Gwendalavir."
+      "explanation": "Merwyn fut le plus grand espoir des hommes lors de la première guerre contre les Ts'liches. Sa légende traverse tout l'univers de Gwendalavir.",
+      "en": {
+        "text": "Who is Merwyn Ril' Avalon?",
+        "choices": [
+          "The Emperor of Gwendalavir",
+          "The leader of the Mercenaries of Chaos",
+          "A legendary Ts'lich",
+          "The greatest Drawer in history"
+        ],
+        "explanation": "Merwyn was mankind's greatest hope in the first war against the Ts'liches. His legend runs through the whole Gwendalavir universe."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -294,7 +591,11 @@
       "imageEffect": "zoom",
       "acceptedAnswers": ["le Rentaï", "Rentaï", "Rentai"],
       "typoTolerance": true,
-      "explanation": "Le Rentaï est l'un des hauts lieux de Gwendalavir, central dans le parcours d'Ellana."
+      "explanation": "Le Rentaï est l'un des hauts lieux de Gwendalavir, central dans le parcours d'Ellana.",
+      "en": {
+        "text": "What is the name of the sacred mountain linked to the way of the Marchombres?",
+        "explanation": "The Rentaï is one of Gwendalavir's high places, central to Ellana's journey."
+      }
     },
     {
       "type": "ORDER",
@@ -302,7 +603,11 @@
       "timeLimitSec": 45,
       "basePoints": 2000,
       "items": ["Ellana", "Ellana, l'Envol", "Ellana, la Prophétie"],
-      "explanation": "Ellana (2006), l'Envol (avril 2008) puis la Prophétie (octobre 2008) : 624 pages pour le dernier, le plus gros livre de l'univers."
+      "explanation": "Ellana (2006), l'Envol (avril 2008) puis la Prophétie (octobre 2008) : 624 pages pour le dernier, le plus gros livre de l'univers.",
+      "en": {
+        "text": "Put the three books of Le Pacte des Marchombres in order.",
+        "explanation": "Ellana (2006), l'Envol (April 2008) then la Prophétie (October 2008): 624 pages for the last one, the biggest book of the universe."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -310,18 +615,39 @@
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
-        { "text": "Vrai", "isCorrect": true },
-        { "text": "Faux", "isCorrect": false }
+        {
+          "text": "Vrai",
+          "isCorrect": true
+        },
+        {
+          "text": "Faux",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Instituteur pendant vingt ans, Pierre Bottero quitte l'école en 2001 pour se consacrer à l'écriture. Ses élèves ont été ses premiers lecteurs."
+      "explanation": "Instituteur pendant vingt ans, Pierre Bottero quitte l'école en 2001 pour se consacrer à l'écriture. Ses élèves ont été ses premiers lecteurs.",
+      "en": {
+        "text": "Before writing full time, Pierre Bottero was a primary school teacher for about twenty years.",
+        "choices": ["True", "False"],
+        "explanation": "A teacher for twenty years, Pierre Bottero left school in 2001 to write. His pupils were his first readers."
+      }
     },
     {
       "type": "SLIDER",
       "text": "En quelle année est paru D'un monde à l'autre, le premier tome de la saga ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
-      "slider": { "min": 1995, "max": 2005, "step": 1, "correct": 2003, "margin": 1 },
-      "explanation": "Mars 2003, chez Rageot. En cinq ans, la saga et Le Pacte des Marchombres dépasseront le million d'exemplaires vendus."
+      "slider": {
+        "min": 1995,
+        "max": 2005,
+        "step": 1,
+        "correct": 2003,
+        "margin": 1
+      },
+      "explanation": "Mars 2003, chez Rageot. En cinq ans, la saga et Le Pacte des Marchombres dépasseront le million d'exemplaires vendus.",
+      "en": {
+        "text": "In which year was D'un monde à l'autre, the first book of the saga, published?",
+        "explanation": "March 2003, by Rageot. Within five years, the saga and Le Pacte des Marchombres had sold over a million copies."
+      }
     },
     {
       "type": "DRAW",
@@ -342,7 +668,11 @@
         "un pont",
         "une tour"
       ],
-      "explanation": "Pierre Bottero disait partir des paysages avant les scènes : Gwendalavir est né d'images, pas d'une carte."
+      "explanation": "Pierre Bottero disait partir des paysages avant les scènes : Gwendalavir est né d'images, pas d'une carte.",
+      "en": {
+        "text": "Draw an object or a place you might come across in Gwendalavir!",
+        "explanation": "Pierre Bottero said he started from landscapes before scenes: Gwendalavir was born from images, not from a map."
+      }
     }
   ]
 }

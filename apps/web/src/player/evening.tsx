@@ -1,6 +1,7 @@
 import type { EveningStanding } from '@lbq/shared';
 import { formatRank } from './playerState';
 import { competitionRanks } from '../lib/ranks';
+import { tr } from '../lib/i18n';
 
 /**
  * « 🌙 Classement de la soirée » (T66) on the phone: this player's place in the chained quizzes,
@@ -11,7 +12,10 @@ export function eveningLine(evening: EveningStanding[] | null, nickname: string)
   const index = evening.findIndex((e) => e.nickname === nickname);
   if (index < 0) return null;
   const rank = competitionRanks(evening.map((e) => e.score))[index]!;
-  return `🌙 Soirée : ${formatRank(rank)} sur ${evening.length} · ${evening[index]!.score} pts`;
+  return tr(
+    `🌙 Soirée : ${formatRank(rank)} sur ${evening.length} · ${evening[index]!.score} pts`,
+    `🌙 Tonight: ${formatRank(rank)} of ${evening.length} · ${evening[index]!.score} pts`,
+  );
 }
 
 export function EveningLine({

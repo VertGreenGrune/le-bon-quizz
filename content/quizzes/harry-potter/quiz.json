@@ -1,5 +1,6 @@
 {
   "title": "Harry Potter — niveau expert",
+  "titleEn": "Harry Potter — expert level",
   "description": "Le quiz vitrine de Le Bon Quizz : 22 questions pour vrais sorciers, avec tous les types de questions, des blind tests, des photos à deviner, un « Mytho ! » et un buzzer.",
   "coverImageUrl": "images/glenfinnan-viaduct.jpg",
   "questions": [
@@ -25,7 +26,16 @@
           "text": "Le Prince de Sang-Mêlé",
           "isCorrect": true
         }
-      ]
+      ],
+      "en": {
+        "text": "Rebus 🎬: 👑 + 🩸 + ½ = which Harry Potter book?",
+        "choices": [
+          "The Deathly Hallows",
+          "The Order of the Phoenix",
+          "The Goblet of Fire",
+          "The Half-Blood Prince"
+        ]
+      }
     },
     {
       "type": "POLL",
@@ -45,7 +55,11 @@
         {
           "text": "Serpentard"
         }
-      ]
+      ],
+      "en": {
+        "text": "Poll 🗳️ Which house would the Sorting Hat put you in?",
+        "choices": ["Gryffindor", "Ravenclaw", "Hufflepuff", "Slytherin"]
+      }
     },
     {
       "type": "MCQ",
@@ -74,7 +88,10 @@
           "text": "Buckbeak's Flight",
           "isCorrect": false
         }
-      ]
+      ],
+      "en": {
+        "text": "Blind test 🎵 What is the name of this theme composed by John Williams?"
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -90,7 +107,11 @@
           "text": "Faux",
           "isCorrect": false
         }
-      ]
+      ],
+      "en": {
+        "text": "True or false: the phoenix feather in Harry's wand comes from Fawkes, Dumbledore's phoenix.",
+        "choices": ["True", "False"]
+      }
     },
     {
       "type": "MCQ",
@@ -114,7 +135,10 @@
           "text": "Peter Pettigrow",
           "isCorrect": true
         }
-      ]
+      ],
+      "en": {
+        "text": "Several answers ✅ Which of these witches and wizards are Animagi?"
+      }
     },
     {
       "type": "MCQ",
@@ -140,7 +164,11 @@
           "text": "Château d'Eilean Donan",
           "isCorrect": false
         }
-      ]
+      ],
+      "en": {
+        "text": "Blur 🌫️ This castle was Hogwarts in the first two films. Which one is it?",
+        "choices": ["Edinburgh Castle", "Stirling Castle", "Alnwick Castle", "Eilean Donan Castle"]
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -148,14 +176,20 @@
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Morsmordre"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "Which incantation makes the Dark Mark appear in the sky?"
+      }
     },
     {
       "type": "WHO_OF_US",
       "text": "Qui de nous serait envoyé à Serpentard par le Choixpeau ?",
       "timeLimitSec": 20,
       "basePoints": 0,
-      "majorityBonus": true
+      "majorityBonus": true,
+      "en": {
+        "text": "Who of us would the Sorting Hat put in Slytherin?"
+      }
     },
     {
       "type": "SLIDER",
@@ -169,6 +203,9 @@
         "correct": 150,
         "margin": 20,
         "unit": "points"
+      },
+      "en": {
+        "text": "How many points does the Golden Snitch earn the Seeker who catches it?"
       }
     },
     {
@@ -181,6 +218,9 @@
         "x": 0.401,
         "y": 0.634,
         "radius": 0.05
+      },
+      "en": {
+        "text": "Pin it on the map 📍 Where is the Glenfinnan Viaduct, crossed by the Hogwarts Express?"
       }
     },
     {
@@ -205,7 +245,10 @@
           "text": "Remus Lupin",
           "isCorrect": false
         }
-      ]
+      ],
+      "en": {
+        "text": "Who said it? \"It takes a great deal of bravery to stand up to our enemies, but just as much to stand up to our friends.\""
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -215,7 +258,11 @@
       "timeLimitSec": 30,
       "basePoints": 1000,
       "acceptedAnswers": ["Severus Rogue", "Rogue", "Severus Snape"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "Zoom 🔍 Which character did this actor play in all eight films?",
+        "acceptedAnswers": ["Snape"]
+      }
     },
     {
       "type": "BLUFF",
@@ -223,7 +270,10 @@
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "Bilius",
-      "voteTimeSec": 20
+      "voteTimeSec": 20,
+      "en": {
+        "text": "Bluff! 🤥 What is Ron Weasley's middle name?"
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -241,13 +291,24 @@
         "Harry Potter et le Prisonnier d'Azkaban",
         "Azkaban"
       ],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "Buzzer blind test 🔔 Which film is this choir, with lyrics taken from Macbeth, from?",
+        "acceptedAnswers": [
+          "Prisoner of Azkaban",
+          "Harry Potter and the Prisoner of Azkaban",
+          "The Prisoner of Azkaban"
+        ]
+      }
     },
     {
       "type": "WORD_CLOUD",
       "text": "Nuage de mots ☁️ Ton sortilège préféré ?",
       "timeLimitSec": 20,
-      "basePoints": 0
+      "basePoints": 0,
+      "en": {
+        "text": "Word cloud ☁️ Your favourite spell?"
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -263,7 +324,11 @@
           "text": "Faux",
           "isCorrect": true
         }
-      ]
+      ],
+      "en": {
+        "text": "True or false: Neville Longbottom was born on 31 July 1980, the same day as Harry.",
+        "choices": ["True", "False"]
+      }
     },
     {
       "type": "MCQ",
@@ -289,7 +354,10 @@
           "text": "Euston",
           "isCorrect": false
         }
-      ]
+      ],
+      "en": {
+        "text": "Pixels 👾 Which London station hides Platform 9 ¾?"
+      }
     },
     {
       "type": "MCQ",
@@ -319,7 +387,11 @@
           "text": "Les Hiboux Hurleurs",
           "isCorrect": false
         }
-      ]
+      ],
+      "en": {
+        "text": "Which wizarding band gets Hogwarts dancing at the Yule Ball in The Goblet of Fire? (listen at the reveal 🎵)",
+        "choices": ["The Cornish Pixies", "The Grindylows", "The Weird Sisters", "The Howling Owls"]
+      }
     },
     {
       "type": "SLIDER",
@@ -332,6 +404,9 @@
         "step": 1,
         "correct": 1943,
         "margin": 3
+      },
+      "en": {
+        "text": "In which year did Tom Riddle open the Chamber of Secrets, killing Moaning Myrtle?"
       }
     },
     {
@@ -356,7 +431,16 @@
           "text": "Le Déluminateur",
           "isCorrect": true
         }
-      ]
+      ],
+      "en": {
+        "text": "Which object does Dumbledore leave to Ron in his will?",
+        "choices": [
+          "The Tales of Beedle the Bard",
+          "Harry's first Snitch",
+          "The Sword of Gryffindor",
+          "The Deluminator"
+        ]
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -364,7 +448,10 @@
       "timeLimitSec": 30,
       "basePoints": 2000,
       "acceptedAnswers": ["Tom Elvis Jedusor", "Tom Marvolo Jedusor", "Tom Marvolo Riddle"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "What is Voldemort's full birth name (first name, middle name and surname)?"
+      }
     },
     {
       "type": "DRAW",
@@ -382,7 +469,10 @@
         "Chaudron",
         "Éclair de feu",
         "Mandragore"
-      ]
+      ],
+      "en": {
+        "text": "Draw it ✏️ One player secretly draws a magical object, the others guess by typing!"
+      }
     },
     {
       "type": "ORDER",
@@ -396,7 +486,18 @@
         "La coupe de Poufsouffle",
         "Le diadème de Serdaigle",
         "Nagini"
-      ]
+      ],
+      "en": {
+        "text": "Final 🏆 Put the Horcruxes in the order they were destroyed, first to last.",
+        "items": [
+          "Tom Riddle's diary",
+          "Marvolo Gaunt's ring",
+          "Slytherin's locket",
+          "Hufflepuff's cup",
+          "Ravenclaw's diadem",
+          "Nagini"
+        ]
+      }
     }
   ]
 }
