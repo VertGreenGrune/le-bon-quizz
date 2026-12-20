@@ -1,5 +1,6 @@
 {
   "title": "Bulles et cases : la BD franco-belge",
+  "titleEn": "Speech bubbles and panels: Franco-Belgian comics",
   "description": "20 questions sur la BD qu'on lisait chez le dentiste ou chez ses grands-parents : Tintin, Astérix, Lucky Luke, Gaston, les Schtroumpfs, Titeuf… Avec un « Associer », deux « Mytho ! » et un « Dessine-moi ».",
   "questions": [
     {
@@ -21,7 +22,12 @@
           "text": "Les mangas, évidemment"
         }
       ],
-      "explanation": "Astérix est la BD la plus vendue au monde en langue française : près de 400 millions d'albums vendus, traduits dans plus de 100 langues et dialectes."
+      "explanation": "Astérix est la BD la plus vendue au monde en langue française : près de 400 millions d'albums vendus, traduits dans plus de 100 langues et dialectes.",
+      "en": {
+        "text": "Poll 💬 Your favourite comic?",
+        "choices": ["Asterix", "Tintin", "Gaston Lagaffe", "Manga, obviously"],
+        "explanation": "Asterix is the best-selling French-language comic in the world: nearly 400 million albums sold, translated into more than 100 languages and dialects."
+      }
     },
     {
       "type": "MCQ",
@@ -46,7 +52,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Milou (Snowy en anglais). Hergé lui aurait donné le surnom d'une ancienne petite amie, Marie-Louise, dite « Milou »."
+      "explanation": "Milou (Snowy en anglais). Hergé lui aurait donné le surnom d'une ancienne petite amie, Marie-Louise, dite « Milou ».",
+      "en": {
+        "text": "What is the name of Tintin's dog (in French)?",
+        "choices": ["Idéfix (Dogmatix)", "Rantanplan", "Milou (Snowy)", "Pif"],
+        "explanation": "Milou (Snowy in English). Hergé supposedly named him after an old girlfriend, Marie-Louise, known as « Milou »."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -55,7 +66,12 @@
       "basePoints": 1000,
       "acceptedAnswers": ["Idéfix", "Idefix"],
       "typoTolerance": true,
-      "explanation": "Idéfix, apparu dans Le Tour de Gaule d'Astérix (1965). Écologiste avant l'heure, il hurle quand on abat un arbre. Il a même sa propre série depuis 2021."
+      "explanation": "Idéfix, apparu dans Le Tour de Gaule d'Astérix (1965). Écologiste avant l'heure, il hurle quand on abat un arbre. Il a même sa propre série depuis 2021.",
+      "en": {
+        "text": "And what is the name of Obelix's little dog?",
+        "acceptedAnswers": ["Dogmatix"],
+        "explanation": "Idéfix (Dogmatix in English), who first appeared in Asterix and the Banquet (1965). An early ecologist, he howls when a tree is cut down. He has had his own series since 2021."
+      }
     },
     {
       "type": "MATCH",
@@ -112,7 +128,31 @@
           }
         }
       ],
-      "explanation": "Que des Belges sauf Zep, qui est suisse ! Morris a dessiné Lucky Luke dès 1946, avec René Goscinny au scénario à partir de 1955."
+      "explanation": "Que des Belges sauf Zep, qui est suisse ! Morris a dessiné Lucky Luke dès 1946, avec René Goscinny au scénario à partir de 1955.",
+      "en": {
+        "text": "Match ✍️ Link each hero to their creator.",
+        "explanation": "All Belgian except Zep, who is Swiss! Morris drew Lucky Luke from 1946, with René Goscinny writing from 1955.",
+        "pairs": [
+          {
+            "left": "Tintin"
+          },
+          {
+            "left": "Gaston Lagaffe"
+          },
+          {
+            "left": "Lucky Luke"
+          },
+          {
+            "left": "The Smurfs"
+          },
+          {
+            "left": "Little Spirou"
+          },
+          {
+            "left": "Titeuf"
+          }
+        ]
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -129,7 +169,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Vrai ! Et depuis 1983, il mâchouille un brin d'herbe : Morris lui a fait arrêter la cigarette."
+      "explanation": "Vrai ! Et depuis 1983, il mâchouille un brin d'herbe : Morris lui a fait arrêter la cigarette.",
+      "en": {
+        "text": "True or false: Lucky Luke is \"the man who shoots faster than his shadow\".",
+        "choices": ["True", "False"],
+        "explanation": "True! And since 1983 he chews a blade of grass: Morris made him quit smoking."
+      }
     },
     {
       "type": "SLIDER",
@@ -143,7 +188,11 @@
         "correct": 1959,
         "margin": 2
       },
-      "explanation": "En 1959, dans le premier numéro de Pilote. Le premier album, Astérix le Gaulois, sort en 1961."
+      "explanation": "En 1959, dans le premier numéro de Pilote. Le premier album, Astérix le Gaulois, sort en 1961.",
+      "en": {
+        "text": "In which year did Asterix first appear, in the magazine Pilote?",
+        "explanation": "In 1959, in the first issue of Pilote. The first album, Asterix the Gaul, came out in 1961."
+      }
     },
     {
       "type": "BLUFF",
@@ -152,7 +201,11 @@
       "basePoints": 1000,
       "truth": "Archibald",
       "voteTimeSec": 20,
-      "explanation": "Archibald, révélé seulement dans Tintin et les Picaros (1976), l'avant-dernier album. « Mille millions de mille sabords ! »"
+      "explanation": "Archibald, révélé seulement dans Tintin et les Picaros (1976), l'avant-dernier album. « Mille millions de mille sabords ! »",
+      "en": {
+        "text": "Bluff! 🤥 What is Captain Haddock's first name?",
+        "explanation": "Archibald, only revealed in Tintin and the Picaros (1976), the second-to-last album. \"Billions of blue blistering barnacles!\""
+      }
     },
     {
       "type": "MCQ",
@@ -177,7 +230,11 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Jolly Jumper, qui joue aux échecs et pêche à la ligne. Rantanplan est le chien le plus bête de l'Ouest, Tornado le cheval de Zorro."
+      "explanation": "Jolly Jumper, qui joue aux échecs et pêche à la ligne. Rantanplan est le chien le plus bête de l'Ouest, Tornado le cheval de Zorro.",
+      "en": {
+        "text": "Lucky Luke 🐴 What is the name of his horse?",
+        "explanation": "Jolly Jumper, who plays chess and goes fishing. Rantanplan is the dumbest dog in the West, Tornado is Zorro's horse."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -187,7 +244,11 @@
       "acceptedAnswers": ["Gargamel"],
       "typoTolerance": true,
       "buzzer": true,
-      "explanation": "Gargamel, toujours accompagné de son chat Azraël. Il veut capturer les Schtroumpfs pour, entre autres, fabriquer de l'or."
+      "explanation": "Gargamel, toujours accompagné de son chat Azraël. Il veut capturer les Schtroumpfs pour, entre autres, fabriquer de l'or.",
+      "en": {
+        "text": "Buzzer 🔔 Which wizard is the Smurfs' sworn enemy?",
+        "explanation": "Gargamel, always with his cat Azrael. He wants to catch the Smurfs to, among other things, make gold."
+      }
     },
     {
       "type": "ORDER",
@@ -195,7 +256,11 @@
       "timeLimitSec": 40,
       "basePoints": 1000,
       "items": ["Joe", "William", "Jack", "Averell"],
-      "explanation": "Joe le plus petit (et le plus teigneux), Averell le plus grand (et le plus affamé). Ils sont les cousins des vrais Dalton, des bandits qui ont existé."
+      "explanation": "Joe le plus petit (et le plus teigneux), Averell le plus grand (et le plus affamé). Ils sont les cousins des vrais Dalton, des bandits qui ont existé.",
+      "en": {
+        "text": "The Daltons 🤠 Put them in order, from shortest to tallest.",
+        "explanation": "Joe the shortest (and the meanest), Averell the tallest (and the hungriest). They are cousins of the real Daltons, outlaws who really existed."
+      }
     },
     {
       "type": "MCQ",
@@ -220,7 +285,11 @@
           "isCorrect": false
         }
       ],
-      "explanation": "24, de Tintin au pays des Soviets (1930) à Tintin et l'Alph-Art, publié après la mort d'Hergé en 1983. Hergé ne voulait pas que quelqu'un d'autre continue Tintin."
+      "explanation": "24, de Tintin au pays des Soviets (1930) à Tintin et l'Alph-Art, publié après la mort d'Hergé en 1983. Hergé ne voulait pas que quelqu'un d'autre continue Tintin.",
+      "en": {
+        "text": "How many albums are there in the Tintin series, counting Tintin and Alph-Art, left unfinished?",
+        "explanation": "24, from Tintin in the Land of the Soviets (1930) to Tintin and Alph-Art, published after Hergé's death in 1983. Hergé didn't want anyone else to carry on Tintin."
+      }
     },
     {
       "type": "WHO_OF_US",
@@ -228,7 +297,11 @@
       "timeLimitSec": 20,
       "basePoints": 0,
       "majorityBonus": true,
-      "explanation": "Gaston, garçon de bureau aux éditions Dupuis, invente le gaffophone et fait tout pour éviter M. De Mesmaeker et ses contrats."
+      "explanation": "Gaston, garçon de bureau aux éditions Dupuis, invente le gaffophone et fait tout pour éviter M. De Mesmaeker et ses contrats.",
+      "en": {
+        "text": "Who of us? ☕ Who is the most Gaston Lagaffe (office naps and dubious inventions)?",
+        "explanation": "Gaston, office boy at Dupuis publishing, invents the gaffophone and does everything to avoid Mr De Mesmaeker and his contracts."
+      }
     },
     {
       "type": "MCQ",
@@ -253,7 +326,11 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Angoulême, chaque fin janvier depuis 1974. Annecy est la capitale du film d'animation."
+      "explanation": "Angoulême, chaque fin janvier depuis 1974. Annecy est la capitale du film d'animation.",
+      "en": {
+        "text": "Which town hosts France's biggest comics festival, which awards the Fauve d'or?",
+        "explanation": "Angoulême, every late January since 1974. Annecy is the capital of animated film."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -270,7 +347,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Vrai, et c'est pour ça que Panoramix refuse de lui en redonner : l'effet est permanent chez lui."
+      "explanation": "Vrai, et c'est pour ça que Panoramix refuse de lui en redonner : l'effet est permanent chez lui.",
+      "en": {
+        "text": "True or false: Obelix fell into the cauldron of magic potion when he was little.",
+        "choices": ["True", "False"],
+        "explanation": "True, and that's why Getafix refuses to give him more: the effect is permanent for him."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -279,7 +361,11 @@
       "basePoints": 1000,
       "acceptedAnswers": ["Fantasio"],
       "typoTolerance": true,
-      "explanation": "Fantasio, toujours accompagné de Spirou et de l'écureuil Spip. C'est dans leurs aventures qu'est apparu le Marsupilami, en 1952."
+      "explanation": "Fantasio, toujours accompagné de Spirou et de l'écureuil Spip. C'est dans leurs aventures qu'est apparu le Marsupilami, en 1952.",
+      "en": {
+        "text": "Who is Spirou's loyal journalist friend?",
+        "explanation": "Fantasio, always with Spirou and Spip the squirrel. The Marsupilami first appeared in their adventures, in 1952."
+      }
     },
     {
       "type": "SLIDER",
@@ -293,7 +379,11 @@
         "correct": 1929,
         "margin": 1
       },
-      "explanation": "En 1929, en feuilleton dans Le Petit Vingtième, le supplément jeunesse d'un journal belge. L'album sort en 1930."
+      "explanation": "En 1929, en feuilleton dans Le Petit Vingtième, le supplément jeunesse d'un journal belge. L'album sort en 1930.",
+      "en": {
+        "text": "In which year did Tintin's very first adventure, Tintin in the Land of the Soviets, appear?",
+        "explanation": "In 1929, as a serial in Le Petit Vingtième, the children's supplement of a Belgian newspaper. The album came out in 1930."
+      }
     },
     {
       "type": "DRAW",
@@ -311,7 +401,10 @@
         "marmite",
         "bulle de BD",
         "chapeau de cowboy"
-      ]
+      ],
+      "en": {
+        "text": "Draw it ✏️ An object or a character from a comic (make them guess!)"
+      }
     },
     {
       "type": "MCQ",
@@ -336,7 +429,11 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Le Petit Nicolas, en 1959. Titeuf est de Zep, Cédric de Laudec et Cauvin, Boule (et Bill) de Roba."
+      "explanation": "Le Petit Nicolas, en 1959. Titeuf est de Zep, Cédric de Laudec et Cauvin, Boule (et Bill) de Roba.",
+      "en": {
+        "text": "Which little schoolboy was created by René Goscinny and Jean-Jacques Sempé?",
+        "explanation": "Le Petit Nicolas (Little Nicholas), in 1959. Titeuf is by Zep, Cédric by Laudec and Cauvin, Boule (and Bill) by Roba."
+      }
     },
     {
       "type": "BLUFF",
@@ -345,7 +442,11 @@
       "basePoints": 1000,
       "truth": "Nadia",
       "voteTimeSec": 20,
-      "explanation": "Nadia, qui le trouve « trop nul ». Titeuf, avec sa mèche jaune et son « Tchô ! », est apparu en 1992."
+      "explanation": "Nadia, qui le trouve « trop nul ». Titeuf, avec sa mèche jaune et son « Tchô ! », est apparu en 1992.",
+      "en": {
+        "text": "Bluff! 🤥 Titeuf is in love with a girl from his class. What is her name?",
+        "explanation": "Nadia, who thinks he's « trop nul ». Titeuf, with his yellow quiff and his « Tchô ! », first appeared in 1992."
+      }
     },
     {
       "type": "MCQ",
@@ -370,7 +471,17 @@
           "isCorrect": true
         }
       ],
-      "explanation": "On a marché sur la Lune (1954) : Objectif Lune raconte la préparation et le décollage de la fusée. Tintin y marche donc sur la Lune quinze ans avant Neil Armstrong."
+      "explanation": "On a marché sur la Lune (1954) : Objectif Lune raconte la préparation et le décollage de la fusée. Tintin y marche donc sur la Lune quinze ans avant Neil Armstrong.",
+      "en": {
+        "text": "Final 🏆 In which album does Tintin really walk on the Moon?",
+        "choices": [
+          "Destination Moon",
+          "Flight 714 to Sydney",
+          "The Shooting Star",
+          "Explorers on the Moon"
+        ],
+        "explanation": "Explorers on the Moon (1954): Destination Moon tells the preparation and launch of the rocket. So Tintin walked on the Moon fifteen years before Neil Armstrong."
+      }
     }
   ]
 }

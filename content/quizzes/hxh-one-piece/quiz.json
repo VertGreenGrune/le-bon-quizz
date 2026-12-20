@@ -1,5 +1,6 @@
 {
   "title": "One Piece × Hunter × Hunter",
+  "titleEn": "One Piece × Hunter × Hunter",
   "description": "30 questions de tous niveaux sur les deux mangas du Weekly Shōnen Jump : rébus, blind tests, buzzers, cartes, « Mytho ! » et un « Dessine-moi ».",
   "coverImageUrl": "images/chapeau-de-paille.jpg",
   "theme": "classic",
@@ -27,7 +28,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "L'île des Hommes-Poissons est à 10 000 mètres sous la mer, au pied de Red Line. L'équipage y descend en bulle juste avant d'entrer dans le Nouveau Monde."
+      "explanation": "L'île des Hommes-Poissons est à 10 000 mètres sous la mer, au pied de Red Line. L'équipage y descend en bulle juste avant d'entrer dans le Nouveau Monde.",
+      "en": {
+        "text": "Rebus 🧩 🐟 + 🧍 + 🏝️ = which One Piece place?",
+        "choices": ["Water 7", "Skypiea", "Fish-Man Island", "Amazon Lily"],
+        "explanation": "Fish-Man Island lies 10,000 metres under the sea, at the foot of the Red Line. The crew go down in a bubble just before entering the New World."
+      }
     },
     {
       "type": "POLL",
@@ -48,7 +54,17 @@
           "text": "Je découvre ce soir"
         }
       ],
-      "explanation": "One Piece (Eiichirō Oda) a commencé en 1997 dans le Weekly Shōnen Jump, Hunter × Hunter (Yoshihiro Togashi) en 1998, dans le même magazine."
+      "explanation": "One Piece (Eiichirō Oda) a commencé en 1997 dans le Weekly Shōnen Jump, Hunter × Hunter (Yoshihiro Togashi) en 1998, dans le même magazine.",
+      "en": {
+        "text": "Poll 🗳️ To start: you're more…",
+        "choices": [
+          "One Piece 🏴‍☠️",
+          "Hunter × Hunter 🎣",
+          "Both, captain!",
+          "I'm discovering them tonight"
+        ],
+        "explanation": "One Piece (Eiichirō Oda) started in 1997 in Weekly Shōnen Jump, Hunter × Hunter (Yoshihiro Togashi) in 1998, in the same magazine."
+      }
     },
     {
       "type": "MCQ",
@@ -73,7 +89,11 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Le Gomu Gomu no Mi (fruit du caoutchouc) était en réalité un nom de couverture : le Gouvernement mondial appelait ainsi le Hito Hito no Mi, modèle Nika, révélé au chapitre 1044."
+      "explanation": "Le Gomu Gomu no Mi (fruit du caoutchouc) était en réalité un nom de couverture : le Gouvernement mondial appelait ainsi le Hito Hito no Mi, modèle Nika, révélé au chapitre 1044.",
+      "en": {
+        "text": "Which Devil Fruit did Luffy eat (its official name before chapter 1044)?",
+        "explanation": "The Gum-Gum Fruit (Gomu Gomu no Mi) was actually a cover name: the World Government called the Human-Human Fruit, Model: Nika, by that name, revealed in chapter 1044."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -90,7 +110,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Gon Freecss a 12 ans au début de l'histoire, tout comme Kirua. Il quitte l'île de la Baleine pour devenir Hunter et retrouver son père, Ging."
+      "explanation": "Gon Freecss a 12 ans au début de l'histoire, tout comme Kirua. Il quitte l'île de la Baleine pour devenir Hunter et retrouver son père, Ging.",
+      "en": {
+        "text": "True or false: Gon is 12 when he takes the Hunter Exam.",
+        "choices": ["True", "False"],
+        "explanation": "Gon Freecss is 12 at the start of the story, like Killua. He leaves Whale Island to become a Hunter and find his father, Ging."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -99,7 +124,11 @@
       "basePoints": 1000,
       "acceptedAnswers": ["Zoldik", "Zoldyck", "Zaoldyeck"],
       "typoTolerance": true,
-      "explanation": "La famille Zoldik vit sur le mont Kukuru, derrière la « Porte de l'Épreuve » dont chaque battant pèse au moins 2 tonnes. Kirua en est l'héritier désigné."
+      "explanation": "La famille Zoldik vit sur le mont Kukuru, derrière la « Porte de l'Épreuve » dont chaque battant pèse au moins 2 tonnes. Kirua en est l'héritier désigné.",
+      "en": {
+        "text": "Free answer ✍️ What is Killua's surname, a famous family of assassins?",
+        "explanation": "The Zoldyck family lives on Kukuroo Mountain, behind the « Testing Gate », each door of which weighs at least 2 tonnes. Killua is the designated heir."
+      }
     },
     {
       "type": "MCQ",
@@ -126,7 +155,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Shanks laisse son chapeau à Luffy, enfant, au village de Fuchsia, en lui faisant promettre de le lui rendre une fois devenu un grand pirate. Le chapeau appartenait avant à Gol D. Roger."
+      "explanation": "Shanks laisse son chapeau à Luffy, enfant, au village de Fuchsia, en lui faisant promettre de le lui rendre une fois devenu un grand pirate. Le chapeau appartenait avant à Gol D. Roger.",
+      "en": {
+        "text": "Blurred photo 🔍 This hat looks like Luffy's. Who entrusted it to him?",
+        "choices": ["Red-Haired Shanks", "Gol D. Roger", "Monkey D. Garp", "Portgas D. Ace"],
+        "explanation": "Shanks leaves his hat with the child Luffy in Foosha Village, making him promise to give it back once he's a great pirate. The hat used to belong to Gol D. Roger."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -135,7 +169,11 @@
       "basePoints": 1000,
       "acceptedAnswers": ["Nen", "Le Nen"],
       "typoTolerance": true,
-      "explanation": "Le Nen permet de contrôler l'aura, l'énergie vitale. Ses quatre principes de base sont le Ten, le Zetsu, le Ren et le Hatsu."
+      "explanation": "Le Nen permet de contrôler l'aura, l'énergie vitale. Ses quatre principes de base sont le Ten, le Zetsu, le Ren et le Hatsu.",
+      "en": {
+        "text": "Free answer ✍️ What is the life energy Hunters master called (3 letters)?",
+        "explanation": "Nen lets you control your aura, your life energy. Its four basic principles are Ten, Zetsu, Ren and Hatsu."
+      }
     },
     {
       "type": "SLIDER",
@@ -150,7 +188,11 @@
         "margin": 5,
         "unit": "M ฿"
       },
-      "explanation": "30 millions de berrys : sa prime tombe après la défaite d'Arlong, dont la prime était de 20 millions. Elle passe à 100 millions après Alabasta."
+      "explanation": "30 millions de berrys : sa prime tombe après la défaite d'Arlong, dont la prime était de 20 millions. Elle passe à 100 millions après Alabasta.",
+      "en": {
+        "text": "Slider 💰 What is Luffy's very first bounty, after Arlong Park (in millions of berries)?",
+        "explanation": "30 million berries: his bounty comes after Arlong's defeat, whose own bounty was 20 million. It goes up to 100 million after Alabasta."
+      }
     },
     {
       "type": "WHO_OF_US",
@@ -158,7 +200,11 @@
       "timeLimitSec": 20,
       "basePoints": 0,
       "majorityBonus": true,
-      "explanation": "Le sens de l'orientation catastrophique de Roronoa Zoro est un running gag depuis East Blue : il se perd même sur un bateau."
+      "explanation": "Le sens de l'orientation catastrophique de Roronoa Zoro est un running gag depuis East Blue : il se perd même sur un bateau.",
+      "en": {
+        "text": "Who of us? 🧭 Who would get lost going to buy bread, like Zoro?",
+        "explanation": "Roronoa Zoro's catastrophic sense of direction has been a running gag since East Blue: he even gets lost on a ship."
+      }
     },
     {
       "type": "MCQ",
@@ -183,7 +229,11 @@
           "isCorrect": false
         }
       ],
-      "explanation": "La Brigade fantôme (Genei Ryodan) compte 13 membres dirigés par Chrollo Lucifer. Biscuit Krueger, elle, est une Hunter qui entraîne Gon et Kirua sur Greed Island."
+      "explanation": "La Brigade fantôme (Genei Ryodan) compte 13 membres dirigés par Chrollo Lucifer. Biscuit Krueger, elle, est une Hunter qui entraîne Gon et Kirua sur Greed Island.",
+      "en": {
+        "text": "Several answers ✅ Which of these characters are members of the Phantom Troupe?",
+        "explanation": "The Phantom Troupe (Genei Ryodan) has 13 members led by Chrollo Lucilfer. Biscuit Krueger is a Hunter who trains Gon and Killua on Greed Island."
+      }
     },
     {
       "type": "MCQ",
@@ -208,7 +258,17 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Barbe Noire prononce cette phrase dans un bar de Mock Town, sur l'île de Jaya, devant Luffy et Zoro qui viennent de se laisser humilier par Bellamy."
+      "explanation": "Barbe Noire prononce cette phrase dans un bar de Mock Town, sur l'île de Jaya, devant Luffy et Zoro qui viennent de se laisser humilier par Bellamy.",
+      "en": {
+        "text": "Who said it? 💬 \"People's dreams… never end!\"",
+        "choices": [
+          "Monkey D. Luffy",
+          "Gol D. Roger",
+          "Edward Newgate (Whitebeard)",
+          "Marshall D. Teach (Blackbeard)"
+        ],
+        "explanation": "Blackbeard says this in a bar in Mock Town, on Jaya, in front of Luffy and Zoro, who have just let Bellamy humiliate them."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -219,7 +279,11 @@
       "imageEffect": "zoom",
       "acceptedAnswers": ["Kirua", "Killua", "Kirua Zoldik", "Killua Zoldyck"],
       "typoTolerance": true,
-      "explanation": "Les yo-yos de Kirua pèsent chacun environ 50 kg : c'est pour ça que personne d'autre n'arrive à les soulever lors de l'examen de Hunter."
+      "explanation": "Les yo-yos de Kirua pèsent chacun environ 50 kg : c'est pour ça que personne d'autre n'arrive à les soulever lors de l'examen de Hunter.",
+      "en": {
+        "text": "Zoom 🔎 Which Hunter × Hunter character fights with this kind of toy (metal, and very heavy)?",
+        "explanation": "Killua's yo-yos weigh about 50 kg each: that's why no one else can lift them during the Hunter Exam."
+      }
     },
     {
       "type": "BLUFF",
@@ -228,7 +292,11 @@
       "basePoints": 1000,
       "truth": "Chouchou",
       "voteTimeSec": 20,
-      "explanation": "Chouchou garde l'animalerie de son maître, mort de maladie, et refuse de la quitter. Luffy le défend contre le pirate Baggy le Clown."
+      "explanation": "Chouchou garde l'animalerie de son maître, mort de maladie, et refuse de la quitter. Luffy le défend contre le pirate Baggy le Clown.",
+      "en": {
+        "text": "Bluff! 🤥 In Orange Town, what is the name of the dog guarding his late master's shop?",
+        "explanation": "Chouchou guards the pet shop of his master, who died of illness, and refuses to leave it. Luffy defends him against the pirate Buggy the Clown."
+      }
     },
     {
       "type": "PIN",
@@ -241,7 +309,11 @@
         "y": 0.8245,
         "radius": 0.05
       },
-      "explanation": "Oda est né à Kumamoto, sur l'île de Kyūshū, en 1975. Après le séisme de 2016, la préfecture a installé des statues des membres de l'équipage dans ses villes."
+      "explanation": "Oda est né à Kumamoto, sur l'île de Kyūshū, en 1975. Après le séisme de 2016, la préfecture a installé des statues des membres de l'équipage dans ses villes.",
+      "en": {
+        "text": "Pin it on the map 📍 In which Japanese city was Eiichirō Oda, the author of One Piece, born?",
+        "explanation": "Oda was born in Kumamoto, on the island of Kyūshū, in 1975. After the 2016 earthquake, the prefecture put up statues of the crew members in its towns."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -256,7 +328,11 @@
       },
       "acceptedAnswers": ["We Are!", "We Are"],
       "typoTolerance": true,
-      "explanation": "« We Are! » est chanté par Hiroshi Kitadani, sur une musique de Kōhei Tanaka. C'est le générique des épisodes 1 à 47."
+      "explanation": "« We Are! » est chanté par Hiroshi Kitadani, sur une musique de Kōhei Tanaka. C'est le générique des épisodes 1 à 47.",
+      "en": {
+        "text": "Buzzer blind test 🔔 What is the title of One Piece's very first opening theme?",
+        "explanation": "« We Are! » is sung by Hiroshi Kitadani, with music by Kōhei Tanaka. It's the opening for episodes 1 to 47."
+      }
     },
     {
       "type": "ORDER",
@@ -264,7 +340,12 @@
       "timeLimitSec": 35,
       "basePoints": 1000,
       "items": ["Roronoa Zoro", "Usopp", "Tony Tony Chopper", "Nico Robin", "Brook", "Jinbe"],
-      "explanation": "Zoro est recruté à Shells Town, Usopp au village de Sirop, Chopper sur l'île de Drum, Robin après Alabasta, Brook à Thriller Bark et Jinbe à Wano."
+      "explanation": "Zoro est recruté à Shells Town, Usopp au village de Sirop, Chopper sur l'île de Drum, Robin après Alabasta, Brook à Thriller Bark et Jinbe à Wano.",
+      "en": {
+        "text": "Put in order 🏴‍☠️ In what order did these pirates join Luffy's crew?",
+        "items": ["Roronoa Zoro", "Usopp", "Tony Tony Chopper", "Nico Robin", "Brook", "Jinbe"],
+        "explanation": "Zoro is recruited in Shells Town, Usopp in Syrup Village, Chopper on Drum Island, Robin after Alabasta, Brook at Thriller Bark and Jinbe in Wano."
+      }
     },
     {
       "type": "MCQ",
@@ -289,7 +370,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Gon est du type Renforcement : lors du test de la divination par l'eau, le volume d'eau du verre augmente. Son « Jajanken » vient de là."
+      "explanation": "Gon est du type Renforcement : lors du test de la divination par l'eau, le volume d'eau du verre augmente. Son « Jajanken » vient de là.",
+      "en": {
+        "text": "Which Nen type is Gon?",
+        "choices": ["Emission", "Enhancement", "Transmutation", "Specialization"],
+        "explanation": "Gon is an Enhancer: in the water divination test, the volume of water in the glass increases. His « Jajanken » comes from that."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -306,14 +392,23 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Le Vogue Merry a été conçu par Merry, le majordome de Kaya, au village de Sirop. Franky construit le bateau suivant, le Thousand Sunny, avec le bois d'Adam."
+      "explanation": "Le Vogue Merry a été conçu par Merry, le majordome de Kaya, au village de Sirop. Franky construit le bateau suivant, le Thousand Sunny, avec le bois d'Adam.",
+      "en": {
+        "text": "True or false: the Going Merry was built by Franky.",
+        "choices": ["True", "False"],
+        "explanation": "The Going Merry was designed by Merry, Kaya's butler, in Syrup Village. Franky builds the next ship, the Thousand Sunny, from Adam wood."
+      }
     },
     {
       "type": "WORD_CLOUD",
       "text": "Nuage de mots ☁️ Quel pouvoir de fruit du démon (ou de Nen) aimerais-tu avoir ?",
       "timeLimitSec": 25,
       "basePoints": 0,
-      "explanation": "Il existe trois grandes familles de fruits du démon : Paramecia, Zoan et Logia. Tous font perdre la capacité de nager."
+      "explanation": "Il existe trois grandes familles de fruits du démon : Paramecia, Zoan et Logia. Tous font perdre la capacité de nager.",
+      "en": {
+        "text": "Word cloud ☁️ Which Devil Fruit (or Nen) power would you like to have?",
+        "explanation": "There are three main families of Devil Fruits: Paramecia, Zoan and Logia. All of them take away the ability to swim."
+      }
     },
     {
       "type": "MCQ",
@@ -340,7 +435,17 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Le Bungee Gum de Hisoka a les propriétés du caoutchouc et du chewing-gum à la fois. Sa « Texture surprise » lui permet de reproduire n'importe quelle surface."
+      "explanation": "Le Bungee Gum de Hisoka a les propriétés du caoutchouc et du chewing-gum à la fois. Sa « Texture surprise » lui permet de reproduire n'importe quelle surface.",
+      "en": {
+        "text": "Pixelated 🟦 This chewing gum recalls a character's power. Which one, and what is it called?",
+        "choices": [
+          "Kurapika: \"Emperor Time\"",
+          "Gon: \"Jajanken\"",
+          "Hisoka: \"Bungee Gum\"",
+          "Killua: \"Godspeed\""
+        ],
+        "explanation": "Hisoka's Bungee Gum has the properties of both rubber and gum. His « Texture Surprise » lets him copy any surface."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -349,7 +454,11 @@
       "basePoints": 1000,
       "acceptedAnswers": ["Laugh Tale", "Raftel", "Rough Tell"],
       "typoTolerance": true,
-      "explanation": "Laugh Tale a longtemps été appelée Raftel. Son vrai nom est révélé au chapitre 967 : Roger l'a baptisée ainsi en riant de ce qu'il y a trouvé."
+      "explanation": "Laugh Tale a longtemps été appelée Raftel. Son vrai nom est révélé au chapitre 967 : Roger l'a baptisée ainsi en riant de ce qu'il y a trouvé.",
+      "en": {
+        "text": "Free answer ✍️ What is the name of the last island of the Grand Line, where Gol D. Roger left his treasure?",
+        "explanation": "Laugh Tale was long called Raftel. Its real name is revealed in chapter 967: Roger named it so, laughing at what he found there."
+      }
     },
     {
       "type": "BLUFF",
@@ -358,7 +467,12 @@
       "basePoints": 1000,
       "truth": "L'île de la Baleine",
       "voteTimeSec": 20,
-      "explanation": "Gon a grandi sur l'île de la Baleine avec sa tante Mito et son arrière-grand-mère. Il y revient à la fin de l'arc de l'Élection."
+      "explanation": "Gon a grandi sur l'île de la Baleine avec sa tante Mito et son arrière-grand-mère. Il y revient à la fin de l'arc de l'Élection.",
+      "en": {
+        "text": "Bluff! 🤥 On which island did Gon grow up, raised by his aunt Mito?",
+        "truth": "Whale Island",
+        "explanation": "Gon grew up on Whale Island with his aunt Mito and his great-grandmother. He returns there at the end of the Election arc."
+      }
     },
     {
       "type": "MCQ",
@@ -389,7 +503,11 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Masatoshi Ono, chanteur du groupe de metal Galneryus, chante « departure! » (2011). Hiroshi Kitadani est la voix de « We Are! » dans One Piece."
+      "explanation": "Masatoshi Ono, chanteur du groupe de metal Galneryus, chante « departure! » (2011). Hiroshi Kitadani est la voix de « We Are! » dans One Piece.",
+      "en": {
+        "text": "Listen at the reveal 🎵 Who sings \"departure!\", the Hunter × Hunter (2011) opening?",
+        "explanation": "Masatoshi Ono, singer of the metal band Galneryus, sings « departure! » (2011). Hiroshi Kitadani is the voice of « We Are! » in One Piece."
+      }
     },
     {
       "type": "SLIDER",
@@ -404,7 +522,12 @@
         "margin": 5,
         "unit": "épisodes"
       },
-      "explanation": "148 épisodes, de 2011 à 2014, produits par Madhouse. L'anime s'arrête à la fin de l'arc de l'Élection, là où en était alors le manga."
+      "explanation": "148 épisodes, de 2011 à 2014, produits par Madhouse. L'anime s'arrête à la fin de l'arc de l'Élection, là où en était alors le manga.",
+      "en": {
+        "text": "Slider 📺 How many episodes does the 2011 Hunter × Hunter anime have?",
+        "unit": "episodes",
+        "explanation": "148 episodes, from 2011 to 2014, produced by Madhouse. The anime stops at the end of the Election arc, where the manga was at the time."
+      }
     },
     {
       "type": "PIN",
@@ -417,7 +540,11 @@
         "y": 0.4482,
         "radius": 0.05
       },
-      "explanation": "Togashi est né en 1966 à Shinjō, dans la préfecture de Yamagata, au nord de Honshū. Il est aussi l'auteur de YuYu Hakusho."
+      "explanation": "Togashi est né en 1966 à Shinjō, dans la préfecture de Yamagata, au nord de Honshū. Il est aussi l'auteur de YuYu Hakusho.",
+      "en": {
+        "text": "Pin it on the map 📍 In which city was Yoshihiro Togashi, the author of Hunter × Hunter, born?",
+        "explanation": "Togashi was born in 1966 in Shinjō, in Yamagata Prefecture, in northern Honshū. He also created YuYu Hakusho."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -427,7 +554,11 @@
       "buzzer": true,
       "acceptedAnswers": ["Alluka", "Arluka", "Aruka", "Alluka Zoldyck", "Alluka Zoldik"],
       "typoTolerance": true,
-      "explanation": "Alluka peut exaucer n'importe quel vœu grâce à Nanika, mais chaque demande a un prix terrible. Kirua est le seul à qui Nanika obéit sans contrepartie."
+      "explanation": "Alluka peut exaucer n'importe quel vœu grâce à Nanika, mais chaque demande a un prix terrible. Kirua est le seul à qui Nanika obéit sans contrepartie.",
+      "en": {
+        "text": "Buzzer 🔔 Which member of the Zoldyck family hosts the mysterious creature Nanika?",
+        "explanation": "Alluka can grant any wish thanks to Nanika, but every request comes at a terrible price. Killua is the only one Nanika obeys with nothing in return."
+      }
     },
     {
       "type": "MCQ",
@@ -452,7 +583,17 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Oda a travaillé pour Nobuhiro Watsuki pendant Kenshin le vagabond. Il cite Akira Toriyama comme sa grande influence, mais n'a jamais été son assistant."
+      "explanation": "Oda a travaillé pour Nobuhiro Watsuki pendant Kenshin le vagabond. Il cite Akira Toriyama comme sa grande influence, mais n'a jamais été son assistant.",
+      "en": {
+        "text": "Before One Piece, Eiichirō Oda was the assistant of which manga artist?",
+        "choices": [
+          "Nobuhiro Watsuki (Rurouni Kenshin)",
+          "Akira Toriyama (Dragon Ball)",
+          "Yoshihiro Togashi (YuYu Hakusho)",
+          "Hirohiko Araki (JoJo's Bizarre Adventure)"
+        ],
+        "explanation": "Oda worked for Nobuhiro Watsuki on Rurouni Kenshin. He cites Akira Toriyama as his big influence, but was never his assistant."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -463,7 +604,11 @@
       "imageEffect": "blur",
       "acceptedAnswers": ["Meruem", "Méruem", "Merum"],
       "typoTolerance": true,
-      "explanation": "Son nom, choisi par la Reine, signifie « la lumière qui illumine tout ». Ses parties de gungi contre Komugi, une jeune championne aveugle, le transforment."
+      "explanation": "Son nom, choisi par la Reine, signifie « la lumière qui illumine tout ». Ses parties de gungi contre Komugi, une jeune championne aveugle, le transforment.",
+      "en": {
+        "text": "Blurred 🔍 What is the name of the Chimera Ant King?",
+        "explanation": "His name, chosen by the Queen, means « the light that illuminates all ». His games of gungi against Komugi, a young blind champion, transform him."
+      }
     },
     {
       "type": "DRAW",
@@ -484,7 +629,11 @@
         "Fourmi",
         "Squelette"
       ],
-      "explanation": "L'escargophone (den den mushi) sert de téléphone dans One Piece. Les cartes à jouer sont l'arme favorite de Hisoka."
+      "explanation": "L'escargophone (den den mushi) sert de téléphone dans One Piece. Les cartes à jouer sont l'arme favorite de Hisoka.",
+      "en": {
+        "text": "Draw it ✏️ An object from One Piece or Hunter × Hunter!",
+        "explanation": "The Den Den Mushi (transponder snail) is the phone in One Piece. Playing cards are Hisoka's favourite weapon."
+      }
     },
     {
       "type": "ORDER",
@@ -499,7 +648,19 @@
         "L'île des Hommes-Poissons",
         "Dressrosa"
       ],
-      "explanation": "Alabasta (arc de Crocodile), Skypiea (île céleste), Water Seven, Thriller Bark (Gecko Moria), l'île des Hommes-Poissons après l'ellipse de deux ans, puis Dressrosa (Doflamingo)."
+      "explanation": "Alabasta (arc de Crocodile), Skypiea (île céleste), Water Seven, Thriller Bark (Gecko Moria), l'île des Hommes-Poissons après l'ellipse de deux ans, puis Dressrosa (Doflamingo).",
+      "en": {
+        "text": "Final 🏁 Put these islands in the order Luffy's crew visits them.",
+        "items": [
+          "Alabasta",
+          "Skypiea",
+          "Water 7",
+          "Thriller Bark",
+          "Fish-Man Island",
+          "Dressrosa"
+        ],
+        "explanation": "Alabasta (Crocodile arc), Skypiea (sky island), Water 7, Thriller Bark (Gecko Moria), Fish-Man Island after the two-year timeskip, then Dressrosa (Doflamingo)."
+      }
     }
   ]
 }

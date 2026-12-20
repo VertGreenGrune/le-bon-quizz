@@ -1,5 +1,6 @@
 {
   "title": "Culture générale française — niveau difficile",
+  "titleEn": "French general knowledge — hard level",
   "description": "25 questions pour briller en société : histoire, géographie, littérature, arts, sciences et institutions françaises. Choix multiples, réponses libres, curseurs, ordres et deux « Mytho ! ».",
   "questions": [
     {
@@ -25,7 +26,12 @@
           "text": "Charles IX",
           "isCorrect": false
         }
-      ]
+      ],
+      "en": {
+        "text": "Which king signed the Ordinance of Villers-Cotterêts (1539), making French mandatory in official documents?",
+        "choices": ["Henry II", "Louis XII", "Francis I", "Charles IX"],
+        "explanation": "Francis I, in August 1539. It's the oldest law still in force in France: its articles on the French language have never been repealed."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -34,7 +40,11 @@
       "basePoints": 1000,
       "explanation": "Le puy de Sancy (1 886 m), dans le massif des monts Dore, en Auvergne. Il dépasse le plomb du Cantal (1 855 m) et le puy de Dôme (1 465 m).",
       "acceptedAnswers": ["Puy de Sancy", "Sancy", "Le Sancy"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "What is the highest point of the Massif Central?",
+        "explanation": "The Puy de Sancy (1,886 m), in the Monts Dore, in Auvergne. It beats the Plomb du Cantal (1,855 m) and the Puy de Dôme (1,465 m)."
+      }
     },
     {
       "type": "SLIDER",
@@ -48,6 +58,10 @@
         "step": 1,
         "correct": 1848,
         "margin": 2
+      },
+      "en": {
+        "text": "In which year was slavery finally abolished in France?",
+        "explanation": "In 1848, by the decree of 27 April championed by Victor Schœlcher. A first abolition, voted in 1794, had been cancelled by Bonaparte in 1802."
       }
     },
     {
@@ -73,7 +87,11 @@
           "text": "Rétif de la Bretonne",
           "isCorrect": false
         }
-      ]
+      ],
+      "en": {
+        "text": "Who wrote Dangerous Liaisons (1782)?",
+        "explanation": "Pierre Choderlos de Laclos, an artillery officer. This novel in letters tells the schemes of the Marquise de Merteuil and the Vicomte de Valmont."
+      }
     },
     {
       "type": "ORDER",
@@ -87,7 +105,18 @@
         "Monarchie de Juillet",
         "Deuxième République",
         "Second Empire"
-      ]
+      ],
+      "en": {
+        "text": "Put these regimes in chronological order, oldest first.",
+        "items": [
+          "First Empire",
+          "Bourbon Restoration",
+          "July Monarchy",
+          "Second Republic",
+          "Second Empire"
+        ],
+        "explanation": "First Empire (1804), Restoration (1814-1815), July Monarchy (1830), Second Republic (1848), Second Empire (1852)."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -104,7 +133,12 @@
           "text": "Faux",
           "isCorrect": true
         }
-      ]
+      ],
+      "en": {
+        "text": "True or false: La Marseillaise was composed in Marseille.",
+        "choices": ["True", "False"],
+        "explanation": "False! Rouget de Lisle wrote it in Strasbourg in April 1792, as the « War Song for the Army of the Rhine ». It's named after the volunteers from Marseille who sang it as they marched to Paris."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -113,7 +147,12 @@
       "basePoints": 1000,
       "explanation": "La Loire, environ 1 000 km, du mont Gerbier-de-Jonc (Ardèche) à l'estuaire de Saint-Nazaire. Le Rhin et le Rhône sont plus longs mais prennent leur source en Suisse.",
       "acceptedAnswers": ["Loire", "La Loire"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "What is the longest river flowing entirely within France?",
+        "acceptedAnswers": ["The Loire", "Loire River"],
+        "explanation": "The Loire, about 1,000 km, from Mont Gerbier-de-Jonc (Ardèche) to the estuary at Saint-Nazaire. The Rhine and the Rhône are longer but rise in Switzerland."
+      }
     },
     {
       "type": "MCQ",
@@ -138,7 +177,11 @@
           "text": "Patrick Modiano",
           "isCorrect": true
         }
-      ]
+      ],
+      "en": {
+        "text": "Who was awarded the Nobel Prize in Literature? Tick every right answer.",
+        "explanation": "Camus (1957), Sartre (1964, who turned it down) and Modiano (2014). Proust died in 1922 without it; he had won the Prix Goncourt in 1919."
+      }
     },
     {
       "type": "SLIDER",
@@ -153,6 +196,11 @@
         "correct": 101,
         "margin": 0,
         "unit": "dép."
+      },
+      "en": {
+        "text": "How many departments does France have (mainland and overseas)?",
+        "unit": "depts",
+        "explanation": "101: 96 on the mainland and 5 overseas (Guadeloupe, Martinique, French Guiana, Réunion, Mayotte)."
       }
     },
     {
@@ -162,7 +210,11 @@
       "voteTimeSec": 20,
       "basePoints": 1000,
       "explanation": "Jean-Baptiste Poquelin, fils d'un tapissier du roi. Il prend le nom de scène « Molière » vers 1644, sans jamais expliquer pourquoi.",
-      "truth": "Jean-Baptiste"
+      "truth": "Jean-Baptiste",
+      "en": {
+        "text": "Bluff! 🤥 What was Molière's real first name?",
+        "explanation": "Jean-Baptiste Poquelin, son of a royal upholsterer. He took the stage name « Molière » around 1644, without ever explaining why."
+      }
     },
     {
       "type": "MCQ",
@@ -187,7 +239,11 @@
           "text": "Théodore Géricault",
           "isCorrect": true
         }
-      ]
+      ],
+      "en": {
+        "text": "Who painted The Raft of the Medusa (1819)?",
+        "explanation": "Théodore Géricault. The painting, in the Louvre, shows the survivors of the wreck of the frigate Méduse (1816), a political scandal under the Restoration."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -196,7 +252,12 @@
       "basePoints": 1000,
       "explanation": "Le cardinal de Richelieu, principal ministre de Louis XIII. Les lettres patentes de 1635 lui donnent pour mission de fixer la langue française.",
       "acceptedAnswers": ["Richelieu", "Cardinal de Richelieu", "Le cardinal de Richelieu"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "Who founded the Académie française in 1635?",
+        "acceptedAnswers": ["Cardinal Richelieu"],
+        "explanation": "Cardinal Richelieu, Louis XIII's chief minister. The letters patent of 1635 gave it the task of setting the rules of the French language."
+      }
     },
     {
       "type": "SLIDER",
@@ -211,6 +272,11 @@
         "correct": 40,
         "margin": 0,
         "unit": "membres"
+      },
+      "en": {
+        "text": "How many members (\"immortals\") does the Académie française have?",
+        "unit": "members",
+        "explanation": "40 numbered seats. They're called « immortals » because of the motto « À l'immortalité » engraved on the seal given by Richelieu."
       }
     },
     {
@@ -236,7 +302,11 @@
           "text": "Paul Langevin",
           "isCorrect": false
         }
-      ]
+      ],
+      "en": {
+        "text": "Which French physicist discovered radioactivity in 1896?",
+        "explanation": "Henri Becquerel, with uranium salts. He shared the 1903 Nobel Prize in Physics with Pierre and Marie Curie."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -253,7 +323,12 @@
           "text": "Faux",
           "isCorrect": false
         }
-      ]
+      ],
+      "en": {
+        "text": "True or false: Mont-Saint-Michel is in Normandy.",
+        "choices": ["True", "False"],
+        "explanation": "True: it's in the Manche department. The Couesnon river, which marks the border with Brittany, flows into the bay right next to it — hence the old quarrel between Bretons and Normans."
+      }
     },
     {
       "type": "ORDER",
@@ -267,7 +342,18 @@
         "Opéra Garnier",
         "Tour Eiffel",
         "Centre Pompidou"
-      ]
+      ],
+      "en": {
+        "text": "Put these Paris monuments in order of completion, oldest first.",
+        "items": [
+          "Notre-Dame Cathedral",
+          "Arc de Triomphe",
+          "Opéra Garnier",
+          "Eiffel Tower",
+          "Centre Pompidou"
+        ],
+        "explanation": "Notre-Dame (14th century), the Arc de Triomphe (1836), the Opéra Garnier (1875), the Eiffel Tower (1889), the Centre Pompidou (1977)."
+      }
     },
     {
       "type": "BLUFF",
@@ -276,7 +362,12 @@
       "voteTimeSec": 20,
       "basePoints": 1000,
       "explanation": "Préfet : en 1940 il était préfet d'Eure-et-Loir, le plus jeune de France lors de sa première nomination (1937, Aveyron). Il dessinait aussi sous le pseudonyme de Romanin.",
-      "truth": "Préfet"
+      "truth": "Préfet",
+      "en": {
+        "text": "Bluff! 🤥 Before joining the Resistance, what was Jean Moulin's job?",
+        "truth": "Prefect",
+        "explanation": "Prefect: in 1940 he was prefect of Eure-et-Loir, the youngest in France when first appointed (1937, Aveyron). He also drew under the pen name Romanin."
+      }
     },
     {
       "type": "MCQ",
@@ -301,7 +392,17 @@
           "text": "Liberté, Égalité, Fraternité",
           "isCorrect": false
         }
-      ]
+      ],
+      "en": {
+        "text": "What is the motto of the city of Paris?",
+        "choices": [
+          "Nec pluribus impar",
+          "Montjoie Saint-Denis",
+          "Fluctuat nec mergitur",
+          "Liberty, Equality, Fraternity"
+        ],
+        "explanation": "« Fluctuat nec mergitur »: tossed by the waves but never sunk. It comes from the powerful guild of water merchants; « Nec pluribus impar » was Louis XIV's."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -310,7 +411,11 @@
       "basePoints": 1000,
       "explanation": "Maurice Ravel, pour la danseuse Ida Rubinstein. Le même thème est répété en crescendo pendant environ un quart d'heure.",
       "acceptedAnswers": ["Maurice Ravel", "Ravel"],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "Which French composer wrote the Boléro (1928)?",
+        "explanation": "Maurice Ravel, for the dancer Ida Rubinstein. The same theme is repeated in a crescendo for about a quarter of an hour."
+      }
     },
     {
       "type": "SLIDER",
@@ -325,6 +430,11 @@
         "correct": 8,
         "margin": 0,
         "unit": "pays"
+      },
+      "en": {
+        "text": "With how many countries does mainland France share a land border?",
+        "unit": "countries",
+        "explanation": "8: Belgium, Luxembourg, Germany, Switzerland, Italy, Monaco, Andorra and Spain. Counting overseas, add Brazil, Suriname and the Netherlands (Saint Martin)."
       }
     },
     {
@@ -350,7 +460,12 @@
           "text": "Louis XV",
           "isCorrect": true
         }
-      ]
+      ],
+      "en": {
+        "text": "Which French king was nicknamed \"the Beloved\"?",
+        "choices": ["Louis XIV", "Henry IV", "Louis XII", "Louis XV"],
+        "explanation": "Louis XV, nicknamed so in 1744 when the kingdom prayed for his recovery in Metz. Louis XII was « the Father of the People », and Louis XIV « the Sun King »."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -363,7 +478,12 @@
         "La Légion d'honneur",
         "Ordre de la Légion d'honneur"
       ],
-      "typoTolerance": true
+      "typoTolerance": true,
+      "en": {
+        "text": "Which honour did Napoleon Bonaparte create in 1802?",
+        "acceptedAnswers": ["Legion of Honour", "Legion of Honor", "The Legion of Honour"],
+        "explanation": "The Legion of Honour, created on 19 May 1802 by the First Consul. It's still France's highest distinction."
+      }
     },
     {
       "type": "MCQ",
@@ -388,7 +508,11 @@
           "text": "22",
           "isCorrect": false
         }
-      ]
+      ],
+      "en": {
+        "text": "Since the 2016 reform, how many regions does mainland France have?",
+        "explanation": "13 mainland regions (including Corsica), against 22 before 2016. With the 5 overseas regions, France has 18 in total."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -405,7 +529,12 @@
           "text": "Faux",
           "isCorrect": true
         }
-      ]
+      ],
+      "en": {
+        "text": "True or false: Corsica became French after the 1789 Revolution.",
+        "choices": ["True", "False"],
+        "explanation": "False: Genoa ceded Corsica to France by the Treaty of Versailles in 1768. So Napoleon, born in Ajaccio in 1769, was born French, by a year."
+      }
     },
     {
       "type": "MCQ",
@@ -430,7 +559,11 @@
           "text": "Hélène Carrère d'Encausse",
           "isCorrect": false
         }
-      ]
+      ],
+      "en": {
+        "text": "Final 🏆 Who was the first woman elected to the Académie française, in 1980?",
+        "explanation": "Marguerite Yourcenar, author of Memoirs of Hadrian. Then came Jacqueline de Romilly (1988), Hélène Carrère d'Encausse (1990) and Simone Veil (2008)."
+      }
     }
   ]
 }

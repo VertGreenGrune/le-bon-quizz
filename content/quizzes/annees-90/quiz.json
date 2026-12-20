@@ -1,5 +1,6 @@
 {
   "title": "Les années 90 : Tamagotchi, Game Boy et Mondial 98",
+  "titleEn": "The 90s: Tamagotchi, Game Boy and the 1998 World Cup",
   "description": "20 questions de nostalgie : la Coupe du monde 98, les boys bands, les séries cultes, les consoles et les jouets des années 90. Avec un « Associer », deux « Mytho ! » et un « Dessine-moi ».",
   "theme": "retro",
   "questions": [
@@ -22,7 +23,12 @@
           "text": "Je n'étais pas né(e)"
         }
       ],
-      "explanation": "La Game Boy (1989) s'est vendue à plus de 118 millions d'exemplaires avec la Game Boy Color, beaucoup grâce à Tetris et Pokémon."
+      "explanation": "La Game Boy (1989) s'est vendue à plus de 118 millions d'exemplaires avec la Game Boy Color, beaucoup grâce à Tetris et Pokémon.",
+      "en": {
+        "text": "Poll 🎮 Your 90s were more…",
+        "choices": ["Tamagotchi", "Game Boy", "Pogs", "I wasn't born yet"],
+        "explanation": "The Game Boy (1989) sold over 118 million units with the Game Boy Color, largely thanks to Tetris and Pokémon."
+      }
     },
     {
       "type": "MCQ",
@@ -47,7 +53,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Le Brésil de Ronaldo, le 12 juillet 1998 au Stade de France. La Croatie avait été battue en demi-finale grâce aux deux seuls buts de Lilian Thuram en équipe de France."
+      "explanation": "Le Brésil de Ronaldo, le 12 juillet 1998 au Stade de France. La Croatie avait été battue en demi-finale grâce aux deux seuls buts de Lilian Thuram en équipe de France.",
+      "en": {
+        "text": "World Cup 98 ⚽ Which team did France beat in the final (3-0)?",
+        "choices": ["Croatia", "Italy", "Brazil", "Germany"],
+        "explanation": "Ronaldo's Brazil, on 12 July 1998 at the Stade de France. Croatia had been beaten in the semi-final thanks to Lilian Thuram's only two goals for France."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -56,7 +67,11 @@
       "basePoints": 1000,
       "acceptedAnswers": ["Tamagotchi", "Tamagoshi", "Tamagochi"],
       "typoTolerance": true,
-      "explanation": "Le Tamagotchi de Bandai, sorti en 1996 au Japon. Son nom mélange « tamago » (œuf) et « watch » (montre). Interdit dans beaucoup d'écoles !"
+      "explanation": "Le Tamagotchi de Bandai, sorti en 1996 au Japon. Son nom mélange « tamago » (œuf) et « watch » (montre). Interdit dans beaucoup d'écoles !",
+      "en": {
+        "text": "Which egg-shaped Japanese virtual pet did you have to feed and care for in 1996-1997?",
+        "explanation": "Bandai's Tamagotchi, released in Japan in 1996. Its name mixes « tamago » (egg) and « watch ». Banned in many schools!"
+      }
     },
     {
       "type": "SLIDER",
@@ -70,7 +85,11 @@
         "correct": 1997,
         "margin": 0
       },
-      "explanation": "En décembre 1997 aux États-Unis, en janvier 1998 en France. Il a fait près de 22 millions d'entrées en France, le record absolu."
+      "explanation": "En décembre 1997 aux États-Unis, en janvier 1998 en France. Il a fait près de 22 millions d'entrées en France, le record absolu.",
+      "en": {
+        "text": "In which year was the film Titanic released?",
+        "explanation": "In December 1997 in the US, January 1998 in France. It sold nearly 22 million tickets in France, the all-time record."
+      }
     },
     {
       "type": "MATCH",
@@ -119,7 +138,28 @@
           }
         }
       ],
-      "explanation": "La coupe de Rachel, « La vérité est ailleurs », la danse de Carlton sur Tom Jones, et Hélène, Nicolas, Cri-Cri et José à la cafétéria de la fac."
+      "explanation": "La coupe de Rachel, « La vérité est ailleurs », la danse de Carlton sur Tom Jones, et Hélène, Nicolas, Cri-Cri et José à la cafétéria de la fac.",
+      "en": {
+        "text": "Match 📺 Link each 90s series to one of its characters.",
+        "explanation": "Rachel's haircut, \"The truth is out there\", Carlton dancing to Tom Jones, and Hélène, Nicolas, Cri-Cri and José in the college cafeteria.",
+        "pairs": [
+          {
+            "left": "Friends"
+          },
+          {
+            "left": "The X-Files"
+          },
+          {
+            "left": "The Fresh Prince of Bel-Air"
+          },
+          {
+            "left": "Saved by the Bell"
+          },
+          {
+            "left": "Hélène et les Garçons"
+          }
+        ]
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -136,7 +176,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Vrai : en 1997 au Royaume-Uni et en 1998 en France, sous le titre Harry Potter à l'école des sorciers. Il avait été refusé par une douzaine d'éditeurs."
+      "explanation": "Vrai : en 1997 au Royaume-Uni et en 1998 en France, sous le titre Harry Potter à l'école des sorciers. Il avait été refusé par une douzaine d'éditeurs.",
+      "en": {
+        "text": "True or false: the first Harry Potter book came out in the 90s.",
+        "choices": ["True", "False"],
+        "explanation": "True: in 1997 in the UK and 1998 in France. It had been turned down by a dozen publishers."
+      }
     },
     {
       "type": "BLUFF",
@@ -145,7 +190,11 @@
       "basePoints": 1000,
       "truth": "Footix",
       "voteTimeSec": 20,
-      "explanation": "Footix, le coq bleu à crête rouge. Son nom est devenu un surnom moqueur pour les supporters qui ne suivent le foot que pendant les grandes compétitions."
+      "explanation": "Footix, le coq bleu à crête rouge. Son nom est devenu un surnom moqueur pour les supporters qui ne suivent le foot que pendant les grandes compétitions.",
+      "en": {
+        "text": "Bluff! 🤥 What was the name of the 1998 World Cup mascot (a rooster)?",
+        "explanation": "Footix, the blue rooster with a red comb. In France its name became a mocking nickname for fans who only watch football during big tournaments."
+      }
     },
     {
       "type": "MCQ",
@@ -170,7 +219,11 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Les Spice Girls : Scary, Sporty, Baby, Ginger et Posh. « Wannabe » a été n°1 dans plus de 30 pays."
+      "explanation": "Les Spice Girls : Scary, Sporty, Baby, Ginger et Posh. « Wannabe » a été n°1 dans plus de 30 pays.",
+      "en": {
+        "text": "Which group sang \"Wannabe\" (1996)?",
+        "explanation": "The Spice Girls: Scary, Sporty, Baby, Ginger and Posh. \"Wannabe\" was number 1 in more than 30 countries."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -180,7 +233,11 @@
       "acceptedAnswers": ["PlayStation", "Playstation", "PS1", "PlayStation 1", "PS One"],
       "typoTolerance": true,
       "buzzer": true,
-      "explanation": "La PlayStation. Le projet est né d'un partenariat raté entre Sony et Nintendo pour un lecteur de CD sur Super Nintendo."
+      "explanation": "La PlayStation. Le projet est né d'un partenariat raté entre Sony et Nintendo pour un lecteur de CD sur Super Nintendo.",
+      "en": {
+        "text": "Buzzer 🔔 Which Sony console came out in Japan in late 1994, then in Europe in 1995?",
+        "explanation": "The PlayStation. The project was born from a failed partnership between Sony and Nintendo for a CD drive on the Super Nintendo."
+      }
     },
     {
       "type": "ORDER",
@@ -193,7 +250,17 @@
         "Sortie du Tamagotchi au Japon",
         "Victoire des Bleus au Mondial"
       ],
-      "explanation": "Avril 1992 (aujourd'hui Disneyland Paris), mai 1994, novembre 1996, juillet 1998."
+      "explanation": "Avril 1992 (aujourd'hui Disneyland Paris), mai 1994, novembre 1996, juillet 1998.",
+      "en": {
+        "text": "Put these 90s events in order.",
+        "items": [
+          "Euro Disney opens",
+          "Channel Tunnel opens",
+          "Tamagotchi released in Japan",
+          "France wins the World Cup"
+        ],
+        "explanation": "April 1992 (now Disneyland Paris), May 1994, November 1996, July 1998."
+      }
     },
     {
       "type": "MCQ",
@@ -218,7 +285,12 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Le Roi lion, avec « Hakuna Matata » et « L'Histoire de la vie ». En VF, c'est Jean Reno qui double Mufasa."
+      "explanation": "Le Roi lion, avec « Hakuna Matata » et « L'Histoire de la vie ». En VF, c'est Jean Reno qui double Mufasa.",
+      "en": {
+        "text": "Which 1994 Disney film tells the story of the lion cub Simba?",
+        "choices": ["The Jungle Book", "Tarzan", "Bambi", "The Lion King"],
+        "explanation": "The Lion King, with \"Hakuna Matata\" and \"Circle of Life\". In the French dub, Jean Reno voices Mufasa."
+      }
     },
     {
       "type": "WHO_OF_US",
@@ -226,7 +298,11 @@
       "timeLimitSec": 20,
       "basePoints": 0,
       "majorityBonus": true,
-      "explanation": "Les Pogs, ces petits disques en carton qu'on retournait avec un « kini », ont envahi les cours de récré vers 1995… avant d'être interdits dans beaucoup d'écoles."
+      "explanation": "Les Pogs, ces petits disques en carton qu'on retournait avec un « kini », ont envahi les cours de récré vers 1995… avant d'être interdits dans beaucoup d'écoles.",
+      "en": {
+        "text": "Who of us? 🥏 Who still has a collection of Pogs hidden somewhere?",
+        "explanation": "Pogs, those little cardboard discs you flipped with a slammer, took over playgrounds around 1995… before being banned in many schools."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -243,7 +319,12 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Faux : l'euro existe depuis 1999 pour les banques et les marchés, mais les pièces et les billets n'arrivent que le 1er janvier 2002."
+      "explanation": "Faux : l'euro existe depuis 1999 pour les banques et les marchés, mais les pièces et les billets n'arrivent que le 1er janvier 2002.",
+      "en": {
+        "text": "True or false: euro coins and notes arrived in our pockets in 1999.",
+        "choices": ["True", "False"],
+        "explanation": "False: the euro has existed since 1999 for banks and markets, but coins and notes only arrived on 1 January 2002."
+      }
     },
     {
       "type": "SLIDER",
@@ -258,7 +339,11 @@
         "margin": 0,
         "unit": "Pokémon"
       },
-      "explanation": "151, de Bulbizarre à Mew, que l'on ne pouvait pas attraper normalement dans le jeu."
+      "explanation": "151, de Bulbizarre à Mew, que l'on ne pouvait pas attraper normalement dans le jeu.",
+      "en": {
+        "text": "Pokémon Red and Blue 🎒 How many Pokémon are there in the very first generation?",
+        "explanation": "151, from Bulbasaur to Mew, which couldn't normally be caught in the game."
+      }
     },
     {
       "type": "MCQ",
@@ -283,7 +368,11 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Céline Dion. La chanson a reçu l'Oscar de la meilleure chanson originale en 1998."
+      "explanation": "Céline Dion. La chanson a reçu l'Oscar de la meilleure chanson originale en 1998.",
+      "en": {
+        "text": "Which Quebec singer performs \"My Heart Will Go On\", the Titanic song?",
+        "explanation": "Céline Dion. The song won the Oscar for Best Original Song in 1998."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -292,7 +381,11 @@
       "basePoints": 1000,
       "acceptedAnswers": ["2Be3", "2 Be 3", "Two Be Three"],
       "typoTolerance": true,
-      "explanation": "2Be3 (Filip, Adel et Frank), le boys band français le plus populaire des années 90. Leurs fans les attendaient par milliers à chaque concert."
+      "explanation": "2Be3 (Filip, Adel et Frank), le boys band français le plus populaire des années 90. Leurs fans les attendaient par milliers à chaque concert.",
+      "en": {
+        "text": "Which French boy band sang \"Partir un jour\" (1996)?",
+        "explanation": "2Be3 (Filip, Adel and Frank), the most popular French boy band of the 90s. Thousands of fans waited for them at every concert."
+      }
     },
     {
       "type": "DRAW",
@@ -310,7 +403,10 @@
         "dinosaure",
         "CD",
         "bob"
-      ]
+      ],
+      "en": {
+        "text": "Draw it ✏️ A 90s object (make them guess!)"
+      }
     },
     {
       "type": "MCQ",
@@ -335,7 +431,11 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Nokia, à partir de 1997. Le Nokia 3310 (2000) l'a rendu encore plus célèbre, avec sa batterie qui tenait une semaine."
+      "explanation": "Nokia, à partir de 1997. Le Nokia 3310 (2000) l'a rendu encore plus célèbre, avec sa batterie qui tenait une semaine.",
+      "en": {
+        "text": "On which brand of mobile phone did we play the famous snake game, Snake?",
+        "explanation": "Nokia, from 1997. The Nokia 3310 (2000) made it even more famous, with a battery that lasted a week."
+      }
     },
     {
       "type": "BLUFF",
@@ -344,7 +444,11 @@
       "basePoints": 1000,
       "truth": "Geoffrey",
       "voteTimeSec": 20,
-      "explanation": "Geoffrey, le majordome pince-sans-rire qui ne supporte pas Will. La série a lancé la carrière d'acteur de Will Smith en 1990."
+      "explanation": "Geoffrey, le majordome pince-sans-rire qui ne supporte pas Will. La série a lancé la carrière d'acteur de Will Smith en 1990.",
+      "en": {
+        "text": "Bluff! 🤥 The Fresh Prince of Bel-Air: what is the name of the Banks family's British butler?",
+        "explanation": "Geoffrey, the deadpan butler who can't stand Will. The series launched Will Smith's acting career in 1990."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -353,7 +457,11 @@
       "basePoints": 2000,
       "acceptedAnswers": ["Zinédine Zidane", "Zidane", "Zizou"],
       "typoTolerance": true,
-      "explanation": "Zinédine Zidane, sur deux corners. Le soir même, son visage était projeté sur l'Arc de triomphe : « Zidane président ! »."
+      "explanation": "Zinédine Zidane, sur deux corners. Le soir même, son visage était projeté sur l'Arc de triomphe : « Zidane président ! ».",
+      "en": {
+        "text": "Final 🏆 Which player scored two headers in the 1998 World Cup final?",
+        "explanation": "Zinédine Zidane, from two corners. That same evening his face was projected on the Arc de Triomphe: « Zidane président ! »."
+      }
     }
   ]
 }

@@ -1,5 +1,6 @@
 {
   "title": "Tour de France gourmand",
+  "titleEn": "A gourmet tour of France",
   "description": "20 questions pour les gourmands : fromages, spécialités régionales, pâtisseries, vins et grands chefs. Avec un « Associer » des spécialités et de leur ville, deux « Mytho ! » et un « Dessine-moi ».",
   "questions": [
     {
@@ -18,7 +19,12 @@
           "text": "Peu importe, tant que j'en mange"
         }
       ],
-      "explanation": "« Chocolatine » se dit surtout dans le Sud-Ouest et au Québec, « pain au chocolat » presque partout ailleurs. Des députés ont même déposé un amendement en 2018 pour faire reconnaître le mot « chocolatine » !"
+      "explanation": "« Chocolatine » se dit surtout dans le Sud-Ouest et au Québec, « pain au chocolat » presque partout ailleurs. Des députés ont même déposé un amendement en 2018 pour faire reconnaître le mot « chocolatine » !",
+      "en": {
+        "text": "Poll 🥐 The debate that splits France: you say…",
+        "choices": ["Pain au chocolat", "Chocolatine", "Who cares, as long as I get one"],
+        "explanation": "« Chocolatine » is mostly said in the South-West and Quebec, « pain au chocolat » almost everywhere else. MPs even tabled an amendment in 2018 to have « chocolatine » recognised!"
+      }
     },
     {
       "type": "MCQ",
@@ -43,7 +49,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "La Bretagne, et plus précisément Douarnenez, vers 1860. Son nom veut dire « gâteau au beurre » en breton : il y a presque autant de beurre que de pâte."
+      "explanation": "La Bretagne, et plus précisément Douarnenez, vers 1860. Son nom veut dire « gâteau au beurre » en breton : il y a presque autant de beurre que de pâte.",
+      "en": {
+        "text": "Kouign-amann, that very buttery cake, is a speciality of which region?",
+        "choices": ["Normandy", "Alsace", "Brittany", "The Basque Country"],
+        "explanation": "Brittany, more precisely Douarnenez, around 1860. Its name means « butter cake » in Breton: there's almost as much butter as dough."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -52,7 +63,11 @@
       "basePoints": 1000,
       "acceptedAnswers": ["Brie de Meaux", "Brie", "Le brie"],
       "typoTolerance": true,
-      "explanation": "Le brie de Meaux. Selon la légende, il fut sacré « roi des fromages » au congrès de Vienne en 1815, lors d'un concours proposé par Talleyrand."
+      "explanation": "Le brie de Meaux. Selon la légende, il fut sacré « roi des fromages » au congrès de Vienne en 1815, lors d'un concours proposé par Talleyrand.",
+      "en": {
+        "text": "Which cheese is nicknamed \"the king of cheeses and the cheese of kings\"?",
+        "explanation": "Brie de Meaux. Legend has it that it was crowned « king of cheeses » at the Congress of Vienna in 1815, in a contest suggested by Talleyrand."
+      }
     },
     {
       "type": "SLIDER",
@@ -66,7 +81,11 @@
         "correct": 2022,
         "margin": 1
       },
-      "explanation": "En novembre 2022 : les « savoir-faire artisanaux et la culture de la baguette de pain ». La baguette ne contient que farine, eau, sel et levure."
+      "explanation": "En novembre 2022 : les « savoir-faire artisanaux et la culture de la baguette de pain ». La baguette ne contient que farine, eau, sel et levure.",
+      "en": {
+        "text": "In which year was the craft of the baguette added to UNESCO's intangible heritage list?",
+        "explanation": "In November 2022: the « artisanal know-how and culture of baguette bread ». A baguette contains only flour, water, salt and yeast."
+      }
     },
     {
       "type": "MATCH",
@@ -123,7 +142,31 @@
           }
         }
       ],
-      "explanation": "Les bêtises de Cambrai seraient nées d'une erreur d'un apprenti confiseur. Et les canelés de Bordeaux utiliseraient les jaunes d'œufs laissés par le collage du vin, qui n'emploie que les blancs."
+      "explanation": "Les bêtises de Cambrai seraient nées d'une erreur d'un apprenti confiseur. Et les canelés de Bordeaux utiliseraient les jaunes d'œufs laissés par le collage du vin, qui n'emploie que les blancs.",
+      "en": {
+        "text": "Match 🗺️ Link each sweet treat to its town.",
+        "explanation": "Cambrai's bêtises were supposedly born from an apprentice confectioner's mistake. And Bordeaux's canelés are said to use the yolks left over from fining wine, which only uses the whites.",
+        "pairs": [
+          {
+            "left": "Calissons"
+          },
+          {
+            "left": "Bêtises (mint sweets)"
+          },
+          {
+            "left": "Nougat"
+          },
+          {
+            "left": "Canelés"
+          },
+          {
+            "left": "Mustard"
+          },
+          {
+            "left": "Pink praline tart"
+          }
+        ]
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -140,7 +183,12 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Faux : il descend du kipferl autrichien. On l'attribue à August Zang, un Viennois qui ouvre une boulangerie à Paris vers 1838 ; d'où le nom de « viennoiseries »."
+      "explanation": "Faux : il descend du kipferl autrichien. On l'attribue à August Zang, un Viennois qui ouvre une boulangerie à Paris vers 1838 ; d'où le nom de « viennoiseries ».",
+      "en": {
+        "text": "True or false: the croissant was invented in France.",
+        "choices": ["True", "False"],
+        "explanation": "False: it descends from the Austrian kipferl. It's credited to August Zang, a Viennese man who opened a bakery in Paris around 1838 — hence the name « viennoiseries »."
+      }
     },
     {
       "type": "BLUFF",
@@ -149,7 +197,12 @@
       "basePoints": 1000,
       "truth": "La rascasse",
       "voteTimeSec": 20,
-      "explanation": "La rascasse ! La charte de la bouillabaisse marseillaise (1980) liste les poissons de roche autorisés ; on la sert avec une rouille et des croûtons frottés à l'ail."
+      "explanation": "La rascasse ! La charte de la bouillabaisse marseillaise (1980) liste les poissons de roche autorisés ; on la sert avec une rouille et des croûtons frottés à l'ail.",
+      "en": {
+        "text": "Bluff! 🤥 Which fish is essential in a real Marseille bouillabaisse?",
+        "truth": "Scorpionfish",
+        "explanation": "Scorpionfish (rascasse)! The Marseille bouillabaisse charter (1980) lists the rockfish allowed; it's served with rouille and garlic-rubbed croutons."
+      }
     },
     {
       "type": "MCQ",
@@ -174,7 +227,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Le roquefort, au lait cru de brebis, affiné dans les caves naturelles de Roquefort-sur-Soulzon. C'est la première AOC fromagère, en 1925."
+      "explanation": "Le roquefort, au lait cru de brebis, affiné dans les caves naturelles de Roquefort-sur-Soulzon. C'est la première AOC fromagère, en 1925.",
+      "en": {
+        "text": "Which of these cheeses is NOT made with cow's milk?",
+        "choices": ["Roquefort", "Comté", "Reblochon", "Munster"],
+        "explanation": "Roquefort, made from raw sheep's milk, aged in the natural caves of Roquefort-sur-Soulzon. It was the first cheese AOC, in 1925."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -184,7 +242,11 @@
       "acceptedAnswers": ["Kir", "Le kir", "Un kir"],
       "typoTolerance": true,
       "buzzer": true,
-      "explanation": "Le kir, du nom du chanoine Félix Kir, maire de Dijon, qui le servait à ses invités. Avec du champagne, c'est un kir royal."
+      "explanation": "Le kir, du nom du chanoine Félix Kir, maire de Dijon, qui le servait à ses invités. Avec du champagne, c'est un kir royal.",
+      "en": {
+        "text": "Buzzer 🔔 Which aperitif mixes blackcurrant liqueur and white wine?",
+        "explanation": "Kir, named after Canon Félix Kir, mayor of Dijon, who served it to his guests. With champagne, it's a kir royal."
+      }
     },
     {
       "type": "ORDER",
@@ -192,7 +254,12 @@
       "timeLimitSec": 40,
       "basePoints": 1000,
       "items": ["Apéritif", "Entrée", "Plat", "Fromage", "Dessert"],
-      "explanation": "En France, le fromage arrive avant le dessert ! Le « repas gastronomique des Français » est inscrit au patrimoine immatériel de l'UNESCO depuis 2010."
+      "explanation": "En France, le fromage arrive avant le dessert ! Le « repas gastronomique des Français » est inscrit au patrimoine immatériel de l'UNESCO depuis 2010.",
+      "en": {
+        "text": "Put this French meal in order, from start to finish.",
+        "items": ["Aperitif", "Starter", "Main course", "Cheese", "Dessert"],
+        "explanation": "In France, cheese comes before dessert! The « gastronomic meal of the French » has been on UNESCO's intangible heritage list since 2010."
+      }
     },
     {
       "type": "MCQ",
@@ -217,7 +284,17 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Une tarte aux pommes cuite à l'envers, pâte par-dessus, puis retournée. On l'attribue aux sœurs Tatin, qui tenaient un hôtel à Lamotte-Beuvron (Loir-et-Cher)."
+      "explanation": "Une tarte aux pommes cuite à l'envers, pâte par-dessus, puis retournée. On l'attribue aux sœurs Tatin, qui tenaient un hôtel à Lamotte-Beuvron (Loir-et-Cher).",
+      "en": {
+        "text": "Tarte Tatin is…",
+        "choices": [
+          "a flambéed pear tart",
+          "a strawberry tart without pastry",
+          "a lemon meringue tart",
+          "an upside-down caramelised apple tart"
+        ],
+        "explanation": "An apple tart baked upside down, pastry on top, then turned over. It's credited to the Tatin sisters, who ran a hotel in Lamotte-Beuvron (Loir-et-Cher)."
+      }
     },
     {
       "type": "SLIDER",
@@ -231,7 +308,11 @@
         "correct": 246,
         "margin": 20
       },
-      "explanation": "246 dans la version la plus connue de la citation. En réalité, la France compte bien plus de fromages : plus de 1 000 selon certains comptages."
+      "explanation": "246 dans la version la plus connue de la citation. En réalité, la France compte bien plus de fromages : plus de 1 000 selon certains comptages.",
+      "en": {
+        "text": "De Gaulle: \"How can you govern a country that has … varieties of cheese?\" How many?",
+        "explanation": "246 in the best-known version of the quote. In fact France has far more cheeses: over 1,000 by some counts."
+      }
     },
     {
       "type": "WHO_OF_US",
@@ -239,7 +320,11 @@
       "timeLimitSec": 20,
       "basePoints": 0,
       "majorityBonus": true,
-      "explanation": "Les Français mangent en moyenne plus de 25 kg de fromage par an et par personne, parmi les plus gros consommateurs au monde."
+      "explanation": "Les Français mangent en moyenne plus de 25 kg de fromage par an et par personne, parmi les plus gros consommateurs au monde.",
+      "en": {
+        "text": "Who of us? 🧀 Who would finish the cheese board alone?",
+        "explanation": "The French eat on average more than 25 kg of cheese per person per year, among the biggest consumers in the world."
+      }
     },
     {
       "type": "MCQ",
@@ -264,7 +349,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Le massif du Jura. Il faut environ 400 litres de lait pour une meule de comté d'une quarantaine de kilos, affinée au moins 4 mois."
+      "explanation": "Le massif du Jura. Il faut environ 400 litres de lait pour une meule de comté d'une quarantaine de kilos, affinée au moins 4 mois.",
+      "en": {
+        "text": "In which mountain range is Comté made?",
+        "choices": ["The Alps", "The Jura", "The Massif Central", "The Vosges"],
+        "explanation": "The Jura. It takes about 400 litres of milk for a wheel of Comté of around forty kilos, aged at least 4 months."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -281,7 +371,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Vrai : c'est une appellation d'origine protégée. Ailleurs, on parle de crémant, de mousseux ou, en Espagne, de cava."
+      "explanation": "Vrai : c'est une appellation d'origine protégée. Ailleurs, on parle de crémant, de mousseux ou, en Espagne, de cava.",
+      "en": {
+        "text": "True or false: only a sparkling wine made in Champagne may be called \"champagne\".",
+        "choices": ["True", "False"],
+        "explanation": "True: it's a protected designation of origin. Elsewhere it's crémant, mousseux or, in Spain, cava."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -290,7 +385,11 @@
       "basePoints": 1000,
       "acceptedAnswers": ["Paul Bocuse", "Bocuse"],
       "typoTolerance": true,
-      "explanation": "Paul Bocuse, avec le Bocuse d'Or, créé en 1987 à Lyon. Son restaurant de Collonges-au-Mont-d'Or a gardé trois étoiles Michelin de 1965 à 2019."
+      "explanation": "Paul Bocuse, avec le Bocuse d'Or, créé en 1987 à Lyon. Son restaurant de Collonges-au-Mont-d'Or a gardé trois étoiles Michelin de 1965 à 2019.",
+      "en": {
+        "text": "Which great Lyon chef gave his name to the world's most prestigious cooking contest?",
+        "explanation": "Paul Bocuse, with the Bocuse d'Or, created in Lyon in 1987. His restaurant in Collonges-au-Mont-d'Or kept three Michelin stars from 1965 to 2019."
+      }
     },
     {
       "type": "DRAW",
@@ -308,7 +407,10 @@
         "huître",
         "bouteille de vin",
         "cuisse de grenouille"
-      ]
+      ],
+      "en": {
+        "text": "Draw it ✏️ A French speciality (make them guess!)"
+      }
     },
     {
       "type": "MCQ",
@@ -333,7 +435,17 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Des cristaux qui se forment à la surface de l'eau des marais salants (Guérande, île de Ré, Camargue…) et qui sont ramassés à la main avec une lousse."
+      "explanation": "Des cristaux qui se forment à la surface de l'eau des marais salants (Guérande, île de Ré, Camargue…) et qui sont ramassés à la main avec une lousse.",
+      "en": {
+        "text": "What is \"fleur de sel\"?",
+        "choices": [
+          "Salt scented with rose petals",
+          "A thin layer of salt harvested from the surface of salt marshes",
+          "Salt mined underground",
+          "A dried, salted lavender flower"
+        ],
+        "explanation": "Crystals that form on the surface of the water in salt marshes (Guérande, Île de Ré, Camargue…) and are gathered by hand with a rake called a lousse."
+      }
     },
     {
       "type": "BLUFF",
@@ -342,7 +454,12 @@
       "basePoints": 1000,
       "truth": "Une course cycliste",
       "voteTimeSec": 20,
-      "explanation": "À la course cycliste Paris-Brest-Paris : le pâtissier Louis Durand l'a imaginé en 1910, à la demande de Pierre Giffard, le fondateur de la course."
+      "explanation": "À la course cycliste Paris-Brest-Paris : le pâtissier Louis Durand l'a imaginé en 1910, à la demande de Pierre Giffard, le fondateur de la course.",
+      "en": {
+        "text": "Bluff! 🤥 The Paris-Brest, a wheel-shaped cake, was created as a tribute to…",
+        "truth": "A cycling race",
+        "explanation": "The Paris-Brest-Paris cycling race: pastry chef Louis Durand came up with it in 1910, at the request of Pierre Giffard, the race's founder."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -351,7 +468,11 @@
       "basePoints": 2000,
       "acceptedAnswers": ["Camembert", "Le camembert"],
       "typoTolerance": true,
-      "explanation": "Le camembert. Sa célèbre boîte ronde en bois de peuplier, inventée en 1890, lui a permis de voyager jusqu'à l'autre bout du monde."
+      "explanation": "Le camembert. Sa célèbre boîte ronde en bois de peuplier, inventée en 1890, lui a permis de voyager jusqu'à l'autre bout du monde.",
+      "en": {
+        "text": "Final 🏆 Which Normandy cheese is named after a village in the Orne, and was supposedly perfected by Marie Harel?",
+        "explanation": "Camembert. Its famous round poplar-wood box, invented in 1890, let it travel to the other side of the world."
+      }
     }
   ]
 }

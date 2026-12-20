@@ -1,5 +1,6 @@
 {
   "title": "Noël — traditions, légendes et histoires (très difficile)",
+  "titleEn": "Christmas — traditions, legends and stories (very hard)",
   "description": "20 questions très difficiles sur les traditions de Noël du monde entier, les légendes et l’histoire de la fête : saint Nicolas, les ogres islandais, le Caga Tió, Hans Trapp, la trêve des balais norvégienne…",
   "theme": "christmas",
   "questions": [
@@ -14,7 +15,11 @@
         "y": 0.2986,
         "radius": 0.02
       },
-      "explanation": "Myre, en Lycie (aujourd’hui Demre, en Turquie). Saint Nicolas y fut évêque au IVe siècle ; sa générosité envers les pauvres est à l’origine de la tradition des cadeaux."
+      "explanation": "Myre, en Lycie (aujourd’hui Demre, en Turquie). Saint Nicolas y fut évêque au IVe siècle ; sa générosité envers les pauvres est à l’origine de la tradition des cadeaux.",
+      "en": {
+        "text": "📍 On the map, tap the town where the real Saint Nicholas was bishop in the 4th century.",
+        "explanation": "Myra, in Lycia (today Demre, in Turkey). Saint Nicholas was its bishop in the 4th century; his generosity to the poor is the origin of the gift-giving tradition."
+      }
     },
     {
       "type": "MCQ",
@@ -39,7 +44,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "À Bari, en Italie : des marins de la ville les ont emportées de Myre en 1087. Saint-Nicolas-de-Port, en Lorraine, garde une phalange du saint, rapportée peu après."
+      "explanation": "À Bari, en Italie : des marins de la ville les ont emportées de Myre en 1087. Saint-Nicolas-de-Port, en Lorraine, garde une phalange du saint, rapportée peu après.",
+      "en": {
+        "text": "Where do most of Saint Nicholas's relics rest today?",
+        "choices": ["Myra", "Bari", "Saint-Nicolas-de-Port", "Constantinople"],
+        "explanation": "In Bari, Italy: sailors from the town took them from Myra in 1087. Saint-Nicolas-de-Port, in Lorraine, keeps a finger bone of the saint, brought back soon after."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -48,7 +58,11 @@
       "basePoints": 1000,
       "acceptedAnswers": ["Hans Trapp", "Hanstrapp"],
       "typoTolerance": true,
-      "explanation": "Hans Trapp, inspiré de Hans von Trotha, un chevalier qui terrorisa la région de Wissembourg à la fin du XVe siècle. Il est l’équivalent alsacien du Père Fouettard."
+      "explanation": "Hans Trapp, inspiré de Hans von Trotha, un chevalier qui terrorisa la région de Wissembourg à la fin du XVe siècle. Il est l’équivalent alsacien du Père Fouettard.",
+      "en": {
+        "text": "In Alsace, which dark figure, based on a 15th-century robber knight, frightens naughty children?",
+        "explanation": "Hans Trapp, based on Hans von Trotha, a knight who terrorised the Wissembourg area in the late 15th century. He's the Alsatian counterpart of Père Fouettard."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -65,7 +79,12 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Faux. Le Père Noël en rouge existait bien avant : on le voit dès la fin du XIXe siècle, par exemple dans les dessins de Thomas Nast. Les publicités de Haddon Sundblom pour Coca-Cola, à partir de 1931, ont surtout fixé son image."
+      "explanation": "Faux. Le Père Noël en rouge existait bien avant : on le voit dès la fin du XIXe siècle, par exemple dans les dessins de Thomas Nast. Les publicités de Haddon Sundblom pour Coca-Cola, à partir de 1931, ont surtout fixé son image.",
+      "en": {
+        "text": "True or false: Coca-Cola invented the Santa Claus dressed in red.",
+        "choices": ["True", "False"],
+        "explanation": "False. The red Santa existed long before: he appears from the late 19th century, for example in Thomas Nast's drawings. Haddon Sundblom's Coca-Cola adverts, from 1931, mostly fixed his image."
+      }
     },
     {
       "type": "MCQ",
@@ -90,7 +109,17 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Une bûche avec un visage et une couverture, que les enfants nourrissent pendant l’Avent. À Noël, ils la frappent avec un bâton en chantant pour qu’elle « fasse caca » des friandises !"
+      "explanation": "Une bûche avec un visage et une couverture, que les enfants nourrissent pendant l’Avent. À Noël, ils la frappent avec un bâton en chantant pour qu’elle « fasse caca » des friandises !",
+      "en": {
+        "text": "In Catalonia, the Caga Tió is…",
+        "choices": [
+          "A donkey carrying the Three Kings' gifts",
+          "An ogre who kidnaps naughty children",
+          "A log-shaped cake filled with figs",
+          "A log you hit with a stick so it \"poops\" presents"
+        ],
+        "explanation": "A log with a face and a blanket, which children feed during Advent. At Christmas, they hit it with a stick while singing so that it « poops » sweets!"
+      }
     },
     {
       "type": "SLIDER",
@@ -104,7 +133,11 @@
         "correct": 1823,
         "margin": 5
       },
-      "explanation": "En 1823, sans nom d’auteur, dans le journal Troy Sentinel (New York). Il est attribué à Clement Clarke Moore. C’est lui qui nomme les huit rennes, dont Donner et Blitzen."
+      "explanation": "En 1823, sans nom d’auteur, dans le journal Troy Sentinel (New York). Il est attribué à Clement Clarke Moore. C’est lui qui nomme les huit rennes, dont Donner et Blitzen.",
+      "en": {
+        "text": "In which year was the poem \"A Visit from St. Nicholas\", which gave Santa his eight reindeer, published?",
+        "explanation": "In 1823, anonymously, in the Troy Sentinel newspaper (New York). It's attributed to Clement Clarke Moore. It names the eight reindeer, including Donner and Blitzen."
+      }
     },
     {
       "type": "MATCH",
@@ -153,7 +186,31 @@
           }
         }
       ],
-      "explanation": "La Befana est une vieille sorcière qui passe la nuit du 5 au 6 janvier ; Ded Moroz vient avec sa petite-fille Snegourotchka ; Sinterklaas arrive en bateau début décembre ; en Espagne, les cadeaux arrivent le 6 janvier avec les Rois mages."
+      "explanation": "La Befana est une vieille sorcière qui passe la nuit du 5 au 6 janvier ; Ded Moroz vient avec sa petite-fille Snegourotchka ; Sinterklaas arrive en bateau début décembre ; en Espagne, les cadeaux arrivent le 6 janvier avec les Rois mages.",
+      "en": {
+        "text": "Match 🎁 Link each country to whoever brings the presents.",
+        "explanation": "La Befana is an old witch who comes on the night of 5 to 6 January; Ded Moroz comes with his granddaughter Snegurochka; Sinterklaas arrives by boat in early December; in Spain, gifts arrive on 6 January with the Three Kings.",
+        "pairs": [
+          {
+            "left": "Italy"
+          },
+          {
+            "left": "Russia",
+            "right": "Ded Moroz (Grandfather Frost)"
+          },
+          {
+            "left": "Netherlands"
+          },
+          {
+            "left": "Iceland",
+            "right": "The 13 Yule Lads"
+          },
+          {
+            "left": "Spain",
+            "right": "The Three Kings"
+          }
+        ]
+      }
     },
     {
       "type": "BLUFF",
@@ -162,7 +219,12 @@
       "basePoints": 1000,
       "truth": "Des bougies",
       "voteTimeSec": 20,
-      "explanation": "Des bougies (son nom veut dire « le quémandeur de bougies »). Ses frères volent le skyr, les saucisses, raclent les casseroles ou espionnent par les fenêtres."
+      "explanation": "Des bougies (son nom veut dire « le quémandeur de bougies »). Ses frères volent le skyr, les saucisses, raclent les casseroles ou espionnent par les fenêtres.",
+      "en": {
+        "text": "Bluff! 🤥 In Iceland, one of the 13 Yule Lads is called Kertasníkir. What does he steal from houses?",
+        "truth": "Candles",
+        "explanation": "Candles (his name means « Candle Beggar »). His brothers steal skyr and sausages, scrape the pots or spy through the windows."
+      }
     },
     {
       "type": "ORDER",
@@ -176,7 +238,18 @@
         "Premier sapin illuminé à l’électricité, à New York",
         "Le NORAD suit le Père Noël pour la première fois"
       ],
-      "explanation": "Rome en 336 (dans le calendrier dit « Chronographe de 354 »), Sélestat en 1521, la carte de Henry Cole en 1843, le sapin d’Edward H. Johnson, associé d’Edison, en 1882, et le NORAD (alors CONAD) en 1955, à cause d’une erreur de numéro de téléphone dans une publicité."
+      "explanation": "Rome en 336 (dans le calendrier dit « Chronographe de 354 »), Sélestat en 1521, la carte de Henry Cole en 1843, le sapin d’Edward H. Johnson, associé d’Edison, en 1882, et le NORAD (alors CONAD) en 1955, à cause d’une erreur de numéro de téléphone dans une publicité.",
+      "en": {
+        "text": "Put these moments in the history of Christmas in chronological order.",
+        "items": [
+          "25 December is recorded as the feast of the Nativity in Rome",
+          "Christmas trees are mentioned in the accounts of Sélestat",
+          "Henry Cole has the first Christmas card printed",
+          "First electrically lit Christmas tree, in New York",
+          "NORAD tracks Santa for the first time"
+        ],
+        "explanation": "Rome in 336 (in the so-called « Chronograph of 354 »), Sélestat in 1521, Henry Cole's card in 1843, the tree of Edward H. Johnson, Edison's partner, in 1882, and NORAD (then CONAD) in 1955, because of a wrong phone number in an advert."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -186,7 +259,11 @@
       "acceptedAnswers": ["Krampus", "Le Krampus"],
       "typoTolerance": true,
       "buzzer": true,
-      "explanation": "Le Krampus. La veille de la Saint-Nicolas, le 5 décembre, des hommes déguisés en Krampus défilent dans les rues lors des « Krampuslauf »."
+      "explanation": "Le Krampus. La veille de la Saint-Nicolas, le 5 décembre, des hommes déguisés en Krampus défilent dans les rues lors des « Krampuslauf ».",
+      "en": {
+        "text": "🔔 Buzzer! Which horned demon, armed with birch rods, goes with Saint Nicholas in Austria and Bavaria to punish children?",
+        "explanation": "Krampus. On the eve of Saint Nicholas's Day, 5 December, men dressed as Krampus parade through the streets in the « Krampuslauf »."
+      }
     },
     {
       "type": "MCQ",
@@ -211,7 +288,17 @@
           "isCorrect": false
         }
       ],
-      "explanation": "La pompe à l’huile et les nougats blanc et noir en font partie, avec les « mendiants » (figues, amandes, noix, raisins secs), les dattes et les fruits. La galette est pour l’Épiphanie, la bûche n’est pas provençale."
+      "explanation": "La pompe à l’huile et les nougats blanc et noir en font partie, avec les « mendiants » (figues, amandes, noix, raisins secs), les dattes et les fruits. La galette est pour l’Épiphanie, la bûche n’est pas provençale.",
+      "en": {
+        "text": "Which of these desserts are among the 13 Christmas desserts of Provence? (Several right answers)",
+        "choices": [
+          "Pompe à l'huile (olive-oil brioche)",
+          "Yule log",
+          "Black nougat",
+          "Galette des rois (kings' cake)"
+        ],
+        "explanation": "The pompe à l'huile and the white and black nougats are among them, with the « mendiants » (figs, almonds, walnuts, raisins), dates and fruit. The galette is for Epiphany, the Yule log isn't from Provence."
+      }
     },
     {
       "type": "WAGER",
@@ -223,7 +310,12 @@
         "unit": "cadeaux"
       },
       "betTimeSec": 20,
-      "explanation": "364 : chaque jour, tous les cadeaux des jours d’avant reviennent (1 perdrix, puis 2 tourterelles et 1 perdrix…). Soit presque un cadeau par jour de l’année !"
+      "explanation": "364 : chaque jour, tous les cadeaux des jours d’avant reviennent (1 perdrix, puis 2 tourterelles et 1 perdrix…). Soit presque un cadeau par jour de l’année !",
+      "en": {
+        "text": "Bets 💰 In \"The Twelve Days of Christmas\", how many gifts does the true love receive in total?",
+        "unit": "gifts",
+        "explanation": "364: every day, all the gifts of the previous days come again (1 partridge, then 2 turtle doves and 1 partridge…). Nearly one gift for each day of the year!"
+      }
     },
     {
       "type": "BLUFF",
@@ -232,7 +324,12 @@
       "basePoints": 1000,
       "truth": "Les balais",
       "voteTimeSec": 20,
-      "explanation": "Les balais ! Selon la vieille croyance, les sorcières sortaient la nuit de Noël et volaient les balais pour voler dessus. Beaucoup de Norvégiens les cachent encore."
+      "explanation": "Les balais ! Selon la vieille croyance, les sorcières sortaient la nuit de Noël et volaient les balais pour voler dessus. Beaucoup de Norvégiens les cachent encore.",
+      "en": {
+        "text": "Bluff! 🤥 In Norway, what do people hide on Christmas Eve so that witches don't steal it?",
+        "truth": "Brooms",
+        "explanation": "Brooms! According to the old belief, witches came out on Christmas night and stole brooms to ride on. Many Norwegians still hide them."
+      }
     },
     {
       "type": "POINTLESS",
@@ -251,7 +348,11 @@
         "Blitzen|Éclair"
       ],
       "typoTolerance": true,
-      "explanation": "Les huit rennes du poème de 1823 sont Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donder et Blitzen. Rudolph, au nez rouge, n’arrive qu’en 1939, dans un livret des magasins Montgomery Ward."
+      "explanation": "Les huit rennes du poème de 1823 sont Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donder et Blitzen. Rudolph, au nez rouge, n’arrive qu’en 1939, dans un livret des magasins Montgomery Ward.",
+      "en": {
+        "text": "Pointless 💎 Name one of Santa's reindeer (as rare as possible).",
+        "explanation": "The eight reindeer of the 1823 poem are Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donder and Blitzen. Red-nosed Rudolph only arrives in 1939, in a Montgomery Ward store booklet."
+      }
     },
     {
       "type": "MCQ",
@@ -276,7 +377,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "La guitare : le prêtre Joseph Mohr avait écrit le texte, l’instituteur Franz Xaver Gruber composa la musique pour deux voix et guitare. La légende dit que l’orgue de l’église était en panne."
+      "explanation": "La guitare : le prêtre Joseph Mohr avait écrit le texte, l’instituteur Franz Xaver Gruber composa la musique pour deux voix et guitare. La légende dit que l’orgue de l’église était en panne.",
+      "en": {
+        "text": "\"Silent Night\" was first performed in 1818 in Oberndorf, Austria. With which instrument?",
+        "choices": ["The organ", "The violin", "The guitar", "The harp"],
+        "explanation": "The guitar: priest Joseph Mohr wrote the words, schoolteacher Franz Xaver Gruber composed the music for two voices and guitar. Legend says the church organ was broken."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -293,7 +399,12 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Vrai : une ordonnance de juin 1647 supprime Noël, jugé trop païen et trop festif. Il a fallu attendre le retour du roi Charles II, en 1660, pour que la fête revienne."
+      "explanation": "Vrai : une ordonnance de juin 1647 supprime Noël, jugé trop païen et trop festif. Il a fallu attendre le retour du roi Charles II, en 1660, pour que la fête revienne.",
+      "en": {
+        "text": "True or false: in the 17th century, the Puritan-led English Parliament banned Christmas celebrations.",
+        "choices": ["True", "False"],
+        "explanation": "True: an ordinance of June 1647 abolished Christmas, seen as too pagan and too festive. It only came back with the return of King Charles II, in 1660."
+      }
     },
     {
       "type": "SLIDER",
@@ -307,7 +418,11 @@
         "correct": 1966,
         "margin": 3
       },
-      "explanation": "En 1966. Il a été brûlé dès la première année, et des dizaines de fois depuis : le voir survivre jusqu’au Nouvel An est devenu un événement."
+      "explanation": "En 1966. Il a été brûlé dès la première année, et des dizaines de fois depuis : le voir survivre jusqu’au Nouvel An est devenu un événement.",
+      "en": {
+        "text": "In which year did the Gävle Goat, a giant straw goat put up every year in Sweden, first appear?",
+        "explanation": "In 1966. It was burned in its very first year, and dozens of times since: seeing it survive until New Year has become an event."
+      }
     },
     {
       "type": "PIN",
@@ -320,7 +435,11 @@
         "y": 0.1306,
         "radius": 0.025
       },
-      "explanation": "Rovaniemi, en Laponie finlandaise. Le village du Père Noël est construit sur le cercle polaire arctique ; une ligne blanche au sol montre où il passe."
+      "explanation": "Rovaniemi, en Laponie finlandaise. Le village du Père Noël est construit sur le cercle polaire arctique ; une ligne blanche au sol montre où il passe.",
+      "en": {
+        "text": "📍 On the map, tap the town home to the \"official Santa Claus Village\", on the Arctic Circle.",
+        "explanation": "Rovaniemi, in Finnish Lapland. Santa Claus Village is built on the Arctic Circle; a white line on the ground shows where it runs."
+      }
     },
     {
       "type": "DRAW",
@@ -340,7 +459,10 @@
         "calendrier de l’Avent",
         "étoile",
         "boule de Noël"
-      ]
+      ],
+      "en": {
+        "text": "Draw it ✏️ A Christmas tradition (make them guess!)"
+      }
     },
     {
       "type": "MCQ",
@@ -367,7 +489,12 @@
       ],
       "auction": true,
       "auctionTopic": "Les ogres de Noël",
-      "explanation": "Grýla. Leppalúði est son mari, Jólakötturinn son chat géant, qui mange ceux qui n’ont pas reçu de vêtement neuf pour Noël. Perchta est une sorcière des Alpes."
+      "explanation": "Grýla. Leppalúði est son mari, Jólakötturinn son chat géant, qui mange ceux qui n’ont pas reçu de vêtement neuf pour Noël. Perchta est une sorcière des Alpes.",
+      "en": {
+        "text": "Final 🏆 The 13 Icelandic Yule Lads' mother is a child-eating ogress. What is her name?",
+        "auctionTopic": "Christmas ogres",
+        "explanation": "Grýla. Leppalúði is her husband, Jólakötturinn her giant cat, who eats those who didn't get new clothes for Christmas. Perchta is an Alpine witch."
+      }
     }
   ]
 }

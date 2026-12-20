@@ -1,5 +1,6 @@
 {
   "title": "Kaamelott — niveau confirmé",
+  "titleEn": "Kaamelott — advanced level",
   "description": "31 questions intermédiaires et difficiles sur la série d'Alexandre Astier : la production, le casting, les répliques cultes et les coulisses. Choix multiples, réponses libres, curseurs, ordre, « Mytho ! », buzzers et un « Dessine-moi ».",
   "coverImageUrl": "images/cover-excalibur.jpg",
   "theme": "classic",
@@ -10,12 +11,28 @@
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
-        { "text": "France 2", "isCorrect": false },
-        { "text": "Canal+", "isCorrect": false },
-        { "text": "M6", "isCorrect": true },
-        { "text": "TF1", "isCorrect": false }
+        {
+          "text": "France 2",
+          "isCorrect": false
+        },
+        {
+          "text": "Canal+",
+          "isCorrect": false
+        },
+        {
+          "text": "M6",
+          "isCorrect": true
+        },
+        {
+          "text": "TF1",
+          "isCorrect": false
+        }
       ],
-      "explanation": "M6, du 3 janvier 2005 au 31 octobre 2009, d'abord en « shortcom » juste avant le journal du soir."
+      "explanation": "M6, du 3 janvier 2005 au 31 octobre 2009, d'abord en « shortcom » juste avant le journal du soir.",
+      "en": {
+        "text": "On which channel was Kaamelott broadcast?",
+        "explanation": "M6, from 3 January 2005 to 31 October 2009, first as a « shortcom » just before the evening news."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -23,10 +40,21 @@
       "timeLimitSec": 15,
       "basePoints": 1000,
       "choices": [
-        { "text": "Vrai", "isCorrect": true },
-        { "text": "Faux", "isCorrect": false }
+        {
+          "text": "Vrai",
+          "isCorrect": true
+        },
+        {
+          "text": "Faux",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Un court-métrage de 2003, tourné avec une partie de la future troupe, a convaincu la production de lancer la série."
+      "explanation": "Un court-métrage de 2003, tourné avec une partie de la future troupe, a convaincu la production de lancer la série.",
+      "en": {
+        "text": "Kaamelott grew out of a short film made before the series.",
+        "choices": ["True", "False"],
+        "explanation": "A 2003 short film, shot with part of the future cast, convinced the producers to launch the series."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -35,7 +63,11 @@
       "basePoints": 2000,
       "acceptedAnswers": ["Dies irae", "Dies iræ", "Dies ire"],
       "typoTolerance": true,
-      "explanation": "Dies iræ, « jour de colère » en latin, reprend le nom d'une séquence de la liturgie des morts. Alexandre Astier y jouait déjà Arthur."
+      "explanation": "Dies iræ, « jour de colère » en latin, reprend le nom d'une séquence de la liturgie des morts. Alexandre Astier y jouait déjà Arthur.",
+      "en": {
+        "text": "What is the title of that 2003 short film the series came from?",
+        "explanation": "Dies iræ, « day of wrath » in Latin, named after a sequence from the Mass for the dead. Alexandre Astier already played Arthur in it."
+      }
     },
     {
       "type": "MCQ",
@@ -43,12 +75,28 @@
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
-        { "text": "Lionnel Astier", "isCorrect": true },
-        { "text": "Serge Papagalli", "isCorrect": false },
-        { "text": "François Rollin", "isCorrect": false },
-        { "text": "Jean-Robert Lombard", "isCorrect": false }
+        {
+          "text": "Lionnel Astier",
+          "isCorrect": true
+        },
+        {
+          "text": "Serge Papagalli",
+          "isCorrect": false
+        },
+        {
+          "text": "François Rollin",
+          "isCorrect": false
+        },
+        {
+          "text": "Jean-Robert Lombard",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Lionnel Astier est le père d'Alexandre Astier dans la vraie vie : il joue donc le beau-père de son propre fils à l'écran."
+      "explanation": "Lionnel Astier est le père d'Alexandre Astier dans la vraie vie : il joue donc le beau-père de son propre fils à l'écran.",
+      "en": {
+        "text": "Who plays Léodagan, king of Carmelide?",
+        "explanation": "Lionnel Astier is Alexandre Astier's father in real life: so he plays his own son's father-in-law on screen."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -59,7 +107,12 @@
       "imageUrl": "images/10-guinevere.jpg",
       "acceptedAnswers": ["la Carmélide", "Carmélide", "Carmelide"],
       "typoTolerance": true,
-      "explanation": "La Carmélide, royaume voisin que Léodagan ne cesse de comparer — à son avantage — à la Bretagne d'Arthur."
+      "explanation": "La Carmélide, royaume voisin que Léodagan ne cesse de comparer — à son avantage — à la Bretagne d'Arthur.",
+      "en": {
+        "text": "Which kingdom is Léodagan king of?",
+        "acceptedAnswers": ["Carmelide"],
+        "explanation": "Carmelide, a neighbouring kingdom that Léodagan never stops comparing — favourably — to Arthur's Britain."
+      }
     },
     {
       "type": "MCQ",
@@ -67,20 +120,47 @@
       "timeLimitSec": 35,
       "basePoints": 2000,
       "choices": [
-        { "text": "Léodagan", "isCorrect": true },
-        { "text": "Yvain", "isCorrect": true },
-        { "text": "Dame Séli", "isCorrect": true },
-        { "text": "Perceval", "isCorrect": false }
+        {
+          "text": "Léodagan",
+          "isCorrect": true
+        },
+        {
+          "text": "Yvain",
+          "isCorrect": true
+        },
+        {
+          "text": "Dame Séli",
+          "isCorrect": true
+        },
+        {
+          "text": "Perceval",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Son père Lionnel (Léodagan), son demi-frère Simon (Yvain) et sa mère Joëlle Sevilla (Dame Séli). Perceval, lui, c'est Franck Pitiot."
+      "explanation": "Son père Lionnel (Léodagan), son demi-frère Simon (Yvain) et sa mère Joëlle Sevilla (Dame Séli). Perceval, lui, c'est Franck Pitiot.",
+      "en": {
+        "text": "Which characters are played by members of Alexandre Astier's family? Tick them all!",
+        "choices": ["Léodagan", "Yvain", "Lady Séli", "Perceval"],
+        "explanation": "His father Lionnel (Léodagan), his half-brother Simon (Yvain) and his mother Joëlle Sevilla (Lady Séli). Perceval is Franck Pitiot."
+      }
     },
     {
       "type": "SLIDER",
       "text": "Combien d'épisodes compte la série Kaamelott en tout ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
-      "slider": { "min": 200, "max": 1200, "step": 1, "correct": 458, "margin": 25 },
-      "explanation": "458 épisodes répartis en six livres — un chiffre énorme, dû au format très court des quatre premiers livres."
+      "slider": {
+        "min": 200,
+        "max": 1200,
+        "step": 1,
+        "correct": 458,
+        "margin": 25
+      },
+      "explanation": "458 épisodes répartis en six livres — un chiffre énorme, dû au format très court des quatre premiers livres.",
+      "en": {
+        "text": "How many episodes does the Kaamelott series have in total?",
+        "explanation": "458 episodes over six books — a huge number, due to the very short format of the first four books."
+      }
     },
     {
       "type": "MCQ",
@@ -88,20 +168,48 @@
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
-        { "text": "Environ 1 minute", "isCorrect": false },
-        { "text": "Environ 7 minutes", "isCorrect": false },
-        { "text": "Environ 26 minutes", "isCorrect": false },
-        { "text": "Environ 3 minutes 30", "isCorrect": true }
+        {
+          "text": "Environ 1 minute",
+          "isCorrect": false
+        },
+        {
+          "text": "Environ 7 minutes",
+          "isCorrect": false
+        },
+        {
+          "text": "Environ 26 minutes",
+          "isCorrect": false
+        },
+        {
+          "text": "Environ 3 minutes 30",
+          "isCorrect": true
+        }
       ],
-      "explanation": "3 min 30 pour les Livres I à IV, 7 minutes pour le Livre V, et 40 minutes pour le Livre VI : la série change complètement de format en route."
+      "explanation": "3 min 30 pour les Livres I à IV, 7 minutes pour le Livre V, et 40 minutes pour le Livre VI : la série change complètement de format en route.",
+      "en": {
+        "text": "How long do the episodes of Books I to IV last?",
+        "choices": ["About 1 minute", "About 7 minutes", "About 26 minutes", "About 3 minutes 30"],
+        "explanation": "3 min 30 for Books I to IV, 7 minutes for Book V, and 40 minutes for Book VI: the series completely changes format along the way."
+      }
     },
     {
       "type": "SLIDER",
       "text": "Combien de minutes durent les épisodes du Livre VI ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "slider": { "min": 5, "max": 120, "step": 1, "correct": 40, "margin": 3, "unit": "min" },
-      "explanation": "40 minutes, pour neuf épisodes seulement : le Livre VI raconte la jeunesse d'Arthur à Rome et ressemble davantage à une série dramatique."
+      "slider": {
+        "min": 5,
+        "max": 120,
+        "step": 1,
+        "correct": 40,
+        "margin": 3,
+        "unit": "min"
+      },
+      "explanation": "40 minutes, pour neuf épisodes seulement : le Livre VI raconte la jeunesse d'Arthur à Rome et ressemble davantage à une série dramatique.",
+      "en": {
+        "text": "How many minutes do the episodes of Book VI last?",
+        "explanation": "40 minutes, for only nine episodes: Book VI tells Arthur's youth in Rome and feels more like a drama series."
+      }
     },
     {
       "type": "MCQ",
@@ -109,12 +217,28 @@
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
-        { "text": "Anne Girouard", "isCorrect": false },
-        { "text": "Joëlle Sevilla", "isCorrect": false },
-        { "text": "Audrey Fleurot", "isCorrect": true },
-        { "text": "Caroline Ferrus", "isCorrect": false }
+        {
+          "text": "Anne Girouard",
+          "isCorrect": false
+        },
+        {
+          "text": "Joëlle Sevilla",
+          "isCorrect": false
+        },
+        {
+          "text": "Audrey Fleurot",
+          "isCorrect": true
+        },
+        {
+          "text": "Caroline Ferrus",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Audrey Fleurot, bien avant Engrenages et Dix pour cent. Anne Girouard joue Guenièvre."
+      "explanation": "Audrey Fleurot, bien avant Engrenages et Dix pour cent. Anne Girouard joue Guenièvre.",
+      "en": {
+        "text": "Which actress plays the Lady of the Lake?",
+        "explanation": "Audrey Fleurot, long before Spiral and Call My Agent!. Anne Girouard plays Guinevere."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -123,7 +247,11 @@
       "basePoints": 2000,
       "acceptedAnswers": ["Viviane"],
       "typoTolerance": true,
-      "explanation": "Viviane, reprise de la légende arthurienne. Seuls quelques élus peuvent la voir — ce qui vaut à Arthur d'être pris pour un fou."
+      "explanation": "Viviane, reprise de la légende arthurienne. Seuls quelques élus peuvent la voir — ce qui vaut à Arthur d'être pris pour un fou.",
+      "en": {
+        "text": "What is the Lady of the Lake's first name?",
+        "explanation": "Viviane, taken from the Arthurian legend. Only a chosen few can see her — which gets Arthur taken for a madman."
+      }
     },
     {
       "type": "MCQ",
@@ -131,12 +259,28 @@
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
-        { "text": "Nicolas Gabion", "isCorrect": false },
-        { "text": "Loïc Varraut", "isCorrect": false },
-        { "text": "Brice Fournier", "isCorrect": false },
-        { "text": "Jacques Chambon", "isCorrect": true }
+        {
+          "text": "Nicolas Gabion",
+          "isCorrect": false
+        },
+        {
+          "text": "Loïc Varraut",
+          "isCorrect": false
+        },
+        {
+          "text": "Brice Fournier",
+          "isCorrect": false
+        },
+        {
+          "text": "Jacques Chambon",
+          "isCorrect": true
+        }
       ],
-      "explanation": "Jacques Chambon. Nicolas Gabion joue Bohort, et Loïc Varraut l'inimitable Venec."
+      "explanation": "Jacques Chambon. Nicolas Gabion joue Bohort, et Loïc Varraut l'inimitable Venec.",
+      "en": {
+        "text": "Who plays Merlin, Britain's more than questionable enchanter?",
+        "explanation": "Jacques Chambon. Nicolas Gabion plays Bohort, and Loïc Varraut the inimitable Venec."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -146,7 +290,11 @@
       "buzzer": true,
       "acceptedAnswers": ["le Sloubi", "Sloubi"],
       "typoTolerance": true,
-      "explanation": "Le Sloubi. Quand on remporte un tour, quatorze solutions s'offrent au joueur — dont « attrape-oiseaux », « régoudon » et « chante Sloubi »."
+      "explanation": "Le Sloubi. Quand on remporte un tour, quatorze solutions s'offrent au joueur — dont « attrape-oiseaux », « régoudon » et « chante Sloubi ».",
+      "en": {
+        "text": "Which game from Wales does Perceval try to explain at the tavern?",
+        "explanation": "Sloubi. When you win a round, fourteen options are open to the player — including « attrape-oiseaux », « régoudon » and « chante Sloubi »."
+      }
     },
     {
       "type": "MCQ",
@@ -154,12 +302,28 @@
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
-        { "text": "Simon Astier", "isCorrect": true },
-        { "text": "Thomas Cousseau", "isCorrect": false },
-        { "text": "Franck Pitiot", "isCorrect": false },
-        { "text": "Jean-Christophe Hembert", "isCorrect": false }
+        {
+          "text": "Simon Astier",
+          "isCorrect": true
+        },
+        {
+          "text": "Thomas Cousseau",
+          "isCorrect": false
+        },
+        {
+          "text": "Franck Pitiot",
+          "isCorrect": false
+        },
+        {
+          "text": "Jean-Christophe Hembert",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Simon Astier, demi-frère d'Alexandre, né de l'union de Lionnel Astier et de Josée Drevon. Il créera plus tard la série Hero Corp."
+      "explanation": "Simon Astier, demi-frère d'Alexandre, né de l'union de Lionnel Astier et de Josée Drevon. Il créera plus tard la série Hero Corp.",
+      "en": {
+        "text": "Who plays Yvain, Guinevere's lazy brother?",
+        "explanation": "Simon Astier, Alexandre's half-brother, son of Lionnel Astier and Josée Drevon. He later created the series Hero Corp."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -168,7 +332,12 @@
       "basePoints": 1000,
       "acceptedAnswers": ["la vie", "vie"],
       "typoTolerance": true,
-      "explanation": "« Le gras, c'est la vie », lancé dans l'épisode Corpore Sano du Livre II, où Karadoc défend sa conception très personnelle de la diététique."
+      "explanation": "« Le gras, c'est la vie », lancé dans l'épisode Corpore Sano du Livre II, où Karadoc défend sa conception très personnelle de la diététique.",
+      "en": {
+        "text": "Complete Karadoc's motto: \"Fat is…\" (« Le gras, c'est… »)",
+        "acceptedAnswers": ["life"],
+        "explanation": "« Le gras, c'est la vie » (« fat is life »), from the Book II episode Corpore Sano, where Karadoc defends his very personal idea of dieting."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -176,10 +345,21 @@
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
-        { "text": "Vrai", "isCorrect": false },
-        { "text": "Faux", "isCorrect": true }
+        {
+          "text": "Vrai",
+          "isCorrect": false
+        },
+        {
+          "text": "Faux",
+          "isCorrect": true
+        }
       ],
-      "explanation": "C'est Karadoc : une ruse pour ne pas passer pour un idiot devant un mot qu'on ne comprend pas. Il l'enseigne ensuite à Perceval, qui en abusera."
+      "explanation": "C'est Karadoc : une ruse pour ne pas passer pour un idiot devant un mot qu'on ne comprend pas. Il l'enseigne ensuite à Perceval, qui en abusera.",
+      "en": {
+        "text": "Perceval came up with the line \"C'est pas faux\" (\"That's not wrong\").",
+        "choices": ["True", "False"],
+        "explanation": "It was Karadoc: a trick to avoid looking stupid when you don't understand a word. He then teaches it to Perceval, who overuses it."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -188,7 +368,12 @@
       "basePoints": 2000,
       "acceptedAnswers": ["sinécure", "une sinécure"],
       "typoTolerance": true,
-      "explanation": "« Sinécure ». La scène est dans l'épisode 28 du Livre I : Karadoc, pris de court, invente la parade qui deviendra culte."
+      "explanation": "« Sinécure ». La scène est dans l'épisode 28 du Livre I : Karadoc, pris de court, invente la parade qui deviendra culte.",
+      "en": {
+        "text": "Which word from the Innkeeper triggers the very first \"C'est pas faux\"?",
+        "acceptedAnswers": ["sinecure"],
+        "explanation": "« Sinécure » (sinecure). The scene is in episode 28 of Book I: Karadoc, caught off guard, invents the dodge that will become iconic."
+      }
     },
     {
       "type": "BLUFF",
@@ -197,7 +382,12 @@
       "voteTimeSec": 25,
       "basePoints": 2000,
       "truth": "La Botte secrète",
-      "explanation": "La Botte secrète, 28e épisode du Livre I. Les titres de Kaamelott sont si variés qu'un faux titre passe très bien pour un vrai."
+      "explanation": "La Botte secrète, 28e épisode du Livre I. Les titres de Kaamelott sont si variés qu'un faux titre passe très bien pour un vrai.",
+      "en": {
+        "text": "In which Book I episode does Karadoc come up with \"C'est pas faux\"?",
+        "truth": "The Secret Thrust",
+        "explanation": "La Botte secrète (« The Secret Thrust »), episode 28 of Book I. Kaamelott's titles are so varied that a fake title easily passes for a real one."
+      }
     },
     {
       "type": "MCQ",
@@ -205,12 +395,28 @@
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
-        { "text": "Élie Semoun", "isCorrect": false },
-        { "text": "Alain Chabat", "isCorrect": true },
-        { "text": "Antoine de Caunes", "isCorrect": false },
-        { "text": "Christian Clavier", "isCorrect": false }
+        {
+          "text": "Élie Semoun",
+          "isCorrect": false
+        },
+        {
+          "text": "Alain Chabat",
+          "isCorrect": true
+        },
+        {
+          "text": "Antoine de Caunes",
+          "isCorrect": false
+        },
+        {
+          "text": "Christian Clavier",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Alain Chabat, l'un des nombreux invités prestigieux de la série, aux côtés d'Alexandre Astier qui l'admirait depuis Les Nuls."
+      "explanation": "Alain Chabat, l'un des nombreux invités prestigieux de la série, aux côtés d'Alexandre Astier qui l'admirait depuis Les Nuls.",
+      "en": {
+        "text": "Which actor plays the Duke of Aquitaine?",
+        "explanation": "Alain Chabat, one of the series' many prestigious guests, alongside Alexandre Astier, who had admired him since Les Nuls."
+      }
     },
     {
       "type": "MCQ",
@@ -218,12 +424,28 @@
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
-        { "text": "Serge Papagalli", "isCorrect": false },
-        { "text": "Bruno Salomone", "isCorrect": false },
-        { "text": "François Rollin", "isCorrect": true },
-        { "text": "Jean-Robert Lombard", "isCorrect": false }
+        {
+          "text": "Serge Papagalli",
+          "isCorrect": false
+        },
+        {
+          "text": "Bruno Salomone",
+          "isCorrect": false
+        },
+        {
+          "text": "François Rollin",
+          "isCorrect": true
+        },
+        {
+          "text": "Jean-Robert Lombard",
+          "isCorrect": false
+        }
       ],
-      "explanation": "François Rollin, en roi grandiloquent et parfaitement inutile. Jean-Robert Lombard, lui, est le Père Blaise."
+      "explanation": "François Rollin, en roi grandiloquent et parfaitement inutile. Jean-Robert Lombard, lui, est le Père Blaise.",
+      "en": {
+        "text": "Who plays King Loth of Orkney, Arthur's brother-in-law?",
+        "explanation": "François Rollin, as a grandiloquent and perfectly useless king. Jean-Robert Lombard plays Father Blaise."
+      }
     },
     {
       "type": "MCQ",
@@ -231,12 +453,28 @@
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
-        { "text": "Karadoc de Gaunes", "isCorrect": false },
-        { "text": "Karadoc d'Orcanie", "isCorrect": false },
-        { "text": "Karadoc de Carmélide", "isCorrect": false },
-        { "text": "Karadoc de Vannes", "isCorrect": true }
+        {
+          "text": "Karadoc de Gaunes",
+          "isCorrect": false
+        },
+        {
+          "text": "Karadoc d'Orcanie",
+          "isCorrect": false
+        },
+        {
+          "text": "Karadoc de Carmélide",
+          "isCorrect": false
+        },
+        {
+          "text": "Karadoc de Vannes",
+          "isCorrect": true
+        }
       ],
-      "explanation": "Karadoc de Vannes. Gaunes, c'est Bohort : « Bohort de Gaunes », le chevalier le plus raffiné — et le plus peureux — de la Table ronde."
+      "explanation": "Karadoc de Vannes. Gaunes, c'est Bohort : « Bohort de Gaunes », le chevalier le plus raffiné — et le plus peureux — de la Table ronde.",
+      "en": {
+        "text": "What is Karadoc's full title?",
+        "explanation": "Karadoc de Vannes. Gaunes is Bohort: « Bohort de Gaunes », the most refined — and most cowardly — knight of the Round Table."
+      }
     },
     {
       "type": "MCQ",
@@ -244,12 +482,28 @@
       "timeLimitSec": 25,
       "basePoints": 2000,
       "choices": [
-        { "text": "Jacques Chambon", "isCorrect": false },
-        { "text": "Bruno Fontaine", "isCorrect": true },
-        { "text": "Antoine de Caunes", "isCorrect": false },
-        { "text": "Loïc Varraut", "isCorrect": false }
+        {
+          "text": "Jacques Chambon",
+          "isCorrect": false
+        },
+        {
+          "text": "Bruno Fontaine",
+          "isCorrect": true
+        },
+        {
+          "text": "Antoine de Caunes",
+          "isCorrect": false
+        },
+        {
+          "text": "Loïc Varraut",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Bruno Fontaine, par ailleurs pianiste et compositeur. Élias est tout ce que Merlin n'est pas : réellement puissant, et de très mauvaise humeur."
+      "explanation": "Bruno Fontaine, par ailleurs pianiste et compositeur. Élias est tout ce que Merlin n'est pas : réellement puissant, et de très mauvaise humeur.",
+      "en": {
+        "text": "Who plays the enchanter Élias de Kelliwic'h?",
+        "explanation": "Bruno Fontaine, also a pianist and composer. Élias is everything Merlin isn't: truly powerful, and in a very bad mood."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -257,10 +511,21 @@
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
-        { "text": "Vrai", "isCorrect": true },
-        { "text": "Faux", "isCorrect": false }
+        {
+          "text": "Vrai",
+          "isCorrect": true
+        },
+        {
+          "text": "Faux",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Il en est le compositeur et l'interprète, en plus d'être auteur, réalisateur et acteur principal. Il a étudié la musique avant le cinéma."
+      "explanation": "Il en est le compositeur et l'interprète, en plus d'être auteur, réalisateur et acteur principal. Il a étudié la musique avant le cinéma.",
+      "en": {
+        "text": "Alexandre Astier composes Kaamelott's music himself.",
+        "choices": ["True", "False"],
+        "explanation": "He is its composer and performer, as well as writer, director and lead actor. He studied music before film."
+      }
     },
     {
       "type": "BLUFF",
@@ -269,7 +534,11 @@
       "voteTimeSec": 25,
       "basePoints": 2000,
       "truth": "Jean Markale",
-      "explanation": "Jean Markale, spécialiste des légendes celtiques. Astier a ajouté des T pour faire entendre « camelote » : tout le programme de la série."
+      "explanation": "Jean Markale, spécialiste des légendes celtiques. Astier a ajouté des T pour faire entendre « camelote » : tout le programme de la série.",
+      "en": {
+        "text": "The name \"Kaamelott\" comes from the spelling \"Camaalot\" used by which author?",
+        "explanation": "Jean Markale, a specialist in Celtic legends. Astier added Ts so it sounds like « camelote » (junk): the whole spirit of the series."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -278,7 +547,11 @@
       "basePoints": 2000,
       "acceptedAnswers": ["CALT", "Calt"],
       "typoTolerance": false,
-      "explanation": "CALT, la société de Jean-Yves Robin et Alain Kappauf, co-créateurs de la série, déjà derrière Caméra Café. Budget : environ 2 millions d'euros par saison."
+      "explanation": "CALT, la société de Jean-Yves Robin et Alain Kappauf, co-créateurs de la série, déjà derrière Caméra Café. Budget : environ 2 millions d'euros par saison.",
+      "en": {
+        "text": "Which company produced the Kaamelott series?",
+        "explanation": "CALT, the company of Jean-Yves Robin and Alain Kappauf, co-creators of the series, already behind Caméra Café. Budget: about 2 million euros per season."
+      }
     },
     {
       "type": "TYPE_ANSWER",
@@ -289,7 +562,11 @@
       "imageEffect": "blur",
       "acceptedAnswers": ["L'Exoconférence", "Exoconférence", "Exoconference"],
       "typoTolerance": true,
-      "explanation": "L'Exoconférence, créée en septembre 2014 : Astier y joue un astrophysicien qui retrace l'histoire de l'univers depuis le Big Bang."
+      "explanation": "L'Exoconférence, créée en septembre 2014 : Astier y joue un astrophysicien qui retrace l'histoire de l'univers depuis le Big Bang.",
+      "en": {
+        "text": "Which Alexandre Astier stage show is about extraterrestrial life?",
+        "explanation": "L'Exoconférence, created in September 2014: Astier plays an astrophysicist who retraces the history of the universe since the Big Bang."
+      }
     },
     {
       "type": "TRUE_FALSE",
@@ -297,10 +574,21 @@
       "timeLimitSec": 20,
       "basePoints": 2000,
       "choices": [
-        { "text": "Vrai", "isCorrect": true },
-        { "text": "Faux", "isCorrect": false }
+        {
+          "text": "Vrai",
+          "isCorrect": true
+        },
+        {
+          "text": "Faux",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Jean-Christophe Hembert, Karadoc à l'écran, est metteur en scène de théâtre : c'est lui qui a mis en scène le spectacle."
+      "explanation": "Jean-Christophe Hembert, Karadoc à l'écran, est metteur en scène de théâtre : c'est lui qui a mis en scène le spectacle.",
+      "en": {
+        "text": "L'Exoconférence was directed by the actor who plays Karadoc.",
+        "choices": ["True", "False"],
+        "explanation": "Jean-Christophe Hembert, Karadoc on screen, is a theatre director: he staged the show."
+      }
     },
     {
       "type": "MCQ",
@@ -308,20 +596,52 @@
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
-        { "text": "Scénariste et co-réalisateur", "isCorrect": true },
-        { "text": "Uniquement la voix d'Astérix", "isCorrect": false },
-        { "text": "Uniquement la musique", "isCorrect": false },
-        { "text": "Il n'a pas participé au film", "isCorrect": false }
+        {
+          "text": "Scénariste et co-réalisateur",
+          "isCorrect": true
+        },
+        {
+          "text": "Uniquement la voix d'Astérix",
+          "isCorrect": false
+        },
+        {
+          "text": "Uniquement la musique",
+          "isCorrect": false
+        },
+        {
+          "text": "Il n'a pas participé au film",
+          "isCorrect": false
+        }
       ],
-      "explanation": "Il écrit et co-réalise le film d'animation de 2014 avec Louis Clichy — et signe aussi le suivant, Le Secret de la potion magique."
+      "explanation": "Il écrit et co-réalise le film d'animation de 2014 avec Louis Clichy — et signe aussi le suivant, Le Secret de la potion magique.",
+      "en": {
+        "text": "What was Alexandre Astier's role on Asterix: The Mansions of the Gods?",
+        "choices": [
+          "Writer and co-director",
+          "Only Asterix's voice",
+          "Only the music",
+          "He didn't work on the film"
+        ],
+        "explanation": "He wrote and co-directed the 2014 animated film with Louis Clichy — and also made the next one, The Secret of the Magic Potion."
+      }
     },
     {
       "type": "SLIDER",
       "text": "En quelle année est sorti Kaamelott — Premier volet au cinéma ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "slider": { "min": 2010, "max": 2024, "step": 1, "correct": 2021, "margin": 1 },
-      "explanation": "2021, douze ans après la fin de la série et après plusieurs reports liés à la pandémie. Le Deuxième volet a suivi en 2025."
+      "slider": {
+        "min": 2010,
+        "max": 2024,
+        "step": 1,
+        "correct": 2021,
+        "margin": 1
+      },
+      "explanation": "2021, douze ans après la fin de la série et après plusieurs reports liés à la pandémie. Le Deuxième volet a suivi en 2025.",
+      "en": {
+        "text": "In which year did Kaamelott — Premier volet come out in cinemas?",
+        "explanation": "2021, twelve years after the series ended and after several delays due to the pandemic. The Second Part followed in 2025."
+      }
     },
     {
       "type": "ORDER",
@@ -335,7 +655,17 @@
         "Astérix : Le Domaine des dieux",
         "Kaamelott — Premier volet"
       ],
-      "explanation": "2003, 2005, 2014 et 2021 : près de vingt ans entre le court-métrage fauché et le film à gros budget."
+      "explanation": "2003, 2005, 2014 et 2021 : près de vingt ans entre le court-métrage fauché et le film à gros budget.",
+      "en": {
+        "text": "Put these Alexandre Astier projects in chronological order.",
+        "items": [
+          "The short film Dies iræ",
+          "Kaamelott's first broadcast on M6",
+          "Asterix: The Mansions of the Gods",
+          "Kaamelott — Premier volet"
+        ],
+        "explanation": "2003, 2005, 2014 and 2021: almost twenty years between the shoestring short film and the big-budget film."
+      }
     },
     {
       "type": "DRAW",
@@ -356,7 +686,11 @@
         "un tonneau",
         "un pont-levis"
       ],
-      "explanation": "Le Graal, objet de la quête, n'est quasiment jamais montré dans la série : tout le sel de Kaamelott est dans l'attente et les réunions qui tournent mal."
+      "explanation": "Le Graal, objet de la quête, n'est quasiment jamais montré dans la série : tout le sel de Kaamelott est dans l'attente et les réunions qui tournent mal.",
+      "en": {
+        "text": "Draw something you'd find in Kaamelott!",
+        "explanation": "The Grail, object of the quest, is almost never shown in the series: Kaamelott's charm lies in the waiting and the meetings that go wrong."
+      }
     }
   ]
 }
