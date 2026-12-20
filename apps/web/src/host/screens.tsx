@@ -737,11 +737,15 @@ function SliderReveal({
   const high = Math.min(max, correct + margin);
   // Equal guesses pile up.
   const seen = new Map<number, number>();
-  const dots = (reveal.guesses ?? []).map((value) => {
+  const dots = (reveal.guesses ?? []).map((value, i) => {
     const level = seen.get(value) ?? 0;
     seen.set(value, level + 1);
-    return { value, level };
+    return { value, level, who: reveal.guessers?.[i] };
   });
+  // Who guessed what, closest first (the list under the axis).
+  const named = dots
+    .flatMap((d) => (d.who ? [{ ...d, who: d.who }] : []))
+    .sort((a, b) => Math.abs(a.value - correct) - Math.abs(b.value - correct));
   return (
     <div className="flex w-full max-w-5xl flex-col gap-6 px-6">
       <div className="relative mt-[7.5rem] h-4 rounded-full bg-black/30">
@@ -756,15 +760,22 @@ function SliderReveal({
           className="absolute -inset-y-5 w-1.5 -translate-x-1/2 rounded bg-white"
           style={{ left: pos(correct) }}
         />
-        {dots.map(({ value, level }, i) => (
+        {dots.map(({ value, level, who }, i) => (
           <motion.div
             key={i}
-            className="absolute size-7 -translate-x-1/2 rounded-full border-2 border-white bg-answer-yellow shadow"
-            style={{ left: pos(value), bottom: `${1.75 + level * 1.5}rem` }}
+            className={`absolute -translate-x-1/2 shadow ${
+              who
+                ? 'rounded-lg ring-2 ring-white'
+                : 'size-7 rounded-full border-2 border-white bg-answer-yellow'
+            }`}
+            style={{ left: pos(value), bottom: `${1.75 + level * (who ? 2.25 : 1.5)}rem` }}
+            title={who ? `${who.nickname} : ${formatValue(value, unit)}` : undefined}
             initial={instant ? false : { scale: 0, y: -40 }}
             animate={{ scale: 1, y: 0 }}
             transition={{ delay: instant ? 0 : 0.4 + i * 0.08, type: 'spring', stiffness: 300 }}
-          />
+          >
+            {who && <Avatar id={who.avatar} size="sm" />}
+          </motion.div>
         ))}
       </div>
       <div className="relative h-10 text-2xl font-bold tabular-nums">
@@ -778,6 +789,31 @@ function SliderReveal({
           {margin > 0 && <span className="font-bold opacity-70"> ± {formatValue(margin)}</span>}
         </span>
       </div>
+      {named.length > 0 && (
+        <motion.ul
+          data-testid="slider-guessers"
+          initial={instant ? false : { opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: instant ? 0 : 0.5 + dots.length * 0.08 }}
+          className="flex flex-wrap justify-center gap-2"
+        >
+          {named.map(({ value, who }, i) => {
+            const inside = Math.abs(value - correct) <= margin;
+            return (
+              <li
+                key={i}
+                className={`flex items-center gap-2 rounded-xl px-2 py-1 text-xl font-bold ${
+                  inside ? 'bg-answer-green/80' : 'bg-black/30'
+                }`}
+              >
+                <Avatar id={who.avatar} size="xs" />
+                <span>{who.nickname}</span>
+                <span className="tabular-nums opacity-90">{formatValue(value, unit)}</span>
+              </li>
+            );
+          })}
+        </motion.ul>
+      )}
       {(reveal.accepted?.margin !== undefined || (onAccept && wider !== null)) && (
         <div className="flex items-center justify-center gap-3">
           {reveal.accepted?.margin !== undefined && <AcceptedTag />}

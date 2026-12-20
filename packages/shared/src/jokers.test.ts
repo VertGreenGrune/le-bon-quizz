@@ -88,10 +88,11 @@ describe('T42: jokers on the current question, after answering, intro length', (
   it('intro: 3 s, 8 s with jokers, + 1 s per 40 characters beyond 80, at most 12 s', () => {
     expect(introDurationMs('Court ?', false)).toBe(QUESTION_INTRO_MS);
     expect(introDurationMs('Court ?', true)).toBe(JOKER_INTRO_MS);
-    expect(introDurationMs('x'.repeat(80), false)).toBe(3000);
-    expect(introDurationMs('x'.repeat(81), false)).toBe(4000);
-    expect(introDurationMs('x'.repeat(120), false)).toBe(4000);
-    expect(introDurationMs('x'.repeat(121), true)).toBe(10_000);
+    expect(introDurationMs('x'.repeat(50), false)).toBe(5000);
+    expect(introDurationMs('x'.repeat(51), false)).toBe(6000);
+    expect(introDurationMs('x'.repeat(110), false)).toBe(9000);
+    expect(introDurationMs('x'.repeat(80), true)).toBe(JOKER_INTRO_MS);
+    expect(introDurationMs('x'.repeat(111), true)).toBe(10_000);
     expect(introDurationMs('x'.repeat(1000), true)).toBe(MAX_INTRO_MS);
     expect(introDurationMs('x'.repeat(1000), false)).toBe(MAX_INTRO_MS);
   });

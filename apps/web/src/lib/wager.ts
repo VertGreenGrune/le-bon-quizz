@@ -2,9 +2,9 @@ import { WAGER_MAX_ABS, type PlayerResultPayload } from '@lbq/shared';
 import { formatValue } from './numbers';
 
 /** « Paris sur les réponses » (T61): the first slot, below every guess. */
-export const SMALLER_THAN_ALL = 'Plus petit que tout';
+export const SMALLER_THAN_ALL = 'Toutes les estimations sont trop hautes';
 
-/** A slot in words: « 1 789 km »-style value, or « Plus petit que tout ». */
+/** A slot in words: « 1 789 km »-style value, or « Toutes les estimations sont trop hautes ». */
 export function slotLabel(value: number | null, unit?: string): string {
   return value === null ? SMALLER_THAN_ALL : formatValue(value, unit);
 }

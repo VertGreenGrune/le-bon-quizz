@@ -4183,3 +4183,11 @@ _(Append here: date, agent, what changed in `packages/shared` or outside your sc
   `vite.config.ts` sets `build.cssTarget` (chrome69 / safari12 / firefox68) so oklch / nesting are
   lowered. Don't put the Vite plugin back. A few minor `:where()` rules (`space-y-1`, group-hover
   tooltips) still need Chromium 88.
+- 2026-12-20, main agent (feedback after a real game): `RevealDetails.guessers?` (SLIDER: who made
+  each guess, same order as `guesses`; the TV shows the avatars on the axis + a list). Intro
+  (`introDurationMs`): 5 s minimum, + 1 s per 15 characters beyond 50, 8 s minimum with jokers,
+  15 s max (`QUESTION_INTRO_MS` 5000, `MAX_INTRO_MS` 15 000). The sweep no longer ends a game
+  whose TV is gone while players are connected (`Game.someoneConnected`, `GAME_MAX_IDLE_MS`
+  8 h). « Associer » / « Couleurs perdues »: the phone sends the partial answer 0.8 s before the
+  end (`player/autoSubmit.ts`). WAGER's first slot reads « Toutes les estimations sont trop
+  hautes ». WAVELENGTH reveal scale spans the whole middle of the TV.

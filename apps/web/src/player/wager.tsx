@@ -78,7 +78,7 @@ export function WagerGuess({ unit }: { unit?: string }) {
 }
 
 /**
- * Stage 2: every slot, smallest first (« Plus petit que tout » on top); one tap = the bet
+ * Stage 2: every slot, smallest first (« Toutes les estimations sont trop hautes » on top); one tap = the bet
  * (final). One's own guess can be chosen.
  */
 export function WagerBet({ prompt }: { prompt: Extract<WagerPrompt, { stage: 'bet' }> }) {

@@ -333,7 +333,7 @@ export interface GameHooks {
  * LOBBY → QUESTION_INTRO → ANSWERING → REVEAL → LEADERBOARD → (next question | PODIUM) → ENDED
  * (the last question's REVEAL goes straight to the PODIUM, T66)
  *
- * QUESTION_INTRO ends by itself after `introDurationMs` (3–12 s, T42) and ANSWERING when the timer expires or
+ * QUESTION_INTRO ends by itself after `introDurationMs` (5–15 s) and ANSWERING when the timer expires or
  * every player has answered (2 s later when answers can be cancelled, T43); the host may also skip
  * both with `next()`.
  *
@@ -1840,7 +1840,12 @@ export class Game {
       const distance = (g: { value: number }) => Math.abs(g.value - slider.correct);
       let closest: (typeof guesses)[number] | undefined;
       for (const g of guesses) if (!closest || distance(g) < distance(closest)) closest = g;
-      return { slider, guesses: guesses.map((g) => g.value), ...(closest && { closest }) };
+      return {
+        slider,
+        guesses: guesses.map((g) => g.value),
+        guessers: guesses.map((g) => ({ nickname: g.nickname, avatar: g.avatar })),
+        ...(closest && { closest }),
+      };
     }
     if (isExtraQuestion(question))
       return extraRevealDetails(question, this.setup, answers, this.players.values());
@@ -2095,6 +2100,15 @@ export class Game {
     return [...this.players.values()].filter(
       // A copier answers by itself: no need to wait for its phone.
       (p) => p.socketId === null && this.isAwaited(p) && !this.jokers?.copyTargetOf(p.id),
+    );
+  }
+
+  /** Someone still looks at the game: a TV, a remote or a player's phone. */
+  get someoneConnected(): boolean {
+    return (
+      this.hostSockets.size > 0 ||
+      this.remoteSockets.size > 0 ||
+      [...this.players.values()].some((p) => p.socketId !== null)
     );
   }
 

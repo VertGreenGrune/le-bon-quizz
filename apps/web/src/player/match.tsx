@@ -3,11 +3,13 @@ import { useState } from 'react';
 import type { MatchColumns, PlayerResultPayload } from '@lbq/shared';
 import { WireBoard, type WireSide } from '../components/WireBoard';
 import { sendAnswer } from './playerStore';
+import { useAutoSubmit } from './autoSubmit';
 
 /**
  * « Associer » (T67) on the phone: like repairing wires, drag a cable from an item to its partner
  * on the other side (or tap one, then the other). A plugged cable pulled out and dropped in the
- * middle, or a tap on a plugged item, unplugs it. « Valider » once every item is plugged.
+ * middle, or a tap on a plugged item, unplugs it. « Valider » once every item is plugged; the
+ * cables plugged so far are sent by themselves just before the end of the time.
  */
 
 /** `links[left]` = right linked to it (-1): links `left` to `right`, moving whatever was there. */
@@ -22,6 +24,8 @@ export function MatchAnswer({ columns, initial }: { columns: MatchColumns; initi
   );
   const [selected, setSelected] = useState<{ side: WireSide; index: number } | null>(null);
   const linkedCount = links.filter((r) => r >= 0).length;
+  // Time running out: the cables plugged so far are sent (partial points).
+  useAutoSubmit(() => sendAnswer({ matches: links }), linkedCount > 0);
 
   const connect = (left: number, right: number) => {
     setLinks((ls) => linkPair(ls, left, right));

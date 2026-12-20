@@ -684,7 +684,7 @@ describe('Jokers', () => {
     });
 
     describe('intro length (T42)', () => {
-      it('8 s with jokers, 3 s without, longer for long texts, 3 s on a poll', () => {
+      it('8 s with jokers, 5 s without, longer for long texts, 5 s on a poll', () => {
         const long = { ...mcq('x'.repeat(161)) };
         const poll: Question = {
           text: 'Sondage ?',
@@ -705,8 +705,8 @@ describe('Jokers', () => {
         answer(alice!, RIGHT);
         game.next();
         game.next();
-        expect(introOf(game)).toBe(11_000); // 161 characters: 81 beyond 80 → + 3 s
-        vi.advanceTimersByTime(11_000);
+        expect(introOf(game)).toBe(13_000); // 161 characters: 111 beyond 50 → 5 s + 8 s
+        vi.advanceTimersByTime(13_000);
         answer(alice!, RIGHT);
         game.next();
         game.next();

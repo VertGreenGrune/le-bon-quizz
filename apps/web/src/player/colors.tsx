@@ -17,6 +17,7 @@ import {
   textOn,
 } from '../lib/colors';
 import { sendAnswer } from './playerStore';
+import { useAutoSubmit } from './autoSubmit';
 
 /** « Couleurs perdues » (T58), stage 1: the phone has nothing of the board — look at the TV. */
 export function ColorsMemo() {
@@ -43,7 +44,8 @@ export function ColorsMemo() {
 /**
  * Stage 2: tap a zone of the board (a paint-bucket picture: anywhere, the nearest marker), then a
  * color of the offered palette (T65: only the board's colors; the next empty zone is selected).
- * 50/50: some zones come already colored and locked. « Valider » sends the palette indexes.
+ * 50/50: some zones come already colored and locked. « Valider » sends the palette indexes; the
+ * zones colored so far are sent by themselves just before the end of the time.
  */
 export function ColorsPad({
   board,
@@ -61,6 +63,8 @@ export function ColorsPad({
   const [colors, setColors] = useState(() => initialColors(zones, hints, palette, initial));
   const [selected, setSelected] = useState(() => firstZone(colors, locked));
   const done = colors.filter((c) => c >= 0).length;
+  // Time running out: the zones colored so far are sent (partial points).
+  useAutoSubmit(() => sendAnswer({ colors }), done > 0);
   const current = colors[selected];
   const pick = (color: number) => {
     if (locked.has(selected)) return;

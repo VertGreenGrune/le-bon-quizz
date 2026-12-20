@@ -4,7 +4,7 @@ import type { GameReport, GameSummary, QuizDetail, QuizInput } from '@lbq/shared
 /**
  * « Paris sur les réponses » (T61): a host screen and three phones. Everest = 8849 m. Alice
  * guesses 8000, Bob 7000 then changes it to 8848, Chloé 9000. Bets: Alice and Bob on 8848 (the
- * winning guess: biggest ≤ 8849), Chloé on « Plus petit que tout ». Alice +1000, Bob +1000 +500
+ * winning guess: biggest ≤ 8849), Chloé on « Toutes les estimations sont trop hautes ». Alice +1000, Bob +1000 +500
  * (author), Chloé 0. Nobody — phones nor TV — receives 8849 before the reveal.
  *
  * Needs a database (host account, DB quiz): runs only when `E2E_DATABASE_URL` is set.
@@ -109,7 +109,7 @@ test('« Paris sur les réponses »: guess, bet, reveal and report', async ({ br
   const slots = host.getByTestId('wager-slots');
   await expect(slots).toBeVisible();
   await expect(slots.getByRole('listitem')).toHaveText([
-    /Plus petit que tout/,
+    /Toutes les estimations sont trop hautes/,
     /8000 m/,
     /8848 m/,
     /9000 m/,
@@ -124,7 +124,9 @@ test('« Paris sur les réponses »: guess, bet, reveal and report', async ({ br
   // Before the reveal: the answer was in no frame, phone nor TV.
   expect(frames.join('\n')).not.toMatch(ANSWER_VALUE);
   expect(tvFrames.join('\n')).not.toMatch(ANSWER_VALUE);
-  await chloe.getByRole('button', { name: 'Parier sur Plus petit que tout' }).click();
+  await chloe
+    .getByRole('button', { name: 'Parier sur Toutes les estimations sont trop hautes' })
+    .click();
 
   // ---- Reveal ----
   await expect(host.getByTestId('wager-correct')).toContainText('8849 m');

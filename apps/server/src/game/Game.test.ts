@@ -8,7 +8,13 @@ import {
 import { CLASSIC_QUIZ as CLASSIC_DEMO_QUIZ, introOf } from './testing.js';
 import { Game, type GameTransport } from './Game.js';
 import { GameError } from './errors.js';
-import { GameManager, GAME_IDLE_TTL_MS, HOST_GONE_TTL_MS, generatePin } from './GameManager.js';
+import {
+  GameManager,
+  GAME_IDLE_TTL_MS,
+  GAME_MAX_IDLE_MS,
+  HOST_GONE_TTL_MS,
+  generatePin,
+} from './GameManager.js';
 
 type Sent = { to: string; event: keyof ServerToClientEvents; payload: unknown };
 
@@ -651,7 +657,7 @@ describe('GameManager', () => {
     expect(games.size).toBe(0);
   });
 
-  it('ends (and so saves) a started game whose host screen is gone', () => {
+  it('ends (and so saves) a started game nobody is connected to any more', () => {
     const games = new GameManager();
     const onEnded = vi.fn();
     const game = games.create(CLASSIC_DEMO_QUIZ, () => noop, { onEnded });
@@ -661,13 +667,31 @@ describe('GameManager', () => {
     game.hostDisconnected('h1');
     const goneAt = game.hostGoneSince!;
 
-    games.sweep(goneAt + HOST_GONE_TTL_MS - 1000);
-    expect(game.phase).not.toBe('ENDED');
+    // The TV is gone but Alice's phone is still there: the game goes on.
     games.sweep(goneAt + HOST_GONE_TTL_MS + 1000);
+    expect(game.phase).not.toBe('ENDED');
+
+    game.disconnect('s1');
+    const leftAt = goneAt + HOST_GONE_TTL_MS + 2000;
+    games.sweep(leftAt);
+    games.sweep(leftAt + HOST_GONE_TTL_MS - 1000);
+    expect(game.phase).not.toBe('ENDED');
+    games.sweep(leftAt + HOST_GONE_TTL_MS + 1000);
     expect(game.phase).toBe('ENDED');
     expect(onEnded).toHaveBeenCalledWith(game);
     expect(games.size).toBe(1); // kept for the ENDED grace period
     game.dispose();
+  });
+
+  it('keeps an idle game while someone is connected, up to GAME_MAX_IDLE_MS', () => {
+    const games = new GameManager();
+    const game = games.create(CLASSIC_DEMO_QUIZ, () => noop);
+    game.join('Alice', 's1');
+    game.start();
+    games.sweep(game.lastActivityAt + GAME_IDLE_TTL_MS + 1000);
+    expect(games.size).toBe(1);
+    games.sweep(game.lastActivityAt + GAME_MAX_IDLE_MS + 1000);
+    expect(games.size).toBe(0);
   });
 
   it('ends an idle game before dropping it', () => {
@@ -676,6 +700,7 @@ describe('GameManager', () => {
     const game = games.create(CLASSIC_DEMO_QUIZ, () => noop, { onEnded });
     game.join('Alice', 's1');
     game.start();
+    game.disconnect('s1');
     games.sweep(game.lastActivityAt + GAME_IDLE_TTL_MS + 1000);
     expect(onEnded).toHaveBeenCalledOnce();
     expect(games.size).toBe(0);

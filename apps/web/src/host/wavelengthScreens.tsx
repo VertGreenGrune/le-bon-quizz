@@ -80,7 +80,7 @@ export function WavelengthStage({
           </span>
         </motion.div>
       )}
-      <div className="w-full max-w-6xl px-6">
+      <div className="w-full px-2">
         <WavelengthScale spectrum={w.spectrum} instant={instant} />
       </div>
     </div>
@@ -110,7 +110,7 @@ function WavelengthRevealView({ reveal, instant }: { reveal: WavelengthReveal; i
           </>
         )}
       </p>
-      <div className="w-full max-w-6xl px-6">
+      <div className="w-full px-2">
         <WavelengthScale
           spectrum={reveal.spectrum}
           target={reveal.target}

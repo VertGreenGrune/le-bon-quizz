@@ -53,6 +53,7 @@ function aliceOnlyDetails(q: Question): RevealDetails {
     return {
       slider: q.slider,
       guesses: [q.slider.correct],
+      guessers: [{ nickname: 'Alice', avatar: 'batman' }],
       closest: { nickname: 'Alice', value: q.slider.correct, avatar: 'batman' },
     };
   return {};

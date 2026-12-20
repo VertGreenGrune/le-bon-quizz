@@ -1133,6 +1133,8 @@ export interface RevealDetails {
   slider?: SliderSettings;
   /** SLIDER: every guess. */
   guesses?: number[];
+  /** SLIDER: who made each guess (same order as `guesses`; absent in older reports). */
+  guessers?: { nickname: string; avatar: AvatarId }[];
   /**
    * SLIDER: the guess closest to the correct value (fastest one on a tie). `avatar` is absent in
    * games saved before avatars existed.
