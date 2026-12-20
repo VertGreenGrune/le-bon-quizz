@@ -4,6 +4,7 @@ import { Avatar } from '../components/Avatar';
 import { PinMarker, PinPicture, PinZoneMark } from '../components/PinPicture';
 import { itemLetter, orderCells } from '../lib/orderItems';
 import { cloudLayout } from '../lib/wordCloud';
+import { Bi } from '../lib/i18n';
 
 /** Shared screen of the ORDER / PIN / WHO_OF_US / WORD_CLOUD questions (see `QuestionScreen`). */
 
@@ -47,7 +48,9 @@ export function MoreTypeHint({
               <span className="flex size-12 shrink-0 items-center justify-center rounded-full bg-brand font-black text-white">
                 {itemLetter(i)}
               </span>
-              {item}
+              <span>
+                <Bi fr={item} en={question.en?.items?.[i]} />
+              </span>
             </motion.li>
           ))}
         </ul>
@@ -89,7 +92,8 @@ export function MoreTypeReveal({
   instant: boolean;
   questionIndex: number;
 }) {
-  if (reveal.order) return <OrderReveal order={reveal.order} instant={instant} />;
+  if (reveal.order)
+    return <OrderReveal order={reveal.order} en={reveal.en?.items} instant={instant} />;
   if (reveal.pin) return <PinReveal pin={reveal.pin} instant={instant} />;
   if (reveal.votes) return <VotesReveal reveal={reveal} instant={instant} index={questionIndex} />;
   if (reveal.words) return <WordCloudReveal words={reveal.words} instant={instant} />;
@@ -102,9 +106,12 @@ export function MoreTypeReveal({
  */
 function OrderReveal({
   order,
+  en,
   instant,
 }: {
   order: NonNullable<QuestionRevealPayload['order']>;
+  /** T70: the items in English (bilingual TV). */
+  en?: string[];
   instant: boolean;
 }) {
   const answers = order.answers ?? [];
@@ -126,7 +133,9 @@ function OrderReveal({
             <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-white font-black text-answer-green">
               {i + 1}
             </span>
-            <span className="min-w-0 flex-1">{item}</span>
+            <span className="min-w-0 flex-1">
+              <Bi fr={item} en={en?.[i]} />
+            </span>
             <span className="text-xl tabular-nums opacity-90" title="Joueurs qui l’ont bien placé">
               ✓ {order.placed[i] ?? 0}
             </span>

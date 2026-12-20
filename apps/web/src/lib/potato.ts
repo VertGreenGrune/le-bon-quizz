@@ -1,4 +1,5 @@
 import type { PlayerResultPayload } from '@lbq/shared';
+import { tr } from './i18n';
 
 /** « Patate chaude » (T63): web helpers (pure). */
 
@@ -29,11 +30,14 @@ export function potatoDanger(elapsedMs: number, fuseMinSec: number): number {
 /** Title of the phone's result screen. */
 export function potatoResultTitle(r: Pick<PlayerResultPayload, 'potato'>): string {
   const p = r.potato;
-  if (!p?.loser) return 'Pas de partie de patate…';
-  return p.exploded ? '💥 Boum ! Elle t’a explosé dans les mains !' : 'Sauvé !';
+  if (!p?.loser) return tr('Pas de partie de patate…', 'No hot potato round…');
+  return p.exploded
+    ? tr('💥 Boum ! Elle t’a explosé dans les mains !', '💥 Boom! It blew up in your hands!')
+    : tr('Sauvé !', 'Saved!');
 }
 
 /** « 3 passes », « 1 passe », « aucune passe ». */
 export function passesLabel(n: number): string {
-  return n === 0 ? 'aucune passe' : `${n} passe${n > 1 ? 's' : ''}`;
+  if (n === 0) return tr('aucune passe', 'no pass');
+  return tr(`${n} passe${n > 1 ? 's' : ''}`, `${n} pass${n > 1 ? 'es' : ''}`);
 }

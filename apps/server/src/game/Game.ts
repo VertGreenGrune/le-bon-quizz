@@ -62,6 +62,10 @@ import {
   type TeamId,
   type GameScreen,
   type PlayersWhere,
+  englishQuestion,
+  hasEnglish,
+  type RevealEn,
+  allAcceptedAnswers,
 } from '@lbq/shared';
 import { phonesShow, phonesTransport, withoutBuzzer } from './phones.js';
 import {
@@ -296,6 +300,8 @@ export interface GameSettings {
   screen?: GameScreen;
   /** « Sans TV »: players in the same room (default) or remote. */
   where?: PlayersWhere;
+  /** « 🇬🇧 Bilingue FR / EN » (T70): the TV shows French and English. */
+  bilingual?: boolean;
 }
 
 /**
@@ -407,6 +413,8 @@ export class Game {
   readonly phones: boolean;
   /** « Sans TV »: the players are in the same room, or remote. */
   readonly where: PlayersWhere;
+  /** « 🇬🇧 Bilingue FR / EN » (T70). */
+  readonly bilingual: boolean;
   /** TV theme (T40): the start dialog's override, else the quiz's theme. */
   readonly theme: QuizTheme;
   /** Team mode: the teams offered in the lobby, then (from the start) the ones that have players. */
@@ -450,6 +458,7 @@ export class Game {
     this.mode = settings.mode;
     this.phones = settings.screen === 'phones';
     this.where = settings.where ?? 'room';
+    this.bilingual = settings.bilingual ?? false;
     // « 📱 Sans TV » (T69): no buzzer (the host plays too), and the phones get the TV's events.
     this.quiz = this.phones ? withoutBuzzer(quiz) : quiz;
     this.transport = this.phones ? phonesTransport(transport) : transport;
@@ -1426,6 +1435,8 @@ export class Game {
       questionIndex: this.questionIndex,
       totalQuestions: this.totalQuestions,
       ...(this.quiz.title && { quizTitle: this.quiz.title }),
+      ...(this.quiz.titleEn?.trim() && { quizTitleEn: this.quiz.titleEn.trim() }),
+      ...(this.bilingual && { bilingual: true as const }),
       ...(this.withJokers && { jokers: true as const }),
       ...(this.theme !== 'classic' && { theme: this.theme }),
       ...(this.round > 1 && { round: this.round }),
@@ -1799,6 +1810,7 @@ export class Game {
       ...details,
       ...(details.slider && { correct: details.slider.correct, margin: details.slider.margin }),
       ...(explanation && { explanation }),
+      ...(revealEn(question) && { en: revealEn(question) }),
       ...((question.type === 'TYPE_ANSWER' || question.type === 'POINTLESS') &&
         !buzzer && { typedAnswers: groupTypedAnswers(this.answers(), accepted) }),
     };
@@ -2280,6 +2292,26 @@ export class Game {
 
   private showPayload(): QuestionShowPayload {
     const q = this.currentQuestion!;
+    const show = this.showPayloadOf(q);
+    if (!hasEnglish(q)) return show;
+    // T70: the same question in English (shuffles and stages are the game's, so they match).
+    const en = this.showPayloadOf(englishQuestion(q));
+    return {
+      ...show,
+      en: {
+        text: en.text,
+        choices: en.choices,
+        ...(en.items && { items: en.items }),
+        ...(en.slider && { slider: en.slider }),
+        ...(en.buzzer && { buzzer: en.buzzer }),
+        ...(en.match && { match: en.match }),
+        ...(en.wager && { wager: en.wager }),
+        ...(en.auction && { auction: en.auction }),
+      },
+    };
+  }
+
+  private showPayloadOf(q: Question): QuestionShowPayload {
     return {
       index: this.questionIndex,
       type: q.type,
@@ -2299,13 +2331,35 @@ export class Game {
         q.imageEffect !== 'none' && { imageEffect: q.imageEffect }),
       // ORDER au buzzer keeps its (shuffled) items: they are needed to say the order.
       ...(isExtraQuestion(q) && extraShowFields(q, this.setup, this.players.values())),
-      ...(this.auction && { auction: this.auction.topic ? { topic: this.auction.topic } : {} }),
+      ...(this.auction && {
+        auction: q.auctionTopic?.trim()
+          ? { topic: q.auctionTopic.trim() }
+          : this.auction.topic
+            ? { topic: this.auction.topic }
+            : {},
+      }),
     };
   }
 
   /** What the phones need to answer — never the question text nor the answer. */
   private promptPayload(player: Player): QuestionPromptPayload {
     const q = this.currentQuestion!;
+    const prompt = this.promptPayloadOf(q, player);
+    if (!hasEnglish(q) || !(q.type === 'ORDER' || q.type === 'MATCH' || q.type === 'SLIDER'))
+      return prompt;
+    // T70: what a phone in English shows differently (items, columns, unit).
+    const en = this.promptPayloadOf(englishQuestion(q), player);
+    return {
+      ...prompt,
+      en: {
+        ...(en.items && { items: en.items }),
+        ...(en.match && { match: en.match }),
+        ...(en.slider && { slider: en.slider }),
+      },
+    };
+  }
+
+  private promptPayloadOf(q: Question, player: Player): QuestionPromptPayload {
     const prompt: QuestionPromptPayload = {
       index: this.questionIndex,
       type: q.type,
@@ -2337,6 +2391,7 @@ export class Game {
         : rankTeams(this.rankedTeams()).find((t) => t.team.id === player.teamId);
     const jokers = this.jokers?.results(player.id);
     const explanation = q && questionExplanation(q);
+    const explanationEn = q?.en?.explanation?.trim();
     return {
       correct: player.lastResult?.correct ?? false,
       pointsEarned: player.lastResult?.pointsEarned ?? 0,
@@ -2366,6 +2421,7 @@ export class Game {
       ...(jokers && { jokers }),
       ...(this.survival && { survival: this.survival.resultFields(player.id) }),
       ...(explanation && { explanation }),
+      ...(explanationEn && { explanationEn }),
       ...(this.phase === 'REVEAL' &&
         this.settlement?.acceptedIds.has(player.id) && { accepted: true as const }),
       ...(this.auction && {
@@ -2441,7 +2497,7 @@ function judgeAnswer(
     case 'TYPE_ANSWER': {
       if (!('text' in given)) throw invalid('Cette question attend une réponse écrite');
       const text = given.text.trim().slice(0, TYPE_ANSWER_MAX_LENGTH);
-      const correct = matchesAnswer(text, q.acceptedAnswers, q.typoTolerance);
+      const correct = matchesAnswer(text, allAcceptedAnswers(q), q.typoTolerance);
       return { ...none, text, correct, points: correct ? timePoints : 0 };
     }
     case 'SLIDER': {
@@ -2481,4 +2537,18 @@ function judgeMultiple(
     correct,
     points: correct ? timePoints : 0,
   };
+}
+
+/** T70: the English texts of a reveal (what differs from the French). */
+function revealEn(q: Question): RevealEn | undefined {
+  if (!hasEnglish(q)) return undefined;
+  const en = englishQuestion(q);
+  const explanation = q.en?.explanation?.trim();
+  const out: RevealEn = {
+    ...(explanation && { explanation }),
+    ...(en.type === 'TYPE_ANSWER' && { acceptedAnswers: en.acceptedAnswers }),
+    ...(en.type === 'ORDER' && { items: en.items }),
+    ...(en.type === 'BLUFF' && en.truth !== (q as typeof en).truth && { truth: en.truth }),
+  };
+  return Object.keys(out).length > 0 ? out : undefined;
 }

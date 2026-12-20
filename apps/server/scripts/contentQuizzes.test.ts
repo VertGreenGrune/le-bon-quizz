@@ -1,12 +1,14 @@
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
+import { QuestionEnSchema } from '@lbq/shared';
 
 /** The part of a quiz.json these checks read (type absent = MCQ). */
 interface RawQuestion {
   type?: string;
   choices?: { isCorrect?: boolean }[];
   slider?: { min: number; max: number; correct: number; margin: number };
+  en?: unknown;
 }
 
 /**
@@ -24,6 +26,7 @@ const quizzes = readdirSync(ROOT)
   .map((dir) => ({
     dir,
     quiz: JSON.parse(readFileSync(join(ROOT, dir, 'quiz.json'), 'utf8')) as {
+      titleEn?: string;
       questions: RawQuestion[];
     },
   }));
@@ -71,6 +74,15 @@ describe('bundled quizzes (T48)', () => {
           Math.abs((min + max) / 2 - correct) > margin,
           `${where}, margin over the middle`,
         ).toBe(true);
+      });
+    });
+
+    it('has its English texts (T70)', () => {
+      expect(quiz.titleEn, 'titleEn').toBeTruthy();
+      quiz.questions.forEach((q, i) => {
+        const en = QuestionEnSchema.safeParse(q.en);
+        expect(en.success, `question ${i + 1}: ${en.error?.message}`).toBe(true);
+        expect(en.data?.text, `question ${i + 1} has no English text`).toBeTruthy();
       });
     });
   });

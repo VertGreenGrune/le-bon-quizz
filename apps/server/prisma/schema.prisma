@@ -55,6 +55,8 @@ model Quiz {
   ownerId       String
   owner         User           @relation(fields: [ownerId], references: [id], onDelete: Cascade)
   title         String
+  /// Bilingual mode (T70): the title in English.
+  titleEn       String?
   description   String?
   coverImageUrl String?
   /// Picture shown behind the whole game on the TV (and the phones' waiting screens), T68.

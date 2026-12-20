@@ -4,6 +4,7 @@ import { ShapeIcon, shapeBg } from '../components/shapes';
 import { ChoiceFace } from './phoneScreen';
 import { toggleChoice, validateChoices } from './playerStore';
 import { selectedChoices, type PlayerState } from './playerState';
+import { tr } from '../lib/i18n';
 
 /**
  * « Select all » question (`prompt.multiple`): the shapes are toggles, « Valider » sends them all.
@@ -26,7 +27,10 @@ export function MultiAnswerButtons({
   return (
     <div className="flex flex-1 flex-col gap-3 p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
       <p className="text-center text-sm font-black" data-testid="multiple-hint">
-        Plusieurs réponses possibles — coche toutes les bonnes
+        {tr(
+          'Plusieurs réponses possibles — coche toutes les bonnes',
+          'Several answers possible — tick all the right ones',
+        )}
       </p>
       <div
         className={`grid flex-1 gap-3 ${
@@ -47,7 +51,7 @@ export function MultiAnswerButtons({
               transition={{ type: 'spring', stiffness: 400, damping: 20, delay: i * 0.03 }}
               type="button"
               aria-pressed={on}
-              aria-label={`Réponse ${shape.symbol}`}
+              aria-label={`${tr('Réponse', 'Answer')} ${shape.symbol}`}
               onClick={() => toggleChoice(shape.index)}
               className={`relative flex touch-manipulation items-center justify-center rounded-2xl px-4 shadow-[inset_0_-6px_0_rgba(0,0,0,0.25)] ${
                 shapeBg[shape.color]
@@ -80,7 +84,8 @@ export function MultiAnswerButtons({
         onClick={validateChoices}
         className="touch-manipulation rounded-2xl bg-white py-4 text-2xl font-black text-brand shadow-[inset_0_-6px_0_rgba(0,0,0,0.25)] disabled:opacity-50"
       >
-        Valider{selected.length > 0 && ` (${selected.length})`}
+        {tr('Valider', 'Submit')}
+        {selected.length > 0 && ` (${selected.length})`}
       </motion.button>
     </div>
   );
@@ -119,7 +124,8 @@ export function MultipleResultLine({ correctIndexes }: { correctIndexes: number[
       className="flex flex-wrap items-center justify-center gap-2 font-bold"
       data-testid="multiple-result"
     >
-      Il fallait cocher : <ShapeList indexes={correctIndexes} size="sm" />
+      {tr('Il fallait cocher :', 'You had to tick:')}{' '}
+      <ShapeList indexes={correctIndexes} size="sm" />
     </p>
   );
 }
@@ -134,7 +140,7 @@ export function ExplanationNote({ text }: { text: string }) {
       className="w-full max-w-sm rounded-2xl bg-black/25 px-4 py-3 text-left"
       data-testid="explanation"
     >
-      <p className="text-sm font-black">💡 Le saviez-vous ?</p>
+      <p className="text-sm font-black">{tr('💡 Le saviez-vous ?', '💡 Did you know?')}</p>
       <p className="text-sm font-semibold whitespace-pre-line">{text}</p>
     </motion.div>
   );

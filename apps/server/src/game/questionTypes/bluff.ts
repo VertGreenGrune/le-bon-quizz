@@ -40,7 +40,7 @@ export function writeLie(q: BluffQuestion, state: BluffState, playerId: string, 
   if (!lie || !normalizeAnswer(lie))
     throw new GameError('INVALID_PAYLOAD', 'Écris quelque chose !');
   // Same matching as the typed answers, typos included: a lie can't be the truth in disguise.
-  if (matchesAnswer(lie, [q.truth], true))
+  if (matchesAnswer(lie, [q.truth, ...(q.en?.truth?.trim() ? [q.en.truth.trim()] : [])], true))
     throw new GameError('LIE_TOO_CLOSE', 'Trop proche de la vraie réponse ! Invente autre chose.');
   state.lies.set(playerId, lie);
 }

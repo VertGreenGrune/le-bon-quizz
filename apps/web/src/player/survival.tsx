@@ -5,6 +5,7 @@ import { Avatar } from '../components/Avatar';
 import { heartsText, survivors } from '../lib/survival';
 import { mySurvival, type PlayerScreen, type PlayerState } from './playerState';
 import { hauntPlayer } from './playerStore';
+import { tr } from '../lib/i18n';
 
 /** Header: own hearts (« ❤️❤️🖤 ») or 👻. */
 export function HeartsBadge({ s }: { s: PlayerState }) {
@@ -17,9 +18,16 @@ export function HeartsBadge({ s }: { s: PlayerState }) {
       animate={{ scale: 1 }}
       className="shrink-0 text-xs"
       data-testid="my-hearts"
-      aria-label={me.hearts > 0 ? `${me.hearts} cœur${me.hearts > 1 ? 's' : ''}` : 'Fantôme'}
+      aria-label={
+        me.hearts > 0
+          ? tr(
+              `${me.hearts} cœur${me.hearts > 1 ? 's' : ''}`,
+              `${me.hearts} heart${me.hearts > 1 ? 's' : ''}`,
+            )
+          : tr('Fantôme', 'Ghost')
+      }
     >
-      {me.hearts > 0 ? heartsText(me.hearts, s.survival.hearts) : '👻 Fantôme'}
+      {me.hearts > 0 ? heartsText(me.hearts, s.survival.hearts) : tr('👻 Fantôme', '👻 Ghost')}
     </motion.span>
   );
 }
@@ -33,14 +41,23 @@ export function SurvivalResultLine({
   max: number;
 }) {
   const text = survival.eliminated
-    ? '💀 Dernier cœur perdu : tu deviens un fantôme !'
+    ? tr(
+        '💀 Dernier cœur perdu : tu deviens un fantôme !',
+        '💀 Last heart lost: you become a ghost!',
+      )
     : survival.ghost
       ? survival.hauntEarned
-        ? '👻 Bonne réponse : tu peux hanter un vivant !'
-        : '👻 Fantôme : réponds juste pour hanter les vivants'
+        ? tr(
+            '👻 Bonne réponse : tu peux hanter un vivant !',
+            '👻 Right answer: you can haunt a living player!',
+          )
+        : tr(
+            '👻 Fantôme : réponds juste pour hanter les vivants',
+            '👻 Ghost: answer right to haunt the living',
+          )
       : survival.lostHeart
-        ? `💔 Un cœur en moins : ${heartsText(survival.hearts, max)}`
-        : `Toujours en vie : ${heartsText(survival.hearts, max)}`;
+        ? `${tr('💔 Un cœur en moins', '💔 One heart less')} : ${heartsText(survival.hearts, max)}`
+        : `${tr('Toujours en vie', 'Still alive')} : ${heartsText(survival.hearts, max)}`;
   return (
     <motion.p
       initial={{ scale: 0.6, opacity: 0 }}
@@ -86,7 +103,7 @@ export function EliminatedOverlay({ s }: { s: PlayerState }) {
             transition={{ type: 'spring', stiffness: 220, damping: 12 }}
             className="text-5xl font-black text-answer-red"
           >
-            💀 Éliminé !
+            {tr('💀 Éliminé !', '💀 Eliminated!')}
           </motion.p>
           {s.avatar && (
             <motion.div
@@ -106,12 +123,18 @@ export function EliminatedOverlay({ s }: { s: PlayerState }) {
           >
             👻
           </motion.p>
-          <h2 className="text-3xl font-black">Tu deviens un fantôme</h2>
+          <h2 className="text-3xl font-black">
+            {tr('Tu deviens un fantôme', 'You become a ghost')}
+          </h2>
           <p className="text-lg font-semibold opacity-85">
-            Continue à répondre : chaque bonne réponse te permet de hanter un vivant (Gel ou
-            Brouilleur).
+            {tr(
+              'Continue à répondre : chaque bonne réponse te permet de hanter un vivant (Gel ou Brouilleur).',
+              'Keep answering: each right answer lets you haunt a living player (Freeze or Scramble).',
+            )}
           </p>
-          <p className="text-sm opacity-60">Touche l’écran pour continuer</p>
+          <p className="text-sm opacity-60">
+            {tr('Touche l’écran pour continuer', 'Tap the screen to continue')}
+          </p>
         </motion.button>
       )}
     </AnimatePresence>
@@ -147,7 +170,8 @@ export function HauntBar({ s, screen }: { s: PlayerState; screen: PlayerScreen }
         onClick={() => setOpen(true)}
         className="touch-manipulation bg-purple-900 px-4 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] text-lg font-black"
       >
-        👻 Hanter un vivant{haunts > 1 && ` (${haunts})`}
+        👻 {tr('Hanter un vivant', 'Haunt a living player')}
+        {haunts > 1 && ` (${haunts})`}
       </motion.button>
       <AnimatePresence>
         {open && (
@@ -184,7 +208,7 @@ function HauntSheet({ targets, onClose }: { targets: SurvivalPlayer[]; onClose: 
       <motion.div
         role="dialog"
         aria-modal="true"
-        aria-label="Hanter un vivant"
+        aria-label={tr('Hanter un vivant', 'Haunt a living player')}
         initial={{ y: 200 }}
         animate={{ y: 0 }}
         exit={{ y: 200 }}
@@ -194,7 +218,9 @@ function HauntSheet({ targets, onClose }: { targets: SurvivalPlayer[]; onClose: 
         <p className="text-center text-5xl" aria-hidden="true">
           👻
         </p>
-        <h2 className="text-center text-2xl font-black">Hanter un vivant</h2>
+        <h2 className="text-center text-2xl font-black">
+          {tr('Hanter un vivant', 'Haunt a living player')}
+        </h2>
         <div className="grid grid-cols-2 gap-2">
           {(Object.keys(HAUNTS) as HauntType[]).map((h) => (
             <button
@@ -209,7 +235,7 @@ function HauntSheet({ targets, onClose }: { targets: SurvivalPlayer[]; onClose: 
               <span className="text-3xl" aria-hidden="true">
                 {HAUNTS[h].icon}
               </span>
-              {HAUNTS[h].name}
+              {h === 'freeze' ? tr(HAUNTS[h].name, 'Freeze') : tr(HAUNTS[h].name, 'Scramble')}
             </button>
           ))}
         </div>
@@ -217,7 +243,11 @@ function HauntSheet({ targets, onClose }: { targets: SurvivalPlayer[]; onClose: 
           {HAUNTS[haunt].description}
         </p>
         <p className="font-black">Qui hanter ?</p>
-        {targets.length === 0 && <p className="text-sm text-gray-500">Plus personne en vie.</p>}
+        {targets.length === 0 && (
+          <p className="text-sm text-gray-500">
+            {tr('Plus personne en vie.', 'Nobody left alive.')}
+          </p>
+        )}
         <div className="grid grid-cols-3 gap-2">
           {targets.map((t) => (
             <button
@@ -234,7 +264,7 @@ function HauntSheet({ targets, onClose }: { targets: SurvivalPlayer[]; onClose: 
         </div>
         {error && <p className="text-center font-bold text-answer-red">{error}</p>}
         <button type="button" onClick={onClose} className="py-2 font-bold text-gray-500">
-          Annuler
+          {tr('Annuler', 'Cancel')}
         </button>
       </motion.div>
     </motion.div>

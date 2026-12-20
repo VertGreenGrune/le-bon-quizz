@@ -32,6 +32,7 @@ import { loadHostPhone } from './hostPhone';
 import type { PlayerScreen, PlayerState } from './playerState';
 import { currentPin } from './playerStore';
 import { useScreen } from './screenStore';
+import { isEnglish, pickLang, tr } from '../lib/i18n';
 
 /**
  * « 📱 Sans TV » (T69): each phone shows what the TV would — the question, the reveal, the
@@ -43,7 +44,9 @@ export function usePhoneQuestion(s: PlayerState): QuestionShowPayload | null {
   const screen = useScreen();
   if (!s.phones) return null;
   const q = currentQuestion(screen);
-  return q && q.index === s.questionIndex ? q : null;
+  if (!q || q.index !== s.questionIndex) return null;
+  // T70: a phone in English reads the English texts the server sent beside the French ones.
+  return q.en && isEnglish() ? { ...q, ...q.en } : q;
 }
 
 /** This phone created the game: its `hostToken` (null for the other players). */
@@ -166,7 +169,10 @@ export function QuestionStrip({ q }: { q: QuestionShowPayload }) {
         <span className="line-clamp-2 min-w-0 flex-1 text-base leading-snug font-black">
           {q.text}
         </span>
-        <span className="shrink-0 text-lg" aria-label="Voir la question en entier">
+        <span
+          className="shrink-0 text-lg"
+          aria-label={tr('Voir la question en entier', 'See the whole question')}
+        >
           🔍
         </span>
       </button>
@@ -200,10 +206,18 @@ export function QuestionStrip({ q }: { q: QuestionShowPayload }) {
  * show (`question:show`), on the phone.
  */
 export function MemoPicture({ q }: { q: QuestionShowPayload }) {
-  const title = q.colors ? 'Retiens les couleurs !' : 'Regarde bien l’image…';
+  const title = q.colors
+    ? tr('Retiens les couleurs !', 'Remember the colors!')
+    : tr('Regarde bien l’image…', 'Look closely at the picture…');
   const hint = q.colors
-    ? 'Tout à l’heure, il faudra les remettre à leur place.'
-    : 'Un élément va disparaître : il faudra toucher l’endroit où il était.';
+    ? tr(
+        'Tout à l’heure, il faudra les remettre à leur place.',
+        'Soon you will have to put them back.',
+      )
+    : tr(
+        'Un élément va disparaître : il faudra toucher l’endroit où il était.',
+        'Something will disappear: you will have to tap where it was.',
+      );
   return (
     <div className="flex min-h-0 flex-1 flex-col items-center gap-3 p-4 text-center">
       <h2 className="text-2xl leading-tight font-black" data-testid="phone-memo">
@@ -242,7 +256,14 @@ export function PhoneDrawing() {
     <div className="flex shrink-0 justify-center px-3 pt-2">
       <Drawing
         strokes={strokes}
-        label={screen.draw?.drawer ? `Dessin de ${screen.draw.drawer.nickname}` : 'Dessin'}
+        label={
+          screen.draw?.drawer
+            ? tr(
+                `Dessin de ${screen.draw.drawer.nickname}`,
+                `${screen.draw.drawer.nickname}’s drawing`,
+              )
+            : tr('Dessin', 'Drawing')
+        }
         className="h-auto max-h-[38dvh] w-full max-w-md rounded-xl bg-white shadow-lg"
       />
     </div>
@@ -288,7 +309,7 @@ export function PhoneReveal({ s }: { s: PlayerState }) {
   if (reveal.acceptedAnswers)
     rows.push(
       <li key="accepted" className="rounded-lg bg-white px-3 py-2 font-black text-answer-green">
-        ✅ {reveal.acceptedAnswers.join(' · ')}
+        ✅ {pickLang(reveal.acceptedAnswers, reveal.en?.acceptedAnswers).join(' · ')}
       </li>,
     );
   for (const t of reveal.topAnswers ?? [])
@@ -386,10 +407,10 @@ function InviteCard({ pin }: { pin: string }) {
         value={joinUrl(joinOrigins()[0]!, pin)}
         size={180}
         marginSize={1}
-        title="Scanner pour rejoindre"
+        title={tr('Scanner pour rejoindre', 'Scan to join')}
         data-testid="phone-qr"
       />
-      <p className="text-sm font-bold text-gray-600">Code PIN</p>
+      <p className="text-sm font-bold text-gray-600">{tr('Code PIN', 'PIN')}</p>
       <p className="text-4xl font-black tracking-[0.15em] tabular-nums" data-testid="phone-pin">
         {pin}
       </p>
@@ -406,7 +427,10 @@ function ShareButton({ pin }: { pin: string }) {
       if (navigator.share)
         await navigator.share({
           title: 'Le Bon Quizz',
-          text: `Rejoins ma partie de Le Bon Quizz : ${link}`,
+          text: tr(
+            `Rejoins ma partie de Le Bon Quizz : ${link}`,
+            `Join my Le Bon Quizz game: ${link}`,
+          ),
           url: link,
         });
       else {
@@ -423,7 +447,9 @@ function ShareButton({ pin }: { pin: string }) {
       onClick={() => void share()}
       className="rounded-xl border-2 border-white px-4 py-2 font-black"
     >
-      {copied ? '✅ Lien copié' : '📤 Partager le lien'}
+      {copied
+        ? tr('✅ Lien copié', '✅ Link copied')
+        : tr('📤 Partager le lien', '📤 Share the link')}
     </button>
   );
 }
@@ -438,7 +464,7 @@ function InviteDialog({ pin, onClose }: { pin: string; onClose: () => void }) {
   return (
     <motion.div
       role="dialog"
-      aria-label="QR code de la partie"
+      aria-label={tr('QR code de la partie', 'Game QR code')}
       data-testid="invite-dialog"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
@@ -448,12 +474,14 @@ function InviteDialog({ pin, onClose }: { pin: string; onClose: () => void }) {
       <div onClick={(e) => e.stopPropagation()} className="flex flex-col items-center gap-4">
         <InviteCard pin={pin} />
         <p className="max-w-xs font-semibold">
-          La partie a commencé : un joueur qui a perdu la connexion scanne ce code et entre le même
-          pseudo pour reprendre sa place (score gardé).
+          {tr(
+            'La partie a commencé : un joueur qui a perdu la connexion scanne ce code et entre le même pseudo pour reprendre sa place (score gardé).',
+            'The game has started: a player who lost the connection scans this code and enters the same nickname to take their place back (score kept).',
+          )}
         </p>
         {offline.length > 0 && (
           <div className="flex flex-col items-center gap-2">
-            <p className="font-black">Hors ligne :</p>
+            <p className="font-black">{tr('Hors ligne :', 'Offline:')}</p>
             <ul className="flex flex-wrap justify-center gap-2">
               {offline.map((p) => (
                 <li
@@ -473,7 +501,7 @@ function InviteDialog({ pin, onClose }: { pin: string; onClose: () => void }) {
           onClick={onClose}
           className="rounded-xl bg-white px-6 py-3 text-lg font-black text-brand"
         >
-          Fermer
+          {tr('Fermer', 'Close')}
         </button>
       </div>
     </motion.div>
@@ -491,18 +519,25 @@ export function PhoneLobby({ s, children }: { s: PlayerState; children?: ReactNo
     <div className="flex min-h-0 flex-1 flex-col items-center gap-4 overflow-y-auto p-5 text-center">
       {s.quizTitle && (
         <h2 className="text-2xl leading-tight font-black" data-testid="phone-quiz-title">
-          {s.quizTitle}
+          {pickLang(s.quizTitle, s.quizTitleEn)}
         </h2>
       )}
       <InviteCard pin={pin} />
       <p className="font-semibold opacity-90">
         {s.remote
-          ? 'Envoie le lien à tes amis pour qu’ils rejoignent la partie.'
-          : 'Fais scanner ce QR code aux autres joueurs.'}
+          ? tr(
+              'Envoie le lien à tes amis pour qu’ils rejoignent la partie.',
+              'Send the link to your friends so they join the game.',
+            )
+          : tr(
+              'Fais scanner ce QR code aux autres joueurs.',
+              'Let the other players scan this QR code.',
+            )}
       </p>
       <ShareButton pin={pin} />
       <p className="font-black">
-        {screen.players.length} joueur{screen.players.length > 1 ? 's' : ''}
+        {screen.players.length} {tr('joueur', 'player')}
+        {screen.players.length > 1 ? 's' : ''}
       </p>
       <ul className="flex flex-wrap justify-center gap-2">
         {screen.players.map((p) => (
@@ -523,8 +558,8 @@ export function PhoneLobby({ s, children }: { s: PlayerState; children?: ReactNo
       </ul>
       {host && kicking && (
         <ConfirmSheet
-          text={`Exclure ${screen.players.find((p) => p.id === kicking)?.nickname ?? 'ce joueur'} ?`}
-          confirm="Exclure"
+          text={`${tr('Exclure', 'Remove')} ${screen.players.find((p) => p.id === kicking)?.nickname ?? ''} ?`}
+          confirm={tr('Exclure', 'Remove')}
           onConfirm={() => {
             hostEmit(host, 'host:kick', { playerId: kicking });
             setKicking(null);
@@ -567,7 +602,7 @@ function ConfirmSheet({
           {confirm}
         </button>
         <button type="button" onClick={onCancel} className="py-2 font-bold text-gray-600">
-          Annuler
+          {tr('Annuler', 'Cancel')}
         </button>
       </div>
     </div>
@@ -629,16 +664,18 @@ export function HostBar({ s, screen: phoneScreen }: { s: PlayerState; screen: Pl
   const main =
     phase === 'LOBBY'
       ? {
-          label: '▶ Commencer',
+          label: tr('▶ Commencer', '▶ Start'),
           event: 'host:start' as const,
           disabled:
             screen.mode === 'teams' ? !teamLobbyStatus(screen).ready : screen.players.length === 0,
         }
       : phase === 'QUESTION_INTRO' || phase === 'ANSWERING'
-        ? { label: '⏭ Passer', event: 'host:next' as const }
+        ? { label: tr('⏭ Passer', '⏭ Skip'), event: 'host:next' as const }
         : phase === 'REVEAL' || phase === 'LEADERBOARD'
           ? {
-              label: podiumIsNext(screen) ? '🏆 Voir le podium' : 'Suivant ▶',
+              label: podiumIsNext(screen)
+                ? tr('🏆 Voir le podium', '🏆 See the podium')
+                : tr('Suivant ▶', 'Next ▶'),
               event: 'host:next' as const,
             }
           : null;
@@ -655,14 +692,16 @@ export function HostBar({ s, screen: phoneScreen }: { s: PlayerState; screen: Pl
         </p>
       )}
       <div className="flex items-center gap-2">
-        <span className="text-xs font-black tracking-wide uppercase opacity-70">Animateur</span>
+        <span className="text-xs font-black tracking-wide uppercase opacity-70">
+          {tr('Animateur', 'Host')}
+        </span>
         {phase === 'LOBBY' && screen.mode === 'teams' && (
           <button
             type="button"
             onClick={() => hostEmit(host, 'host:shuffle')}
             className="rounded-lg border-2 border-white/60 px-2 py-1.5 text-sm font-bold"
           >
-            🔀 Mélanger
+            {tr('🔀 Mélanger', '🔀 Shuffle')}
           </button>
         )}
         {phase !== 'LOBBY' && phase !== 'ENDED' && phase !== null && (
@@ -670,7 +709,7 @@ export function HostBar({ s, screen: phoneScreen }: { s: PlayerState; screen: Pl
             type="button"
             onClick={() => setInviting(true)}
             className="rounded-lg border-2 border-white/60 px-2 py-1.5 text-sm font-bold"
-            aria-label="Montrer le QR code"
+            aria-label={tr('Montrer le QR code', 'Show the QR code')}
           >
             📱 QR
           </button>
@@ -691,7 +730,7 @@ export function HostBar({ s, screen: phoneScreen }: { s: PlayerState; screen: Pl
             onClick={() => setChaining(true)}
             className="rounded-lg border-2 border-white/60 px-2 py-1.5 text-sm font-bold"
           >
-            🔁 Enchaîner
+            {tr('🔁 Enchaîner', '🔁 Next quiz')}
           </button>
         )}
         {phase !== 'ENDED' && phase !== null && (
@@ -700,7 +739,7 @@ export function HostBar({ s, screen: phoneScreen }: { s: PlayerState; screen: Pl
             onClick={() => setEnding(true)}
             className="rounded-lg px-2 py-1.5 text-sm font-bold underline opacity-80"
           >
-            Terminer
+            {tr('Terminer', 'End')}
           </button>
         )}
         {main && (
@@ -717,8 +756,8 @@ export function HostBar({ s, screen: phoneScreen }: { s: PlayerState; screen: Pl
       </div>
       {ending && (
         <ConfirmSheet
-          text="Terminer la partie pour tout le monde ?"
-          confirm="Terminer la partie"
+          text={tr('Terminer la partie pour tout le monde ?', 'End the game for everyone?')}
+          confirm={tr('Terminer la partie', 'End the game')}
           onConfirm={() => {
             hostEmit(host, 'host:end');
             setEnding(false);
@@ -740,8 +779,8 @@ export function HostPauseControls({ s }: { s: PlayerState }) {
   const [inviting, setInviting] = useState(false);
   if (!host || !s.paused || s.resumeAt !== null) return null;
   const label = s.paused.byHost
-    ? '▶ Reprendre'
-    : `Continuer sans ${s.paused.waitingFor.map((p) => p.nickname).join(', ')}`;
+    ? tr('▶ Reprendre', '▶ Resume')
+    : `${tr('Continuer sans', 'Go on without')} ${s.paused.waitingFor.map((p) => p.nickname).join(', ')}`;
   return (
     <div className="flex flex-col items-center gap-3">
       {s.paused.waitingFor.length > 0 && (
@@ -751,7 +790,7 @@ export function HostPauseControls({ s }: { s: PlayerState }) {
           onClick={() => setInviting(true)}
           className="rounded-xl border-2 border-white px-5 py-2 font-black"
         >
-          📱 Montrer le QR code
+          {tr('📱 Montrer le QR code', '📱 Show the QR code')}
         </button>
       )}
       <button
@@ -797,8 +836,11 @@ export function ClipLine({ q }: { q: QuestionShowPayload }) {
   if (!clip.playsHere)
     return (
       <p className="rounded-xl bg-black/25 px-3 py-2 text-sm font-bold">
-        🔊 {atReveal ? 'Un son à la révélation' : 'Écoute bien'} : il sort du téléphone de
-        l’animateur
+        🔊{' '}
+        {atReveal
+          ? tr('Un son à la révélation', 'A sound at the reveal')
+          : tr('Écoute bien', 'Listen')}{' '}
+        : {tr('il sort du téléphone de l’animateur', 'it plays on the host’s phone')}
       </p>
     );
   return (
@@ -807,7 +849,11 @@ export function ClipLine({ q }: { q: QuestionShowPayload }) {
       onClick={clip.replay}
       className="rounded-xl bg-black/25 px-3 py-2 text-sm font-bold"
     >
-      🎵 {atReveal ? 'Le son se joue à la révélation' : 'Écoute bien !'} · ↻ Rejouer
+      🎵{' '}
+      {atReveal
+        ? tr('Le son se joue à la révélation', 'The sound plays at the reveal')
+        : tr('Écoute bien !', 'Listen!')}{' '}
+      · {tr('↻ Rejouer', '↻ Replay')}
     </button>
   );
 }

@@ -553,6 +553,26 @@ LOBBY → QUESTION_INTRO → ANSWERING → REVEAL → LEADERBOARD ─┐
   explanation card, the scoring. Phones: only the waiting screens (lobby, get ready, answered,
   standings, podium) follow it (`followsTheme`); answer / result screens keep the classic look.
 
+- **« 🇬🇧 Bilingue FR / EN »** (T70, `packages/shared/src/quiz.ts` `QuestionEnSchema`,
+  `englishQuestion`, web `lib/i18n.tsx`): every question may carry `en` — `text`, `choices` (one
+  per choice), `acceptedAnswers` (**more** accepted answers: French and English are both right),
+  `items` (ORDER; LIST / POINTLESS: more spellings of each item), `pairs` (MATCH), `truth`
+  (BLUFF, also refused as a lie), `unit` (SLIDER / WAGER), `auctionTopic`, `explanation`; empty /
+  missing = the French one. The quiz may have `titleEn`. Stored in `Question.config.en` (JSON)
+  and `Quiz.titleEn`. The server sends the English **whenever the question has some**:
+  `question:show.en` (same shuffles / stages as the French: built by `showPayloadOf(englishQuestion(q))`),
+  `question:prompt.en` (ORDER `items`, MATCH columns, slider unit), `question:reveal.en`
+  (`explanation`, `acceptedAnswers`, ORDER `items`, BLUFF `truth`), `player:result.explanationEn`,
+  `game:state.quizTitleEn`; never more than the French (no answer before the reveal). The start
+  dialog's « 🇬🇧 Bilingue FR / EN » (remembered per browser, `host:create.bilingual`,
+  `/host/new?…&bi=1`, absent = off also when chaining) → `game:state.bilingual`: the TV shows the
+  question, choices, ORDER items, accepted answers and explanation in French with the English
+  under it, smaller, and its main labels « Suivant · Next ». **Phones** always choose their
+  language (🇫🇷 / 🇬🇧 on `/join` and in the header, `localStorage` `lbq:lang`, default French):
+  their whole interface (`tr`), and the question content they show (« Sans TV », ORDER items,
+  MATCH columns, explanation). Not translated: the built-in word lists (« Dessine-moi », « Sur la
+  même longueur d'onde »), « Patate chaude » sub-questions, avatar names, the TV's other labels.
+
 ## 4. Socket protocol (source of truth = `packages/shared/src/events.ts`)
 
 Rooms: `game:<PIN>` (everyone), `game:<PIN>:host` (host sockets only: the TV and the paired
@@ -569,7 +589,7 @@ Every client → server event takes an ack callback receiving
 ### Host → server
 | Event | Payload | Notes |
 |---|---|---|
-| `host:create` | `{ quizId, mode?: 'solo' \| 'teams' \| 'survival', teamCount?: 2 \| 3 \| 4, jokers?: boolean, hearts?: 1–5, theme?: QuizTheme, test?: true, questions?: number[], screen?: 'tv' \| 'phones', where?: 'room' \| 'remote' }` | `screen: 'phones'` = « 📱 Sans TV » (T69, §2): the socket is not attached as host, the host then sends `player:join`; `test` / `questions`: « 🧪 Tester » (T66: not saved, only those question indexes, `INVALID_PAYLOAD` for an unknown one); default solo / 2 teams / no jokers / 3 hearts (« Survie » only) / the quiz's theme (T40); ack `{ pin, hostToken }`, then `game:state` + `lobby:players` (+ `lobby:teams`). Host = `lbq_session` cookie of the socket handshake (or handshake `auth.token`); own quizzes + quizzes shared with the host (T45) + other hosts' `PUBLIC` quizzes (`UNAUTHORIZED` / `QUIZ_NOT_FOUND`, also for another host's private quiz); `quizId: 'demo'` works without login |
+| `host:create` | `{ quizId, mode?: 'solo' \| 'teams' \| 'survival', teamCount?: 2 \| 3 \| 4, jokers?: boolean, hearts?: 1–5, theme?: QuizTheme, test?: true, questions?: number[], screen?: 'tv' \| 'phones', where?: 'room' \| 'remote', bilingual?: boolean }` | `screen: 'phones'` = « 📱 Sans TV » (T69, §2): the socket is not attached as host, the host then sends `player:join`; `test` / `questions`: « 🧪 Tester » (T66: not saved, only those question indexes, `INVALID_PAYLOAD` for an unknown one); default solo / 2 teams / no jokers / 3 hearts (« Survie » only) / the quiz's theme (T40); ack `{ pin, hostToken }`, then `game:state` + `lobby:players` (+ `lobby:teams`). Host = `lbq_session` cookie of the socket handshake (or handshake `auth.token`); own quizzes + quizzes shared with the host (T45) + other hosts' `PUBLIC` quizzes (`UNAUTHORIZED` / `QUIZ_NOT_FOUND`, also for another host's private quiz); `quizId: 'demo'` works without login |
 | `host:start` | `{ pin, hostToken }` | LOBBY → QUESTION_INTRO. Team mode: `TEAMS_NOT_READY` unless every player has a team and ≥ 2 teams have players |
 | `host:next` | `{ pin, hostToken }` | advance phase |
 | `host:kick` | `{ pin, hostToken, playerId }` | |
@@ -649,7 +669,7 @@ Team id = the same index (`TeamId` 0–3, names in `TEAM_NAMES`).
 - `Session` — id (= SHA-256 of the host's session token), userId, expiresAt (30 days)
 - `PasswordResetToken` — id (= SHA-256 of the token in the e-mailed link), userId, expiresAt
   (1 hour), usedAt? (single use), createdAt; a new request deletes the user's unused ones
-- `Quiz` — id, ownerId → User, title, description, coverImageUrl, backgroundImageUrl? (T68:
+- `Quiz` — id, ownerId → User, title, titleEn? (T70), description, coverImageUrl, backgroundImageUrl? (T68:
   a picture behind the whole game — `game:state.background`, shown on the TV and the phones'
   waiting screens under the theme's animated layer, darkened; the whole picture fitted to the screen
   over a blurred copy of itself, never cropped), visibility (`PRIVATE` |

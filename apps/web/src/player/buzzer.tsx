@@ -4,6 +4,7 @@ import type { PlayerResultPayload } from '@lbq/shared';
 import { Avatar } from '../components/Avatar';
 import { buzzerView, type PlayerState } from './playerState';
 import { sendBuzz } from './playerStore';
+import { tr } from '../lib/i18n';
 
 /**
  * « Buzzer » question on the phone: one huge BUZZ button instead of the answer screen. The first
@@ -29,8 +30,10 @@ export function BuzzerPad({ s }: { s: PlayerState }) {
         >
           🔔
         </motion.p>
-        <h2 className="text-5xl font-black">À toi !</h2>
-        <p className="text-2xl font-bold">Réponds à voix haute, l’animateur valide.</p>
+        <h2 className="text-5xl font-black">{tr('À toi !', 'Your turn!')}</h2>
+        <p className="text-2xl font-bold">
+          {tr('Réponds à voix haute, l’animateur valide.', 'Answer out loud, the host judges.')}
+        </p>
       </div>
     );
   if (view === 'out')
@@ -39,9 +42,12 @@ export function BuzzerPad({ s }: { s: PlayerState }) {
         <p className="text-8xl" aria-hidden="true">
           ❌
         </p>
-        <h2 className="text-4xl font-black">Raté !</h2>
+        <h2 className="text-4xl font-black">{tr('Raté !', 'Wrong!')}</h2>
         <p className="text-xl font-semibold opacity-90">
-          Tu ne peux plus buzzer sur cette question.
+          {tr(
+            'Tu ne peux plus buzzer sur cette question.',
+            "You can't buzz again on this question.",
+          )}
         </p>
       </div>
     );
@@ -60,10 +66,12 @@ export function BuzzerPad({ s }: { s: PlayerState }) {
       {taken && holder ? (
         <p className="flex items-center gap-3 text-2xl font-black" data-testid="buzzer-taken">
           <Avatar id={holder.avatar} size="md" />
-          {holder.nickname} a la main…
+          {holder.nickname} {tr('a la main…', 'has the hand…')}
         </p>
       ) : (
-        <p className="text-2xl font-black">Tu connais la réponse ?</p>
+        <p className="text-2xl font-black">
+          {tr('Tu connais la réponse ?', 'Do you know the answer?')}
+        </p>
       )}
       <motion.button
         type="button"
@@ -91,7 +99,9 @@ export function BuzzerPad({ s }: { s: PlayerState }) {
 
 /** Title of the phone's result screen after a « Buzzer » question. */
 export function buzzerResultTitle(b: NonNullable<PlayerResultPayload['buzzer']>): string {
-  if (b.won) return 'Bien joué !';
-  if (b.wrong) return 'Raté !';
-  return b.winner ? `${b.winner.nickname} a été plus rapide` : 'Personne n’a trouvé';
+  if (b.won) return tr('Bien joué !', 'Well done!');
+  if (b.wrong) return tr('Raté !', 'Wrong!');
+  return b.winner
+    ? tr(`${b.winner.nickname} a été plus rapide`, `${b.winner.nickname} was faster`)
+    : tr('Personne n’a trouvé', 'Nobody found it');
 }

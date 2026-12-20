@@ -18,6 +18,7 @@ import { drawMessages, smoothSegments } from '../lib/drawing';
 import { allowRotation } from '../lib/fullscreen';
 import { sendGuess, sendStrokes } from './playerStore';
 import type { PlayerState } from './playerState';
+import { tr } from '../lib/i18n';
 
 /** Points closer than this to the previous one (drawing units) are skipped: smaller messages. */
 const MIN_STEP = 3;
@@ -253,7 +254,7 @@ export function DrawerPad({ s, timer }: { s: PlayerState; timer?: ReactNode }) {
     <div className={LAYOUT}>
       <div className="flex flex-col gap-1 [grid-area:word] landscape:w-48">
         <p className="flex items-center justify-center gap-2 text-sm font-bold">
-          🎨 C’est toi qui dessines !
+          {tr('🎨 C’est toi qui dessines !', '🎨 You are drawing!')}
           {timer && <span className="hidden landscape:inline">{timer}</span>}
         </p>
         <p
@@ -263,14 +264,17 @@ export function DrawerPad({ s, timer }: { s: PlayerState; timer?: ReactNode }) {
           {word}
         </p>
         <p className="text-center text-xs font-semibold opacity-80 landscape:hidden">
-          🔄 Tourne ton téléphone pour dessiner en grand
+          {tr(
+            '🔄 Tourne ton téléphone pour dessiner en grand',
+            '🔄 Turn your phone to draw bigger',
+          )}
         </p>
       </div>
       <div ref={area} className="flex min-h-0 min-w-0 items-center justify-center [grid-area:pad]">
         <canvas
           ref={canvas}
           data-testid="draw-canvas"
-          aria-label={`Zone de dessin : dessine « ${word} »`}
+          aria-label={tr(`Zone de dessin : dessine « ${word} »`, `Drawing area: draw “${word}”`)}
           onPointerDown={down}
           onPointerMove={move}
           onPointerUp={up}
@@ -303,13 +307,19 @@ export function DrawerPad({ s, timer }: { s: PlayerState; timer?: ReactNode }) {
         <div
           className="flex flex-wrap items-center justify-center gap-1.5"
           role="toolbar"
-          aria-label="Outils"
+          aria-label={tr('Outils', 'Tools')}
         >
           {DRAW_SIZES.map((w, i) => (
             <button
               key={w}
               type="button"
-              aria-label={['Trait fin', 'Trait moyen', 'Trait épais'][i]}
+              aria-label={
+                [
+                  tr('Trait fin', 'Thin line'),
+                  tr('Trait moyen', 'Medium line'),
+                  tr('Trait épais', 'Thick line'),
+                ][i]
+              }
               aria-pressed={size === i}
               onClick={() => setSize(i)}
               className={`${TOOL} ${size === i ? 'bg-white' : 'bg-white/20'}`}
@@ -322,8 +332,8 @@ export function DrawerPad({ s, timer }: { s: PlayerState; timer?: ReactNode }) {
           ))}
           <button
             type="button"
-            aria-label="Annuler le dernier trait"
-            title="Annuler le dernier trait"
+            aria-label={tr('Annuler le dernier trait', 'Undo the last line')}
+            title={tr('Annuler le dernier trait', 'Undo the last line')}
             disabled={!canUndo}
             onClick={undo}
             className={`${TOOL} bg-white/20 disabled:opacity-40`}
@@ -341,8 +351,8 @@ export function DrawerPad({ s, timer }: { s: PlayerState; timer?: ReactNode }) {
           </button>
           <button
             type="button"
-            aria-label="Gomme"
-            title="Gomme"
+            aria-label={tr('Gomme', 'Eraser')}
+            title={tr('Gomme', 'Eraser')}
             aria-pressed={eraser}
             onClick={() => setEraser((v) => !v)}
             className={`${TOOL} text-2xl ${eraser ? 'bg-white' : 'bg-white/20'}`}
@@ -351,8 +361,8 @@ export function DrawerPad({ s, timer }: { s: PlayerState; timer?: ReactNode }) {
           </button>
           <button
             type="button"
-            aria-label="Tout effacer"
-            title="Tout effacer"
+            aria-label={tr('Tout effacer', 'Clear all')}
+            title={tr('Tout effacer', 'Clear all')}
             onClick={eraseAll}
             className={`${TOOL} bg-answer-red text-2xl`}
           >
@@ -365,8 +375,8 @@ export function DrawerPad({ s, timer }: { s: PlayerState; timer?: ReactNode }) {
         aria-live="polite"
       >
         {found.length === 0
-          ? 'Les autres devinent sur leur téléphone…'
-          : `✅ ${found.map((p) => p.nickname).join(', ')} ${found.length > 1 ? 'ont' : 'a'} trouvé !`}
+          ? tr('Les autres devinent sur leur téléphone…', 'The others guess on their phones…')
+          : `✅ ${found.map((p) => p.nickname).join(', ')} ${tr(found.length > 1 ? 'ont trouvé' : 'a trouvé', 'found it')} !`}
       </p>
     </div>
   );
@@ -397,7 +407,10 @@ export function GuessPad({ s }: { s: PlayerState }) {
         if (res.guess === 'found') return; // the « Trouvé ! » screen takes over
         setFeedback({
           kind: res.guess,
-          text: res.guess === 'close' ? `Presque ! « ${guess} »` : `Non, pas « ${guess} »…`,
+          text:
+            res.guess === 'close'
+              ? tr(`Presque ! « ${guess} »`, `Almost! “${guess}”`)
+              : tr(`Non, pas « ${guess} »…`, `No, not “${guess}”…`),
         });
         setText('');
         input.current?.focus();
@@ -406,12 +419,20 @@ export function GuessPad({ s }: { s: PlayerState }) {
     >
       <p className="flex items-center justify-center gap-2 text-center text-lg font-bold">
         {draw.drawer && <Avatar id={draw.drawer.avatar} size="sm" />}
-        {draw.drawer ? `${draw.drawer.nickname} dessine` : 'Dessin'} — regarde l’écran !
+        {draw.drawer
+          ? tr(`${draw.drawer.nickname} dessine`, `${draw.drawer.nickname} is drawing`)
+          : tr('Dessin', 'Drawing')}{' '}
+        — {tr('regarde l’écran !', 'look at the screen!')}
       </p>
-      <h2 className="text-center text-2xl font-black">Qu’est-ce que c’est ?</h2>
+      <h2 className="text-center text-2xl font-black">
+        {tr('Qu’est-ce que c’est ?', 'What is it?')}
+      </h2>
       <p
         className="text-center font-mono text-3xl font-black tracking-[0.25em]"
-        aria-label={`Mot de ${draw.hint.replace(/[^_]/g, '').length} lettres`}
+        aria-label={tr(
+          `Mot de ${draw.hint.replace(/[^_]/g, '').length} lettres`,
+          `${draw.hint.replace(/[^_]/g, '').length}-letter word`,
+        )}
       >
         {draw.hint}
       </p>
@@ -420,8 +441,8 @@ export function GuessPad({ s }: { s: PlayerState }) {
         value={text}
         maxLength={draw.maxLength}
         onChange={(e) => setText(e.target.value)}
-        placeholder="Ta proposition…"
-        aria-label="Ta proposition"
+        placeholder={tr('Ta proposition…', 'Your guess…')}
+        aria-label={tr('Ta proposition', 'Your guess')}
         autoComplete="off"
         autoCorrect="off"
         autoCapitalize="none"
@@ -447,11 +468,14 @@ export function GuessPad({ s }: { s: PlayerState }) {
         whileTap={{ scale: 0.95 }}
         className="touch-manipulation rounded-2xl bg-answer-green py-4 text-2xl font-black shadow-[inset_0_-6px_0_rgba(0,0,0,0.25)] disabled:opacity-50"
       >
-        Proposer
+        {tr('Proposer', 'Guess')}
       </motion.button>
       {found > 0 && (
         <p className="text-center font-bold opacity-85">
-          {found} joueur{found > 1 ? 's ont' : ' a'} déjà trouvé !
+          {tr(
+            `${found} joueur${found > 1 ? 's ont' : ' a'} déjà trouvé !`,
+            `${found} player${found > 1 ? 's have' : ' has'} already found it!`,
+          )}
         </p>
       )}
     </form>
@@ -473,13 +497,15 @@ export function DrawFound({ s }: { s: PlayerState }) {
       >
         🎉
       </motion.p>
-      <h2 className="text-3xl font-black">Trouvé !</h2>
+      <h2 className="text-3xl font-black">{tr('Trouvé !', 'Found it!')}</h2>
       {word && (
         <p className="max-w-full break-words rounded-2xl bg-white px-6 py-4 text-3xl font-black text-brand">
           « {word} »
         </p>
       )}
-      <p className="text-lg font-semibold opacity-85">Chut ! On attend les autres…</p>
+      <p className="text-lg font-semibold opacity-85">
+        {tr('Chut ! On attend les autres…', 'Shh! Waiting for the others…')}
+      </p>
     </div>
   );
 }
@@ -493,11 +519,11 @@ export function DrawGetReady({ s }: { s: PlayerState }) {
     <p className="flex items-center gap-2 rounded-2xl bg-black/25 px-4 py-3 text-xl font-black">
       <span aria-hidden="true">🎨</span>
       {me ? (
-        'C’est toi qui dessines ! Ton mot arrive…'
+        tr('C’est toi qui dessines ! Ton mot arrive…', 'You are drawing! Your word is coming…')
       ) : (
         <>
           <Avatar id={drawer.avatar} size="sm" />
-          {drawer.nickname} va dessiner : devine !
+          {tr(`${drawer.nickname} va dessiner : devine !`, `${drawer.nickname} will draw: guess!`)}
         </>
       )}
     </p>
@@ -507,20 +533,28 @@ export function DrawGetReady({ s }: { s: PlayerState }) {
 type DrawResult = NonNullable<PlayerResultPayload['draw']>;
 
 export function drawResultTitle(draw: DrawResult): string {
-  if (draw.drew) return draw.finders > 0 ? 'Bien dessiné !' : 'Personne n’a trouvé…';
-  return draw.found ? 'Trouvé !' : 'Pas trouvé !';
+  if (draw.drew)
+    return draw.finders > 0
+      ? tr('Bien dessiné !', 'Nicely drawn!')
+      : tr('Personne n’a trouvé…', 'Nobody found it…');
+  return draw.found ? tr('Trouvé !', 'Found it!') : tr('Pas trouvé !', 'Not found!');
 }
 
 /** Result lines of a « Dessine-moi »: the word, and for the drawer how many found it. */
 export function DrawResultLines({ draw }: { draw: DrawResult }) {
   return (
     <>
-      <p className="font-bold">Le mot était « {draw.word} »</p>
+      <p className="font-bold">
+        {tr('Le mot était', 'The word was')} « {draw.word} »
+      </p>
       {draw.drew && (
         <p className="font-bold">
           {draw.finders === 0
-            ? 'Personne n’a reconnu ton dessin'
-            : `${draw.finders} joueur${draw.finders > 1 ? 's ont' : ' a'} reconnu ton dessin !`}
+            ? tr('Personne n’a reconnu ton dessin', 'Nobody recognized your drawing')
+            : tr(
+                `${draw.finders} joueur${draw.finders > 1 ? 's ont' : ' a'} reconnu ton dessin !`,
+                `${draw.finders} player${draw.finders > 1 ? 's' : ''} recognized your drawing!`,
+              )}
         </p>
       )}
     </>

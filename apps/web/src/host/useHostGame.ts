@@ -50,6 +50,7 @@ export function createGame(
     ...(options.jokers && { jokers: true }),
     ...(options.theme && { theme: options.theme }),
     ...(options.test && { test: true as const }),
+    ...(options.bilingual && { bilingual: true }),
     ...(options.question !== undefined && { questions: [options.question] }),
     ...(options.screen === 'phones' && {
       screen: 'phones' as const,

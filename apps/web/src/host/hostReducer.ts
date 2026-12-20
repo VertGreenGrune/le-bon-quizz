@@ -36,6 +36,10 @@ export interface HostGameState {
   theme: QuizTheme;
   /** Title of the quiz (T47, `game:state.quizTitle`), '' until known. */
   quizTitle: string;
+  /** T70: the title in English ('' = none). */
+  quizTitleEn: string;
+  /** « 🇬🇧 Bilingue FR / EN » (T70): the TV shows French and English. */
+  bilingual: boolean;
   /** « 🌙 Classement de la soirée » (T66): 2nd chained quiz on, lobby and podium only. */
   evening: EveningStanding[] | null;
   /** « 🧪 Tester » (T66): a test game from the editor, not saved. */
@@ -119,6 +123,8 @@ export const initialHostState: HostGameState = {
   mode: 'solo',
   theme: 'classic',
   quizTitle: '',
+  quizTitleEn: '',
+  bilingual: false,
   evening: null,
   test: false,
   background: null,
@@ -174,6 +180,8 @@ export function hostReducer(state: HostGameState, action: HostAction): HostGameS
         mode,
         theme: action.payload.theme ?? 'classic',
         quizTitle: action.payload.quizTitle ?? state.quizTitle,
+        quizTitleEn: action.payload.quizTitleEn ?? state.quizTitleEn,
+        bilingual: !!action.payload.bilingual,
         jokers: !!action.payload.jokers,
         evening: action.payload.evening ?? null,
         test: !!action.payload.test,

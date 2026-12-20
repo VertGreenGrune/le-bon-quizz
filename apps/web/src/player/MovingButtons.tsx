@@ -5,6 +5,7 @@ import { ShapeIcon, shapeBg } from '../components/shapes';
 import { sendAnswer, toggleChoice, validateChoices } from './playerStore';
 import { selectedChoices, type PlayerState } from './playerState';
 import { buttonSize, initialBodies, step, type Arena, type Body } from './movingPhysics';
+import { tr } from '../lib/i18n';
 
 /**
  * 🌀 Brouilleur (choix multiple only): the usual colored shape buttons, but drifting all over the
@@ -83,8 +84,16 @@ export function MovingButtons({
   return (
     <div className="flex flex-1 flex-col gap-3 p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
       <p className="text-center text-sm font-black" data-testid="scrambled-hint">
-        🌀 Brouillé par {by.nickname} : vise bien !
-        {multiple && <> Plusieurs réponses possibles — coche toutes les bonnes</>}
+        🌀 {tr('Brouillé par', 'Scrambled by')} {by.nickname} : {tr('vise bien !', 'aim well!')}
+        {multiple && (
+          <>
+            {' '}
+            {tr(
+              'Plusieurs réponses possibles — coche toutes les bonnes',
+              'Several answers possible — tick all the right ones',
+            )}
+          </>
+        )}
       </p>
       <div
         ref={arenaRef}
@@ -104,7 +113,7 @@ export function MovingButtons({
                 }}
                 type="button"
                 aria-pressed={multiple ? on : undefined}
-                aria-label={`Réponse ${shape.symbol}`}
+                aria-label={`${tr('Réponse', 'Answer')} ${shape.symbol}`}
                 style={{ width: size.w, height: size.h, transform: 'translate3d(-9999px, 0, 0)' }}
                 onPointerDown={
                   multiple
@@ -143,7 +152,8 @@ export function MovingButtons({
           onClick={validateChoices}
           className="touch-manipulation rounded-2xl bg-white py-4 text-2xl font-black text-brand shadow-[inset_0_-6px_0_rgba(0,0,0,0.25)] disabled:opacity-50"
         >
-          Valider{selected.length > 0 && ` (${selected.length})`}
+          {tr('Valider', 'Submit')}
+          {selected.length > 0 && ` (${selected.length})`}
         </motion.button>
       )}
     </div>

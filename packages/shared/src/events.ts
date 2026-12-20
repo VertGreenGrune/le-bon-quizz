@@ -146,6 +146,11 @@ export const HostCreatePayload = z.object({
   screen: GameScreen.optional(),
   /** « Sans TV » only: players in the same room (default) or remote (sound on every phone). */
   where: PlayersWhere.optional(),
+  /**
+   * « 🇬🇧 Bilingue FR / EN » (T70): the TV shows the questions in French and English. Phones
+   * choose their language anyway. Absent = off (also for a chained game).
+   */
+  bilingual: z.boolean().optional(),
 });
 /** Actions only the TV can do (`host:rejoin`, `host:remote`): its `hostToken`. */
 export const HostTokenPayload = z.object({ pin: Pin, hostToken: z.string().min(1) });
@@ -606,6 +611,10 @@ export interface GameStatePayload {
   where?: PlayersWhere;
   /** Title of the quiz being played (T47: lobby, phone lobby, remote header). */
   quizTitle?: string;
+  /** T70: the title in English, when the quiz has one. */
+  quizTitleEn?: string;
+  /** « 🇬🇧 Bilingue FR / EN » (T70): the TV shows French and English. */
+  bilingual?: true;
   /**
    * Time left in the current timed phase (QUESTION_INTRO / ANSWERING), in ms. Avoids clock skew.
    * While paused: the frozen value.
@@ -1028,7 +1037,13 @@ export interface QuestionShowPayload {
   match?: MatchColumns;
   /** « Enchères » (T64): the question had bids (sent once the bid stage is over). */
   auction?: { topic?: string };
+  /** T70: the English texts of the question (sent whenever the quiz has some). */
+  en?: QuestionShowEn;
 }
+
+/** T70: the English version of a `question:show` (each missing field = the French one). */
+export type QuestionShowEn = Pick<QuestionShowPayload, 'text' | 'choices'> &
+  Partial<Pick<QuestionShowPayload, 'items' | 'slider' | 'buzzer' | 'match' | 'wager' | 'auction'>>;
 
 /**
  * « Dessine-moi » on a phone: `word` for the drawer only (the others get the blanks), `maxLength`
@@ -1106,6 +1121,8 @@ export interface QuestionPromptPayload {
   potato?: PotatoPrompt;
   /** « Associer » (T67): both columns as on the TV — never which goes with which. */
   match?: MatchColumns;
+  /** T70: the English texts the phone may show (ORDER items, « Associer » columns, unit). */
+  en?: Partial<Pick<QuestionPromptPayload, 'items' | 'match' | 'slider'>>;
 }
 
 export interface AnswerCountPayload {
@@ -1263,6 +1280,17 @@ export interface ThiefWheel {
   blocked?: true;
 }
 
+/** T70: the English texts of a `question:reveal` (each missing one = the French). */
+export interface RevealEn {
+  explanation?: string;
+  /** TYPE_ANSWER: the accepted answers, English first. */
+  acceptedAnswers?: string[];
+  /** ORDER: the items in the right order. */
+  items?: string[];
+  /** BLUFF: the true answer. */
+  truth?: string;
+}
+
 export interface QuestionRevealPayload extends RevealDetails {
   type: QuestionType;
   /** Voleur wheels of this question, in the order played (T51); absent when nobody played it. */
@@ -1276,6 +1304,8 @@ export interface QuestionRevealPayload extends RevealDetails {
   distribution: number[];
   /** « 💡 Le saviez-vous ? »: the question's explanation (never sent before the reveal). */
   explanation?: string;
+  /** T70: the English texts of the reveal, when the question has some. */
+  en?: RevealEn;
   /** SLIDER: same as `slider.correct` / `slider.margin` (the accepted margin, T44). */
   correct?: number;
   margin?: number;
@@ -1428,6 +1458,8 @@ export interface PlayerResultPayload {
   multiple?: { correctIndexes: number[]; yours?: number[] };
   /** « 💡 Le saviez-vous ? »: the question's explanation. */
   explanation?: string;
+  /** T70: the explanation in English. */
+  explanationEn?: string;
   /** The answer was refused, then accepted by the host (T44): « ✅ Réponse acceptée … ». */
   accepted?: true;
   /** « Enchères » (T64): the player's bid and what it did to the score (+ bid / − bid / 0). */

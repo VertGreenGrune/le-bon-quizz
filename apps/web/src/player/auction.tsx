@@ -4,6 +4,7 @@ import { AUCTION_STEP } from '@lbq/shared';
 import { auctionResultLine, clampBid, quickBids } from '../lib/auction';
 import type { PlayerState } from './playerState';
 import { sendBid } from './playerStore';
+import { tr } from '../lib/i18n';
 
 /**
  * « Enchères » (T64), the bid stage: the topic, a secret bid (0 … max by 50) sent on « Miser »,
@@ -28,14 +29,19 @@ export function BidPad({ s }: { s: PlayerState }) {
       data-testid="bid-pad"
       className="flex min-h-0 flex-1 flex-col items-center justify-center-safe gap-4 overflow-y-auto p-5 text-center"
     >
-      <h2 className="text-3xl font-black">💰 Enchères&nbsp;!</h2>
+      <h2 className="text-3xl font-black">{tr('💰 Enchères\u00a0!', '💰 Auction!')}</h2>
       {auction && (
         <p className="rounded-2xl bg-black/25 px-4 py-2 text-lg font-bold">
-          {auction.topic ? `Thème : ${auction.topic}` : 'Le type de question est sur l’écran'}
+          {auction.topic
+            ? `${tr('Thème', 'Topic')} : ${auction.topic}`
+            : tr('Le type de question est sur l’écran', 'The question type is on the screen')}
         </p>
       )}
       <p className="font-semibold opacity-90">
-        Mise des points en secret : gagnés si tu réponds juste, perdus sinon&nbsp;!
+        {tr(
+          'Mise des points en secret : gagnés si tu réponds juste, perdus sinon\u00a0!',
+          'Bet points secretly: won if you answer right, lost otherwise!',
+        )}
       </p>
       <div className="flex items-center gap-4">
         <button
@@ -74,7 +80,7 @@ export function BidPad({ s }: { s: PlayerState }) {
               v === amount ? 'bg-white text-brand' : 'bg-black/25'
             }`}
           >
-            {v === max ? `Tapis ${v}` : v}
+            {v === max ? `${tr('Tapis', 'All in')} ${v}` : v}
           </button>
         ))}
       </div>
@@ -85,13 +91,15 @@ export function BidPad({ s }: { s: PlayerState }) {
         onClick={() => void place(amount)}
         className="rounded-xl bg-white px-10 py-3 text-2xl font-black text-brand shadow-lg active:scale-95 disabled:opacity-50"
       >
-        {amount === 0 ? 'Ne rien miser' : `Miser ${amount}`}
+        {amount === 0 ? tr('Ne rien miser', 'Bet nothing') : `${tr('Miser', 'Bet')} ${amount}`}
       </button>
       {error ? (
         <p className="font-bold text-answer-yellow">{error}</p>
       ) : (
         <p data-testid="bid-sent" className="text-lg font-bold">
-          {sent > 0 ? `✅ Mise enregistrée : ${sent} pts` : 'Pas encore de mise'}
+          {sent > 0
+            ? `${tr('✅ Mise enregistrée', '✅ Bet saved')} : ${sent} pts`
+            : tr('Pas encore de mise', 'No bet yet')}
         </p>
       )}
     </div>

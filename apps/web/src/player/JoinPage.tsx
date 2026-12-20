@@ -16,6 +16,7 @@ import { fetchJoinInfo, joinGame } from './playerStore';
 import { loadHostPhone } from './hostPhone';
 import { loadSession } from './session';
 import { primeWakeLock } from './useWakeLock';
+import { LangSwitch, tr, usePlayerLanguage } from '../lib/i18n';
 
 /** Refresh of the "already taken" hint while the player picks an avatar. */
 const TAKEN_REFRESH_MS = 4000;
@@ -26,6 +27,7 @@ const TAKEN_REFRESH_MS = 4000;
  * has started, entering the nickname of a disconnected player takes their place (another phone).
  */
 export function JoinPage() {
+  usePlayerLanguage();
   const navigate = useNavigate();
   const [params] = useSearchParams();
   const pinFromUrl = normalizePin(params.get('pin') ?? '', PIN_LENGTH);
@@ -91,10 +93,14 @@ export function JoinPage() {
     return (
       <main className="flex min-h-dvh flex-col items-center justify-center gap-6 bg-brand px-4 py-8 text-center text-white">
         <h1 className="text-3xl font-black leading-tight">
-          Reprendre la partie en tant que <span className="underline">{confirming}</span> ?
+          {tr('Reprendre la partie en tant que', 'Take back the game as')}{' '}
+          <span className="underline">{confirming}</span> ?
         </h1>
         <p className="max-w-sm text-lg font-semibold opacity-85">
-          Tu retrouves son score, son équipe et son avatar. Fais-le seulement si c'est bien toi !
+          {tr(
+            "Tu retrouves son score, son équipe et son avatar. Fais-le seulement si c'est bien toi !",
+            'You get back their score, team and avatar. Only do it if it really is you!',
+          )}
         </p>
         {error && (
           <p role="alert" className="rounded-lg bg-white px-3 py-2 font-bold text-answer-red">
@@ -107,14 +113,14 @@ export function JoinPage() {
           disabled={busy}
           className="w-full max-w-sm touch-manipulation rounded-lg bg-white py-4 text-xl font-black text-brand transition active:scale-95 disabled:opacity-40"
         >
-          {busy ? 'Connexion…' : 'Oui, reprendre'}
+          {busy ? tr('Connexion…', 'Connecting…') : tr('Oui, reprendre', 'Yes, take it back')}
         </button>
         <button
           type="button"
           onClick={() => setConfirming(null)}
           className="font-bold underline underline-offset-4"
         >
-          Annuler
+          {tr('Annuler', 'Cancel')}
         </button>
       </main>
     );
@@ -124,13 +130,16 @@ export function JoinPage() {
       <Link to="/" className="text-4xl font-black tracking-tight">
         Le Bon Quizz
       </Link>
+      <LangSwitch />
       {pinValid && loadHostPhone(pin) && (
         <p
           data-testid="host-phone-hint"
           className="max-w-sm rounded-2xl bg-white/15 px-4 py-3 text-center font-bold"
         >
-          📱 Partie sans TV créée ! Choisis ton pseudo : tu joues aussi, et tu lances la partie
-          depuis ton téléphone.
+          {tr(
+            '📱 Partie sans TV créée ! Choisis ton pseudo : tu joues aussi, et tu lances la partie depuis ton téléphone.',
+            '📱 Game without a TV created! Pick your nickname: you play too, and you start the game from your phone.',
+          )}
         </p>
       )}
 
@@ -139,7 +148,7 @@ export function JoinPage() {
         className="flex w-full max-w-sm flex-col gap-4 rounded-2xl bg-white p-5 text-gray-900 shadow-xl"
       >
         <label className="flex flex-col gap-1">
-          <span className="text-sm font-bold text-gray-600">Code PIN</span>
+          <span className="text-sm font-bold text-gray-600">{tr('Code PIN', 'PIN')}</span>
           <input
             value={pin}
             onChange={(e) => setPin(normalizePin(e.target.value, PIN_LENGTH))}
@@ -153,7 +162,7 @@ export function JoinPage() {
         </label>
 
         <label className="flex flex-col gap-1">
-          <span className="text-sm font-bold text-gray-600">Pseudo</span>
+          <span className="text-sm font-bold text-gray-600">{tr('Pseudo', 'Nickname')}</span>
           <span className="flex items-center gap-3">
             <Avatar id={avatar} size="lg" />
             <input
@@ -163,7 +172,7 @@ export function JoinPage() {
               autoComplete="nickname"
               autoCapitalize="words"
               enterKeyHint="go"
-              placeholder="Ton pseudo"
+              placeholder={tr('Ton pseudo', 'Your nickname')}
               autoFocus={!!pinFromUrl}
               className="min-w-0 flex-1 rounded-lg border-2 border-gray-300 px-3 py-3 text-center text-2xl font-bold outline-none focus:border-brand"
             />
@@ -172,12 +181,16 @@ export function JoinPage() {
 
         {started ? (
           <p className="rounded-lg bg-brand/10 px-3 py-2 text-center font-semibold text-gray-700">
-            La partie a déjà commencé. Tu as perdu la connexion ? Entre le même pseudo pour
-            reprendre ta place.
+            {tr(
+              'La partie a déjà commencé. Tu as perdu la connexion ? Entre le même pseudo pour reprendre ta place.',
+              'The game has already started. Lost your connection? Enter the same nickname to take your place back.',
+            )}
           </p>
         ) : (
           <fieldset className="flex flex-col gap-2">
-            <legend className="mb-1 text-sm font-bold text-gray-600">Ton avatar</legend>
+            <legend className="mb-1 text-sm font-bold text-gray-600">
+              {tr('Ton avatar', 'Your avatar')}
+            </legend>
             <div className="grid grid-cols-5 justify-items-center gap-2">
               {AVATARS.map((a) => {
                 const selected = a.id === avatar;
@@ -187,7 +200,7 @@ export function JoinPage() {
                     type="button"
                     onClick={() => setAvatar(a.id)}
                     aria-pressed={selected}
-                    aria-label={`${a.name}${taken.includes(a.id) ? ' (déjà pris)' : ''}`}
+                    aria-label={`${a.name}${taken.includes(a.id) ? tr(' (déjà pris)', ' (taken)') : ''}`}
                     title={a.name}
                     data-avatar-choice={a.id}
                     className={`touch-manipulation rounded-xl transition active:scale-90 ${
@@ -205,7 +218,10 @@ export function JoinPage() {
             </div>
             {taken.length > 0 && (
               <p className="text-center text-xs text-gray-500">
-                Les avatars grisés sont déjà pris dans cette partie.
+                {tr(
+                  'Les avatars grisés sont déjà pris dans cette partie.',
+                  'Greyed avatars are already taken in this game.',
+                )}
               </p>
             )}
           </fieldset>
@@ -225,13 +241,17 @@ export function JoinPage() {
           disabled={!pinValid || !nicknameValid || busy}
           className="touch-manipulation rounded-lg bg-gray-900 py-4 text-xl font-black text-white transition active:scale-95 disabled:opacity-40"
         >
-          {busy ? 'Connexion…' : started ? 'Reprendre ma place' : 'Entrer'}
+          {busy
+            ? tr('Connexion…', 'Connecting…')
+            : started
+              ? tr('Reprendre ma place', 'Take my place back')
+              : tr('Entrer', 'Enter')}
         </button>
       </form>
 
       {existing && (
         <Link to="/play" className="font-bold underline underline-offset-4">
-          Reprendre la partie {existing.pin} ({existing.nickname})
+          {tr('Reprendre la partie', 'Back to game')} {existing.pin} ({existing.nickname})
         </Link>
       )}
       <FullscreenButton variant="big" />

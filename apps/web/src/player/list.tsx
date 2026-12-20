@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import type { PlayerResultPayload } from '@lbq/shared';
 import type { PlayerState } from './playerState';
 import { sendListGuess } from './playerStore';
+import { tr } from '../lib/i18n';
 
 /**
  * « Liste chrono » (T57): type as many items of the list as possible before the end of the time.
@@ -32,14 +33,17 @@ export function ListPad({ s }: { s: PlayerState }) {
           res.result === 'found'
             ? { kind: 'found', text: `✅ ${res.item!.text} !` }
             : res.result === 'already'
-              ? { kind: 'other', text: `Déjà trouvé : ${res.item!.text}` }
-              : { kind: 'other', text: `Non, pas « ${guess} »…` },
+              ? { kind: 'other', text: `${tr('Déjà trouvé', 'Already found')} : ${res.item!.text}` }
+              : { kind: 'other', text: tr(`Non, pas « ${guess} »…`, `No, not “${guess}”…`) },
         );
       }}
       className="flex min-h-0 flex-1 flex-col gap-3 p-4 pb-[max(1rem,env(safe-area-inset-bottom))]"
     >
       <p className="text-center text-lg font-bold">
-        📝 Cite un maximum de réponses — regarde l’écran !
+        {tr(
+          '📝 Cite un maximum de réponses — regarde l’écran !',
+          '📝 Name as many answers as you can — look at the screen!',
+        )}
       </p>
       <p className="text-center text-4xl font-black tabular-nums" data-testid="list-count">
         {list.found.length} / {list.total}
@@ -50,7 +54,10 @@ export function ListPad({ s }: { s: PlayerState }) {
           animate={{ scale: 1, opacity: 1 }}
           className="rounded-2xl bg-answer-green px-4 py-4 text-center text-2xl font-black"
         >
-          🏆 Liste complète ! On attend les autres…
+          {tr(
+            '🏆 Liste complète ! On attend les autres…',
+            '🏆 List complete! Waiting for the others…',
+          )}
         </motion.p>
       ) : (
         <div className="flex gap-2">
@@ -59,8 +66,8 @@ export function ListPad({ s }: { s: PlayerState }) {
             value={text}
             maxLength={list.maxLength}
             onChange={(e) => setText(e.target.value)}
-            placeholder="Une réponse…"
-            aria-label="Une réponse"
+            placeholder={tr('Une réponse…', 'An answer…')}
+            aria-label={tr('Une réponse', 'An answer')}
             autoComplete="off"
             autoCorrect="off"
             autoCapitalize="none"
@@ -111,9 +118,9 @@ export function ListPad({ s }: { s: PlayerState }) {
 
 export function listResultTitle(r: PlayerResultPayload): string {
   const list = r.list!;
-  if (list.found >= list.total) return 'Liste complète !';
-  if (r.correct) return 'Bien joué !';
-  return list.found > 0 ? 'Presque !' : 'Raté !';
+  if (list.found >= list.total) return tr('Liste complète !', 'List complete!');
+  if (r.correct) return tr('Bien joué !', 'Well done!');
+  return list.found > 0 ? tr('Presque !', 'Almost!') : tr('Raté !', 'Wrong!');
 }
 
 /** Result screen: « 5 / 7 trouvés » and what was missed. */
@@ -121,10 +128,12 @@ export function ListResultLines({ list }: { list: NonNullable<PlayerResultPayloa
   return (
     <>
       <p className="text-xl font-black">
-        {list.found} / {list.total} trouvé{list.found > 1 ? 's' : ''}
+        {list.found} / {list.total} {tr(`trouvé${list.found > 1 ? 's' : ''}`, 'found')}
       </p>
       {list.missed.length > 0 && (
-        <p className="font-bold">Il manquait : {list.missed.join(', ')}</p>
+        <p className="font-bold">
+          {tr('Il manquait', 'Missing')} : {list.missed.join(', ')}
+        </p>
       )}
     </>
   );

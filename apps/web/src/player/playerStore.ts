@@ -23,6 +23,7 @@ import {
 import { saveAvatarChoice } from './avatarChoice';
 import { attachScreen } from './screenStore';
 import { clearSession, loadSession, saveSession, type PlayerSession } from './session';
+import { pickLang } from '../lib/i18n';
 
 /**
  * Module-level store bound to the shared socket. Listeners are attached once, before the
@@ -295,7 +296,7 @@ export function cancelAnswer(): Promise<string | null> {
       .timeout(ACK_TIMEOUT_MS)
       .emit('player:unanswer', { pin: session.pin, questionIndex }, (err, res) => {
         if (err) return resolve(errorMessage('TIMEOUT'));
-        if (!res.ok) return resolve(res.error.message);
+        if (!res.ok) return resolve(serverError(res.error));
         dispatch({ type: 'answerCancelled', questionIndex, cancelsLeft: res.cancelsLeft });
         resolve(null);
       });
@@ -328,7 +329,7 @@ export function sendLie(text: string): Promise<string | null> {
       .timeout(ACK_TIMEOUT_MS)
       .emit('player:answer', { pin: session.pin, questionIndex, text }, (err, res) => {
         if (err) return resolve(errorMessage('TIMEOUT'));
-        if (!res.ok) return resolve(res.error.message);
+        if (!res.ok) return resolve(serverError(res.error));
         dispatch({ type: 'lie', questionIndex, text });
         resolve(null);
       });
@@ -349,7 +350,7 @@ export function sendGuess(text: string): Promise<{ guess: DrawGuess } | { error:
       .timeout(ACK_TIMEOUT_MS)
       .emit('player:answer', { pin: session.pin, questionIndex, text }, (err, res) => {
         if (err) return resolve({ error: errorMessage('TIMEOUT') });
-        if (!res.ok) return resolve({ error: res.error.message });
+        if (!res.ok) return resolve({ error: serverError(res.error) });
         const guess = res.guess ?? 'wrong';
         if (guess === 'found') {
           vibrate([80, 60, 80]);
@@ -374,7 +375,7 @@ export function sendListGuess(text: string): Promise<ListGuessAck | { error: str
       .timeout(ACK_TIMEOUT_MS)
       .emit('player:answer', { pin: session.pin, questionIndex, text }, (err, res) => {
         if (err) return resolve({ error: errorMessage('TIMEOUT') });
-        if (!res.ok) return resolve({ error: res.error.message });
+        if (!res.ok) return resolve({ error: serverError(res.error) });
         const list = res.list ?? { result: 'wrong' as const, found: 0 };
         if (list.result === 'found' && list.item) {
           vibrate([60, 40, 60]);
@@ -420,7 +421,7 @@ export function sendWagerGuess(value: number): Promise<string | null> {
       .timeout(ACK_TIMEOUT_MS)
       .emit('player:answer', { pin: session.pin, questionIndex, value }, (err, res) => {
         if (err) return resolve(errorMessage('TIMEOUT'));
-        if (!res.ok) return resolve(res.error.message);
+        if (!res.ok) return resolve(serverError(res.error));
         dispatch({ type: 'wagerGuess', questionIndex, value });
         resolve(null);
       });
@@ -441,7 +442,7 @@ export function sendWavelengthClue(text: string): Promise<string | null> {
       .timeout(ACK_TIMEOUT_MS)
       .emit('player:answer', { pin: session.pin, questionIndex, text }, (err, res) => {
         if (err) return resolve(errorMessage('TIMEOUT'));
-        resolve(res.ok ? null : res.error.message);
+        resolve(res.ok ? null : serverError(res.error));
       });
   });
 }
@@ -462,7 +463,7 @@ export function sendPotatoAnswer(
       .timeout(ACK_TIMEOUT_MS)
       .emit('player:answer', { pin: session.pin, questionIndex, choiceIndex }, (err, res) => {
         if (err) return resolve({ error: errorMessage('TIMEOUT') });
-        if (!res.ok) return resolve({ error: res.error.message });
+        if (!res.ok) return resolve({ error: serverError(res.error) });
         resolve({ result: res.potato ?? 'pass' });
       });
   });
@@ -482,7 +483,7 @@ export function sendBid(amount: number): Promise<string | null> {
       .timeout(ACK_TIMEOUT_MS)
       .emit('player:bid', { pin: session.pin, questionIndex, amount }, (err, res) => {
         if (err) return resolve(errorMessage('TIMEOUT'));
-        if (!res.ok) return resolve(res.error.message);
+        if (!res.ok) return resolve(serverError(res.error));
         dispatch({ type: 'bidPlaced', questionIndex, amount: res.amount });
         resolve(null);
       });
@@ -511,7 +512,7 @@ export function sendBuzz(): Promise<string | null> {
       .timeout(ACK_TIMEOUT_MS)
       .emit('player:buzz', { pin: session.pin, questionIndex: state.questionIndex }, (err, res) => {
         if (err) return resolve(errorMessage('TIMEOUT'));
-        if (!res.ok) return resolve(res.error.message);
+        if (!res.ok) return resolve(serverError(res.error));
         vibrate([150, 80, 150]);
         resolve(null);
       });
@@ -534,7 +535,7 @@ export function playJoker(joker: JokerType, targetId?: string): Promise<string |
         { pin: session.pin, questionIndex: state.questionIndex, joker, targetId },
         (err, res) => {
           if (err) resolve(errorMessage('TIMEOUT'));
-          else resolve(res.ok ? null : res.error.message);
+          else resolve(res.ok ? null : serverError(res.error));
         },
       );
   });
@@ -553,7 +554,7 @@ export function hauntPlayer(haunt: HauntType, targetId: string): Promise<string 
       .timeout(ACK_TIMEOUT_MS)
       .emit('player:haunt', { pin: session.pin, haunt, targetId }, (err, res) => {
         if (err) resolve(errorMessage('TIMEOUT'));
-        else resolve(res.ok ? null : res.error.message);
+        else resolve(res.ok ? null : serverError(res.error));
       });
   });
 }
@@ -582,4 +583,24 @@ function subscribe(listener: () => void) {
 
 export function usePlayerState(): PlayerState {
   return useSyncExternalStore(subscribe, () => state);
+}
+
+/** T70: generic English texts of the server's (French) refusals. */
+const SERVER_ERRORS_EN: Partial<Record<ErrorCode, string>> = {
+  NOT_ANSWERING: 'Too late: answers are closed.',
+  ALREADY_ANSWERED: 'You already answered.',
+  GAME_PAUSED: 'Game paused: wait for it to resume.',
+  JOKER_REFUSED: 'This joker can’t be played now.',
+  FROZEN: 'Frozen! Wait a few seconds.',
+  LIE_TOO_CLOSE: 'Too close to the real answer: make up something else!',
+  BUZZER_TAKEN: 'Someone else has the hand.',
+  CANCEL_REFUSED: 'You can’t cancel this answer.',
+  CLUE_REFUSED: 'Your clue can’t use a word of the scale.',
+  INVALID_PAYLOAD: 'This answer isn’t valid.',
+  SESSION_NOT_FOUND: 'Your session has expired.',
+};
+
+/** A server refusal in the phone's language (the server writes French). */
+function serverError(error: { code: ErrorCode; message: string }): string {
+  return pickLang(error.message, SERVER_ERRORS_EN[error.code]);
 }

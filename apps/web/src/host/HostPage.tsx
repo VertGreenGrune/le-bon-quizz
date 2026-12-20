@@ -12,6 +12,7 @@ import { parseGameOptions } from '../lib/gameOptions';
 import { ChainQuizDialog } from '../components/ChainQuizDialog';
 import { getTheme } from '../themes';
 import { ThemedMain } from '../themes/ThemedMain';
+import { BilingualProvider } from '../lib/i18n';
 import { JokerAnnouncements } from './jokerScreens';
 import { ThiefWheels } from './thiefWheel';
 import {
@@ -63,6 +64,7 @@ export function HostPage() {
   const questionParam = searchParams.get('question');
   const screenParam = searchParams.get('screen');
   const whereParam = searchParams.get('where');
+  const biParam = searchParams.get('bi');
   const isNew = pinParam === 'new';
   const pin = isNew ? undefined : pinParam;
   const [hostToken, setHostToken] = useState(() => (pin ? loadHostToken(pin) : null));
@@ -85,6 +87,7 @@ export function HostPage() {
         question: questionParam ?? '',
         screen: screenParam ?? '',
         where: whereParam ?? '',
+        bi: biParam ?? '',
       }),
     );
     createGame(quizId, options).then(
@@ -115,6 +118,7 @@ export function HostPage() {
     questionParam,
     screenParam,
     whereParam,
+    biParam,
     navigate,
   ]);
 
@@ -205,6 +209,8 @@ export function HostPage() {
   const survival = state.survival;
 
   let screen: ReactNode;
+  // « 🇬🇧 Bilingue FR / EN » (T70): short labels in both languages.
+  const bi = (fr: string, en: string) => (state.bilingual ? `${fr} · ${en}` : fr);
   let primary: { label: string; onClick: () => void; disabled?: boolean } | null = null;
 
   switch (phase) {
@@ -213,6 +219,7 @@ export function HostPage() {
         <LobbyScreen
           pin={pin}
           quizTitle={state.quizTitle}
+          quizTitleEn={state.quizTitleEn}
           players={state.players}
           onKick={game.kick}
           hearts={survival?.hearts}
@@ -232,7 +239,7 @@ export function HostPage() {
         />
       );
       primary = {
-        label: 'Commencer',
+        label: bi('Commencer', 'Start'),
         onClick: game.start,
         disabled: teamMode ? !teamLobbyStatus(state).ready : state.players.length === 0,
       };
@@ -291,8 +298,13 @@ export function HostPage() {
       );
       primary =
         phase === 'ANSWERING'
-          ? { label: 'Passer', onClick: game.next }
-          : { label: podiumIsNext(state) ? 'Voir le podium' : 'Suivant', onClick: game.next };
+          ? { label: bi('Passer', 'Skip'), onClick: game.next }
+          : {
+              label: podiumIsNext(state)
+                ? bi('Voir le podium', 'See the podium')
+                : bi('Suivant', 'Next'),
+              onClick: game.next,
+            };
       break;
     case 'LEADERBOARD':
       screen = (
@@ -306,7 +318,9 @@ export function HostPage() {
         />
       );
       primary = {
-        label: podiumIsNext(state) ? 'Voir le podium' : 'Question suivante',
+        label: podiumIsNext(state)
+          ? bi('Voir le podium', 'See the podium')
+          : bi('Question suivante', 'Next question'),
         onClick: game.next,
       };
       break;
@@ -319,168 +333,173 @@ export function HostPage() {
       ) : (
         <PodiumScreen top={state.podium} instant={instant} maxHearts={survival?.hearts} />
       );
-      if (phase === 'PODIUM') primary = { label: 'Terminer la partie', onClick: game.end };
+      if (phase === 'PODIUM')
+        primary = { label: bi('Terminer la partie', 'End the game'), onClick: game.end };
       break;
   }
 
   return (
     <MotionConfig reducedMotion="user">
-      <ThemedMain
-        theme={getTheme(state.theme)}
-        background={state.background}
-        className="flex h-dvh flex-col overflow-hidden select-none"
-      >
-        <header className="flex items-center gap-4 px-6 py-3 text-lg font-semibold">
-          <Link to="/" className="font-display font-black">
-            Le Bon Quizz
-          </Link>
-          {phase !== 'LOBBY' && <span className="opacity-80">PIN {pin}</span>}
-          {state.test && (
-            <span
-              className="rounded-full bg-white px-3 py-0.5 text-base font-black text-brand"
-              data-testid="test-badge"
-            >
-              🧪 Test
-            </span>
-          )}
-          {phase !== 'LOBBY' && state.quizTitle && (
-            <span className="max-w-md truncate opacity-60" title={state.quizTitle}>
-              {state.quizTitle}
-            </span>
-          )}
-          {survival && <SurvivalBadge survival={survival} />}
-          {state.jokers && (
-            <span className="rounded bg-white/15 px-2" title="Partie avec jokers">
-              🃏 Jokers
-            </span>
-          )}
-          {state.questionIndex >= 0 && phase !== 'PODIUM' && phase !== 'ENDED' && (
-            <span className="opacity-80">
-              Question {state.questionIndex + 1} / {state.totalQuestions}
-            </span>
-          )}
-          <span className="flex-1" />
-          {!game.connected && (
-            <span className="rounded bg-answer-red px-3 py-1">Connexion au serveur perdue…</span>
-          )}
-          {game.connected && !state.paused && offline.length > 0 && phase !== 'ENDED' && (
-            <span className="rounded bg-panel px-3 py-1" data-testid="offline-players">
-              📵 {nicknameList(offline)} {offline.length > 1 ? 'sont' : 'est'} hors ligne
-            </span>
-          )}
-          {phase !== 'ENDED' && !onTv && hostToken && (
-            <CastButton pin={pin} hostToken={hostToken} remoteToken={pairing.remoteToken} />
-          )}
-          {phase !== 'ENDED' && (
-            <RemoteButton pin={pin} remotes={pairing.remotes} remoteToken={pairing.remoteToken} />
-          )}
-          <SoundButton />
-          {phase !== 'ENDED' && phase !== 'PODIUM' && (
-            <button
-              type="button"
-              onClick={() => {
-                if (confirm('Terminer la partie maintenant ?')) game.end();
-              }}
-              className="rounded-lg border-2 border-white/60 px-4 py-1 hover:bg-white/10"
-            >
-              Terminer
-            </button>
-          )}
-        </header>
-
-        <AnimatePresence mode="wait">
-          <motion.div
-            key={screenKey}
-            className="flex min-h-0 flex-1 flex-col overflow-y-auto"
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -24 }}
-            transition={{ duration: 0.2 }}
-          >
-            {screen}
-          </motion.div>
-        </AnimatePresence>
-
-        <AnimatePresence>
-          {state.paused && (
-            <PauseOverlay state={state} now={now} onResume={game.resume} onKick={game.kick} />
-          )}
-        </AnimatePresence>
-        <ComebackToasts state={state} now={now} />
-        <RemoteToast text={pairing.toast} />
-        {(state.jokers || state.mode === 'survival') && <JokerAnnouncements />}
-        {phase === 'REVEAL' && state.reveal?.wheels && (
-          <ThiefWheels key={state.questionIndex} wheels={state.reveal.wheels} instant={instant} />
-        )}
-        {phase === 'REVEAL' && state.reveal?.auction && (
-          <AuctionRevealStrip bids={state.reveal.auction.bids} instant={instant} />
-        )}
-        {phase === 'LEADERBOARD' && survival && !instant && (
-          <EliminationMoment survival={survival} questionIndex={state.questionIndex} />
-        )}
-
-        <footer className="flex min-h-20 items-center justify-end gap-4 px-6 pb-6">
-          {game.error && (
-            <button
-              type="button"
-              onClick={game.clearError}
-              className="mr-auto rounded-lg bg-answer-red px-4 py-2 text-lg font-semibold"
-            >
-              {game.error.message} ✕
-            </button>
-          )}
-          {phase === 'ENDED' && (
-            <Link
-              to="/"
-              className="rounded-xl border-2 border-white/70 px-8 py-4 text-2xl font-black"
-            >
-              Retour à l'accueil
+      <BilingualProvider on={state.bilingual}>
+        <ThemedMain
+          theme={getTheme(state.theme)}
+          background={state.background}
+          className="flex h-dvh flex-col overflow-hidden select-none"
+        >
+          <header className="flex items-center gap-4 px-6 py-3 text-lg font-semibold">
+            <Link to="/" className="font-display font-black">
+              Le Bon Quizz
             </Link>
-          )}
-          {(phase === 'PODIUM' || phase === 'ENDED') && state.evening && (
-            <button
-              type="button"
-              onClick={() => setShowEvening((v) => !v)}
-              className="rounded-xl border-2 border-white/70 px-6 py-4 text-2xl font-black hover:bg-white/10"
+            {phase !== 'LOBBY' && <span className="opacity-80">PIN {pin}</span>}
+            {state.test && (
+              <span
+                className="rounded-full bg-white px-3 py-0.5 text-base font-black text-brand"
+                data-testid="test-badge"
+              >
+                🧪 Test
+              </span>
+            )}
+            {phase !== 'LOBBY' && state.quizTitle && (
+              <span className="max-w-md truncate opacity-60" title={state.quizTitle}>
+                {state.bilingual && state.quizTitleEn
+                  ? `${state.quizTitle} · ${state.quizTitleEn}`
+                  : state.quizTitle}
+              </span>
+            )}
+            {survival && <SurvivalBadge survival={survival} />}
+            {state.jokers && (
+              <span className="rounded bg-white/15 px-2" title="Partie avec jokers">
+                🃏 Jokers
+              </span>
+            )}
+            {state.questionIndex >= 0 && phase !== 'PODIUM' && phase !== 'ENDED' && (
+              <span className="opacity-80">
+                Question {state.questionIndex + 1} / {state.totalQuestions}
+              </span>
+            )}
+            <span className="flex-1" />
+            {!game.connected && (
+              <span className="rounded bg-answer-red px-3 py-1">Connexion au serveur perdue…</span>
+            )}
+            {game.connected && !state.paused && offline.length > 0 && phase !== 'ENDED' && (
+              <span className="rounded bg-panel px-3 py-1" data-testid="offline-players">
+                📵 {nicknameList(offline)} {offline.length > 1 ? 'sont' : 'est'} hors ligne
+              </span>
+            )}
+            {phase !== 'ENDED' && !onTv && hostToken && (
+              <CastButton pin={pin} hostToken={hostToken} remoteToken={pairing.remoteToken} />
+            )}
+            {phase !== 'ENDED' && (
+              <RemoteButton pin={pin} remotes={pairing.remotes} remoteToken={pairing.remoteToken} />
+            )}
+            <SoundButton />
+            {phase !== 'ENDED' && phase !== 'PODIUM' && (
+              <button
+                type="button"
+                onClick={() => {
+                  if (confirm('Terminer la partie maintenant ?')) game.end();
+                }}
+                className="rounded-lg border-2 border-white/60 px-4 py-1 hover:bg-white/10"
+              >
+                Terminer
+              </button>
+            )}
+          </header>
+
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={screenKey}
+              className="flex min-h-0 flex-1 flex-col overflow-y-auto"
+              initial={{ opacity: 0, y: 24 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -24 }}
+              transition={{ duration: 0.2 }}
             >
-              {eveningShown ? '🏆 Podium du quiz' : '🌙 Classement de la soirée'}
-            </button>
+              {screen}
+            </motion.div>
+          </AnimatePresence>
+
+          <AnimatePresence>
+            {state.paused && (
+              <PauseOverlay state={state} now={now} onResume={game.resume} onKick={game.kick} />
+            )}
+          </AnimatePresence>
+          <ComebackToasts state={state} now={now} />
+          <RemoteToast text={pairing.toast} />
+          {(state.jokers || state.mode === 'survival') && <JokerAnnouncements />}
+          {phase === 'REVEAL' && state.reveal?.wheels && (
+            <ThiefWheels key={state.questionIndex} wheels={state.reveal.wheels} instant={instant} />
           )}
-          {(phase === 'PODIUM' || phase === 'ENDED') && (
-            <button
-              type="button"
-              onClick={() => setChaining(true)}
-              className="rounded-xl bg-white px-8 py-4 text-2xl font-black text-brand shadow-lg"
-            >
-              🔁 Enchaîner un quiz
-            </button>
+          {phase === 'REVEAL' && state.reveal?.auction && (
+            <AuctionRevealStrip bids={state.reveal.auction.bids} instant={instant} />
           )}
-          {(phase === 'QUESTION_INTRO' || phase === 'ANSWERING') && !state.paused && (
-            <button
-              type="button"
-              onClick={game.pause}
-              className="rounded-xl border-2 border-white/70 px-6 py-4 text-2xl font-black hover:bg-white/10"
-            >
-              ⏸ Pause
-            </button>
+          {phase === 'LEADERBOARD' && survival && !instant && (
+            <EliminationMoment survival={survival} questionIndex={state.questionIndex} />
           )}
-          {primary && (
-            <motion.button
-              type="button"
-              onClick={primary.onClick}
-              disabled={primary.disabled}
-              whileHover={primary.disabled ? undefined : { scale: 1.05 }}
-              whileTap={primary.disabled ? undefined : { scale: 0.94 }}
-              className="rounded-xl bg-white px-10 py-4 text-2xl font-black text-brand shadow-lg disabled:opacity-50"
-            >
-              {primary.label}
-            </motion.button>
+
+          <footer className="flex min-h-20 items-center justify-end gap-4 px-6 pb-6">
+            {game.error && (
+              <button
+                type="button"
+                onClick={game.clearError}
+                className="mr-auto rounded-lg bg-answer-red px-4 py-2 text-lg font-semibold"
+              >
+                {game.error.message} ✕
+              </button>
+            )}
+            {phase === 'ENDED' && (
+              <Link
+                to="/"
+                className="rounded-xl border-2 border-white/70 px-8 py-4 text-2xl font-black"
+              >
+                Retour à l'accueil
+              </Link>
+            )}
+            {(phase === 'PODIUM' || phase === 'ENDED') && state.evening && (
+              <button
+                type="button"
+                onClick={() => setShowEvening((v) => !v)}
+                className="rounded-xl border-2 border-white/70 px-6 py-4 text-2xl font-black hover:bg-white/10"
+              >
+                {eveningShown ? '🏆 Podium du quiz' : '🌙 Classement de la soirée'}
+              </button>
+            )}
+            {(phase === 'PODIUM' || phase === 'ENDED') && (
+              <button
+                type="button"
+                onClick={() => setChaining(true)}
+                className="rounded-xl bg-white px-8 py-4 text-2xl font-black text-brand shadow-lg"
+              >
+                🔁 Enchaîner un quiz
+              </button>
+            )}
+            {(phase === 'QUESTION_INTRO' || phase === 'ANSWERING') && !state.paused && (
+              <button
+                type="button"
+                onClick={game.pause}
+                className="rounded-xl border-2 border-white/70 px-6 py-4 text-2xl font-black hover:bg-white/10"
+              >
+                ⏸ Pause
+              </button>
+            )}
+            {primary && (
+              <motion.button
+                type="button"
+                onClick={primary.onClick}
+                disabled={primary.disabled}
+                whileHover={primary.disabled ? undefined : { scale: 1.05 }}
+                whileTap={primary.disabled ? undefined : { scale: 0.94 }}
+                className="rounded-xl bg-white px-10 py-4 text-2xl font-black text-brand shadow-lg disabled:opacity-50"
+              >
+                {primary.label}
+              </motion.button>
+            )}
+          </footer>
+          {chaining && (
+            <ChainQuizDialog actions={game.chainActions} onClose={() => setChaining(false)} />
           )}
-        </footer>
-        {chaining && (
-          <ChainQuizDialog actions={game.chainActions} onClose={() => setChaining(false)} />
-        )}
-      </ThemedMain>
+        </ThemedMain>
+      </BilingualProvider>
     </MotionConfig>
   );
 }

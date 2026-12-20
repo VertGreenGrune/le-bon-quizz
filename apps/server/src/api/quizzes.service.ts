@@ -20,6 +20,9 @@ import {
   type QuizShareInfo,
   type QuizSummary,
   type SharedQuizSummary,
+  hasEnglish,
+  QuestionEnSchema,
+  type QuestionEn,
 } from '@lbq/shared';
 import type { PrismaClient } from '../db.js';
 import type { Prisma } from '../generated/prisma/client.js';
@@ -83,6 +86,8 @@ function toQuestion(qu: QuestionRow): Question {
     ...(qu.auction && { auction: true }),
     ...(qu.auction && qu.auctionTopic && { auctionTopic: qu.auctionTopic }),
     ...(qu.explanation && { explanation: qu.explanation }),
+    // Bilingual mode (T70): the English texts live in the config JSON, whatever the type.
+    ...(readEnglish(qu.config) && { en: readEnglish(qu.config) }),
   };
   const config = (qu.config ?? {}) as Partial<QuestionConfig>;
   switch (qu.type) {
@@ -167,7 +172,21 @@ function toQuestion(qu: QuestionRow): Question {
   }
 }
 
+/** The English texts saved in `Question.config.en` (T70), when they are valid. */
+function readEnglish(config: unknown): QuestionEn | undefined {
+  const en = (config as { en?: unknown } | null)?.en;
+  if (!en) return undefined;
+  const parsed = QuestionEnSchema.safeParse(en);
+  return parsed.success ? parsed.data : undefined;
+}
+
 function questionConfig(qu: Question): Prisma.InputJsonValue | undefined {
+  const config = typeConfig(qu);
+  if (!qu.en || !hasEnglish(qu)) return config;
+  return { ...((config as object | undefined) ?? {}), en: qu.en } as Prisma.InputJsonValue;
+}
+
+function typeConfig(qu: Question): Prisma.InputJsonValue | undefined {
   if (qu.type === 'TYPE_ANSWER')
     return { acceptedAnswers: qu.acceptedAnswers, typoTolerance: qu.typoTolerance };
   if (qu.type === 'SLIDER') return { slider: qu.slider };
@@ -218,6 +237,7 @@ export function toQuizDetail(q: QuizRow, userId: string): QuizDetail {
   return {
     id: q.id,
     title: q.title,
+    ...(q.titleEn && { titleEn: q.titleEn }),
     description: q.description ?? undefined,
     coverImageUrl: q.coverImageUrl ?? undefined,
     backgroundImageUrl: q.backgroundImageUrl ?? undefined,
@@ -260,6 +280,7 @@ const questionsCreate = (input: QuizInput) =>
  */
 const quizFields = (input: QuizInput, owner = true) => ({
   title: input.title,
+  titleEn: input.titleEn?.trim() || null,
   description: input.description ?? null,
   coverImageUrl: input.coverImageUrl ?? null,
   backgroundImageUrl: input.backgroundImageUrl ?? null,

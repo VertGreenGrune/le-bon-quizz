@@ -15,6 +15,7 @@ import { itemLetter } from '../lib/orderItems';
 import type { PlayerState } from './playerState';
 import { sendAnswer } from './playerStore';
 import { IDENTITY, MAX_SCALE, clampView, zoomAt, type View } from './zoomPan';
+import { pickLang, tr } from '../lib/i18n';
 
 /** Phone controllers of the ORDER / PIN / WHO_OF_US questions (word clouds use `TextAnswer`). */
 
@@ -45,9 +46,14 @@ export function OrderAnswer({ items, initial }: { items: string[]; initial?: num
     'flex size-10 shrink-0 touch-manipulation items-center justify-center rounded-lg bg-black/10 text-xl font-black active:bg-black/25 disabled:opacity-30';
   return (
     <div className="flex min-h-0 flex-1 flex-col gap-3 p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
-      <h2 className="text-center text-2xl font-black">Remets dans l’ordre</h2>
+      <h2 className="text-center text-2xl font-black">
+        {tr('Remets dans l’ordre', 'Put in order')}
+      </h2>
       <p className="-mt-2 text-center text-sm font-semibold opacity-80">
-        Fais glisser les éléments, le premier en haut
+        {tr(
+          'Fais glisser les éléments, le premier en haut',
+          'Drag the items, the first one at the top',
+        )}
       </p>
       {/* Scrolls on a short phone, so « Valider » always stays on screen (T41). */}
       <Reorder.Group
@@ -98,7 +104,7 @@ export function OrderAnswer({ items, initial }: { items: string[]; initial?: num
         onClick={() => sendAnswer({ order })}
         className={`mt-auto shrink-0 ${validateClass}`}
       >
-        Valider
+        {tr('Valider', 'Submit')}
       </motion.button>
     </div>
   );
@@ -212,9 +218,12 @@ export function PinAnswer({ imageUrl, initial }: { imageUrl: string; initial?: P
     'grid size-11 place-items-center rounded-full bg-white/90 text-2xl font-black text-brand shadow-lg disabled:opacity-40';
   return (
     <div className="flex min-h-0 flex-1 flex-col items-center gap-3 p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
-      <h2 className="text-center text-2xl font-black">Touche l’image</h2>
+      <h2 className="text-center text-2xl font-black">{tr('Touche l’image', 'Tap the picture')}</h2>
       <p className="-mt-2 text-center text-sm opacity-80">
-        Pince ou ＋ pour zoomer, glisse pour te déplacer
+        {tr(
+          'Pince ou ＋ pour zoomer, glisse pour te déplacer',
+          'Pinch or ＋ to zoom, drag to move',
+        )}
       </p>
       <div
         ref={area}
@@ -258,7 +267,7 @@ export function PinAnswer({ imageUrl, initial }: { imageUrl: string; initial?: P
             </button>
             <button
               type="button"
-              aria-label="Dézoomer"
+              aria-label={tr('Dézoomer', 'Zoom out')}
               disabled={!zoomed}
               onClick={() => zoomBy(1 / 1.5)}
               className={zoomButton}
@@ -267,7 +276,7 @@ export function PinAnswer({ imageUrl, initial }: { imageUrl: string; initial?: P
             </button>
             <button
               type="button"
-              aria-label="Voir toute l’image"
+              aria-label={tr('Voir toute l’image', 'See the whole picture')}
               disabled={!zoomed}
               onClick={() => setView(IDENTITY)}
               className={zoomButton}
@@ -284,7 +293,9 @@ export function PinAnswer({ imageUrl, initial }: { imageUrl: string; initial?: P
         onClick={() => point && sendAnswer({ point })}
         className={validateClass}
       >
-        {point ? 'Valider' : 'Touche l’image pour placer ton point'}
+        {point
+          ? tr('Valider', 'Submit')
+          : tr('Touche l’image pour placer ton point', 'Tap the picture to place your pin')}
       </motion.button>
     </div>
   );
@@ -334,7 +345,9 @@ function Pin({ point, scale = 1 }: { point: PinPoint; scale?: number }) {
 export function WhoOfUsAnswer({ candidates }: { candidates: LobbyMember[] }) {
   return (
     <div className="flex flex-1 flex-col gap-3 overflow-y-auto p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
-      <h2 className="text-center text-2xl font-black">Vote pour quelqu’un</h2>
+      <h2 className="text-center text-2xl font-black">
+        {tr('Vote pour quelqu’un', 'Vote for someone')}
+      </h2>
       <div className="grid grid-cols-2 gap-3">
         {candidates.map((c, i) => (
           <motion.button
@@ -345,7 +358,7 @@ export function WhoOfUsAnswer({ candidates }: { candidates: LobbyMember[] }) {
             whileTap={{ scale: 0.92 }}
             transition={{ type: 'spring', stiffness: 400, damping: 20, delay: i * 0.04 }}
             onClick={() => sendAnswer({ playerId: c.id })}
-            aria-label={`Voter pour ${c.nickname}`}
+            aria-label={`${tr('Voter pour', 'Vote for')} ${c.nickname}`}
             className="flex touch-manipulation flex-col items-center gap-2 rounded-2xl bg-white/15 p-3 font-black shadow active:bg-white/30"
           >
             <Avatar id={c.avatar} size="lg" />
@@ -363,6 +376,7 @@ export function MoreAnswered({ s }: { s: PlayerState }) {
   const prompt: QuestionPromptPayload | null = s.prompt;
   if (!a) return null;
   if ('order' in a && prompt?.items) {
+    const items = pickLang(prompt.items, prompt.en?.items);
     return (
       <ol className="flex w-full max-w-sm flex-col gap-1.5">
         {a.order.map((shown, i) => (
@@ -374,7 +388,7 @@ export function MoreAnswered({ s }: { s: PlayerState }) {
             className="flex items-center gap-2 rounded-xl bg-white px-3 py-2 text-left font-bold text-brand"
           >
             <span className="font-black">{i + 1}.</span>
-            <span className="min-w-0 flex-1 truncate">{prompt.items![shown]}</span>
+            <span className="min-w-0 flex-1 truncate">{items[shown]}</span>
           </motion.li>
         ))}
       </ol>

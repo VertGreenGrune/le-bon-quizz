@@ -5,6 +5,7 @@ import { Avatar } from '../components/Avatar';
 import { ShapeIcon, shapeBg } from '../components/shapes';
 import { passesLabel } from '../lib/potato';
 import { sendPotatoAnswer } from './playerStore';
+import { tr } from '../lib/i18n';
 
 const screen =
   'flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto p-4 pb-[max(1rem,env(safe-area-inset-bottom))]';
@@ -65,7 +66,7 @@ function HolderPad({ prompt }: { prompt: PotatoPrompt }) {
         animate={{ scale: [0.6, 1.15, 1] }}
         className="text-center text-2xl font-black"
       >
-        💣 Tu as la patate ! Vite !
+        {tr('💣 Tu as la patate ! Vite !', '💣 You have the potato! Quick!')}
       </motion.p>
       <p
         className="rounded-2xl bg-white px-4 py-3 text-center text-xl font-black text-black"
@@ -95,8 +96,10 @@ function HolderPad({ prompt }: { prompt: PotatoPrompt }) {
             className="absolute inset-0 flex flex-col items-center justify-center rounded-2xl bg-black/75 text-center"
             data-testid="potato-locked"
           >
-            <span className="text-4xl font-black">❌ Raté !</span>
-            <span className="text-lg font-bold opacity-90">Lis la suivante…</span>
+            <span className="text-4xl font-black">{tr('❌ Raté !', '❌ Wrong!')}</span>
+            <span className="text-lg font-bold opacity-90">
+              {tr('Lis la suivante…', 'Read the next one…')}
+            </span>
           </div>
         )}
       </div>
@@ -121,7 +124,7 @@ function Watching({ prompt, playerId }: { prompt: PotatoPrompt; playerId: string
           animate={{ scale: 1, opacity: 1 }}
           className="rounded-full bg-answer-green px-5 py-2 text-xl font-black"
         >
-          ✅ Passée !
+          {tr('✅ Passée !', '✅ Passed!')}
         </motion.p>
       )}
       <motion.span
@@ -135,14 +138,21 @@ function Watching({ prompt, playerId }: { prompt: PotatoPrompt; playerId: string
       {holder ? (
         <p className="flex items-center gap-3 text-2xl font-black">
           <Avatar id={holder.avatar} size="md" />
-          {holder.nickname} a la patate !
+          {holder.nickname} {tr('a la patate !', 'has the potato!')}
         </p>
       ) : (
-        <p className="text-2xl font-black">Personne n’a la patate…</p>
+        <p className="text-2xl font-black">
+          {tr('Personne n’a la patate…', 'Nobody has the potato…')}
+        </p>
       )}
-      <p className="font-semibold opacity-85">Regarde l’écran : elle peut arriver chez toi !</p>
+      <p className="font-semibold opacity-85">
+        {tr(
+          'Regarde l’écran : elle peut arriver chez toi !',
+          'Watch the screen: it may come to you!',
+        )}
+      </p>
       <p className="rounded-full bg-white/15 px-4 py-1 font-bold" data-testid="potato-my-passes">
-        Tes passes : {prompt.passes}
+        {tr('Tes passes', 'Your passes')} : {prompt.passes}
       </p>
     </div>
   );
@@ -161,14 +171,19 @@ export function PotatoResultLines({
     >
       {potato.loser && !potato.exploded && (
         <p className="flex items-center gap-2">
-          💥 <Avatar id={potato.loser.avatar} size="xs" /> {potato.loser.nickname} a explosé
+          💥 <Avatar id={potato.loser.avatar} size="xs" /> {potato.loser.nickname}{' '}
+          {tr('a explosé', 'blew up')}
         </p>
       )}
       <p>
         {passesLabel(potato.passes)}
         {potato.passPoints > 0 && ` : + ${potato.passPoints} pts`}
       </p>
-      {potato.survivorPoints > 0 && <p>Survivant : + {potato.survivorPoints} pts</p>}
+      {potato.survivorPoints > 0 && (
+        <p>
+          {tr('Survivant', 'Survivor')} : + {potato.survivorPoints} pts
+        </p>
+      )}
     </div>
   );
 }

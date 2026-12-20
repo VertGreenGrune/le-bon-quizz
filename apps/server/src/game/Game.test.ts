@@ -74,6 +74,7 @@ describe('Game state machine', () => {
       questionIndex: -1,
       totalQuestions: CLASSIC_DEMO_QUIZ.questions.length,
       quizTitle: CLASSIC_DEMO_QUIZ.title,
+      quizTitleEn: CLASSIC_DEMO_QUIZ.titleEn,
     });
   });
 
@@ -116,6 +117,11 @@ describe('Game state machine', () => {
       text: CLASSIC_DEMO_QUIZ.questions[0]!.text,
       choices: ['Lyon', 'Paris', 'Marseille', 'Bordeaux'],
       timeLimitSec: 20,
+      // T70: the English texts next to the French (French where none).
+      en: {
+        text: 'What is the capital of France?',
+        choices: ['Lyon', 'Paris', 'Marseille', 'Bordeaux'],
+      },
     });
 
     vi.advanceTimersByTime(introOf(game));

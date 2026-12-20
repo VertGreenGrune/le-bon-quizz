@@ -68,11 +68,17 @@ const ITALY = svg(
 export const DEMO_QUIZ: Quiz = QuizSchema.parse({
   id: 'demo',
   title: 'Le Bon Quizz — Démo',
+  titleEn: 'Le Bon Quizz — Demo',
   description:
     'Un tour de tous les types de questions : choix multiple, curseur, mytho, dessin, patate chaude…',
   questions: [
     {
       text: 'Quelle est la capitale de l’Australie ?',
+      en: {
+        text: 'What is the capital of Australia?',
+        explanation:
+          'Canberra was built on purpose to settle the rivalry between Sydney and Melbourne.',
+      },
       type: 'MCQ',
       timeLimitSec: 20,
       choices: [
@@ -85,6 +91,11 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
     },
     {
       text: 'La Grande Muraille de Chine se voit à l’œil nu depuis la Lune.',
+      en: {
+        text: 'The Great Wall of China can be seen with the naked eye from the Moon.',
+        choices: ['True', 'False'],
+        explanation: "False: it's far too narrow. Astronauts can't see it from the Moon.",
+      },
       type: 'TRUE_FALSE',
       timeLimitSec: 15,
       choices: [
@@ -96,12 +107,20 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
     },
     {
       text: 'Quel est le plus grand océan du monde ?',
+      en: {
+        text: 'What is the largest ocean in the world?',
+        acceptedAnswers: ['Pacific', 'Pacific Ocean'],
+      },
       type: 'TYPE_ANSWER',
       timeLimitSec: 25,
       acceptedAnswers: ['Pacifique', 'Océan Pacifique'],
     },
     {
       text: 'Ton dessert préféré ?',
+      en: {
+        text: 'Your favourite dessert?',
+        choices: ['Chocolate mousse', 'Tarte Tatin', 'Crème brûlée', 'Floating island'],
+      },
       type: 'POLL',
       timeLimitSec: 15,
       basePoints: 0,
@@ -114,6 +133,10 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
     },
     {
       text: 'En quelle année l’Homme a-t-il marché sur la Lune pour la première fois ?',
+      en: {
+        text: 'In which year did humans first walk on the Moon?',
+        explanation: 'Neil Armstrong, on 21 July 1969 (Paris time), Apollo 11 mission.',
+      },
       type: 'SLIDER',
       timeLimitSec: 25,
       slider: { min: 1900, max: 2000, step: 1, correct: 1969, margin: 2 },
@@ -121,6 +144,11 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
     },
     {
       text: 'Lesquels de ces animaux sont des mammifères ?',
+      en: {
+        text: 'Which of these animals are mammals?',
+        choices: ['Shark', 'Dolphin', 'Penguin', 'Bat'],
+        explanation: 'Several right answers: you had to tick the dolphin AND the bat.',
+      },
       type: 'MCQ',
       timeLimitSec: 25,
       choices: [
@@ -133,12 +161,25 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
     },
     {
       text: 'Range ces animaux du plus léger au plus lourd.',
+      en: {
+        text: 'Rank these animals from lightest to heaviest.',
+        items: ['Mouse', 'Cat', 'Horse', 'Elephant'],
+      },
       type: 'ORDER',
       timeLimitSec: 30,
       items: ['Souris', 'Chat', 'Cheval', 'Éléphant'],
     },
     {
       text: 'Associe chaque animal à son cri.',
+      en: {
+        text: 'Match each animal to its sound.',
+        pairs: [
+          { left: '🐶 Dog', right: 'It barks' },
+          { left: '🐱 Cat', right: 'It meows' },
+          { left: '🦁 Lion', right: 'It roars' },
+          { left: '🐴 Horse', right: 'It neighs' },
+        ],
+      },
       type: 'MATCH',
       timeLimitSec: 40,
       pairs: [
@@ -150,6 +191,7 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
     },
     {
       text: 'Touche le ballon rouge !',
+      en: { text: 'Tap the red balloon!' },
       type: 'PIN',
       timeLimitSec: 20,
       imageUrl: BALLOONS,
@@ -157,6 +199,7 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
     },
     {
       text: 'Retiens bien les couleurs de chaque forme…',
+      en: { text: 'Remember the colour of each shape…' },
       type: 'COLORS',
       memoSec: 10,
       timeLimitSec: 25,
@@ -164,6 +207,7 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
     },
     {
       text: 'Qui de nous arrive toujours en retard ?',
+      en: { text: 'Who of us is always late?' },
       type: 'WHO_OF_US',
       timeLimitSec: 20,
       basePoints: 0,
@@ -171,6 +215,11 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
     },
     {
       text: 'De quel pays est ce drapeau ?',
+      en: {
+        text: 'Which country does this flag belong to?',
+        choices: ['Ireland', 'France', 'Mexico', 'Italy'],
+        explanation: 'Green, white, red: Italy. Ireland has orange instead of red.',
+      },
       type: 'MCQ',
       timeLimitSec: 20,
       imageUrl: ITALY,
@@ -185,6 +234,10 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
     },
     {
       text: 'Cite les 7 nains de Blanche-Neige !',
+      en: {
+        text: 'Name the 7 dwarfs from Snow White!',
+        items: ['Doc', 'Grumpy', 'Happy', 'Bashful', 'Sneezy', 'Sleepy', 'Dopey'],
+      },
       type: 'LIST',
       timeLimitSec: 45,
       items: [
@@ -199,6 +252,10 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
     },
     {
       text: 'Regarde bien cette image : un élément va disparaître !',
+      en: {
+        text: 'Look closely at this picture: something is going to disappear!',
+        explanation: 'It was the blue car parked at the bottom right.',
+      },
       type: 'MISSING',
       memoSec: 10,
       timeLimitSec: 20,
@@ -209,6 +266,7 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
     },
     {
       text: 'La poupée Barbie s’appelle en réalité Barbara Millicent… ?',
+      en: { text: "Barbie's full name is actually Barbara Millicent… ?" },
       type: 'BLUFF',
       timeLimitSec: 45,
       truth: 'Roberts',
@@ -216,12 +274,39 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
     },
     {
       text: 'Un mot pour décrire tes vacances idéales ?',
+      en: { text: 'One word to describe your ideal holiday?' },
       type: 'WORD_CLOUD',
       timeLimitSec: 20,
       basePoints: 0,
     },
     {
       text: 'Cite un fruit… le moins évident possible !',
+      en: {
+        text: 'Name a fruit… the least obvious one possible!',
+        items: [
+          'Apple',
+          'Pear',
+          'Banana',
+          'Orange',
+          'Strawberry',
+          'Cherry',
+          'Grape',
+          'Kiwi',
+          'Pineapple',
+          'Mango',
+          'Peach',
+          'Apricot',
+          'Plum',
+          'Clementine',
+          'Grapefruit',
+          'Nectarine',
+          'Persimmon | Kaki',
+          'Quince',
+          'Guava',
+          'Coconut',
+        ],
+        explanation: "The rarer your answer among the players, the more points it's worth.",
+      },
       type: 'POINTLESS',
       timeLimitSec: 25,
       items: [
@@ -264,6 +349,7 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
     },
     {
       text: 'Buzzez ! Quelle planète surnomme-t-on la planète rouge ?',
+      en: { text: 'Buzz! Which planet is nicknamed the red planet?' },
       type: 'TYPE_ANSWER',
       timeLimitSec: 20,
       buzzer: true,
@@ -271,6 +357,11 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
     },
     {
       text: 'Combien d’os compte le squelette d’un adulte ?',
+      en: {
+        text: 'How many bones are there in an adult skeleton?',
+        unit: 'bones',
+        explanation: 'A baby has about 300: some fuse together as it grows.',
+      },
       type: 'WAGER',
       timeLimitSec: 25,
       wager: { correct: 206, unit: 'os' },
@@ -279,17 +370,20 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
     },
     {
       text: 'Dessine-moi !',
+      en: { text: 'Draw it!' },
       type: 'DRAW',
       timeLimitSec: 60,
     },
     {
       text: 'Sur la même longueur d’onde : où est la cible ?',
+      en: { text: 'On the same wavelength: where is the target?' },
       type: 'WAVELENGTH',
       timeLimitSec: 20,
       clueTimeSec: 30,
     },
     {
       text: 'Qui a réalisé le film Jurassic Park (1993) ?',
+      en: { text: 'Who directed the film Jurassic Park (1993)?', auctionTopic: 'Cinema' },
       type: 'MCQ',
       timeLimitSec: 20,
       auction: true,
@@ -303,6 +397,7 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
     },
     {
       text: 'Patate chaude : ne gardez pas la bombe !',
+      en: { text: "Hot potato: don't hold on to the bomb!" },
       type: 'HOT_POTATO',
       potato: {
         fuseMinSec: 30,
@@ -333,10 +428,12 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
 export const CLASSIC_DEMO_QUIZ: Quiz = {
   id: 'demo',
   title: 'Le Bon Quizz — Démo',
+  titleEn: 'Le Bon Quizz — Demo',
   description: 'Un petit quiz pour tester le jeu.',
   questions: [
     {
       text: 'Quelle est la capitale de la France ?',
+      en: { text: 'What is the capital of France?' },
       type: 'MCQ',
       timeLimitSec: 20,
       basePoints: 1000,
@@ -349,6 +446,7 @@ export const CLASSIC_DEMO_QUIZ: Quiz = {
     },
     {
       text: 'La Terre tourne autour du Soleil.',
+      en: { text: 'The Earth goes around the Sun.', choices: ['True', 'False'] },
       type: 'TRUE_FALSE',
       timeLimitSec: 10,
       basePoints: 1000,
@@ -359,6 +457,7 @@ export const CLASSIC_DEMO_QUIZ: Quiz = {
     },
     {
       text: 'Combien de pattes a une araignée ?',
+      en: { text: 'How many legs does a spider have?' },
       type: 'MCQ',
       timeLimitSec: 20,
       basePoints: 2000,
@@ -370,6 +469,10 @@ export const CLASSIC_DEMO_QUIZ: Quiz = {
     },
     {
       text: 'Qui a peint la Joconde ?',
+      en: {
+        text: 'Who painted the Mona Lisa?',
+        choices: ['Michelangelo', 'Raphael', 'Leonardo da Vinci', ''],
+      },
       type: 'MCQ',
       timeLimitSec: 20,
       basePoints: 1000,
@@ -382,6 +485,10 @@ export const CLASSIC_DEMO_QUIZ: Quiz = {
     },
     {
       text: 'Ton dessert préféré ?',
+      en: {
+        text: 'Your favourite dessert?',
+        choices: ['Chocolate mousse', 'Tarte Tatin', 'Crème brûlée', 'Floating island'],
+      },
       type: 'POLL',
       timeLimitSec: 20,
       basePoints: 0,
@@ -394,6 +501,7 @@ export const CLASSIC_DEMO_QUIZ: Quiz = {
     },
     {
       text: 'Quel est le plus grand océan ?',
+      en: { text: 'What is the largest ocean?', acceptedAnswers: ['Pacific', 'Pacific Ocean'] },
       type: 'TYPE_ANSWER',
       timeLimitSec: 30,
       basePoints: 1000,
@@ -402,6 +510,7 @@ export const CLASSIC_DEMO_QUIZ: Quiz = {
     },
     {
       text: 'En quelle année a eu lieu la prise de la Bastille ?',
+      en: { text: 'In which year was the Bastille stormed?' },
       type: 'SLIDER',
       timeLimitSec: 30,
       basePoints: 1000,

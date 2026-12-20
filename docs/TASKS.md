@@ -3694,6 +3694,46 @@ both phones carry no answer before the reveal. Screenshots of every type on an i
   theme radio are not played. Not tried on real phones (iOS may need a tap before the first clip
   plays on the host's phone).
 
+## Phase 11 — English-speaking friends (2026-12-20)
+
+### T70 — « 🇬🇧 Bilingue FR / EN »: English questions, bilingual TV, phones in English
+
+- **Status:** done
+- **User requirement (2026-12-20):** some friends only speak English: the TV shows French and
+  English at the same time, and each player picks their language on the phone. Decided with the
+  user: English fields written in the editor (French where empty; the content quizzes translated
+  by Claude), the TV shows the question in both (English under the French, smaller) with short
+  bilingual labels, a launch option (off = French only as before); phones can always switch.
+  This lifts the « French only » rule for the player pages (CLAUDE.md updated; T13 stays
+  cancelled: no i18n library).
+- **Summary:** shared: `QuestionEnSchema` (`en` on every question: text, choices, accepted
+  answers, items, pairs, truth, unit, auction topic, explanation), `Quiz.titleEn`,
+  `englishQuestion`, `hasEnglish`, `allAcceptedAnswers`, `itemsWithEnglish`; contract (additive):
+  `host:create.bilingual`, `game:state.bilingual` / `quizTitleEn`, `question:show.en`
+  (`QuestionShowEn`), `question:prompt.en`, `question:reveal.en` (`RevealEn`),
+  `player:result.explanationEn`. Server: `showPayload` / `promptPayload` built twice (French,
+  English question) so shuffles and stages match; English accepted answers / list items / truth
+  accepted in judging, accept (T44) and lie checks; `GameSettings.bilingual` (chain: off unless
+  given); `Question.config.en` + migration `20261220120000_bilingual` (`Quiz.titleEn`). Web:
+  `lib/i18n.tsx` (`tr` only on the player pages — `usePlayerLanguage` —, `pickLang`, 🇫🇷/🇬🇧
+  `LangSwitch` on `/join` and in the phone header, `BilingualProvider` / `useBi` / `<Bi>` for the
+  TV), every player screen wrapped in `tr` (results, jokers with English names / descriptions /
+  refusals, survival, draw, bluff, wager, wavelength, potato, colors, « Sans TV » screens, server
+  refusals by code), `formatRank` → 1st / 2nd, English team names; TV: question, choices, ORDER
+  items, accepted answers, explanation, quiz title and the main buttons / titles bilingual; start
+  dialog « 🇬🇧 Bilingue FR / EN » (`&bi=1`, remembered `lbq:host:bilingual`); editor « 🇬🇧 Titre en
+  anglais » + « 🇬🇧 Version anglaise » per question (`EnglishFields.tsx`, `DraftEn`). Tests:
+  `Game.bilingual.test.ts`, `draft.english.test.ts`, `i18n.test.tsx`, game options; e2e
+  `e2e/bilingual.spec.ts`.
+- **Content:** the 24 quizzes of `content/quizzes` and `DEMO_QUIZ` have `titleEn` and an `en`
+  on every question (text, choices, a few English accepted answers / items, explanations);
+  `contentQuizzes.test.ts` now fails a quiz without them. Proper names, song and book titles
+  without an official English title stay in French.
+- **Notes:** not translated: built-in word lists (« Dessine-moi », « Sur la même longueur
+  d'onde » scales), « Patate chaude » sub-questions, the remote, reports and most TV hints. A
+  « Mytho ! » vote shows the truth in French (an English truth is only accepted as too close).
+  **After merging, run `pnpm --filter @lbq/server db:migrate`** and re-import the content quizzes.
+
 ---
 
 ## Contract changes / cross-task notes
@@ -4191,3 +4231,9 @@ _(Append here: date, agent, what changed in `packages/shared` or outside your sc
   8 h). « Associer » / « Couleurs perdues »: the phone sends the partial answer 0.8 s before the
   end (`player/autoSubmit.ts`). WAGER's first slot reads « Toutes les estimations sont trop
   hautes ». WAVELENGTH reveal scale spans the whole middle of the TV.
+- 2026-12-20, main agent (T70, additive): `Question.en?` (`QuestionEnSchema`), `Quiz.titleEn?`,
+  `HostCreatePayload.bilingual?`, `GameStatePayload.bilingual?` / `quizTitleEn?`,
+  `QuestionShowPayload.en?`, `QuestionPromptPayload.en?`, `QuestionRevealPayload.en?`
+  (`RevealEn`), `PlayerResultPayload.explanationEn?`. Migration `20261220120000_bilingual`. Typed
+  answers: `allAcceptedAnswers(q)` (French + English) is what is matched. Web phone strings go
+  through `tr()` (`lib/i18n.tsx`): new player-page text must be written `tr('…', '…')`.

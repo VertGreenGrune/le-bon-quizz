@@ -46,12 +46,14 @@ import { GainBadge } from '../components/GainBadge';
 import { nextSliderMargin, type AcceptInput } from './accept';
 import { AcceptButton, AcceptedTag } from './acceptControls';
 import { QuestionTypeBadge } from './questionType';
+import { Bi, useBi, useBilingual } from '../lib/i18n';
 
 // ---------- Lobby ----------
 
 export function LobbyScreen({
   pin,
   quizTitle,
+  quizTitleEn,
   players,
   onKick,
   teamLobby,
@@ -62,6 +64,8 @@ export function LobbyScreen({
   pin: string;
   /** Quiz being played (T47), shown above the PIN. */
   quizTitle?: string;
+  /** T70: the title in English (bilingual game). */
+  quizTitleEn?: string;
   players: LobbyMember[];
   onKick: (playerId: string) => void;
   /** Team mode: team columns, shown instead of the player list. */
@@ -74,6 +78,7 @@ export function LobbyScreen({
   test?: boolean;
 }) {
   const origins = useMemo(() => joinOrigins(), []);
+  const bi = useBi();
   const [originIndex, setOriginIndex] = useState(0);
   const origin = origins[originIndex] ?? origins[0]!;
 
@@ -87,9 +92,9 @@ export function LobbyScreen({
           initial={{ y: -20, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           data-testid="lobby-quiz-title"
-          className="line-clamp-2 max-w-5xl text-center font-display text-5xl leading-tight font-black text-balance drop-shadow"
+          className="line-clamp-3 max-w-5xl text-center font-display text-5xl leading-tight font-black text-balance drop-shadow"
         >
-          {quizTitle}
+          <Bi fr={quizTitle} en={quizTitleEn} />
         </motion.h1>
       )}
       <motion.div
@@ -100,10 +105,10 @@ export function LobbyScreen({
       >
         <div className="flex flex-col items-center gap-2">
           <p className="text-2xl font-semibold">
-            Rejoignez sur{' '}
+            {bi('Rejoignez sur', 'Join at')}{' '}
             <span className="font-black">{origin.replace(/^https?:\/\//, '')}/join</span>
           </p>
-          <p className="text-xl font-semibold">Code PIN du jeu :</p>
+          <p className="text-xl font-semibold">{bi('Code PIN du jeu', 'Game PIN')}</p>
           <p className="text-8xl font-black tracking-[0.15em] tabular-nums">{pin}</p>
           {origins.length > 1 && (
             // Several network cards on the PC: let the host pick the one the phones are on.
@@ -344,7 +349,7 @@ export function QuestionScreen({
         <div className="flex flex-col items-center gap-2">
           <QuestionTypeBadge question={question} className="text-xl" />
           <h2 className="w-full rounded-2xl bg-white px-8 py-3 text-center text-3xl font-black text-black shadow-lg">
-            {question.text}
+            <Bi fr={question.text} en={question.en?.text} />
           </h2>
         </div>
         {reveal?.potato ? (
@@ -352,7 +357,13 @@ export function QuestionScreen({
         ) : (
           <PotatoStage show={question.potato} status={potato} paused={paused} instant={instant} />
         )}
-        {reveal?.explanation && <ExplanationCard text={reveal.explanation} instant={instant} />}
+        {reveal?.explanation && (
+          <ExplanationCard
+            text={reveal.explanation}
+            en={reveal.en?.explanation}
+            instant={instant}
+          />
+        )}
       </div>
     );
   const totalMs = question.timeLimitSec * 1000;
@@ -380,7 +391,7 @@ export function QuestionScreen({
       <div className="flex flex-col items-center gap-2">
         <QuestionTypeBadge question={question} className="text-xl" />
         <h2 className="w-full rounded-2xl bg-white px-8 py-5 text-center text-4xl font-black text-black shadow-lg">
-          {question.text}
+          <Bi fr={question.text} en={question.en?.text} />
         </h2>
       </div>
 
@@ -549,12 +560,15 @@ export function QuestionScreen({
       {question.choices.length > 0 && (
         <AnswerGrid
           choices={question.choices}
+          choicesEn={question.en?.choices}
           // A poll has no right answer: nothing is dimmed at the reveal.
           correct={reveal && reveal.type !== 'POLL' ? reveal.correctIndexes : null}
           instant={instant}
         />
       )}
-      {reveal?.explanation && <ExplanationCard text={reveal.explanation} instant={instant} />}
+      {reveal?.explanation && (
+        <ExplanationCard text={reveal.explanation} en={reveal.en?.explanation} instant={instant} />
+      )}
     </div>
   );
 }
@@ -577,7 +591,17 @@ function AllFound({ count, instant }: { count: number; instant: boolean }) {
 }
 
 /** « 💡 Le saviez-vous ? »: the question's explanation, after the reveal animation. */
-function ExplanationCard({ text, instant }: { text: string; instant: boolean }) {
+function ExplanationCard({
+  text,
+  en,
+  instant,
+}: {
+  text: string;
+  /** T70: the explanation in English (bilingual TV). */
+  en?: string;
+  instant: boolean;
+}) {
+  const bi = useBi();
   return (
     <motion.div
       initial={instant ? false : { y: 30, opacity: 0 }}
@@ -591,8 +615,16 @@ function ExplanationCard({ text, instant }: { text: string; instant: boolean }) 
       </span>
       <div className="min-w-0">
         {/* Never themed (T40): the classic purple. */}
-        <p className="text-xl font-black text-[#46178f]">Le saviez-vous ?</p>
-        <p className="text-2xl leading-snug font-semibold whitespace-pre-line">{text}</p>
+        <p className="text-xl font-black text-[#46178f]">
+          {bi('Le saviez-vous ?', 'Did you know?')}
+        </p>
+        <p className="text-2xl leading-snug font-semibold whitespace-pre-line">
+          <Bi
+            fr={text}
+            en={en}
+            enClassName="mt-1 block text-xl font-semibold italic text-gray-600"
+          />
+        </p>
       </div>
     </motion.div>
   );
@@ -676,6 +708,7 @@ function TypedAnswersReveal({
   instant: boolean;
   onAccept?: (input: AcceptInput) => void;
 }) {
+  const bilingual = useBilingual();
   const top = reveal.topAnswers ?? [];
   return (
     <div className="flex w-full max-w-5xl flex-col gap-5">
@@ -685,7 +718,7 @@ function TypedAnswersReveal({
         transition={{ type: 'spring', stiffness: 300, damping: 16 }}
         className="rounded-2xl bg-answer-green px-8 py-4 text-center text-4xl font-black shadow-lg ring-4 ring-white"
       >
-        ✓ {(reveal.acceptedAnswers ?? []).join(' · ')}
+        ✓ {((bilingual && reveal.en?.acceptedAnswers) || reveal.acceptedAnswers || []).join(' · ')}
       </motion.p>
       {top.length === 0 ? (
         <p className="text-center text-2xl font-bold opacity-80">Aucune réponse</p>
@@ -892,10 +925,13 @@ function Countdown({
 
 function AnswerGrid({
   choices,
+  choicesEn,
   correct,
   instant,
 }: {
   choices: string[];
+  /** T70: the choices in English (bilingual TV). */
+  choicesEn?: string[];
   correct: number[] | null;
   instant: boolean;
 }) {
@@ -928,7 +964,9 @@ function AnswerGrid({
             className={`flex items-center gap-5 rounded-xl px-6 py-5 text-3xl font-bold shadow-lg ${shapeBg[s.color]} ${isCorrect ? 'ring-4 ring-white' : ''}`}
           >
             <ShapeIcon shape={s.shape} className="size-12 shrink-0 fill-white" />
-            <span className="flex-1">{text}</span>
+            <span className="flex-1">
+              <Bi fr={text} en={choicesEn?.[i]} />
+            </span>
             {isCorrect && (
               <motion.span
                 initial={instant ? false : { scale: 0, rotate: -45 }}
@@ -1042,6 +1080,7 @@ export function LeaderboardScreen({
   survival?: SurvivalStatePayload | null;
   questionIndex?: number;
 }) {
+  const bi = useBi();
   const reorder = !instant && previous.length > 0;
   const [showNew, setShowNew] = useState(!reorder);
   useEffect(() => {
@@ -1070,7 +1109,7 @@ export function LeaderboardScreen({
         animate={{ y: 0, opacity: 1 }}
         className="rounded-2xl bg-white px-10 py-4 font-display text-5xl font-black text-brand"
       >
-        {survival ? 'Survivants' : 'Classement'}
+        {survival ? bi('Survivants', 'Survivors') : bi('Classement', 'Ranking')}
       </motion.h2>
       <div
         className={`flex w-full items-start gap-8 ${withTeams ? 'max-w-7xl' : 'max-w-4xl justify-center'}`}
@@ -1155,10 +1194,11 @@ export function PodiumScreen({
   /** « Survie »: survivors' podium (hearts left, or when each one was eliminated). */
   maxHearts?: number;
 }) {
+  const bi = useBi();
   return (
     <div className="flex min-h-0 flex-1 flex-col items-center gap-5 p-6">
       <h2 className="theme-lobby-title font-display text-6xl font-black">
-        {maxHearts !== undefined ? 'Podium des survivants' : 'Podium'}
+        {maxHearts !== undefined ? bi('Podium des survivants', 'Survivors’ podium') : 'Podium'}
       </h2>
       <div className="flex flex-1 items-end gap-6">
         {PODIUM_SLOTS.map(({ rank, height, bg, delay }) => {

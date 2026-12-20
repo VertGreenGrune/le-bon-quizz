@@ -4,6 +4,7 @@ import {
   type WavelengthReveal,
   type WavelengthSpectrum,
 } from '@lbq/shared';
+import { tr } from './i18n';
 
 /**
  * « Sur la même longueur d'onde » (T62): pure helpers for the scale drawn on the TV, the phones,
@@ -52,14 +53,18 @@ export function wavelengthResultTitle(r: {
   wavelength?: { psychic: boolean; clue: string | null; yours?: number; target: number };
 }): string {
   const w = r.wavelength;
-  if (!w) return r.correct ? 'Correct !' : 'Raté !';
-  if (w.clue === null) return w.psychic ? 'Pas d’indice…' : 'Pas d’indice !';
-  if (w.psychic) return r.pointsEarned > 0 ? 'Bien joué, médium !' : 'Personne ne t’a suivi…';
-  if (w.yours === undefined) return 'Temps écoulé !';
+  if (!w) return r.correct ? tr('Correct !', 'Correct!') : tr('Raté !', 'Wrong!');
+  if (w.clue === null)
+    return w.psychic ? tr('Pas d’indice…', 'No clue…') : tr('Pas d’indice !', 'No clue!');
+  if (w.psychic)
+    return r.pointsEarned > 0
+      ? tr('Bien joué, médium !', 'Well done, psychic!')
+      : tr('Personne ne t’a suivi…', 'Nobody followed you…');
+  if (w.yours === undefined) return tr('Temps écoulé !', "Time's up!");
   const distance = Math.abs(w.yours - w.target);
-  if (distance <= WAVELENGTH_BANDS[0].distance) return '🎯 Pile dessus !';
-  if (r.correct) return 'Bien vu !';
-  return r.pointsEarned > 0 ? 'Presque !' : 'Raté !';
+  if (distance <= WAVELENGTH_BANDS[0].distance) return tr('🎯 Pile dessus !', '🎯 Spot on!');
+  if (r.correct) return tr('Bien vu !', 'Good one!');
+  return r.pointsEarned > 0 ? tr('Presque !', 'Almost!') : tr('Raté !', 'Wrong!');
 }
 
 /**
