@@ -38,6 +38,10 @@ test('bilingual TV, one phone in English and one in French', async ({ browser })
   // ---- The question: French + English on the TV, short bilingual labels ----
   await host.getByRole('button', { name: 'Commencer · Start' }).click();
   const heading = host.getByRole('heading', { name: /Quelle est la capitale de la France/ });
+  // Reading time (QUESTION_INTRO): the question is already in both languages.
+  await expect(host.getByTestId('intro-progress')).toBeVisible();
+  await expect(heading.getByTestId('bi-en')).toHaveText('What is the capital of France?');
+  await expect(host.getByTestId('intro-progress')).toBeVisible();
   await expect(heading).toBeVisible();
   await expect(heading.getByTestId('bi-en')).toHaveText('What is the capital of France?');
   await expect(host.getByRole('button', { name: 'Passer · Skip' })).toBeVisible();
