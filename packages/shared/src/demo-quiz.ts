@@ -73,9 +73,9 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
     'Un tour de tous les types de questions : choix multiple, curseur, mytho, dessin, patate chaude…',
   questions: [
     {
-      text: 'Quelle est la capitale de l’Australie ?',
+      text: 'Quelle ville est la capitale de l’Australie ?',
       en: {
-        text: 'What is the capital of Australia?',
+        text: 'Which city is the capital of Australia?',
         explanation:
           'Canberra was built on purpose to settle the rivalry between Sydney and Melbourne.',
       },
@@ -90,9 +90,9 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
       explanation: 'Canberra a été construite exprès pour départager Sydney et Melbourne.',
     },
     {
-      text: 'La Grande Muraille de Chine se voit à l’œil nu depuis la Lune.',
+      text: 'Vrai ou faux : depuis la Lune, on peut voir la Grande Muraille de Chine à l’œil nu.',
       en: {
-        text: 'The Great Wall of China can be seen with the naked eye from the Moon.',
+        text: 'True or false: from the Moon, you can see the Great Wall of China with the naked eye.',
         choices: ['True', 'False'],
         explanation: "False: it's far too narrow. Astronauts can't see it from the Moon.",
       },
@@ -106,9 +106,9 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
         'Faux : elle est bien trop étroite. Les astronautes ne la voient pas de la Lune.',
     },
     {
-      text: 'Quel est le plus grand océan du monde ?',
+      text: 'Quel est le plus grand océan du monde ? Écris ta réponse sur ton téléphone.',
       en: {
-        text: 'What is the largest ocean in the world?',
+        text: 'What is the largest ocean in the world? Type your answer on your phone.',
         acceptedAnswers: ['Pacific', 'Pacific Ocean'],
       },
       type: 'TYPE_ANSWER',
@@ -116,9 +116,9 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
       acceptedAnswers: ['Pacifique', 'Océan Pacifique'],
     },
     {
-      text: 'Ton dessert préféré ?',
+      text: 'Sondage : quel est ton dessert préféré ? Il n’y a pas de mauvaise réponse.',
       en: {
-        text: 'Your favourite dessert?',
+        text: 'Poll: what is your favourite dessert? There is no wrong answer.',
         choices: ['Chocolate mousse', 'Tarte Tatin', 'Crème brûlée', 'Floating island'],
       },
       type: 'POLL',
@@ -132,9 +132,9 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
       ],
     },
     {
-      text: 'En quelle année l’Homme a-t-il marché sur la Lune pour la première fois ?',
+      text: 'En quelle année l’Homme a-t-il marché sur la Lune pour la première fois ? Choisis l’année avec le curseur.',
       en: {
-        text: 'In which year did humans first walk on the Moon?',
+        text: 'In which year did humans first walk on the Moon? Pick the year with the slider.',
         explanation: 'Neil Armstrong, on 21 July 1969 (Paris time), Apollo 11 mission.',
       },
       type: 'SLIDER',
@@ -143,9 +143,9 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
       explanation: 'Neil Armstrong, le 21 juillet 1969 (heure de Paris), mission Apollo 11.',
     },
     {
-      text: 'Lesquels de ces animaux sont des mammifères ?',
+      text: 'Lesquels de ces animaux sont des mammifères ? Attention, il y a plusieurs bonnes réponses : coche-les toutes.',
       en: {
-        text: 'Which of these animals are mammals?',
+        text: 'Which of these animals are mammals? Careful, there is more than one right answer: tick them all.',
         choices: ['Shark', 'Dolphin', 'Penguin', 'Bat'],
         explanation: 'Several right answers: you had to tick the dolphin AND the bat.',
       },
@@ -160,9 +160,9 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
       explanation: 'Plusieurs bonnes réponses : il fallait cocher le dauphin ET la chauve-souris.',
     },
     {
-      text: 'Range ces animaux du plus léger au plus lourd.',
+      text: 'Remets ces animaux dans l’ordre, du plus léger au plus lourd.',
       en: {
-        text: 'Rank these animals from lightest to heaviest.',
+        text: 'Put these animals in order, from the lightest to the heaviest.',
         items: ['Mouse', 'Cat', 'Horse', 'Elephant'],
       },
       type: 'ORDER',
@@ -170,9 +170,9 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
       items: ['Souris', 'Chat', 'Cheval', 'Éléphant'],
     },
     {
-      text: 'Associe chaque animal à son cri.',
+      text: 'Relie chaque animal au cri qu’il pousse.',
       en: {
-        text: 'Match each animal to its sound.',
+        text: 'Link each animal to the sound it makes.',
         pairs: [
           { left: '🐶 Dog', right: 'It barks' },
           { left: '🐱 Cat', right: 'It meows' },
@@ -190,33 +190,35 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
       ],
     },
     {
-      text: 'Touche le ballon rouge !',
-      en: { text: 'Tap the red balloon!' },
+      text: 'Où est le ballon rouge ? Touche-le sur l’image de ton téléphone.',
+      en: { text: 'Where is the red balloon? Tap it on the picture on your phone.' },
       type: 'PIN',
       timeLimitSec: 20,
       imageUrl: BALLOONS,
       zone: { x: 0.66, y: 0.34, radius: 0.07 },
     },
     {
-      text: 'Retiens bien les couleurs de chaque forme…',
-      en: { text: 'Remember the colour of each shape…' },
+      text: 'Retiens la couleur de chaque forme : elles vont disparaître et tu devras les remettre.',
+      en: {
+        text: 'Remember the colour of each shape: they will disappear and you will have to put them back.',
+      },
       type: 'COLORS',
       memoSec: 10,
       timeLimitSec: 25,
       cells: 6,
     },
     {
-      text: 'Qui de nous arrive toujours en retard ?',
-      en: { text: 'Who of us is always late?' },
+      text: 'Vote pour un joueur : qui de nous arrive toujours en retard ?',
+      en: { text: 'Vote for a player: which one of us is always late?' },
       type: 'WHO_OF_US',
       timeLimitSec: 20,
       basePoints: 0,
       majorityBonus: true,
     },
     {
-      text: 'De quel pays est ce drapeau ?',
+      text: 'À quel pays appartient ce drapeau ? L’image est floue au début et devient nette peu à peu.',
       en: {
-        text: 'Which country does this flag belong to?',
+        text: 'Which country does this flag belong to? The picture starts blurry and slowly becomes clear.',
         choices: ['Ireland', 'France', 'Mexico', 'Italy'],
         explanation: 'Green, white, red: Italy. Ireland has orange instead of red.',
       },
@@ -233,9 +235,9 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
       explanation: 'Vert, blanc, rouge : l’Italie. L’Irlande a de l’orange à la place du rouge.',
     },
     {
-      text: 'Cite les 7 nains de Blanche-Neige !',
+      text: 'Écris le nom des 7 nains de Blanche-Neige, autant que tu peux avant la fin du temps.',
       en: {
-        text: 'Name the 7 dwarfs from Snow White!',
+        text: 'Type the names of the 7 dwarfs from Snow White, as many as you can before time runs out.',
         items: ['Doc', 'Grumpy', 'Happy', 'Bashful', 'Sneezy', 'Sleepy', 'Dopey'],
       },
       type: 'LIST',
@@ -251,9 +253,9 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
       ],
     },
     {
-      text: 'Regarde bien cette image : un élément va disparaître !',
+      text: 'Regarde bien cette image : un élément va disparaître, et tu devras montrer où il était.',
       en: {
-        text: 'Look closely at this picture: something is going to disappear!',
+        text: 'Look closely at this picture: something will disappear, and you will have to show where it was.',
         explanation: 'It was the blue car parked at the bottom right.',
       },
       type: 'MISSING',
@@ -265,24 +267,26 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
       explanation: 'C’était la voiture bleue garée en bas à droite.',
     },
     {
-      text: 'La poupée Barbie s’appelle en réalité Barbara Millicent… ?',
-      en: { text: "Barbie's full name is actually Barbara Millicent… ?" },
+      text: 'Le vrai nom de Barbie est Barbara Millicent… quoi ? Invente une fausse réponse, puis trouve la vraie.',
+      en: {
+        text: "Barbie's real name is Barbara Millicent… what? Make up a fake answer, then find the real one.",
+      },
       type: 'BLUFF',
       timeLimitSec: 45,
       truth: 'Roberts',
       voteTimeSec: 20,
     },
     {
-      text: 'Un mot pour décrire tes vacances idéales ?',
-      en: { text: 'One word to describe your ideal holiday?' },
+      text: 'Écris un seul mot pour décrire tes vacances idéales.',
+      en: { text: 'Type a single word to describe your ideal holiday.' },
       type: 'WORD_CLOUD',
       timeLimitSec: 20,
       basePoints: 0,
     },
     {
-      text: 'Cite un fruit… le moins évident possible !',
+      text: 'Écris le nom d’un fruit. Plus ta réponse est rare parmi les joueurs, plus tu gagnes de points !',
       en: {
-        text: 'Name a fruit… the least obvious one possible!',
+        text: 'Type the name of a fruit. The fewer players give the same answer, the more points you win!',
         items: [
           'Apple',
           'Pear',
@@ -348,17 +352,19 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
       explanation: 'Plus ta réponse est rare parmi les joueurs, plus elle rapporte de points.',
     },
     {
-      text: 'Buzzez ! Quelle planète surnomme-t-on la planète rouge ?',
-      en: { text: 'Buzz! Which planet is nicknamed the red planet?' },
+      text: 'Quelle planète surnomme-t-on « la planète rouge » ? Buzze le premier, puis dis ta réponse à voix haute.',
+      en: {
+        text: 'Which planet is nicknamed “the red planet”? Buzz first, then say your answer out loud.',
+      },
       type: 'TYPE_ANSWER',
       timeLimitSec: 20,
       buzzer: true,
       acceptedAnswers: ['Mars'],
     },
     {
-      text: 'Combien d’os compte le squelette d’un adulte ?',
+      text: 'Combien d’os compte le squelette d’un adulte ? Donne ton estimation, puis parie sur la meilleure.',
       en: {
-        text: 'How many bones are there in an adult skeleton?',
+        text: 'How many bones are there in an adult skeleton? Give your guess, then bet on the best one.',
         unit: 'bones',
         explanation: 'A baby has about 300: some fuse together as it grows.',
       },
@@ -369,21 +375,28 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
       explanation: 'Un bébé en a environ 300 : certains se soudent en grandissant.',
     },
     {
-      text: 'Dessine-moi !',
-      en: { text: 'Draw it!' },
+      text: 'Un joueur dessine un mot secret sur son téléphone. Les autres, écrivez ce que vous devinez !',
+      en: {
+        text: 'One player draws a secret word on their phone. Everyone else, type what you think it is!',
+      },
       type: 'DRAW',
       timeLimitSec: 60,
     },
     {
-      text: 'Sur la même longueur d’onde : où est la cible ?',
-      en: { text: 'On the same wavelength: where is the target?' },
+      text: 'Un joueur voit une cible cachée et donne un indice. Les autres, placez l’aiguille là où vous pensez qu’elle est.',
+      en: {
+        text: 'One player sees a hidden target and gives a clue. Everyone else, put the needle where you think it is.',
+      },
       type: 'WAVELENGTH',
       timeLimitSec: 20,
       clueTimeSec: 30,
     },
     {
-      text: 'Qui a réalisé le film Jurassic Park (1993) ?',
-      en: { text: 'Who directed the film Jurassic Park (1993)?', auctionTopic: 'Cinema' },
+      text: 'Qui a réalisé le film Jurassic Park, sorti en 1993 ?',
+      en: {
+        text: 'Who directed the film Jurassic Park, released in 1993?',
+        auctionTopic: 'Cinema',
+      },
       type: 'MCQ',
       timeLimitSec: 20,
       auction: true,
@@ -396,24 +409,34 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
       ],
     },
     {
-      text: 'Patate chaude : ne gardez pas la bombe !',
-      en: { text: "Hot potato: don't hold on to the bomb!" },
+      text: 'Patate chaude : si tu as la bombe, réponds juste pour la passer à un autre joueur avant qu’elle explose !',
+      en: {
+        text: 'Hot potato: if you have the bomb, answer right to pass it to another player before it explodes!',
+      },
       type: 'HOT_POTATO',
       potato: {
         fuseMinSec: 30,
         fuseMaxSec: 45,
         questions: [
           { text: 'Combien font 2 + 2 × 2 ?', choices: ['6', '8'], correct: 0 },
-          { text: 'Capitale de l’Italie ?', choices: ['Milan', 'Rome', 'Venise'], correct: 1 },
+          {
+            text: 'Quelle est la capitale de l’Italie ?',
+            choices: ['Milan', 'Rome', 'Venise'],
+            correct: 1,
+          },
           { text: 'Combien de côtés a un triangle ?', choices: ['3', '4'], correct: 0 },
           { text: 'Quel animal fait « miaou » ?', choices: ['Le chien', 'Le chat'], correct: 1 },
           {
-            text: 'Planète la plus proche du Soleil ?',
+            text: 'Quelle planète est la plus proche du Soleil ?',
             choices: ['Vénus', 'Mars', 'Mercure'],
             correct: 2,
           },
-          { text: 'Le contraire de « chaud » ?', choices: ['Froid', 'Tiède'], correct: 0 },
-          { text: 'Combien de jours en février 2024 ?', choices: ['28', '29'], correct: 1 },
+          { text: 'Quel est le contraire de « chaud » ?', choices: ['Froid', 'Tiède'], correct: 0 },
+          {
+            text: 'Combien de jours y avait-il en février 2024 ?',
+            choices: ['28', '29'],
+            correct: 1,
+          },
           { text: 'Combien de pattes a une araignée ?', choices: ['6', '8', '10'], correct: 1 },
         ],
       },

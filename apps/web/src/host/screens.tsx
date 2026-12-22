@@ -259,7 +259,7 @@ export function QuestionIntroScreen({
         transition={{ type: 'spring', stiffness: 220, damping: 16, delay: 0.1 }}
         className="max-w-5xl rounded-2xl bg-white px-10 py-8 text-center text-5xl font-black text-black shadow-xl"
       >
-        {question?.text ?? '…'}
+        {question ? <Bi fr={question.text} en={question.en?.text} /> : '…'}
       </motion.h2>
       <DrawIntroLine question={question} />
       <WavelengthIntroLine question={question} />
