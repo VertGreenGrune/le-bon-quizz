@@ -1,0 +1,694 @@
+{
+  "title": "Musique et groupes — niveau avancé",
+  "titleEn": "Music and bands — advanced level",
+  "description": "26 questions sur le rock, la pop, le jazz, le classique et la chanson : vrais noms, instruments, anecdotes, dessins et patate chaude.",
+  "theme": "classic",
+  "questions": [
+    {
+      "type": "MCQ",
+      "text": "Quel groupe britannique a sorti l'album « The Dark Side of the Moon », célèbre pour son prisme sur la pochette ?",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "explanation": "Pink Floyd, en 1973. L'album est resté plus de 900 semaines dans le classement américain des ventes d'albums, un record.",
+      "choices": [
+        {
+          "text": "Led Zeppelin",
+          "isCorrect": false
+        },
+        {
+          "text": "Pink Floyd",
+          "isCorrect": true
+        },
+        {
+          "text": "Genesis",
+          "isCorrect": false
+        },
+        {
+          "text": "Deep Purple",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "Which British band released the album “The Dark Side of the Moon”, famous for the prism on its cover?",
+        "choices": ["Led Zeppelin", "Pink Floyd", "Genesis", "Deep Purple"],
+        "explanation": "Pink Floyd, in 1973. The album spent more than 900 weeks on the US albums chart, a record."
+      }
+    },
+    {
+      "type": "TYPE_ANSWER",
+      "text": "Freddie Mercury est un nom de scène. Quel était le vrai nom de famille du chanteur de Queen ?",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "explanation": "Bulsara : il est né Farrokh Bulsara en 1946 à Zanzibar, dans une famille d'origine indienne. Il a pris le nom de Mercury, le messager des dieux, à la création de Queen.",
+      "acceptedAnswers": ["Bulsara", "Farrokh Bulsara", "Freddie Bulsara"],
+      "typoTolerance": true,
+      "en": {
+        "text": "Freddie Mercury was a stage name. What was the Queen singer's real surname?",
+        "explanation": "Bulsara: he was born Farrokh Bulsara in 1946 in Zanzibar, to a family of Indian origin. He took the name Mercury, the messenger of the gods, when Queen started."
+      }
+    },
+    {
+      "type": "MATCH",
+      "text": "Relie chaque artiste à son vrai nom.",
+      "timeLimitSec": 45,
+      "basePoints": 1000,
+      "explanation": "Stromae vient de « maestro » en verlan. Sting doit son surnom à un pull rayé noir et jaune, comme une guêpe. Reginald Dwight a choisi Elton John en hommage à deux musiciens qu'il admirait.",
+      "pairs": [
+        {
+          "left": {
+            "text": "Stromae"
+          },
+          "right": {
+            "text": "Paul Van Haver"
+          }
+        },
+        {
+          "left": {
+            "text": "Lady Gaga"
+          },
+          "right": {
+            "text": "Stefani Germanotta"
+          }
+        },
+        {
+          "left": {
+            "text": "Bono"
+          },
+          "right": {
+            "text": "Paul Hewson"
+          }
+        },
+        {
+          "left": {
+            "text": "Elton John"
+          },
+          "right": {
+            "text": "Reginald Dwight"
+          }
+        },
+        {
+          "left": {
+            "text": "Sting"
+          },
+          "right": {
+            "text": "Gordon Sumner"
+          }
+        }
+      ],
+      "en": {
+        "text": "Link each artist to their real name.",
+        "pairs": [
+          {
+            "left": "Stromae",
+            "right": "Paul Van Haver"
+          },
+          {
+            "left": "Lady Gaga",
+            "right": "Stefani Germanotta"
+          },
+          {
+            "left": "Bono",
+            "right": "Paul Hewson"
+          },
+          {
+            "left": "Elton John",
+            "right": "Reginald Dwight"
+          },
+          {
+            "left": "Sting",
+            "right": "Gordon Sumner"
+          }
+        ],
+        "explanation": "Stromae is « maestro » with its syllables swapped. Sting got his nickname from a black-and-yellow striped jumper, like a wasp. Reginald Dwight chose Elton John after two musicians he admired."
+      }
+    },
+    {
+      "type": "TRUE_FALSE",
+      "text": "Vrai ou faux : le groupe AC/DC a été créé en Australie.",
+      "timeLimitSec": 15,
+      "basePoints": 1000,
+      "explanation": "Vrai ! AC/DC est né à Sydney en 1973, autour des frères Malcolm et Angus Young. Les deux frères étaient pourtant nés en Écosse, avant que leur famille n'émigre.",
+      "choices": [
+        {
+          "text": "Vrai",
+          "isCorrect": true
+        },
+        {
+          "text": "Faux",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "True or false: the band AC/DC was formed in Australia.",
+        "choices": ["True", "False"],
+        "explanation": "True! AC/DC started in Sydney in 1973, around the brothers Malcolm and Angus Young. Both brothers were born in Scotland, before their family moved."
+      }
+    },
+    {
+      "type": "BLUFF",
+      "text": "Mytho ! 🤥 Avant de s'appeler les Beatles, quel nom portait le groupe fondé par John Lennon ?",
+      "timeLimitSec": 45,
+      "voteTimeSec": 20,
+      "basePoints": 1000,
+      "explanation": "The Quarrymen, en 1956, du nom de son lycée, la Quarry Bank High School de Liverpool. Paul McCartney les a rejoints en 1957, George Harrison en 1958.",
+      "truth": "The Quarrymen",
+      "en": {
+        "text": "Bluff! 🤥 Before they were called the Beatles, what was the name of the band John Lennon started?",
+        "explanation": "The Quarrymen, in 1956, after his school, Quarry Bank High School in Liverpool. Paul McCartney joined in 1957, George Harrison in 1958."
+      }
+    },
+    {
+      "type": "MCQ",
+      "text": "Quel duo français a sorti en 1998 l'album « Moon Safari », avec le titre « Sexy Boy » ?",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "explanation": "Air, le duo versaillais de Nicolas Godin et Jean-Benoît Dunckel. « Moon Safari » a fait connaître la « French touch » dans le monde entier, en même temps que Daft Punk.",
+      "choices": [
+        {
+          "text": "Daft Punk",
+          "isCorrect": false
+        },
+        {
+          "text": "Justice",
+          "isCorrect": false
+        },
+        {
+          "text": "Cassius",
+          "isCorrect": false
+        },
+        {
+          "text": "Air",
+          "isCorrect": true
+        }
+      ],
+      "en": {
+        "text": "Which French duo released the album “Moon Safari” in 1998, with the song “Sexy Boy”?",
+        "choices": ["Daft Punk", "Justice", "Cassius", "Air"],
+        "explanation": "Air, the Versailles duo Nicolas Godin and Jean-Benoît Dunckel. “Moon Safari” made the “French touch” famous worldwide, along with Daft Punk."
+      }
+    },
+    {
+      "type": "SLIDER",
+      "text": "Combien de touches compte un piano standard ? Choisis le nombre avec le curseur.",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "explanation": "88 touches : 52 blanches et 36 noires, sur un peu plus de 7 octaves. Au temps de Mozart, les pianos n'en avaient qu'une soixantaine.",
+      "slider": {
+        "min": 60,
+        "max": 100,
+        "step": 1,
+        "correct": 88,
+        "margin": 2,
+        "unit": "touches"
+      },
+      "en": {
+        "text": "How many keys does a standard piano have? Pick the number with the slider.",
+        "explanation": "88 keys: 52 white and 36 black, over just over 7 octaves. In Mozart's time, pianos only had about sixty.",
+        "unit": "keys"
+      }
+    },
+    {
+      "type": "ORDER",
+      "text": "Remets ces instruments dans l'ordre, du plus aigu au plus grave.",
+      "timeLimitSec": 40,
+      "basePoints": 1000,
+      "explanation": "Violon, alto, violoncelle, contrebasse : plus l'instrument est grand, plus il est grave. L'alto ressemble au violon, mais il est un peu plus grand et joue plus bas.",
+      "items": ["Violon", "Alto", "Violoncelle", "Contrebasse"],
+      "en": {
+        "text": "Put these instruments in order, from the highest-pitched to the lowest.",
+        "items": ["Violin", "Viola", "Cello", "Double bass"],
+        "explanation": "Violin, viola, cello, double bass: the bigger the instrument, the lower it plays. The viola looks like a violin but is a little bigger and plays lower."
+      }
+    },
+    {
+      "type": "TYPE_ANSWER",
+      "text": "Quel chanteur américain surnommait-on « le King » ? Buzze le premier, puis dis ta réponse à voix haute.",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "explanation": "Elvis Presley, « le roi du rock'n'roll ». Il a vendu des centaines de millions de disques, et sa maison de Graceland est l'une des maisons les plus visitées des États-Unis.",
+      "acceptedAnswers": ["Elvis Presley", "Elvis", "Presley"],
+      "typoTolerance": true,
+      "en": {
+        "text": "Which American singer was nicknamed “the King”? Buzz first, then say your answer out loud.",
+        "explanation": "Elvis Presley, “the King of Rock and Roll”. He sold hundreds of millions of records, and his Graceland mansion is one of the most visited homes in the United States."
+      },
+      "buzzer": true
+    },
+    {
+      "type": "MCQ",
+      "text": "Lesquels de ces groupes viennent d'Irlande ? Attention, il y a plusieurs bonnes réponses : coche-les toutes.",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "explanation": "U2 vient de Dublin et The Cranberries de Limerick. Le piège : Oasis est anglais (Manchester), même si les frères Gallagher ont des parents irlandais. Coldplay est né à Londres.",
+      "choices": [
+        {
+          "text": "U2",
+          "isCorrect": true
+        },
+        {
+          "text": "Oasis",
+          "isCorrect": false
+        },
+        {
+          "text": "Coldplay",
+          "isCorrect": false
+        },
+        {
+          "text": "The Cranberries",
+          "isCorrect": true
+        }
+      ],
+      "en": {
+        "text": "Which of these bands come from Ireland? Careful, there is more than one right answer: tick them all.",
+        "choices": ["U2", "Oasis", "Coldplay", "The Cranberries"],
+        "explanation": "U2 are from Dublin and The Cranberries from Limerick. The trap: Oasis are English (Manchester), even if the Gallagher brothers have Irish parents. Coldplay started in London."
+      }
+    },
+    {
+      "type": "DRAW",
+      "text": "Un joueur dessine un objet de musique secret sur son téléphone. Les autres, écrivez ce que vous devinez !",
+      "timeLimitSec": 90,
+      "basePoints": 1000,
+      "words": [
+        "Guitare",
+        "Batterie",
+        "Micro",
+        "Piano",
+        "Partition",
+        "Note de musique",
+        "Casque audio",
+        "Violon",
+        "Trompette",
+        "Disque vinyle",
+        "Harpe",
+        "Maracas",
+        "Accordéon",
+        "Saxophone"
+      ],
+      "en": {
+        "text": "One player draws a secret music object on their phone. Everyone else, type what you think it is!"
+      }
+    },
+    {
+      "type": "MCQ",
+      "text": "De quel instrument jouait la légende du jazz Charlie Parker, surnommé « Bird » ?",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "explanation": "Le saxophone alto. Avec le trompettiste Dizzy Gillespie, Charlie Parker a inventé le bebop dans les années 1940, un jazz très rapide et très libre.",
+      "choices": [
+        {
+          "text": "Saxophone",
+          "isCorrect": true
+        },
+        {
+          "text": "Trompette",
+          "isCorrect": false
+        },
+        {
+          "text": "Piano",
+          "isCorrect": false
+        },
+        {
+          "text": "Contrebasse",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "Which instrument did jazz legend Charlie Parker, nicknamed “Bird”, play?",
+        "choices": ["Saxophone", "Trumpet", "Piano", "Double bass"],
+        "explanation": "The alto saxophone. With trumpeter Dizzy Gillespie, Charlie Parker invented bebop in the 1940s, a very fast and free style of jazz."
+      }
+    },
+    {
+      "type": "POINTLESS",
+      "text": "Écris un instrument de la famille des cuivres. Plus ta réponse est rare parmi les joueurs, plus tu gagnes !",
+      "timeLimitSec": 30,
+      "basePoints": 1000,
+      "explanation": "Le piège : le saxophone est en cuivre, mais c'est un bois, car le son vient d'une anche. Les réponses rares : l'hélicon, le saxhorn, le cor des Alpes ou la trompe de chasse.",
+      "items": [
+        "Trompette",
+        "Trombone",
+        "Cor | Cor d'harmonie",
+        "Tuba",
+        "Cornet | Cornet à pistons",
+        "Bugle",
+        "Euphonium",
+        "Saxhorn",
+        "Sousaphone",
+        "Clairon",
+        "Hélicon",
+        "Cor des Alpes",
+        "Trompe de chasse | Trompe"
+      ],
+      "typoTolerance": true,
+      "en": {
+        "text": "Name an instrument from the brass family. The fewer players give your answer, the more you win!",
+        "items": [
+          "Trumpet",
+          "Trombone",
+          "French horn | Horn",
+          "Tuba",
+          "Cornet",
+          "Flugelhorn",
+          "Euphonium",
+          "Tenor horn",
+          "Sousaphone",
+          "Bugle",
+          "Helicon",
+          "Alphorn",
+          "Hunting horn"
+        ],
+        "explanation": "The trap: the saxophone is made of brass but it's a woodwind, because the sound comes from a reed. Rare answers: the helicon, the tenor horn, the alphorn or the hunting horn."
+      }
+    },
+    {
+      "type": "BLUFF",
+      "text": "Mytho ! 🤥 D'où vient le nom du groupe suédois ABBA ?",
+      "timeLimitSec": 45,
+      "voteTimeSec": 20,
+      "basePoints": 1000,
+      "explanation": "Des prénoms d'Agnetha, Björn, Benny et Anni-Frid. Le nom existait déjà : c'était celui d'une marque suédoise de conserves de poisson, qui a donné son accord.",
+      "truth": "Des initiales de ses 4 membres",
+      "en": {
+        "text": "Bluff! 🤥 Where does the name of the Swedish band ABBA come from?",
+        "explanation": "From the first names of Agnetha, Björn, Benny and Anni-Frid. The name was already taken by a Swedish canned-fish company, which agreed to share it.",
+        "truth": "The initials of its 4 members"
+      }
+    },
+    {
+      "type": "TRUE_FALSE",
+      "text": "Vrai ou faux : les paroles de « La Vie en rose » ont été écrites par Charles Aznavour.",
+      "timeLimitSec": 15,
+      "basePoints": 1000,
+      "explanation": "Faux ! C'est Édith Piaf elle-même qui a écrit les paroles, en 1945, sur une musique de Louiguy. Aznavour a bien travaillé pour Piaf, mais pas sur cette chanson.",
+      "choices": [
+        {
+          "text": "Vrai",
+          "isCorrect": false
+        },
+        {
+          "text": "Faux",
+          "isCorrect": true
+        }
+      ],
+      "en": {
+        "text": "True or false: the lyrics of « La Vie en rose » were written by Charles Aznavour.",
+        "choices": ["True", "False"],
+        "explanation": "False! Édith Piaf wrote the lyrics herself, in 1945, to music by Louiguy. Aznavour did work for Piaf, but not on this song."
+      }
+    },
+    {
+      "type": "WAGER",
+      "text": "Combien de symphonies numérotées Mozart a-t-il composées ? Donne ton estimation, puis parie sur la meilleure.",
+      "timeLimitSec": 30,
+      "betTimeSec": 20,
+      "basePoints": 1000,
+      "explanation": "41. La dernière, la Symphonie n° 41, est surnommée « Jupiter ». Mozart l'a écrite en 1788, à 32 ans, en même temps que les n° 39 et 40, en quelques semaines.",
+      "wager": {
+        "correct": 41,
+        "unit": "symphonies"
+      },
+      "en": {
+        "text": "How many numbered symphonies did Mozart compose? Give your guess, then bet on the best one.",
+        "unit": "symphonies",
+        "explanation": "41. The last one, Symphony No. 41, is nicknamed “Jupiter”. Mozart wrote it in 1788, aged 32, along with Nos. 39 and 40, in a few weeks."
+      }
+    },
+    {
+      "type": "TYPE_ANSWER",
+      "text": "Dans quel club de Liverpool les Beatles ont-ils joué près de 300 fois au début de leur carrière ?",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "explanation": "Le Cavern Club, une cave voûtée de Mathew Street. C'est là que Brian Epstein les découvre en 1961 et devient leur manager.",
+      "acceptedAnswers": ["Cavern Club", "The Cavern Club", "The Cavern", "Cavern"],
+      "typoTolerance": true,
+      "en": {
+        "text": "In which Liverpool club did the Beatles play nearly 300 times early in their career?",
+        "explanation": "The Cavern Club, a vaulted cellar on Mathew Street. That's where Brian Epstein saw them in 1961 and became their manager."
+      }
+    },
+    {
+      "type": "MCQ",
+      "text": "Quel compositeur français a écrit le « Boléro », qui répète la même mélodie de plus en plus fort ?",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "explanation": "Maurice Ravel, en 1928, pour la danseuse Ida Rubinstein. La caisse claire joue le même rythme du début à la fin, pendant environ 15 minutes.",
+      "choices": [
+        {
+          "text": "Claude Debussy",
+          "isCorrect": false
+        },
+        {
+          "text": "Erik Satie",
+          "isCorrect": false
+        },
+        {
+          "text": "Maurice Ravel",
+          "isCorrect": true
+        },
+        {
+          "text": "Georges Bizet",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "Which French composer wrote the “Boléro”, a piece that repeats the same tune louder and louder?",
+        "choices": ["Claude Debussy", "Erik Satie", "Maurice Ravel", "Georges Bizet"],
+        "explanation": "Maurice Ravel, in 1928, for the dancer Ida Rubinstein. The snare drum plays the same rhythm from start to finish, for about 15 minutes."
+      }
+    },
+    {
+      "type": "LIST",
+      "text": "Écris le nom des 4 membres de Queen, autant que tu peux avant la fin du temps.",
+      "timeLimitSec": 40,
+      "basePoints": 1000,
+      "explanation": "Freddie Mercury au chant, Brian May à la guitare, Roger Taylor à la batterie et John Deacon à la basse. Brian May joue sur une guitare qu'il a fabriquée avec son père, dans un vieux bois de cheminée.",
+      "items": [
+        "Freddie Mercury | Mercury | Freddie",
+        "Brian May | May | Brian",
+        "Roger Taylor | Taylor | Roger",
+        "John Deacon | Deacon | John"
+      ],
+      "typoTolerance": true,
+      "en": {
+        "text": "Type the names of the 4 members of Queen, as many as you can before time runs out.",
+        "items": ["Freddie Mercury", "Brian May", "Roger Taylor", "John Deacon"],
+        "explanation": "Freddie Mercury on vocals, Brian May on guitar, Roger Taylor on drums and John Deacon on bass. Brian May plays a guitar he built with his father, from the wood of an old fireplace."
+      }
+    },
+    {
+      "type": "WAVELENGTH",
+      "text": "Un joueur voit une cible cachée et donne un indice. Les autres, placez l'aiguille là où vous pensez qu'elle est.",
+      "timeLimitSec": 30,
+      "clueTimeSec": 40,
+      "basePoints": 1000,
+      "explanation": "Ici, pas de bonne réponse unique : plus l'aiguille est proche de la cible, plus elle rapporte. Le joueur qui a donné l'indice marque la moyenne des points des autres.",
+      "spectra": [
+        {
+          "left": "Musique douce",
+          "right": "Musique énervée"
+        },
+        {
+          "left": "Chanson ringarde",
+          "right": "Chanson culte"
+        },
+        {
+          "left": "Pour danser",
+          "right": "Pour pleurer"
+        },
+        {
+          "left": "Inconnu",
+          "right": "Mondialement connu"
+        },
+        {
+          "left": "Facile à chanter",
+          "right": "Impossible à chanter"
+        },
+        {
+          "left": "Musique de mariage",
+          "right": "Musique d'enterrement"
+        }
+      ],
+      "en": {
+        "text": "One player sees a hidden target and gives a clue. Everyone else, put the needle where you think it is.",
+        "explanation": "No single right answer here: the closer the needle to the target, the more points. The player who gave the clue scores the average of the others' points."
+      }
+    },
+    {
+      "type": "MCQ",
+      "text": "Sur une partition, combien de lignes compte une portée ?",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "explanation": "5 lignes, et donc 4 interlignes. On écrit les notes sur les lignes, entre elles, ou sur de petites lignes ajoutées au-dessus et en dessous.",
+      "choices": [
+        {
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "text": "5",
+          "isCorrect": true
+        },
+        {
+          "text": "6",
+          "isCorrect": false
+        },
+        {
+          "text": "7",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "On sheet music, how many lines does a staff have?",
+        "choices": ["4", "5", "6", "7"],
+        "explanation": "5 lines, so 4 spaces between them. Notes go on the lines, between them, or on small extra lines above and below.",
+        "auctionTopic": "Music theory"
+      },
+      "auction": true,
+      "auctionTopic": "Solfège"
+    },
+    {
+      "type": "SLIDER",
+      "text": "Combien de cordes compte une grande harpe de concert ? Choisis le nombre avec le curseur.",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "explanation": "47 cordes. Les cordes de do sont rouges et celles de fa sont noires ou bleues, pour se repérer. Sept pédales permettent de jouer les dièses et les bémols.",
+      "slider": {
+        "min": 20,
+        "max": 60,
+        "step": 1,
+        "correct": 47,
+        "margin": 3,
+        "unit": "cordes"
+      },
+      "en": {
+        "text": "How many strings does a concert harp have? Pick the number with the slider.",
+        "explanation": "47 strings. The C strings are red and the F strings black or blue, to find your way. Seven pedals let the harpist play sharps and flats.",
+        "unit": "strings"
+      }
+    },
+    {
+      "type": "TYPE_ANSWER",
+      "text": "Quel groupe de Seattle, mené par Kurt Cobain, a sorti l'album « Nevermind » en 1991 ?",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "explanation": "Nirvana. Le bébé qui nage vers un billet de dollar sur la pochette s'appelle Spencer Elden. « Smells Like Teen Spirit » a fait connaître le grunge au monde entier.",
+      "acceptedAnswers": ["Nirvana"],
+      "typoTolerance": true,
+      "en": {
+        "text": "Which Seattle band, led by Kurt Cobain, released the album “Nevermind” in 1991?",
+        "explanation": "Nirvana. The baby swimming towards a dollar bill on the cover is Spencer Elden. “Smells Like Teen Spirit” made grunge famous all over the world."
+      }
+    },
+    {
+      "type": "MCQ",
+      "text": "Dans quel pays est né le reggae, avec des artistes comme Bob Marley ?",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "explanation": "En Jamaïque, à la fin des années 1960, après le ska et le rocksteady. Le reggae est inscrit au patrimoine culturel immatériel de l'Unesco depuis 2018.",
+      "choices": [
+        {
+          "text": "Cuba",
+          "isCorrect": false
+        },
+        {
+          "text": "Trinité-et-Tobago",
+          "isCorrect": false
+        },
+        {
+          "text": "Brésil",
+          "isCorrect": false
+        },
+        {
+          "text": "Jamaïque",
+          "isCorrect": true
+        }
+      ],
+      "en": {
+        "text": "In which country was reggae born, with artists such as Bob Marley?",
+        "choices": ["Cuba", "Trinidad and Tobago", "Brazil", "Jamaica"],
+        "explanation": "In Jamaica, in the late 1960s, after ska and rocksteady. Reggae has been on UNESCO's intangible cultural heritage list since 2018."
+      }
+    },
+    {
+      "type": "HOT_POTATO",
+      "text": "Patate chaude : si tu as la bombe, réponds juste pour la passer à un autre joueur avant qu'elle explose !",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "explanation": "Le joueur qui tenait la bombe quand elle a explosé perd la manche. Les autres marquent des points, plus un bonus pour chaque bonne réponse qui a fait passer la bombe.",
+      "potato": {
+        "fuseMinSec": 40,
+        "fuseMaxSec": 70,
+        "questions": [
+          {
+            "text": "Combien de notes différentes y a-t-il dans la gamme do, ré, mi… ?",
+            "choices": ["7", "8", "12"],
+            "correct": 0
+          },
+          {
+            "text": "De quel instrument jouait Jimi Hendrix ?",
+            "choices": ["Batterie", "Guitare", "Basse"],
+            "correct": 1
+          },
+          {
+            "text": "Qui chante « Thriller » ?",
+            "choices": ["Prince", "Michael Jackson", "Stevie Wonder"],
+            "correct": 1
+          },
+          {
+            "text": "Combien de cordes a une guitare classique ?",
+            "choices": ["4", "6", "8"],
+            "correct": 1
+          },
+          {
+            "text": "De quel pays vient le groupe ABBA ?",
+            "choices": ["Norvège", "Suède", "Danemark"],
+            "correct": 1
+          },
+          {
+            "text": "Quel groupe chante « Bohemian Rhapsody » ?",
+            "choices": ["Queen", "The Who", "Genesis"],
+            "correct": 0
+          },
+          {
+            "text": "Combien de musiciens jouent dans un quatuor ?",
+            "choices": ["3", "4", "5"],
+            "correct": 1
+          },
+          {
+            "text": "Qui chante « La Bohème » ?",
+            "choices": ["Charles Aznavour", "Jacques Brel", "Johnny Hallyday"],
+            "correct": 0
+          },
+          {
+            "text": "Quel instrument a des touches noires et blanches ?",
+            "choices": ["Le piano", "La harpe", "La flûte"],
+            "correct": 0
+          },
+          {
+            "text": "Combien de membres comptaient les Beatles ?",
+            "choices": ["3", "4", "5"],
+            "correct": 1
+          }
+        ]
+      },
+      "en": {
+        "text": "Hot potato: if you have the bomb, answer right to pass it to another player before it explodes!",
+        "explanation": "The player holding the bomb when it went off loses the round. Everyone else scores, plus a bonus for each right answer that passed the bomb on."
+      }
+    },
+    {
+      "type": "ORDER",
+      "text": "Grande finale ! Remets ces albums de Daft Punk dans l'ordre de sortie, du plus ancien au plus récent.",
+      "timeLimitSec": 40,
+      "basePoints": 2000,
+      "explanation": "Homework (1997), Discovery (2001), Human After All (2005), Random Access Memories (2013), avec « Get Lucky ». Le duo s'est séparé en 2021.",
+      "items": ["Homework", "Discovery", "Human After All", "Random Access Memories"],
+      "en": {
+        "text": "Grand finale! Put these Daft Punk albums in release order, oldest first.",
+        "items": ["Homework", "Discovery", "Human After All", "Random Access Memories"],
+        "explanation": "Homework (1997), Discovery (2001), Human After All (2005), Random Access Memories (2013), with “Get Lucky”. The duo split up in 2021."
+      }
+    }
+  ]
+}

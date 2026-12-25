@@ -1,0 +1,780 @@
+{
+  "title": "Sport — niveau expert",
+  "titleEn": "Sport — expert level",
+  "description": "28 questions sur tous les sports : records, règles, mots du métier, objets à dessiner, patate chaude et une finale pour départager.",
+  "theme": "classic",
+  "questions": [
+    {
+      "type": "MCQ",
+      "text": "Quelle est la seule sélection à avoir participé à toutes les phases finales de la Coupe du monde de football masculine ?",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "explanation": "Le Brésil, présent à chaque édition depuis 1930. L'Allemagne a manqué 1930 (pas venue) et 1950 (exclue), l'Italie a raté 1958, 2018 et 2022.",
+      "choices": [
+        {
+          "text": "Allemagne",
+          "isCorrect": false
+        },
+        {
+          "text": "Argentine",
+          "isCorrect": false
+        },
+        {
+          "text": "Brésil",
+          "isCorrect": true
+        },
+        {
+          "text": "Italie",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "Which is the only national team to have played in every men's FIFA World Cup finals?",
+        "choices": ["Germany", "Argentina", "Brazil", "Italy"],
+        "explanation": "Brazil, present at every edition since 1930. Germany missed 1930 (didn't travel) and 1950 (banned), Italy missed 1958, 2018 and 2022."
+      }
+    },
+    {
+      "type": "TRUE_FALSE",
+      "text": "Vrai ou faux : le tir à la corde a déjà été une épreuve officielle des Jeux olympiques.",
+      "timeLimitSec": 15,
+      "basePoints": 1000,
+      "explanation": "Vrai ! Le tir à la corde a fait partie de l'athlétisme olympique de 1900 à 1920. La Grande-Bretagne, souvent représentée par des équipes de policiers, y a gagné deux fois l'or.",
+      "choices": [
+        {
+          "text": "Vrai",
+          "isCorrect": true
+        },
+        {
+          "text": "Faux",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "True or false: tug of war was once an official Olympic event.",
+        "choices": ["True", "False"],
+        "explanation": "True! Tug of war was part of Olympic athletics from 1900 to 1920. Great Britain, often fielding police teams, won gold twice."
+      }
+    },
+    {
+      "type": "TYPE_ANSWER",
+      "text": "Quel coureur cycliste belge, cinq fois vainqueur du Tour de France, était surnommé « le Cannibale » ?",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "explanation": "Eddy Merckx, qui voulait gagner toutes les courses, même les plus petites. Il a remporté le Tour en 1969, 1970, 1971, 1972 et 1974, et 525 victoires au total.",
+      "acceptedAnswers": ["Eddy Merckx", "Merckx"],
+      "typoTolerance": true,
+      "en": {
+        "text": "Which Belgian cyclist, a five-time Tour de France winner, was nicknamed “the Cannibal”?",
+        "explanation": "Eddy Merckx, who wanted to win every race, even the smallest. He won the Tour in 1969, 1970, 1971, 1972 and 1974, and 525 races in all."
+      }
+    },
+    {
+      "type": "MCQ",
+      "text": "Au tennis, quand l'arbitre annonce « fifteen-love », que veut dire le mot « love » ?",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "explanation": "« Love » veut dire zéro. Une explication souvent citée : ce serait une déformation du mot français « l'œuf », qui a la forme d'un zéro. L'origine n'est pas prouvée.",
+      "choices": [
+        {
+          "text": "Égalité",
+          "isCorrect": false
+        },
+        {
+          "text": "Zéro",
+          "isCorrect": true
+        },
+        {
+          "text": "Avantage",
+          "isCorrect": false
+        },
+        {
+          "text": "Faute",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "In tennis, when the umpire calls “fifteen-love”, what does the word “love” mean?",
+        "choices": ["Deuce", "Zero", "Advantage", "Fault"],
+        "explanation": "“Love” means zero. One often-quoted theory: it comes from the French « l'œuf » (the egg), shaped like a zero. Nobody has proved where it comes from."
+      }
+    },
+    {
+      "type": "SLIDER",
+      "text": "À quelle hauteur, en centimètres, se trouve le cercle d'un panier de basket ?",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "explanation": "305 cm, soit exactement 10 pieds. C'est la hauteur choisie par l'inventeur du basket, James Naismith, en 1891, et elle n'a jamais changé.",
+      "slider": {
+        "min": 250,
+        "max": 330,
+        "step": 1,
+        "correct": 305,
+        "margin": 3,
+        "unit": "cm"
+      },
+      "en": {
+        "text": "How high, in centimetres, is a basketball hoop?",
+        "explanation": "305 cm, exactly 10 feet. It's the height chosen by basketball's inventor, James Naismith, in 1891, and it has never changed.",
+        "unit": "cm"
+      }
+    },
+    {
+      "type": "MATCH",
+      "text": "Relie chaque mot à son sport.",
+      "timeLimitSec": 45,
+      "basePoints": 1000,
+      "explanation": "Ippon : la victoire immédiate au judo. Birdie : un coup de moins que le par au golf. Essai : 5 points au rugby. Ace : un service gagnant que l'adversaire ne touche pas. Dunk : un panier smashé.",
+      "pairs": [
+        {
+          "left": {
+            "text": "Ippon"
+          },
+          "right": {
+            "text": "Judo"
+          }
+        },
+        {
+          "left": {
+            "text": "Birdie"
+          },
+          "right": {
+            "text": "Golf"
+          }
+        },
+        {
+          "left": {
+            "text": "Essai"
+          },
+          "right": {
+            "text": "Rugby"
+          }
+        },
+        {
+          "left": {
+            "text": "Ace"
+          },
+          "right": {
+            "text": "Tennis"
+          }
+        },
+        {
+          "left": {
+            "text": "Dunk"
+          },
+          "right": {
+            "text": "Basket"
+          }
+        }
+      ],
+      "en": {
+        "text": "Link each word to its sport.",
+        "pairs": [
+          {
+            "left": "Ippon",
+            "right": "Judo"
+          },
+          {
+            "left": "Birdie",
+            "right": "Golf"
+          },
+          {
+            "left": "Try",
+            "right": "Rugby"
+          },
+          {
+            "left": "Ace",
+            "right": "Tennis"
+          },
+          {
+            "left": "Dunk",
+            "right": "Basketball"
+          }
+        ],
+        "explanation": "Ippon: an instant win in judo. Birdie: one under par in golf. Try: 5 points in rugby. Ace: a serve the opponent doesn't touch. Dunk: a slammed basket."
+      }
+    },
+    {
+      "type": "BLUFF",
+      "text": "Mytho ! 🤥 En 1891, qu'a utilisé James Naismith comme paniers pour le tout premier match de basket ?",
+      "timeLimitSec": 45,
+      "voteTimeSec": 20,
+      "basePoints": 1000,
+      "explanation": "Des paniers à pêches, cloués au balcon d'un gymnase de Springfield. Ils avaient encore leur fond : il fallait récupérer le ballon à chaque panier avec une échelle !",
+      "truth": "Des paniers à pêches",
+      "en": {
+        "text": "Bluff! 🤥 In 1891, what did James Naismith hang up high to use as hoops in the very first basketball game?",
+        "explanation": "Peach baskets, nailed to the balcony of a gym in Springfield. They still had their bottoms: someone had to get the ball out with a ladder after every basket!",
+        "truth": "Peach baskets"
+      }
+    },
+    {
+      "type": "MCQ",
+      "text": "Dans quelle discipline Dick Fosbury a-t-il inventé, en 1968, la technique qui porte son nom ?",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "explanation": "Le saut en hauteur. Fosbury franchit la barre sur le dos, tête la première, et gagne l'or aux JO de Mexico. Aujourd'hui, presque tous les sauteurs utilisent son « Fosbury-flop ».",
+      "choices": [
+        {
+          "text": "Saut à la perche",
+          "isCorrect": false
+        },
+        {
+          "text": "Lancer du disque",
+          "isCorrect": false
+        },
+        {
+          "text": "Plongeon",
+          "isCorrect": false
+        },
+        {
+          "text": "Saut en hauteur",
+          "isCorrect": true
+        }
+      ],
+      "en": {
+        "text": "In which event did Dick Fosbury invent, in 1968, the technique named after him?",
+        "choices": ["Pole vault", "Discus throw", "Diving", "High jump"],
+        "explanation": "The high jump. Fosbury went over the bar on his back, head first, and won gold at the Mexico City Olympics. Today almost every high jumper uses his “Fosbury Flop”."
+      }
+    },
+    {
+      "type": "ORDER",
+      "text": "Remets ces sports dans l'ordre, selon le nombre de joueurs d'une équipe sur le terrain, du plus petit au plus grand.",
+      "timeLimitSec": 40,
+      "basePoints": 1000,
+      "explanation": "Basket : 5, volley-ball : 6, handball : 7 (gardien compris), football : 11, rugby à XV : 15, comme son nom l'indique.",
+      "items": ["Basket", "Volley-ball", "Handball", "Football", "Rugby à XV"],
+      "en": {
+        "text": "Put these sports in order by the number of players per team on the field, smallest first.",
+        "items": ["Basketball", "Volleyball", "Handball", "Football (soccer)", "Rugby union"],
+        "explanation": "Basketball: 5, volleyball: 6, handball: 7 (goalkeeper included), football: 11, rugby union: 15."
+      }
+    },
+    {
+      "type": "TYPE_ANSWER",
+      "text": "Quel boxeur a dit « Vole comme un papillon, pique comme une abeille » ? Buzze, puis réponds à voix haute.",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "explanation": "Muhammad Ali, né Cassius Clay, avant son combat contre Sonny Liston en 1964. La phrase a été écrite avec son assistant, Drew Bundini Brown.",
+      "acceptedAnswers": ["Muhammad Ali", "Mohamed Ali", "Mohammed Ali", "Ali", "Cassius Clay"],
+      "typoTolerance": true,
+      "en": {
+        "text": "Which boxer said: “Float like a butterfly, sting like a bee”? Buzz first, then say your answer out loud.",
+        "explanation": "Muhammad Ali, born Cassius Clay, before his 1964 fight against Sonny Liston. The line was written with his assistant, Drew Bundini Brown."
+      },
+      "buzzer": true
+    },
+    {
+      "type": "MCQ",
+      "text": "Lesquels de ces sportifs ont gagné l'or aux Jeux olympiques ? Il y a plusieurs bonnes réponses : coche-les toutes.",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "explanation": "Messi a gagné le tournoi de football des JO de Pékin 2008 avec l'Argentine, et Federer l'or en double avec Stan Wawrinka la même année. Zidane n'a jamais joué les JO, Ronaldo y a été éliminé en 2004.",
+      "choices": [
+        {
+          "text": "Lionel Messi",
+          "isCorrect": true
+        },
+        {
+          "text": "Zinedine Zidane",
+          "isCorrect": false
+        },
+        {
+          "text": "Roger Federer",
+          "isCorrect": true
+        },
+        {
+          "text": "Cristiano Ronaldo",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "Which of these athletes have won an Olympic gold medal? Careful, there is more than one right answer: tick them all.",
+        "choices": ["Lionel Messi", "Zinedine Zidane", "Roger Federer", "Cristiano Ronaldo"],
+        "explanation": "Messi won the football tournament at the 2008 Beijing Olympics with Argentina, and Federer won doubles gold with Stan Wawrinka the same year. Zidane never played the Olympics, Ronaldo went out in 2004."
+      }
+    },
+    {
+      "type": "WAGER",
+      "text": "À Wimbledon en 2010, Isner a battu Mahut en 11 h. Combien de jeux a-t-il gagnés dans le dernier set ?",
+      "timeLimitSec": 30,
+      "betTimeSec": 20,
+      "basePoints": 1000,
+      "explanation": "70 ! Le dernier set s'est terminé 70-68, sur trois jours. C'est le plus long match de l'histoire du tennis. Depuis, Wimbledon a ajouté un jeu décisif à 12-12 dans le dernier set.",
+      "wager": {
+        "correct": 70,
+        "unit": "jeux"
+      },
+      "en": {
+        "text": "At Wimbledon 2010, Isner beat Mahut in 11 hours. How many games did he win in the final set?",
+        "unit": "games",
+        "explanation": "70! The final set ended 70–68, over three days. It's the longest match in tennis history. Since then, Wimbledon has added a tie-break at 12–12 in the final set."
+      }
+    },
+    {
+      "type": "DRAW",
+      "text": "Un joueur dessine un objet de sport secret sur son téléphone. Les autres, écrivez ce que vous devinez !",
+      "timeLimitSec": 90,
+      "basePoints": 1000,
+      "words": [
+        "Raquette",
+        "Ballon de rugby",
+        "Haltère",
+        "Podium",
+        "Sifflet",
+        "Médaille",
+        "Skateboard",
+        "Panier de basket",
+        "Volant de badminton",
+        "Planche de surf",
+        "Gant de boxe",
+        "Crosse de hockey",
+        "Trampoline",
+        "Chronomètre"
+      ],
+      "en": {
+        "text": "One player draws a secret sports object on their phone. Everyone else, type what you think it is!"
+      }
+    },
+    {
+      "type": "MCQ",
+      "text": "En boxe professionnelle masculine, combien de temps dure un round ?",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "explanation": "3 minutes, avec 1 minute de pause entre deux rounds. Les championnats du monde se disputent en 12 rounds au plus.",
+      "choices": [
+        {
+          "text": "3 minutes",
+          "isCorrect": true
+        },
+        {
+          "text": "2 minutes",
+          "isCorrect": false
+        },
+        {
+          "text": "4 minutes",
+          "isCorrect": false
+        },
+        {
+          "text": "5 minutes",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "In men's professional boxing, how long does a round last?",
+        "choices": ["3 minutes", "2 minutes", "4 minutes", "5 minutes"],
+        "explanation": "3 minutes, with a 1-minute break between rounds. World title fights last 12 rounds at most."
+      }
+    },
+    {
+      "type": "TRUE_FALSE",
+      "text": "Vrai ou faux : au golf, un « bogey » veut dire un coup de moins que le par.",
+      "timeLimitSec": 15,
+      "basePoints": 1000,
+      "explanation": "Faux ! Un bogey, c'est un coup de plus que le par. Un coup de moins, c'est un birdie ; deux de moins, un eagle ; trois de moins, un albatros.",
+      "choices": [
+        {
+          "text": "Vrai",
+          "isCorrect": false
+        },
+        {
+          "text": "Faux",
+          "isCorrect": true
+        }
+      ],
+      "en": {
+        "text": "True or false: in golf, a “bogey” means one stroke under par.",
+        "choices": ["True", "False"],
+        "explanation": "False! A bogey is one stroke over par. One under is a birdie, two under an eagle, three under an albatross."
+      }
+    },
+    {
+      "type": "POINTLESS",
+      "text": "Écris un pays qui a déjà organisé les JO d'été. Plus ta réponse est rare parmi les joueurs, plus tu gagnes !",
+      "timeLimitSec": 30,
+      "basePoints": 1000,
+      "explanation": "19 pays jusqu'en 2024. Les plus rares : la Belgique (Anvers 1920), la Finlande (Helsinki 1952), les Pays-Bas (Amsterdam 1928) ou la Suède (Stockholm 1912).",
+      "items": [
+        "Grèce",
+        "France",
+        "États-Unis | USA | Amérique",
+        "Royaume-Uni | Angleterre | Grande-Bretagne",
+        "Suède",
+        "Belgique",
+        "Pays-Bas | Hollande",
+        "Allemagne | RFA",
+        "Finlande",
+        "Australie",
+        "Italie",
+        "Japon",
+        "Mexique",
+        "Canada",
+        "URSS | Union soviétique | Russie",
+        "Corée du Sud | Corée",
+        "Espagne",
+        "Chine",
+        "Brésil"
+      ],
+      "typoTolerance": true,
+      "en": {
+        "text": "Name a country that has hosted the Summer Olympics. The fewer players give your answer, the more you win!",
+        "items": [
+          "Greece",
+          "France",
+          "United States",
+          "United Kingdom | England | Great Britain",
+          "Sweden",
+          "Belgium",
+          "Netherlands | Holland",
+          "Germany",
+          "Finland",
+          "Australia",
+          "Italy",
+          "Japan",
+          "Mexico",
+          "Canada",
+          "Soviet Union | USSR",
+          "South Korea | Korea",
+          "Spain",
+          "China",
+          "Brazil"
+        ],
+        "explanation": "19 countries up to 2024. The rarest: Belgium (Antwerp 1920), Finland (Helsinki 1952), the Netherlands (Amsterdam 1928) or Sweden (Stockholm 1912)."
+      }
+    },
+    {
+      "type": "SLIDER",
+      "text": "Quel est le record du monde du 100 m masculin, établi par Usain Bolt en 2009 ? Choisis le temps en secondes.",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "explanation": "9,58 secondes, aux championnats du monde de Berlin, le 16 août 2009. Bolt a atteint près de 44,7 km/h en pointe.",
+      "slider": {
+        "min": 9.3,
+        "max": 10.3,
+        "step": 0.01,
+        "correct": 9.58,
+        "margin": 0.03,
+        "unit": "s"
+      },
+      "en": {
+        "text": "What is the men's 100 m world record, set by Usain Bolt in 2009? Pick the time in seconds with the slider.",
+        "explanation": "9.58 seconds, at the World Championships in Berlin, on 16 August 2009. Bolt reached nearly 44.7 km/h at his fastest.",
+        "unit": "s"
+      }
+    },
+    {
+      "type": "TYPE_ANSWER",
+      "text": "Au sumo, comment s'appelle le plus haut grade, celui de grand champion ?",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "explanation": "Yokozuna. Un yokozuna ne peut pas être rétrogradé : quand ses résultats baissent, il doit prendre sa retraite. Ce grade se reconnaît à la grosse corde blanche qu'il porte autour de la taille.",
+      "acceptedAnswers": ["Yokozuna"],
+      "typoTolerance": true,
+      "en": {
+        "text": "In sumo, what is the highest rank, the grand champion, called?",
+        "explanation": "Yokozuna. A yokozuna can't be demoted: when his results drop, he has to retire. He wears a thick white rope around his waist."
+      }
+    },
+    {
+      "type": "MCQ",
+      "text": "Quel nageur détient le record du nombre de médailles d'or olympiques ?",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "explanation": "Michael Phelps, avec 23 médailles d'or (28 médailles en tout) entre 2004 et 2016. Rien qu'à Pékin en 2008, il en a gagné 8.",
+      "choices": [
+        {
+          "text": "Mark Spitz",
+          "isCorrect": false
+        },
+        {
+          "text": "Michael Phelps",
+          "isCorrect": true
+        },
+        {
+          "text": "Ian Thorpe",
+          "isCorrect": false
+        },
+        {
+          "text": "Caeleb Dressel",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "Which swimmer holds the record for the most Olympic gold medals?",
+        "choices": ["Mark Spitz", "Michael Phelps", "Ian Thorpe", "Caeleb Dressel"],
+        "explanation": "Michael Phelps, with 23 gold medals (28 medals in all) between 2004 and 2016. In Beijing in 2008 alone he won 8."
+      }
+    },
+    {
+      "type": "WAVELENGTH",
+      "text": "Un joueur voit une cible cachée et donne un indice. Les autres, placez l'aiguille là où vous pensez qu'elle est.",
+      "timeLimitSec": 30,
+      "clueTimeSec": 40,
+      "basePoints": 1000,
+      "explanation": "Ici, pas de bonne réponse unique : plus l'aiguille est proche de la cible, plus elle rapporte. Le joueur qui a donné l'indice marque la moyenne des points des autres.",
+      "spectra": [
+        {
+          "left": "Sport tranquille",
+          "right": "Sport extrême"
+        },
+        {
+          "left": "Passionnant à regarder",
+          "right": "Ennuyeux à regarder"
+        },
+        {
+          "left": "Pas physique du tout",
+          "right": "Épuisant"
+        },
+        {
+          "left": "Pas dangereux",
+          "right": "Très dangereux"
+        },
+        {
+          "left": "Sport de luxe",
+          "right": "Sport populaire"
+        },
+        {
+          "left": "Facile à apprendre",
+          "right": "Très dur à apprendre"
+        }
+      ],
+      "en": {
+        "text": "One player sees a hidden target and gives a clue. Everyone else, put the needle where you think it is.",
+        "explanation": "No single right answer here: the closer the needle to the target, the more points. The player who gave the clue scores the average of the others' points."
+      }
+    },
+    {
+      "type": "BLUFF",
+      "text": "Mytho ! 🤥 Les Phryges étaient les mascottes des Jeux de Paris 2024. Que représentaient-elles ?",
+      "timeLimitSec": 45,
+      "voteTimeSec": 20,
+      "basePoints": 1000,
+      "explanation": "Des bonnets phrygiens, le bonnet rouge de la Révolution française que porte Marianne. Ce sont les premières mascottes olympiques à être un objet plutôt qu'un animal ou un personnage.",
+      "truth": "Des bonnets phrygiens",
+      "en": {
+        "text": "Bluff! 🤥 The Phryges were the mascots of the Paris 2024 Games. What did they represent?",
+        "explanation": "Phrygian caps, the red cap of the French Revolution worn by Marianne. They were the first Olympic mascots to be an object rather than an animal or a character.",
+        "truth": "Phrygian caps"
+      }
+    },
+    {
+      "type": "MCQ",
+      "text": "Au snooker, combien de points vaut la boule noire ?",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "explanation": "7 points, la boule qui rapporte le plus. Les autres : jaune 2, verte 3, marron 4, bleue 5, rose 6, et chaque rouge 1. Le break maximum est de 147 points.",
+      "choices": [
+        {
+          "text": "5",
+          "isCorrect": false
+        },
+        {
+          "text": "6",
+          "isCorrect": false
+        },
+        {
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "text": "7",
+          "isCorrect": true
+        }
+      ],
+      "en": {
+        "text": "In snooker, how many points is the black ball worth?",
+        "choices": ["5", "6", "10", "7"],
+        "explanation": "7 points, the most valuable ball. The others: yellow 2, green 3, brown 4, blue 5, pink 6, and each red 1. The maximum break is 147.",
+        "auctionTopic": "Snooker and pool"
+      },
+      "auction": true,
+      "auctionTopic": "Billard"
+    },
+    {
+      "type": "TYPE_ANSWER",
+      "text": "En patinage artistique, quel saut est le seul à décoller en avant ?",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "explanation": "L'axel, du nom du Norvégien Axel Paulsen qui l'a inventé en 1882. Comme on décolle en avant et qu'on atterrit en arrière, il compte une demi-rotation de plus que les autres sauts.",
+      "acceptedAnswers": ["Axel", "Le axel", "L'axel"],
+      "typoTolerance": true,
+      "en": {
+        "text": "In figure skating, which jump is the only one to take off forwards?",
+        "explanation": "The Axel, named after the Norwegian Axel Paulsen who invented it in 1882. You take off forwards and land backwards, so it has half a turn more than the other jumps."
+      }
+    },
+    {
+      "type": "LIST",
+      "text": "Écris le nom des 10 épreuves du décathlon, autant que tu peux avant la fin du temps.",
+      "timeLimitSec": 75,
+      "basePoints": 1000,
+      "explanation": "Le premier jour : 100 m, longueur, poids, hauteur et 400 m. Le second : 110 m haies, disque, perche, javelot et 1 500 m. Le record du monde est celui du Français Kevin Mayer.",
+      "items": [
+        "100 m | 100 mètres",
+        "Saut en longueur | Longueur",
+        "Lancer du poids | Poids",
+        "Saut en hauteur | Hauteur",
+        "400 m | 400 mètres",
+        "110 m haies | 110 mètres haies | Haies",
+        "Lancer du disque | Disque",
+        "Saut à la perche | Perche",
+        "Lancer du javelot | Javelot",
+        "1500 m | 1 500 m | 1500 mètres"
+      ],
+      "typoTolerance": true,
+      "en": {
+        "text": "Type the names of the 10 decathlon events, as many as you can before time runs out.",
+        "items": [
+          "100 metres",
+          "Long jump",
+          "Shot put",
+          "High jump",
+          "400 metres",
+          "110 metres hurdles | Hurdles",
+          "Discus throw | Discus",
+          "Pole vault",
+          "Javelin throw | Javelin",
+          "1500 metres"
+        ],
+        "explanation": "Day one: 100 m, long jump, shot put, high jump and 400 m. Day two: 110 m hurdles, discus, pole vault, javelin and 1500 m. The world record belongs to France's Kevin Mayer."
+      }
+    },
+    {
+      "type": "SLIDER",
+      "text": "Combien pèse le poids que lancent les athlètes masculins ? Choisis le poids en kilos avec le curseur.",
+      "timeLimitSec": 25,
+      "basePoints": 1000,
+      "explanation": "7,26 kg, soit exactement 16 livres anglaises. Le poids des femmes pèse 4 kg.",
+      "slider": {
+        "min": 3,
+        "max": 9,
+        "step": 0.01,
+        "correct": 7.26,
+        "margin": 0.25,
+        "unit": "kg"
+      },
+      "en": {
+        "text": "How much does the shot used by male athletes weigh? Pick the weight in kilograms with the slider.",
+        "explanation": "7.26 kg, exactly 16 pounds. The women's shot weighs 4 kg.",
+        "unit": "kg"
+      }
+    },
+    {
+      "type": "MCQ",
+      "text": "Combien de temps dure un match de rugby à XV, sans compter les arrêts de jeu ?",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "explanation": "80 minutes, en deux mi-temps de 40. Contrairement au football, le match ne s'arrête pas à la sirène : il continue jusqu'à ce que le ballon sorte ou qu'il y ait une faute.",
+      "choices": [
+        {
+          "text": "70 minutes",
+          "isCorrect": false
+        },
+        {
+          "text": "90 minutes",
+          "isCorrect": false
+        },
+        {
+          "text": "80 minutes",
+          "isCorrect": true
+        },
+        {
+          "text": "60 minutes",
+          "isCorrect": false
+        }
+      ],
+      "en": {
+        "text": "How long does a rugby union match last, not counting stoppage time?",
+        "choices": ["70 minutes", "90 minutes", "80 minutes", "60 minutes"],
+        "explanation": "80 minutes, in two halves of 40. Unlike football, the match doesn't stop at the hooter: play goes on until the ball goes out or there is a foul."
+      }
+    },
+    {
+      "type": "HOT_POTATO",
+      "text": "Patate chaude : si tu as la bombe, réponds juste pour la passer à un autre joueur avant qu'elle explose !",
+      "timeLimitSec": 20,
+      "basePoints": 1000,
+      "explanation": "Le joueur qui tenait la bombe quand elle a explosé perd la manche. Les autres marquent des points, plus un bonus pour chaque bonne réponse qui a fait passer la bombe.",
+      "potato": {
+        "fuseMinSec": 40,
+        "fuseMaxSec": 70,
+        "questions": [
+          {
+            "text": "Combien de joueurs a une équipe de football sur le terrain ?",
+            "choices": ["11", "10", "12"],
+            "correct": 0
+          },
+          {
+            "text": "Quelle est la couleur du maillot du leader du Tour de France ?",
+            "choices": ["Vert", "Jaune", "Rouge"],
+            "correct": 1
+          },
+          {
+            "text": "Combien de points vaut un essai au rugby à XV ?",
+            "choices": ["3", "5", "7"],
+            "correct": 1
+          },
+          {
+            "text": "Combien d'anneaux y a-t-il sur le drapeau olympique ?",
+            "choices": ["4", "5", "6"],
+            "correct": 1
+          },
+          {
+            "text": "Dans quel sport Teddy Riner est-il champion ?",
+            "choices": ["Judo", "Lutte", "Boxe"],
+            "correct": 0
+          },
+          {
+            "text": "Combien de quilles faut-il faire tomber au bowling pour un strike ?",
+            "choices": ["9", "10", "12"],
+            "correct": 1
+          },
+          {
+            "text": "Combien de trous a un parcours de golf standard ?",
+            "choices": ["9", "18", "24"],
+            "correct": 1
+          },
+          {
+            "text": "Combien de minutes dure un match de basket NBA, hors prolongation ?",
+            "choices": ["40", "48", "60"],
+            "correct": 1
+          },
+          {
+            "text": "Dans quel sport utilise-t-on un volant ?",
+            "choices": ["Badminton", "Squash", "Ping-pong"],
+            "correct": 0
+          },
+          {
+            "text": "Quel maillot porte le meilleur grimpeur du Tour de France ?",
+            "choices": ["À pois rouges", "Vert", "Blanc"],
+            "correct": 0
+          }
+        ]
+      },
+      "en": {
+        "text": "Hot potato: if you have the bomb, answer right to pass it to another player before it explodes!",
+        "explanation": "The player holding the bomb when it went off loses the round. Everyone else scores, plus a bonus for each right answer that passed the bomb on."
+      }
+    },
+    {
+      "type": "ORDER",
+      "text": "Grande finale ! Remets ces balles et ballons dans l'ordre, du plus petit au plus gros.",
+      "timeLimitSec": 40,
+      "basePoints": 2000,
+      "explanation": "Ping-pong : 4 cm de diamètre, golf : 4,3 cm, tennis : 6,7 cm environ, handball : environ 19 cm, basket : environ 24 cm. La balle de golf ne dépasse celle de ping-pong que de 3 mm !",
+      "items": [
+        "Balle de ping-pong",
+        "Balle de golf",
+        "Balle de tennis",
+        "Ballon de handball",
+        "Ballon de basket"
+      ],
+      "en": {
+        "text": "Grand finale! Put these balls in order, from the smallest to the biggest.",
+        "items": ["Table tennis ball", "Golf ball", "Tennis ball", "Handball", "Basketball"],
+        "explanation": "Table tennis: 4 cm across, golf: 4.3 cm, tennis: about 6.7 cm, handball: about 19 cm, basketball: about 24 cm. The golf ball is only 3 mm bigger than the table tennis ball!"
+      }
+    }
+  ]
+}
