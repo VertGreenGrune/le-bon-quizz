@@ -27,7 +27,7 @@ export function BluffWrite({ maxLength }: { maxLength: number }) {
         setBusy(false);
         setError(err);
       }}
-      className="flex flex-1 flex-col gap-4 p-4 pb-[max(1rem,env(safe-area-inset-bottom))]"
+      className="flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto p-4 pb-[max(1rem,env(safe-area-inset-bottom))]"
     >
       <h2 className="text-center text-2xl font-black">
         {tr('🤥 Invente un mytho', '🤥 Make up a fib')}
@@ -83,7 +83,10 @@ export function BluffVote({
   hidden: number[];
 }) {
   return (
-    <div className="flex flex-1 flex-col gap-2 overflow-y-auto p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
+    <div
+      data-testid="bluff-vote"
+      className="flex min-h-0 flex-1 flex-col gap-2 overflow-y-auto overscroll-contain p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]"
+    >
       <h2 className="text-center text-2xl font-black">
         {tr('Laquelle est vraie ?', 'Which one is true?')}
       </h2>
@@ -101,7 +104,7 @@ export function BluffVote({
             disabled={own || gone}
             onClick={() => sendAnswer({ choiceIndex: i })}
             aria-label={`${tr('Réponse', 'Answer')} ${optionLetter(i)} : ${text}`}
-            className={`flex min-h-14 flex-1 touch-manipulation items-center gap-3 rounded-2xl px-4 py-2 text-left text-xl font-black shadow-[inset_0_-5px_0_rgba(0,0,0,0.2)] ${
+            className={`flex min-h-14 shrink-0 grow touch-manipulation items-center gap-3 rounded-2xl px-4 py-2 text-left text-xl font-black shadow-[inset_0_-5px_0_rgba(0,0,0,0.2)] ${
               own
                 ? 'bg-white/10 opacity-60'
                 : gone

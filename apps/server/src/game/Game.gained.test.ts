@@ -125,7 +125,7 @@ describe('leaderboard gains (T41)', () => {
     expect(podium.top[0]).not.toHaveProperty('gained');
   });
 
-  it('counts the jokers: Double ou rien lost and a Voleur make it negative', () => {
+  it('counts the jokers: Double ou rien lost makes it negative, the Voleur takes nothing then', () => {
     create({ jokers: true, random: () => 0.99 }); // the Voleur wheel lands on Bob (T51)
     const [alice, bob] = joinAll('Alice', 'Bob');
     const hand = (p: Player, jokers: JokerType[]) => game.jokers!.setHand(p.id, jokers);
@@ -145,11 +145,11 @@ describe('leaderboard gains (T41)', () => {
     answer(alice!, RIGHT);
     answer(bob!, WRONG);
     toLeaderboard();
-    // Bob: −500 (Double lost) then −50 stolen (10 % of 500); Alice: 1000 + streak 100 + 50.
-    expect(gains()).toEqual({ Alice: 1150, Bob: -550 });
+    // Bob: −500 (Double lost): nothing for the Voleur to take; Alice: 1000 + streak 100.
+    expect(gains()).toEqual({ Alice: 1100, Bob: -500 });
     expect(board().top.map((p) => [p.nickname, p.score])).toEqual([
-      ['Alice', 2150],
-      ['Bob', 450],
+      ['Alice', 2100],
+      ['Bob', 500],
     ]);
   });
 

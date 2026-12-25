@@ -42,7 +42,7 @@ const JOKERS_EN: Record<JokerType, { name: string; description: string }> = {
   thief: {
     name: 'Thief',
     description:
-      'At the answer, a wheel picks a random player: you steal 10 % of their points. If it lands on you, you lose 10 %!',
+      'At the answer, a wheel picks a random player: you steal the points they just won on this question. If it lands on you, you lose yours!',
   },
   hourglass: {
     name: 'Hourglass',
@@ -137,8 +137,8 @@ export function announcement(p: JokerUsedPayload): { title: string; detail: stri
       return {
         title: tr(`🦹 ${by} lance la roue du Voleur !`, `🦹 ${by} spins the Thief’s wheel!`),
         detail: tr(
-          'Réponse à la révélation : qui va perdre 10 % ?',
-          'Result at the reveal: who will lose 10 %?',
+          'Réponse à la révélation : qui va perdre ses points ?',
+          'Result at the reveal: who will lose their points?',
         ),
       };
     case 'hourglass':

@@ -4255,3 +4255,12 @@ _(Append here: date, agent, what changed in `packages/shared` or outside your sc
   perdues » (`useAutoSubmit`); items are dragged by their ⠿ handle only, so a finger on the rest
   of a row scrolls the list (on an iPhone without full screen the last items were out of reach:
   the rows were `touch-none`). `e2e/layout.spec.ts` checks both on an iPhone SE.
+- 2026-12-25, main agent (user feedback after a real game): jokers — everyone starts with **the
+  same** 3 random jokers (drawn once per game), a new one every **4** right answers in a row
+  (`JOKER_STREAK_STEP` 4); 🦹 Voleur takes what the drawn player earned **on this question** (≤ 0 →
+  nothing; the thief drawn loses their own), not 10 % of the total (`THIEF_SHARE` removed). Phone:
+  every screen scrolls when too tall (the screen `<section>` is `overflow-y-auto`; « Mytho ! »
+  write / vote screens had no `min-h-0`, so on a small phone the vote options and « Valider » were
+  cut off and couldn't be reached; its joker bar is now the header chip), and a 🔍 header button
+  shrinks the whole player page to 90 / 80 / 70 % (root font size, `lib/displaySize.tsx`,
+  `lbq:phone:size`) for phones without full screen (iPhone).

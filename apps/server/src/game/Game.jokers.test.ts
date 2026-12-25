@@ -118,16 +118,15 @@ describe('Jokers', () => {
   };
 
   describe('hands', () => {
-    it('deals 3 different jokers to each player at the start, flags the game state', () => {
-      const [alice, bob] = joinAll('Alice', 'Bob');
+    it('deals the same 3 different jokers to every player at the start, flags the game state', () => {
+      const [alice, bob, chloe] = joinAll('Alice', 'Bob', 'Chloé');
       game.start();
-      for (const p of [alice!, bob!]) {
-        const { hand: h } = state(p);
-        expect(h).toHaveLength(JOKERS_AT_START);
-        expect(new Set(h).size).toBe(JOKERS_AT_START);
-      }
+      const first = state(alice!).hand;
+      expect(first).toHaveLength(JOKERS_AT_START);
+      expect(new Set(first).size).toBe(JOKERS_AT_START);
+      for (const p of [bob!, chloe!]) expect(state(p).hand).toEqual(first);
       expect(game.statePayload().jokers).toBe(true);
-      expect(state(alice!).others.map((o) => o.nickname)).toEqual(['Bob']);
+      expect(state(alice!).others.map((o) => o.nickname)).toEqual(['Bob', 'Chloé']);
     });
 
     it('a game without the option has no jokers: refused, nothing sent', () => {
@@ -139,16 +138,17 @@ describe('Jokers', () => {
       expect(rec.sent.some((s) => s.event === 'joker:state')).toBe(false);
     });
 
-    it('earns a joker every 3 correct answers in a row, at most 5 in hand', () => {
+    it('earns a joker every 4 correct answers in a row, at most 5 in hand', () => {
       const [alice, bob] = joinAll('Alice', 'Bob');
       game.start();
       hand(alice!, ['double']);
       hand(bob!, ['double', 'double', 'double', 'double', 'double']);
-      for (let q = 0; q < 3; q++) {
+      for (let q = 0; q < 4; q++) {
         if (q > 0) nextQuestion();
         else toAnswering();
         answer(alice!, RIGHT);
         answer(bob!, RIGHT);
+        if (q === 2) expect(state(alice!).hand).toHaveLength(1); // 3 in a row: not yet
       }
       expect(game.phase).toBe('REVEAL');
       expect(state(alice!).hand).toHaveLength(2);
@@ -459,7 +459,7 @@ describe('Jokers', () => {
       expect(result(bob!).jokers).toEqual([{ kind: 'shieldSaved' }]);
     });
 
-    it('Voleur: the wheel lands on another player, 10 % of their score goes to the thief', () => {
+    it('Voleur: the wheel lands on another player, who loses this question’s points to the thief', () => {
       create(quiz, { random: () => 0.99 }); // last player of the wheel: Bob
       const [alice, bob] = joinAll('Alice', 'Bob');
       game.start();
@@ -470,17 +470,33 @@ describe('Jokers', () => {
       expect(used().target).toBeUndefined(); // no target any more (T51)
       toAnswering();
       answer(alice!, RIGHT);
-      answer(bob!, WRONG);
-      expect(alice!.totalScore).toBe(1500);
-      expect(bob!.totalScore).toBe(4500);
-      expect(result(alice!)).toMatchObject({ pointsEarned: 1500 });
-      expect(result(bob!)).toMatchObject({ pointsEarned: -500 });
+      answer(bob!, RIGHT);
+      // Bob's 1000 of this question move to Alice; his 5000 from before stay his.
+      expect(alice!.totalScore).toBe(2000);
+      expect(bob!.totalScore).toBe(5000);
+      expect(result(alice!)).toMatchObject({ pointsEarned: 2000 });
+      expect(result(bob!)).toMatchObject({ pointsEarned: 0 });
       expect(result(alice!).jokers).toEqual([
-        { kind: 'stole', points: 500, player: expect.objectContaining({ nickname: 'Bob' }) },
+        { kind: 'stole', points: 1000, player: expect.objectContaining({ nickname: 'Bob' }) },
       ]);
       expect(result(bob!).jokers).toEqual([
-        { kind: 'stolen', points: 500, player: expect.objectContaining({ nickname: 'Alice' }) },
+        { kind: 'stolen', points: 1000, player: expect.objectContaining({ nickname: 'Alice' }) },
       ]);
+    });
+
+    it('Voleur: nothing to steal from a player who earned nothing on the question', () => {
+      create(quiz, { random: () => 0.99 }); // Bob
+      const [alice, bob] = joinAll('Alice', 'Bob');
+      game.start();
+      bob!.totalScore = 5000;
+      hand(alice!, ['thief']);
+      play(alice!, 'thief');
+      toAnswering();
+      answer(alice!, RIGHT);
+      answer(bob!, WRONG);
+      expect(alice!.totalScore).toBe(1000);
+      expect(bob!.totalScore).toBe(5000);
+      expect(reveal().wheels![0]).toMatchObject({ drawn: { nickname: 'Bob' }, points: 0 });
     });
 
     it('Voleur: steals even on a wrong answer; the wheel lists every player', () => {
@@ -494,16 +510,16 @@ describe('Jokers', () => {
       answer(alice!, WRONG);
       answer(bob!, RIGHT);
       answer(chloe!, RIGHT);
-      expect(bob!.totalScore).toBe(5400); // 6000 − 600
-      expect(alice!.totalScore).toBe(600);
+      expect(bob!.totalScore).toBe(5000); // 6000 − the 1000 of this question
+      expect(alice!.totalScore).toBe(1000);
       const names = (ms: { nickname: string }[]) => ms.map((m) => m.nickname);
       const [wheel] = reveal().wheels!;
       expect(names(wheel!.candidates)).toEqual(['Alice', 'Bob', 'Chloé']);
       expect(wheel).toMatchObject({ thief: { nickname: 'Alice' }, drawn: { nickname: 'Bob' } });
-      expect(wheel!.points).toBe(600);
+      expect(wheel!.points).toBe(1000);
     });
 
-    it('Voleur: the wheel lands on the thief, who loses 10 % (never below 0)', () => {
+    it('Voleur: the wheel lands on the thief, who loses this question’s points', () => {
       create(quiz, { random: () => 0 }); // first player of the wheel: Alice
       const [alice, bob] = joinAll('Alice', 'Bob');
       game.start();
@@ -513,11 +529,11 @@ describe('Jokers', () => {
       toAnswering();
       answer(alice!, RIGHT); // 6000
       answer(bob!, RIGHT);
-      expect(alice!.totalScore).toBe(5400);
+      expect(alice!.totalScore).toBe(5000);
       expect(bob!.totalScore).toBe(1000);
-      expect(result(alice!)).toMatchObject({ pointsEarned: 400 });
-      expect(result(alice!).jokers).toEqual([{ kind: 'selfRobbed', points: 600 }]);
-      expect(reveal().wheels![0]).toMatchObject({ drawn: { nickname: 'Alice' }, points: 600 });
+      expect(result(alice!)).toMatchObject({ pointsEarned: 0 });
+      expect(result(alice!).jokers).toEqual([{ kind: 'selfRobbed', points: 1000 }]);
+      expect(reveal().wheels![0]).toMatchObject({ drawn: { nickname: 'Alice' }, points: 1000 });
     });
 
     it('Voleur: a Bouclier of the drawn player blocks it', () => {
@@ -562,12 +578,12 @@ describe('Jokers', () => {
       toAnswering();
       for (const p of [alice!, bob!, chloe!]) answer(p, RIGHT);
       expect(reveal().wheels!.map((w) => [w.thief.nickname, w.drawn.nickname, w.points])).toEqual([
-        ['Chloé', 'Bob', 600],
-        ['Alice', 'Alice', 100],
+        ['Chloé', 'Bob', 1000],
+        ['Alice', 'Alice', 1000],
       ]);
-      expect(bob!.totalScore).toBe(5400);
-      expect(chloe!.totalScore).toBe(1600);
-      expect(alice!.totalScore).toBe(900);
+      expect(bob!.totalScore).toBe(5000);
+      expect(chloe!.totalScore).toBe(2000);
+      expect(alice!.totalScore).toBe(0);
     });
   });
 
@@ -620,10 +636,10 @@ describe('Jokers', () => {
         play(alice!, 'double');
         play(chloe!, 'thief');
         expect(state(alice!).played).toEqual({ joker: 'double' });
-        answer(bob!, WRONG);
+        answer(bob!, RIGHT);
         expect(result(alice!)).toMatchObject({ pointsEarned: 2000 });
         expect(result(chloe!).jokers).toEqual([
-          { kind: 'stole', points: 500, player: expect.objectContaining({ nickname: 'Bob' }) },
+          { kind: 'stole', points: 1000, player: expect.objectContaining({ nickname: 'Bob' }) },
         ]);
       });
 

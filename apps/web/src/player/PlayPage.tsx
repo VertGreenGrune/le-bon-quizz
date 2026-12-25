@@ -14,6 +14,7 @@ import {
 } from '@lbq/shared';
 import { Avatar } from '../components/Avatar';
 import { FullscreenBanner, FullscreenButton } from '../components/FullscreenButton';
+import { DisplaySizeButton, useDisplaySize } from '../lib/displaySize';
 import { Confetti, CountUp } from '../components/motion';
 import { ShapeIcon, shapeBg } from '../components/shapes';
 import { formatValue, sliderInitialValue, snapToStep } from '../lib/numbers';
@@ -98,6 +99,7 @@ export function PlayPage() {
   const screen = playerScreen(s);
   // « 📱 Sans TV » (T69): the question as the TV would show it (null with a TV).
   const q = usePhoneQuestion(s);
+  useDisplaySize();
   useWakeLock(!!session && screen !== 'ended' && screen !== 'kicked' && screen !== 'lost');
 
   if (!session && screen !== 'kicked' && screen !== 'lost') return <Navigate to="/join" replace />;
@@ -122,7 +124,7 @@ export function PlayPage() {
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0 }}
               transition={{ duration: 0.15 }}
-              className="flex min-h-0 flex-1 flex-col"
+              className="flex min-h-0 flex-1 flex-col overflow-y-auto"
             >
               {renderScreen(screen, s, q)}
             </motion.section>
@@ -375,6 +377,7 @@ function TopBar({ s, screen }: { s: PlayerState; screen: ReturnType<typeof playe
           {s.totalScore}
         </motion.span>
         <LangSwitch compact />
+        <DisplaySizeButton />
         <FullscreenButton variant="icon" />
       </span>
     </header>

@@ -367,23 +367,23 @@ describe('host accepts a refused answer (T44)', () => {
       answer(alice!, REAL);
       answer(bob!, RIGHT);
       toReveal();
-      // T51: the wheel steals even on a wrong answer — Bob: 1000 + 1100 = 2100, 10 % = 210.
-      expect(result(alice!).pointsEarned).toBe(210);
+      // The wheel steals even on a wrong answer: Bob's 1100 of this question (1000 + streak 100).
+      expect(result(alice!).pointsEarned).toBe(1100);
       expect(reveal().wheels).toEqual([
         expect.objectContaining({
           drawn: expect.objectContaining({ nickname: 'Bob' }),
-          points: 210,
+          points: 1100,
         }),
       ]);
       accept({ choiceIndex: 1 });
-      // Same draw after the accept: Bob again, 210 stolen.
-      expect(result(alice!)).toMatchObject({ pointsEarned: 1210, totalScore: 1210 });
-      expect(result(bob!)).toMatchObject({ pointsEarned: 890, totalScore: 1890 });
+      // Same draw after the accept: Bob again, his 1100 stolen.
+      expect(result(alice!)).toMatchObject({ pointsEarned: 2100, totalScore: 2100 });
+      expect(result(bob!)).toMatchObject({ pointsEarned: 0, totalScore: 1000 });
       game.next();
       const board = rec.last('leaderboard', 'host') as StandingsPayload;
       expect(board.top.map((p) => [p.nickname, p.gained])).toEqual([
-        ['Bob', 890],
-        ['Alice', 1210],
+        ['Alice', 2100],
+        ['Bob', 0],
       ]);
     });
 
@@ -424,16 +424,18 @@ describe('host accepts a refused answer (T44)', () => {
       // Fixed draws: the earned joker depends only on the order of the draws.
       let seed = 7;
       const random = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
-      create([mcq('Q1'), mcq('Q2'), mcq('Q3')], { jokers: true, random });
+      create([mcq('Q1'), mcq('Q2'), mcq('Q3'), mcq('Q4')], { jokers: true, random });
       const [alice, bob] = joinAll('Alice', 'Bob');
       game.start();
       for (const p of [alice!, bob!]) hand(p, []);
       toAnswering();
       answer(alice!, RIGHT);
       answer(bob!, RIGHT);
-      nextQuestion();
-      answer(alice!, RIGHT);
-      answer(bob!, RIGHT);
+      for (let q = 1; q < 3; q++) {
+        nextQuestion();
+        answer(alice!, RIGHT);
+        answer(bob!, RIGHT);
+      }
       nextQuestion();
       answer(alice!, RIGHT);
       answer(bob!, REAL);
