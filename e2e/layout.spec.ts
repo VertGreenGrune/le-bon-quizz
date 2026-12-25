@@ -75,6 +75,7 @@ test('« Valider » stays reachable with jokers on 2 phone sizes; gains on the T
       {
         ...base,
         type: 'ORDER',
+        timeLimitSec: 15,
         text: 'Du plus ancien au plus récent',
         items: ['Un', 'Deux', 'Trois', 'Quatre', 'Cinq', 'Six'],
       },
@@ -159,8 +160,21 @@ test('« Valider » stays reachable with jokers on 2 phone sizes; gains on the T
       if (heading) await expect(phone.getByRole('heading', { name: heading })).toBeVisible();
       else await expect(phone.getByRole('slider')).toBeVisible();
       await expect(phone.getByTestId('joker-chip')).toBeVisible();
+      if (heading) {
+        // Only the ⠿ handle drags: a finger on the rest of a row scrolls the list, so the last
+        // items stay reachable on an iPhone without full screen.
+        const rows = phone.getByTestId('order-item');
+        const touchAction = (el: Element) => getComputedStyle(el).touchAction;
+        expect(await rows.first().evaluate(touchAction)).not.toBe('none');
+        expect(await phone.getByTestId('order-handle').first().evaluate(touchAction)).toBe('none');
+        await rows.last().scrollIntoViewIfNeeded();
+        await expect(rows.last()).toBeInViewport();
+        // Bob never presses « Valider »: his order is sent when the time runs out.
+        if (phone === bob) continue;
+      }
       await validate(phone);
     }
+    if (heading) await expect(bob.getByText(/bien placé/)).toBeVisible({ timeout: 25_000 });
     // The last question's reveal leads straight to the podium (T66).
     if (!heading) break;
     await host.getByRole('button', { name: 'Suivant' }).click();

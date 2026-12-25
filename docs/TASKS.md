@@ -4250,3 +4250,8 @@ _(Append here: date, agent, what changed in `packages/shared` or outside your sc
   (`RevealEn`), `PlayerResultPayload.explanationEn?`. Migration `20261220120000_bilingual`. Typed
   answers: `allAcceptedAnswers(q)` (French + English) is what is matched. Web phone strings go
   through `tr()` (`lib/i18n.tsx`): new player-page text must be written `tr('…', '…')`.
+- 2026-12-25, main agent (no contract change, user feedback): « Remettre dans l'ordre » — the
+  phone sends the order as it stands 0.8 s before the end, like « Associer » / « Couleurs
+  perdues » (`useAutoSubmit`); items are dragged by their ⠿ handle only, so a finger on the rest
+  of a row scrolls the list (on an iPhone without full screen the last items were out of reach:
+  the rows were `touch-none`). `e2e/layout.spec.ts` checks both on an iPhone SE.

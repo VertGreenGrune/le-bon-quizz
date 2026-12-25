@@ -7,13 +7,14 @@ import {
   type RefObject,
   type WheelEvent,
 } from 'react';
-import { Reorder, motion } from 'framer-motion';
+import { Reorder, motion, useDragControls } from 'framer-motion';
 import type { LobbyMember, PinPoint, QuestionPromptPayload } from '@lbq/shared';
 import { Avatar } from '../components/Avatar';
 import { PinMarker, PinPicture } from '../components/PinPicture';
 import { itemLetter } from '../lib/orderItems';
 import type { PlayerState } from './playerState';
 import { sendAnswer } from './playerStore';
+import { useAutoSubmit } from './autoSubmit';
 import { IDENTITY, MAX_SCALE, clampView, zoomAt, type View } from './zoomPan';
 import { pickLang, tr } from '../lib/i18n';
 
@@ -26,6 +27,69 @@ function isPermutation(order: number[] | undefined, n: number): order is number[
 
 const validateClass =
   'w-full touch-manipulation rounded-2xl bg-answer-green py-4 text-2xl font-black shadow-[inset_0_-6px_0_rgba(0,0,0,0.25)] disabled:opacity-50';
+
+const arrowClass =
+  'flex size-10 shrink-0 touch-manipulation items-center justify-center rounded-lg bg-black/10 text-xl font-black active:bg-black/25 disabled:opacity-30';
+
+/** One item of the ORDER list: dragged by its handle only, moved by ↑ ↓. */
+function OrderRow({
+  shown,
+  text,
+  first,
+  last,
+  onUp,
+  onDown,
+}: {
+  shown: number;
+  text: string;
+  first: boolean;
+  last: boolean;
+  onUp: () => void;
+  onDown: () => void;
+}) {
+  const controls = useDragControls();
+  return (
+    <Reorder.Item
+      value={shown}
+      dragListener={false}
+      dragControls={controls}
+      className="flex shrink-0 items-center gap-2 rounded-2xl bg-white p-2 text-brand shadow [@media(max-height:640px)]:p-1"
+      whileDrag={{ scale: 1.04, boxShadow: '0 10px 25px rgba(0,0,0,0.3)' }}
+      data-testid="order-item"
+    >
+      <span
+        data-testid="order-handle"
+        aria-label={tr(`Déplacer ${text}`, `Move ${text}`)}
+        onPointerDown={(e) => controls.start(e)}
+        className="flex shrink-0 cursor-grab touch-none items-center gap-1 rounded-full bg-brand py-1.5 pr-2.5 pl-2 font-black text-white"
+      >
+        <span aria-hidden className="text-lg leading-none opacity-80">
+          ⠿
+        </span>
+        {itemLetter(shown)}
+      </span>
+      <span className="min-w-0 flex-1 font-bold break-words">{text}</span>
+      <button
+        type="button"
+        aria-label={`Monter ${text}`}
+        disabled={first}
+        onClick={onUp}
+        className={arrowClass}
+      >
+        ↑
+      </button>
+      <button
+        type="button"
+        aria-label={`Descendre ${text}`}
+        disabled={last}
+        onClick={onDown}
+        className={arrowClass}
+      >
+        ↓
+      </button>
+    </Reorder.Item>
+  );
+}
 
 /** Remettre dans l'ordre: drag the items (or use ↑ ↓), then « Valider ». */
 export function OrderAnswer({ items, initial }: { items: string[]; initial?: number[] }) {
@@ -42,8 +106,8 @@ export function OrderAnswer({ items, initial }: { items: string[]; initial?: num
       next.splice(to, 0, item!);
       return next;
     });
-  const arrowClass =
-    'flex size-10 shrink-0 touch-manipulation items-center justify-center rounded-lg bg-black/10 text-xl font-black active:bg-black/25 disabled:opacity-30';
+  // The time runs out: the order as it stands is sent (like « Associer »).
+  useAutoSubmit(() => sendAnswer({ order }), true);
   return (
     <div className="flex min-h-0 flex-1 flex-col gap-3 p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
       <h2 className="text-center text-2xl font-black">
@@ -51,51 +115,30 @@ export function OrderAnswer({ items, initial }: { items: string[]; initial?: num
       </h2>
       <p className="-mt-2 text-center text-sm font-semibold opacity-80">
         {tr(
-          'Fais glisser les éléments, le premier en haut',
-          'Drag the items, the first one at the top',
+          'Le premier en haut : fais glisser la poignée ⠿ ou utilise les flèches',
+          'First one at the top: drag the ⠿ handle or use the arrows',
         )}
       </p>
-      {/* Scrolls on a short phone, so « Valider » always stays on screen (T41). */}
+      {/* Scrolls on a short phone, so « Valider » always stays on screen (T41). Only the handle
+          drags: a finger anywhere else on a row scrolls the list (iPhone without full screen). */}
       <Reorder.Group
         axis="y"
         values={order}
         onReorder={setOrder}
         layoutScroll
-        className="-mx-1 flex min-h-0 flex-col gap-2 overflow-y-auto px-1 py-0.5 [@media(max-height:640px)]:gap-1.5"
+        data-testid="order-list"
+        className="-mx-1 flex min-h-0 touch-pan-y flex-col gap-2 overflow-y-auto overscroll-contain px-1 py-0.5 [@media(max-height:640px)]:gap-1.5"
       >
         {order.map((shown, position) => (
-          <Reorder.Item
+          <OrderRow
             key={shown}
-            value={shown}
-            className="flex shrink-0 touch-none items-center gap-2 rounded-2xl bg-white p-2 text-brand shadow [@media(max-height:640px)]:p-1"
-            whileDrag={{ scale: 1.04, boxShadow: '0 10px 25px rgba(0,0,0,0.3)' }}
-            data-testid="order-item"
-          >
-            <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-brand font-black text-white">
-              {itemLetter(shown)}
-            </span>
-            <span className="min-w-0 flex-1 font-bold break-words">{items[shown]}</span>
-            <button
-              type="button"
-              aria-label={`Monter ${items[shown]}`}
-              disabled={position === 0}
-              onPointerDown={(e) => e.stopPropagation()}
-              onClick={() => move(position, position - 1)}
-              className={arrowClass}
-            >
-              ↑
-            </button>
-            <button
-              type="button"
-              aria-label={`Descendre ${items[shown]}`}
-              disabled={position === order.length - 1}
-              onPointerDown={(e) => e.stopPropagation()}
-              onClick={() => move(position, position + 1)}
-              className={arrowClass}
-            >
-              ↓
-            </button>
-          </Reorder.Item>
+            shown={shown}
+            text={items[shown]!}
+            first={position === 0}
+            last={position === order.length - 1}
+            onUp={() => move(position, position - 1)}
+            onDown={() => move(position, position + 1)}
+          />
         ))}
       </Reorder.Group>
       <motion.button
