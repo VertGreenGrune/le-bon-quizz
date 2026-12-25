@@ -7,7 +7,7 @@
   "questions": [
     {
       "type": "MCQ",
-      "text": "Combien de mondes l'arbre cosmique relie-t-il ?",
+      "text": "Dans la mythologie nordique, combien de mondes sont reliés par un arbre géant ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -28,30 +28,30 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Neuf mondes, dont Ásgard des dieux, Midgard des hommes, Jötunheim des géants et Niflheim des brumes glacées.",
+      "explanation": "Il y a neuf mondes. Les dieux vivent à Ásgard, les humains à Midgard et les géants à Jötunheim.",
       "en": {
-        "text": "How many worlds does the cosmic tree connect?",
+        "text": "In Norse mythology, how many worlds are connected by a giant tree?",
         "choices": ["Three", "Nine", "Twelve", "Seven"],
-        "explanation": "Nine worlds, including Asgard of the gods, Midgard of men, Jotunheim of the giants and Niflheim of icy mists."
+        "explanation": "There are nine worlds. The gods live in Asgard, humans in Midgard and the giants in Jotunheim."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Comment s'appelle cet arbre qui porte les neuf mondes ?",
+      "text": "Comment s'appelle l'arbre géant qui relie les mondes de la mythologie nordique ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "buzzer": true,
       "acceptedAnswers": ["Yggdrasil", "Yggdrasill", "l'Yggdrasil"],
       "typoTolerance": true,
-      "explanation": "Yggdrasil, le frêne monde. Un écureuil, Ratatosk, court le long du tronc pour porter les insultes de l'aigle du sommet au dragon des racines.",
+      "explanation": "Cet arbre s'appelle Yggdrasil. C'est un frêne. Un écureuil court sur son tronc pour porter les insultes entre un aigle, en haut, et un dragon, en bas.",
       "en": {
-        "text": "What is the name of the tree that holds the nine worlds?",
-        "explanation": "Yggdrasil, the world ash. A squirrel, Ratatoskr, runs up and down the trunk carrying insults between the eagle at the top and the dragon at the roots."
+        "text": "What is the name of the giant tree that connects the worlds of Norse mythology?",
+        "explanation": "This tree is called Yggdrasil. It is an ash tree. A squirrel runs along its trunk carrying insults between an eagle at the top and a dragon at the bottom."
       }
     },
     {
       "type": "MCQ",
-      "text": "Les trois Nornes tissent le destin. Coche les associations exactes !",
+      "text": "Trois femmes, les Nornes, décident du destin. Coche toutes les associations vraies.",
       "timeLimitSec": 35,
       "basePoints": 2000,
       "choices": [
@@ -72,21 +72,21 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Elles vivent au pied d'Yggdrasil, près de la source d'Urd, et arrosent chaque jour l'arbre pour le garder en vie. Nanna, elle, est l'épouse de Baldr.",
+      "explanation": "Urd représente le passé, Verdandi le présent et Skuld le futur. Nanna n'est pas une Norne : c'est la femme du dieu Baldr.",
       "en": {
-        "text": "The three Norns weave destiny. Tick the correct pairings!",
+        "text": "Three women, the Norns, decide destiny. Tick all the correct pairs.",
         "choices": [
           "Urd, the past",
           "Verdandi, the present",
           "Skuld, the future",
           "Nanna, oblivion"
         ],
-        "explanation": "They live at the foot of Yggdrasil, by the Well of Urd, and water the tree every day to keep it alive. Nanna is Baldr's wife."
+        "explanation": "Urd represents the past, Verdandi the present and Skuld the future. Nanna is not a Norn: she is the wife of the god Baldr."
       }
     },
     {
       "type": "SLIDER",
-      "text": "Combien de nuits Odin est-il resté pendu à l'arbre, percé d'une lance ?",
+      "text": "Pour gagner un savoir magique, Odin s'est pendu à un arbre. Combien de nuits y est-il resté ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "slider": {
@@ -97,30 +97,30 @@
         "margin": 0,
         "unit": "nuits"
       },
-      "explanation": "Neuf nuits, « offert à Odin, moi-même à moi-même », dit le Hávamál. Sans boire ni manger, jusqu'à saisir ce qu'il était venu chercher.",
+      "explanation": "Il y est resté 9 nuits, blessé par une lance, sans manger ni boire. Il s'est sacrifié à lui-même pour apprendre un secret.",
       "en": {
-        "text": "For how many nights did Odin hang from the tree, pierced by a spear?",
+        "text": "To gain magical knowledge, Odin hung himself from a tree. How many nights did he stay there?",
         "unit": "nights",
-        "explanation": "Nine nights, « given to Odin, myself to myself », says the Hávamál. Without food or drink, until he grasped what he had come for."
+        "explanation": "He stayed there for 9 nights, wounded by a spear, without eating or drinking. He sacrificed himself to himself in order to learn a secret."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Qu'Odin a-t-il obtenu au terme de ce sacrifice ?",
+      "text": "Quel savoir Odin a-t-il obtenu en restant pendu à l'arbre Yggdrasil ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "acceptedAnswers": ["les runes", "runes", "la connaissance des runes"],
       "typoTolerance": true,
-      "explanation": "« Je saisis les runes, hurlant je les saisis, puis je retombai. » Il les transmettra ensuite aux hommes, avec la magie et la poésie.",
+      "explanation": "Il a découvert les runes, les lettres magiques des peuples nordiques. Elles servaient à écrire, mais aussi à faire de la magie.",
       "en": {
-        "text": "What did Odin gain at the end of this sacrifice?",
+        "text": "What knowledge did Odin gain by hanging from the tree Yggdrasil?",
         "acceptedAnswers": ["the runes", "runes", "knowledge of the runes"],
-        "explanation": "« I took up the runes, screaming I took them, then I fell back. » He later passed them on to mankind, with magic and poetry."
+        "explanation": "He discovered the runes, the magical letters of the Norse peoples. They were used for writing, but also for magic."
       }
     },
     {
       "type": "MCQ",
-      "text": "Que signifient les noms des deux corbeaux d'Odin, Huginn et Muninn ?",
+      "text": "Odin a deux corbeaux, Huginn et Muninn. Que veulent dire leurs noms ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "choices": [
@@ -141,29 +141,29 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Ils parcourent le monde chaque jour et reviennent lui parler à l'oreille. Odin avoue craindre davantage de perdre Muninn, la Mémoire.",
+      "explanation": "Leurs noms veulent dire « Pensée » et « Mémoire ». Chaque jour, ils volent autour du monde, puis ils racontent à Odin tout ce qu'ils ont vu.",
       "en": {
-        "text": "What do the names of Odin's two ravens, Huginn and Muninn, mean?",
+        "text": "Odin has two ravens, Huginn and Muninn. What do their names mean?",
         "choices": ["War and Peace", "Day and Night", "Sun and Moon", "Thought and Memory"],
-        "explanation": "They fly over the world every day and come back to whisper in his ear. Odin admits he fears losing Muninn, Memory, more."
+        "explanation": "Their names mean \"Thought\" and \"Memory\". Every day they fly around the world, then they tell Odin everything they have seen."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Comment s'appelle le cheval à huit pattes d'Odin ?",
+      "text": "Comment s'appelle le cheval d'Odin, qui a huit pattes ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Sleipnir", "Sleipner"],
       "typoTolerance": true,
-      "explanation": "Sleipnir, le meilleur de tous les chevaux, capable de galoper sur terre, sur mer et dans les airs.",
+      "explanation": "Ce cheval s'appelle Sleipnir. C'est le meilleur de tous les chevaux : il peut galoper sur la terre, sur la mer et dans le ciel.",
       "en": {
-        "text": "What is the name of Odin's eight-legged horse?",
-        "explanation": "Sleipnir, the best of all horses, able to gallop over land, sea and air."
+        "text": "What is the name of Odin's horse, which has eight legs?",
+        "explanation": "This horse is called Sleipnir. It is the best of all horses: it can gallop on land, on the sea and in the sky."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Loki est la mère de ce cheval.",
+      "text": "Vrai ou faux : le dieu Loki est la mère de Sleipnir, le cheval à huit pattes.",
       "timeLimitSec": 20,
       "basePoints": 2000,
       "choices": [
@@ -176,16 +176,16 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Pour détourner l'étalon Svadilfari et faire échouer le marché d'un géant bâtisseur, Loki s'est changé en jument. Il a mis bas Sleipnir.",
+      "explanation": "C'est vrai. Loki s'est transformé en jument pour attirer le cheval d'un géant. Il a ensuite donné naissance à Sleipnir.",
       "en": {
-        "text": "Loki is this horse's mother.",
+        "text": "True or false: the god Loki is the mother of Sleipnir, the eight-legged horse.",
         "choices": ["True", "False"],
-        "explanation": "To distract the stallion Svaðilfari and make a giant builder's bargain fail, Loki turned himself into a mare. He gave birth to Sleipnir."
+        "explanation": "It is true. Loki turned himself into a mare to lure away a giant's horse. He then gave birth to Sleipnir."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quel est le seul défaut du marteau Mjöllnir ?",
+      "text": "Mjöllnir, le marteau de Thor, a un défaut. Lequel ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "choices": [
@@ -206,35 +206,35 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Un manche si court que Thor doit le tenir d'une main ferme. À part cela, il ne manque jamais sa cible et revient toujours.",
+      "explanation": "Son manche est trop court. À part cela, c'est une arme parfaite : il ne rate jamais sa cible et revient toujours dans la main de Thor.",
       "en": {
-        "text": "What is the only flaw of the hammer Mjölnir?",
+        "text": "Mjölnir, Thor's hammer, has one flaw. What is it?",
         "choices": [
           "Its handle is too short",
           "A crack runs across its head",
           "It doesn't always come back",
           "It's too heavy, even for Thor"
         ],
-        "explanation": "A handle so short that Thor must grip it firmly with one hand. Apart from that, it never misses and always comes back."
+        "explanation": "Its handle is too short. Apart from that, it is a perfect weapon: it never misses its target and always comes back to Thor's hand."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Pourquoi le manche de Mjöllnir est-il trop court ?",
+      "text": "Mytho ! 🤥 Pourquoi le manche du marteau de Thor est-il trop court ?",
       "timeLimitSec": 45,
       "voteTimeSec": 25,
       "basePoints": 2000,
       "truth": "Loki, en mouche, a piqué le forgeron",
-      "explanation": "Loki, changé en mouche, a piqué le nain Brokkr entre les deux yeux pendant qu'il actionnait le soufflet. Une seconde d'inattention, et le manche est resté court.",
+      "explanation": "Parce que Loki, transformé en mouche, a piqué le nain qui aidait à fabriquer le marteau. Le nain s'est arrêté un instant, et le manche est resté trop court.",
       "en": {
-        "text": "Why is Mjölnir's handle too short?",
+        "text": "Bluff! 🤥 Why is the handle of Thor's hammer too short?",
         "truth": "Loki, as a fly, stung the smith",
-        "explanation": "Loki, turned into a fly, stung the dwarf Brokkr between the eyes while he worked the bellows. One second of distraction, and the handle stayed short."
+        "explanation": "Because Loki, turned into a fly, stung the dwarf who was helping to make the hammer. The dwarf stopped for a moment, and the handle stayed too short."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quels nains ont forgé Mjöllnir ?",
+      "text": "Quels nains ont fabriqué Mjöllnir, le marteau de Thor ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "choices": [
@@ -255,16 +255,16 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Les frères Brokkr et Eitri (ou Sindri), lors d'un pari lancé par Loki. Fjalar et Galar, eux, sont les nains qui ont assassiné Kvasir pour en tirer l'hydromel de poésie.",
+      "explanation": "Ce sont les frères Brokkr et Eitri. Loki avait parié qu'ils ne pourraient pas créer de beaux trésors pour les dieux, et il a perdu.",
       "en": {
-        "text": "Which dwarves forged Mjölnir?",
+        "text": "Which dwarves made Mjölnir, Thor's hammer?",
         "choices": ["Fjalar and Galar", "Brokkr and Eitri", "Dvalin and Durin", "Fáfnir and Regin"],
-        "explanation": "The brothers Brokkr and Eitri (or Sindri), in a wager set up by Loki. Fjalar and Galar are the dwarves who murdered Kvasir to brew the mead of poetry from him."
+        "explanation": "It was the brothers Brokkr and Eitri. Loki had bet that they could not create fine treasures for the gods, and he lost."
       }
     },
     {
       "type": "SLIDER",
-      "text": "Combien de portes le Valhalla compte-t-il, selon le Grímnismál ?",
+      "text": "Combien de portes a le Valhalla, le palais où vont les guerriers morts au combat ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "slider": {
@@ -274,28 +274,28 @@
         "correct": 540,
         "margin": 20
       },
-      "explanation": "Cinq cent quarante portes, et huit cents guerriers franchissent chacune d'elles lorsqu'ils sortent affronter le Loup. Le toit, lui, est couvert de boucliers.",
+      "explanation": "Le Valhalla a 540 portes. Selon un vieux poème, 800 guerriers pourront passer ensemble par chaque porte le jour de la bataille finale.",
       "en": {
-        "text": "How many doors does Valhalla have, according to the Grímnismál?",
-        "explanation": "Five hundred and forty doors, and eight hundred warriors go through each one when they march out to face the Wolf. The roof is covered in shields."
+        "text": "How many doors does Valhalla, the hall where warriors killed in battle go, have?",
+        "explanation": "Valhalla has 540 doors. According to an old poem, 800 warriors will be able to go through each door at once on the day of the final battle."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Comment appelle-t-on les guerriers morts au combat accueillis au Valhalla ?",
+      "text": "Quel nom donne-t-on aux guerriers morts au combat qui vivent au Valhalla ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "acceptedAnswers": ["les einherjar", "einherjar", "einherjer", "einheriar"],
       "typoTolerance": true,
-      "explanation": "Les einherjar. Ils se battent toute la journée, meurent, ressuscitent le soir et festoient — un entraînement quotidien en vue du Ragnarök.",
+      "explanation": "On les appelle les einherjar. Ils se battent toute la journée, puis font la fête le soir. Ils s'entraînent ainsi pour la bataille finale, le Ragnarök.",
       "en": {
-        "text": "What are the warriors killed in battle and welcomed into Valhalla called?",
-        "explanation": "The einherjar. They fight all day, die, come back to life in the evening and feast — daily training for Ragnarök."
+        "text": "What name is given to the warriors killed in battle who live in Valhalla?",
+        "explanation": "They are called the einherjar. They fight all day, then feast in the evening. This is how they train for the final battle, Ragnarök."
       }
     },
     {
       "type": "PIN",
-      "text": "Au Ragnarök, Odin est dévoré par un monstre. Montre-le sur cette illustration.",
+      "text": "Touche sur l'image le monstre qui dévore Odin pendant le Ragnarök, la fin du monde.",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "imageUrl": "images/pin-odin-fenrir.jpg",
@@ -304,15 +304,15 @@
         "y": 0.14,
         "radius": 0.1
       },
-      "explanation": "Le loup Fenrir, gueule ouverte en haut à gauche. Son fils Vidar le vengera aussitôt en déchirant la gueule du loup. Illustration d'Emil Doepler, 1905.",
+      "explanation": "Il fallait toucher le loup géant Fenrir, en haut à gauche, la gueule ouverte. Vidar, le fils d'Odin, tue ensuite le loup pour venger son père. L'image date de 1905.",
       "en": {
-        "text": "At Ragnarök, Odin is devoured by a monster. Show it in this illustration.",
-        "explanation": "The wolf Fenrir, jaws open at the top left. His son Vidar avenges him at once by tearing the wolf's jaws apart. Illustration by Emil Doepler, 1905."
+        "text": "On the picture, tap the monster that devours Odin during Ragnarök, the end of the world.",
+        "explanation": "You had to tap the giant wolf Fenrir, at the top left, with his jaws open. Vidar, Odin's son, then kills the wolf to avenge his father. The picture dates from 1905."
       }
     },
     {
       "type": "MCQ",
-      "text": "Avec quel lien les dieux sont-ils parvenus à entraver Fenrir ?",
+      "text": "Comment s'appelle le lien magique que les dieux ont utilisé pour attacher le loup Fenrir ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
@@ -333,29 +333,29 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Gleipnir, souple comme un ruban de soie, forgé à partir de six choses impossibles : le bruit du pas d'un chat, la barbe d'une femme, les racines d'une montagne, les tendons d'un ours, le souffle d'un poisson et la salive d'un oiseau.",
+      "explanation": "Ce lien s'appelle Gleipnir. Il est fin comme un ruban, mais impossible à casser. Il est fait de choses qui n'existent pas, comme le bruit des pas d'un chat ou la barbe d'une femme.",
       "en": {
-        "text": "With which bond did the gods manage to tie up Fenrir?",
-        "explanation": "Gleipnir, as soft as a silk ribbon, made from six impossible things: the sound of a cat's footsteps, a woman's beard, a mountain's roots, a bear's sinews, a fish's breath and a bird's spittle."
+        "text": "What is the name of the magic ribbon the gods used to tie up the wolf Fenrir?",
+        "explanation": "This ribbon is called Gleipnir. It is thin, but impossible to break. It is made of things that do not exist, such as the sound of a cat's footsteps or a woman's beard."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quel dieu y perd sa main, gage de la bonne foi des Ases ?",
+      "text": "Quel dieu a perdu une main quand les dieux ont attaché le loup Fenrir ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "buzzer": true,
       "acceptedAnswers": ["Tyr", "Týr", "Tir"],
       "typoTolerance": true,
-      "explanation": "Tyr avait posé sa main dans la gueule du loup en garantie. Quand Fenrir comprend le piège, il referme les mâchoires. Tyr, dieu du droit, en restera manchot.",
+      "explanation": "C'est Tyr. Il avait mis sa main dans la gueule du loup pour lui prouver qu'il n'y avait pas de piège. Quand Fenrir a compris qu'on l'avait trompé, il l'a mordue.",
       "en": {
-        "text": "Which god loses his hand in it, as a pledge of the Æsir's good faith?",
-        "explanation": "Tyr had put his hand in the wolf's mouth as a guarantee. When Fenrir realised the trick, he snapped his jaws shut. Tyr, god of law, was left one-handed."
+        "text": "Which god lost a hand when the gods tied up the wolf Fenrir?",
+        "explanation": "It is Tyr. He had put his hand in the wolf's mouth to prove there was no trick. When Fenrir realised he had been fooled, he bit it off."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Au Ragnarök, Thor et le serpent de Midgard se tuent mutuellement.",
+      "text": "Vrai ou faux : pendant le Ragnarök, Thor et le serpent géant de Midgard se tuent l'un l'autre.",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "imageUrl": "images/thor-serpent.jpg",
@@ -369,30 +369,30 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Thor abat Jörmungand, fait neuf pas… et tombe, tué par le venin du serpent. Les deux adversaires se devaient cette fin depuis leur première rencontre.",
+      "explanation": "C'est vrai. Thor tue le serpent Jörmungand avec son marteau. Il fait ensuite neuf pas, puis meurt à cause du venin du serpent.",
       "en": {
-        "text": "At Ragnarök, Thor and the Midgard Serpent kill each other.",
+        "text": "True or false: during Ragnarök, Thor and the giant Midgard Serpent kill each other.",
         "choices": ["True", "False"],
-        "explanation": "Thor kills Jörmungandr, takes nine steps… and falls, killed by the serpent's venom. The two foes had been owed this ending since their first meeting."
+        "explanation": "It is true. Thor kills the serpent Jörmungandr with his hammer. He then takes nine steps and dies from the serpent's venom."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quelle plante, seule à n'avoir pas prêté serment, a tué Baldr ?",
+      "text": "Quelle plante a tué le dieu Baldr, que rien d'autre ne pouvait blesser ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["le gui", "gui"],
       "typoTolerance": true,
-      "explanation": "Le gui, jugé trop jeune et trop faible par Frigg pour qu'on lui demande de jurer. C'est exactement cette faille que Loki est allé chercher.",
+      "explanation": "C'est le gui. Frigg, la mère de Baldr, avait demandé à toute chose de promettre de ne pas le blesser. Elle avait oublié le gui, car il lui semblait trop petit pour être dangereux.",
       "en": {
-        "text": "Which plant, the only one that hadn't sworn an oath, killed Baldr?",
+        "text": "Which plant killed the god Baldr, whom nothing else could hurt?",
         "acceptedAnswers": ["mistletoe", "the mistletoe"],
-        "explanation": "Mistletoe, which Frigg thought too young and weak to be asked to swear. That's exactly the gap Loki went looking for."
+        "explanation": "It is mistletoe. Frigg, Baldr's mother, had asked everything to promise not to hurt him. She had left out the mistletoe, because it seemed too small to be dangerous."
       }
     },
     {
       "type": "ORDER",
-      "text": "Remets les étapes de la mort de Baldr dans l'ordre.",
+      "text": "Remets les étapes de la mort du dieu Baldr dans l'ordre, de la première à la dernière.",
       "timeLimitSec": 50,
       "basePoints": 2000,
       "items": [
@@ -401,21 +401,21 @@
         "Loki guide la main de Höd, le frère aveugle",
         "Baldr s'effondre, transpercé par le gui"
       ],
-      "explanation": "Les dieux s'amusaient à lancer des objets sur Baldr devenu invulnérable. Sa mort est le premier signe annonçant le Ragnarök.",
+      "explanation": "Frigg fait promettre à toute chose de ne pas blesser Baldr, mais Loki apprend qu'elle a oublié le gui. Il aide alors Höd, le frère aveugle de Baldr, à lancer une branche de gui, qui le tue.",
       "en": {
-        "text": "Put the steps of Baldr's death in order.",
+        "text": "Put the steps of the god Baldr's death in order, from first to last.",
         "items": [
           "Frigg makes everything swear not to harm Baldr",
           "Loki finds out mistletoe didn't swear",
           "Loki guides the hand of Höd, the blind brother",
           "Baldr falls, pierced by the mistletoe"
         ],
-        "explanation": "The gods amused themselves by throwing things at the now invulnerable Baldr. His death is the first sign heralding Ragnarök."
+        "explanation": "Frigg makes everything promise not to hurt Baldr, but Loki learns that she left out the mistletoe. He then helps Höd, Baldr's blind brother, to throw a mistletoe branch, which kills him."
       }
     },
     {
       "type": "MCQ",
-      "text": "Qui a écrit l'Edda en prose, principale source de la mythologie nordique ?",
+      "text": "Finale 🏆 Qui a écrit l'« Edda en prose », le livre qui raconte les mythes nordiques ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "choices": [
@@ -436,10 +436,10 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Snorri Sturluson, chef et poète islandais, vers 1220 — deux siècles après la christianisation de l'Islande. Sans lui, l'essentiel de ces récits serait perdu.",
+      "explanation": "C'est Snorri Sturluson, un chef et poète islandais, vers 1220. Sans son livre, nous connaîtrions très mal les histoires d'Odin, de Thor et de Loki.",
       "en": {
-        "text": "Who wrote the Prose Edda, the main source of Norse mythology?",
-        "explanation": "Snorri Sturluson, Icelandic chieftain and poet, around 1220 — two centuries after Iceland became Christian. Without him, most of these stories would be lost."
+        "text": "Final 🏆 Who wrote the \"Prose Edda\", the book that tells the Norse myths?",
+        "explanation": "It is Snorri Sturluson, an Icelandic chieftain and poet, around 1220. Without his book, we would know very little about the stories of Odin, Thor and Loki."
       }
     }
   ]

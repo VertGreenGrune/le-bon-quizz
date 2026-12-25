@@ -77,7 +77,7 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
       en: {
         text: 'Which city is the capital of Australia?',
         explanation:
-          'Canberra was built on purpose to settle the rivalry between Sydney and Melbourne.',
+          'The capital is Canberra. It was built on purpose to settle the rivalry between Sydney and Melbourne.',
       },
       type: 'MCQ',
       timeLimitSec: 20,
@@ -87,14 +87,16 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
         { text: 'Canberra', isCorrect: true },
         { text: 'Perth', isCorrect: false },
       ],
-      explanation: 'Canberra a été construite exprès pour départager Sydney et Melbourne.',
+      explanation:
+        'La capitale est Canberra. Elle a été construite exprès pour départager Sydney et Melbourne.',
     },
     {
       text: 'Vrai ou faux : depuis la Lune, on peut voir la Grande Muraille de Chine à l’œil nu.',
       en: {
         text: 'True or false: from the Moon, you can see the Great Wall of China with the naked eye.',
         choices: ['True', 'False'],
-        explanation: "False: it's far too narrow. Astronauts can't see it from the Moon.",
+        explanation:
+          "It is false. The wall is very long but far too narrow: astronauts can't see it from the Moon.",
       },
       type: 'TRUE_FALSE',
       timeLimitSec: 15,
@@ -103,7 +105,7 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
         { text: 'Faux', isCorrect: true },
       ],
       explanation:
-        'Faux : elle est bien trop étroite. Les astronautes ne la voient pas de la Lune.',
+        'C’est faux. La muraille est très longue, mais bien trop étroite : les astronautes ne la voient pas depuis la Lune.',
     },
     {
       text: 'Quel est le plus grand océan du monde ? Écris ta réponse sur ton téléphone.',
@@ -135,19 +137,22 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
       text: 'En quelle année l’Homme a-t-il marché sur la Lune pour la première fois ? Choisis l’année avec le curseur.',
       en: {
         text: 'In which year did humans first walk on the Moon? Pick the year with the slider.',
-        explanation: 'Neil Armstrong, on 21 July 1969 (Paris time), Apollo 11 mission.',
+        explanation:
+          'Neil Armstrong was the first to walk on the Moon, on 21 July 1969 (Paris time), during the Apollo 11 mission.',
       },
       type: 'SLIDER',
       timeLimitSec: 25,
       slider: { min: 1900, max: 2000, step: 1, correct: 1969, margin: 2 },
-      explanation: 'Neil Armstrong, le 21 juillet 1969 (heure de Paris), mission Apollo 11.',
+      explanation:
+        'Neil Armstrong a été le premier à marcher sur la Lune, le 21 juillet 1969 (heure de Paris), pendant la mission Apollo 11.',
     },
     {
       text: 'Lesquels de ces animaux sont des mammifères ? Attention, il y a plusieurs bonnes réponses : coche-les toutes.',
       en: {
         text: 'Which of these animals are mammals? Careful, there is more than one right answer: tick them all.',
         choices: ['Shark', 'Dolphin', 'Penguin', 'Bat'],
-        explanation: 'Several right answers: you had to tick the dolphin AND the bat.',
+        explanation:
+          'You had to tick the dolphin AND the bat. The shark is a fish and the penguin is a bird.',
       },
       type: 'MCQ',
       timeLimitSec: 25,
@@ -157,7 +162,8 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
         { text: 'Manchot', isCorrect: false },
         { text: 'Chauve-souris', isCorrect: true },
       ],
-      explanation: 'Plusieurs bonnes réponses : il fallait cocher le dauphin ET la chauve-souris.',
+      explanation:
+        'Il fallait cocher le dauphin ET la chauve-souris. Le requin est un poisson et le manchot est un oiseau.',
     },
     {
       text: 'Remets ces animaux dans l’ordre, du plus léger au plus lourd.',
@@ -220,7 +226,8 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
       en: {
         text: 'Which country does this flag belong to? The picture starts blurry and slowly becomes clear.',
         choices: ['Ireland', 'France', 'Mexico', 'Italy'],
-        explanation: 'Green, white, red: Italy. Ireland has orange instead of red.',
+        explanation:
+          'It is the flag of Italy: green, white and red. The Irish flag has orange instead of red.',
       },
       type: 'MCQ',
       timeLimitSec: 20,
@@ -232,7 +239,8 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
         { text: 'Mexique', isCorrect: false },
         { text: 'Italie', isCorrect: true },
       ],
-      explanation: 'Vert, blanc, rouge : l’Italie. L’Irlande a de l’orange à la place du rouge.',
+      explanation:
+        'C’est le drapeau de l’Italie : vert, blanc et rouge. Celui de l’Irlande a de l’orange à la place du rouge.',
     },
     {
       text: 'Écris le nom des 7 nains de Blanche-Neige, autant que tu peux avant la fin du temps.',
@@ -256,7 +264,7 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
       text: 'Regarde bien cette image : un élément va disparaître, et tu devras montrer où il était.',
       en: {
         text: 'Look closely at this picture: something will disappear, and you will have to show where it was.',
-        explanation: 'It was the blue car parked at the bottom right.',
+        explanation: 'The blue car, parked at the bottom right, had disappeared.',
       },
       type: 'MISSING',
       memoSec: 10,
@@ -264,7 +272,7 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
       imageUrl: scene(true),
       missingImageUrl: scene(false),
       zone: { x: 0.85, y: 0.82, radius: 0.12 },
-      explanation: 'C’était la voiture bleue garée en bas à droite.',
+      explanation: 'La voiture bleue, garée en bas à droite, avait disparu.',
     },
     {
       text: 'Le vrai nom de Barbie est Barbara Millicent… quoi ? Invente une fausse réponse, puis trouve la vraie.',
@@ -366,13 +374,15 @@ export const DEMO_QUIZ: Quiz = QuizSchema.parse({
       en: {
         text: 'How many bones are there in an adult skeleton? Give your guess, then bet on the best one.',
         unit: 'bones',
-        explanation: 'A baby has about 300: some fuse together as it grows.',
+        explanation:
+          'An adult has 206 bones. A baby has about 300: some fuse together as it grows.',
       },
       type: 'WAGER',
       timeLimitSec: 25,
       wager: { correct: 206, unit: 'os' },
       betTimeSec: 20,
-      explanation: 'Un bébé en a environ 300 : certains se soudent en grandissant.',
+      explanation:
+        'Un adulte a 206 os. Un bébé en a environ 300 : certains se soudent quand il grandit.',
     },
     {
       text: 'Un joueur dessine un mot secret sur son téléphone. Les autres, écrivez ce que vous devinez !',

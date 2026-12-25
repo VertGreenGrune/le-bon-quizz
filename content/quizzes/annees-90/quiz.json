@@ -6,7 +6,7 @@
   "questions": [
     {
       "type": "POLL",
-      "text": "Sondage 🎮 Tes années 90, c'était plutôt…",
+      "text": "Sondage 🎮 Quel jouet représente le mieux tes années 90 ?",
       "timeLimitSec": 15,
       "basePoints": 0,
       "choices": [
@@ -25,14 +25,14 @@
       ],
       "explanation": "La Game Boy (1989) s'est vendue à plus de 118 millions d'exemplaires avec la Game Boy Color, beaucoup grâce à Tetris et Pokémon.",
       "en": {
-        "text": "Poll 🎮 Your 90s were more…",
+        "text": "Poll 🎮 Which toy best represents your 90s?",
         "choices": ["Tamagotchi", "Game Boy", "Pogs", "I wasn't born yet"],
         "explanation": "The Game Boy (1989) sold over 118 million units with the Game Boy Color, largely thanks to Tetris and Pokémon."
       }
     },
     {
       "type": "MCQ",
-      "text": "Mondial 98 ⚽ Contre quelle équipe la France gagne-t-elle la finale (3-0) ?",
+      "text": "Contre quelle équipe la France a-t-elle gagné la finale de la Coupe du monde de football 1998 ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -53,29 +53,29 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Le Brésil de Ronaldo, le 12 juillet 1998 au Stade de France. La Croatie avait été battue en demi-finale grâce aux deux seuls buts de Lilian Thuram en équipe de France.",
+      "explanation": "La France a battu le Brésil 3 à 0, le 12 juillet 1998 au Stade de France. En demi-finale, elle avait battu la Croatie grâce aux deux seuls buts de Lilian Thuram en équipe de France.",
       "en": {
-        "text": "World Cup 98 ⚽ Which team did France beat in the final (3-0)?",
+        "text": "Which team did France beat in the final of the 1998 football World Cup?",
         "choices": ["Croatia", "Italy", "Brazil", "Germany"],
-        "explanation": "Ronaldo's Brazil, on 12 July 1998 at the Stade de France. Croatia had been beaten in the semi-final thanks to Lilian Thuram's only two goals for France."
+        "explanation": "France beat Brazil 3-0 on 12 July 1998 at the Stade de France. In the semi-final, it had beaten Croatia thanks to Lilian Thuram's only two goals for France."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quel petit animal virtuel japonais, en forme d'œuf, fallait-il nourrir et soigner en 1996-1997 ?",
+      "text": "Comment s'appelle le petit animal virtuel japonais, en forme d'œuf, qu'il fallait nourrir et soigner ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Tamagotchi", "Tamagoshi", "Tamagochi"],
       "typoTolerance": true,
-      "explanation": "Le Tamagotchi de Bandai, sorti en 1996 au Japon. Son nom mélange « tamago » (œuf) et « watch » (montre). Interdit dans beaucoup d'écoles !",
+      "explanation": "C'est le Tamagotchi, sorti par Bandai au Japon en 1996. Son nom mélange « tamago », qui veut dire œuf en japonais, et « watch », qui veut dire montre en anglais.",
       "en": {
-        "text": "Which egg-shaped Japanese virtual pet did you have to feed and care for in 1996-1997?",
-        "explanation": "Bandai's Tamagotchi, released in Japan in 1996. Its name mixes « tamago » (egg) and « watch ». Banned in many schools!"
+        "text": "What is the name of the egg-shaped Japanese virtual pet that you had to feed and look after?",
+        "explanation": "It is the Tamagotchi, released by Bandai in Japan in 1996. Its name mixes \"tamago\", the Japanese word for egg, and the English word \"watch\"."
       }
     },
     {
       "type": "SLIDER",
-      "text": "En quelle année est sorti le film Titanic ?",
+      "text": "En quelle année le film « Titanic » de James Cameron est-il sorti aux États-Unis ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "slider": {
@@ -85,15 +85,15 @@
         "correct": 1997,
         "margin": 0
       },
-      "explanation": "En décembre 1997 aux États-Unis, en janvier 1998 en France. Il a fait près de 22 millions d'entrées en France, le record absolu.",
+      "explanation": "« Titanic » est sorti en décembre 1997 aux États-Unis, puis en janvier 1998 en France. Près de 22 millions de places ont été vendues en France, ce qui est un record.",
       "en": {
-        "text": "In which year was the film Titanic released?",
-        "explanation": "In December 1997 in the US, January 1998 in France. It sold nearly 22 million tickets in France, the all-time record."
+        "text": "In which year was James Cameron's film \"Titanic\" released in the United States?",
+        "explanation": "\"Titanic\" came out in December 1997 in the United States, then in January 1998 in France. Nearly 22 million tickets were sold in France, which is a record."
       }
     },
     {
       "type": "MATCH",
-      "text": "Associer 📺 Reliez chaque série des années 90 à l'un de ses personnages.",
+      "text": "Reliez chaque série des années 90 à l'un de ses personnages.",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "pairs": [
@@ -138,10 +138,10 @@
           }
         }
       ],
-      "explanation": "La coupe de Rachel, « La vérité est ailleurs », la danse de Carlton sur Tom Jones, et Hélène, Nicolas, Cri-Cri et José à la cafétéria de la fac.",
+      "explanation": "Rachel Green est dans Friends, Fox Mulder dans X-Files, Carlton Banks dans Le Prince de Bel-Air, Zack Morris dans Sauvés par le gong et Nicolas dans Hélène et les Garçons.",
       "en": {
-        "text": "Match 📺 Link each 90s series to one of its characters.",
-        "explanation": "Rachel's haircut, \"The truth is out there\", Carlton dancing to Tom Jones, and Hélène, Nicolas, Cri-Cri and José in the college cafeteria.",
+        "text": "Link each 90s series to one of its characters.",
+        "explanation": "Rachel Green is in Friends, Fox Mulder in The X-Files, Carlton Banks in The Fresh Prince of Bel-Air, Zack Morris in Saved by the Bell and Nicolas in Hélène et les Garçons.",
         "pairs": [
           {
             "left": "Friends"
@@ -163,7 +163,7 @@
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Vrai ou faux : le premier tome de Harry Potter est paru dans les années 90.",
+      "text": "Vrai ou faux : le premier livre de Harry Potter est sorti dans les années 90.",
       "timeLimitSec": 15,
       "basePoints": 1000,
       "choices": [
@@ -176,29 +176,29 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Vrai : en 1997 au Royaume-Uni et en 1998 en France, sous le titre Harry Potter à l'école des sorciers. Il avait été refusé par une douzaine d'éditeurs.",
+      "explanation": "C'est vrai. « Harry Potter à l'école des sorciers » est sorti en 1997 au Royaume-Uni et en 1998 en France. Une douzaine d'éditeurs avaient d'abord refusé le livre.",
       "en": {
-        "text": "True or false: the first Harry Potter book came out in the 90s.",
+        "text": "True or false: the first Harry Potter book was published in the 90s.",
         "choices": ["True", "False"],
-        "explanation": "True: in 1997 in the UK and 1998 in France. It had been turned down by a dozen publishers."
+        "explanation": "It is true. \"Harry Potter and the Philosopher's Stone\" was published in 1997 in the UK and in 1998 in France. About a dozen publishers had turned the book down first."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 Comment s'appelait la mascotte (un coq) de la Coupe du monde 1998 ?",
+      "text": "Mytho ! 🤥 Comment s'appelait le coq qui était la mascotte de la Coupe du monde de football 1998 ?",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "Footix",
       "voteTimeSec": 20,
-      "explanation": "Footix, le coq bleu à crête rouge. Son nom est devenu un surnom moqueur pour les supporters qui ne suivent le foot que pendant les grandes compétitions.",
+      "explanation": "La mascotte s'appelait Footix, un coq bleu à crête rouge. En France, on appelle aussi « footix » les supporters qui ne suivent le football que pendant les grandes compétitions.",
       "en": {
-        "text": "Bluff! 🤥 What was the name of the 1998 World Cup mascot (a rooster)?",
-        "explanation": "Footix, the blue rooster with a red comb. In France its name became a mocking nickname for fans who only watch football during big tournaments."
+        "text": "Bluff! 🤥 What was the name of the rooster who was the mascot of the 1998 football World Cup?",
+        "explanation": "The mascot was called Footix, a blue rooster with a red comb. In France, people also call fans who only follow football during big tournaments \"footix\"."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quel groupe chante « Wannabe » (1996) ?",
+      "text": "Quel groupe a chanté le tube « Wannabe », sorti en 1996 ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -219,29 +219,29 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Les Spice Girls : Scary, Sporty, Baby, Ginger et Posh. « Wannabe » a été n°1 dans plus de 30 pays.",
+      "explanation": "« Wannabe » est la première chanson des Spice Girls, un groupe britannique de cinq chanteuses. Elle a été numéro 1 dans plus de 30 pays.",
       "en": {
-        "text": "Which group sang \"Wannabe\" (1996)?",
-        "explanation": "The Spice Girls: Scary, Sporty, Baby, Ginger and Posh. \"Wannabe\" was number 1 in more than 30 countries."
+        "text": "Which group sang the hit \"Wannabe\", released in 1996?",
+        "explanation": "\"Wannabe\" is the first single by the Spice Girls, a British group of five singers. It was number 1 in more than 30 countries."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Au buzzer 🔔 Quelle console de Sony sort au Japon fin 1994, puis en Europe en 1995 ?",
+      "text": "Au buzzer 🔔 Quelle console de jeux Sony a-t-elle lancée au Japon en 1994, puis en Europe en 1995 ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["PlayStation", "Playstation", "PS1", "PlayStation 1", "PS One"],
       "typoTolerance": true,
       "buzzer": true,
-      "explanation": "La PlayStation. Le projet est né d'un partenariat raté entre Sony et Nintendo pour un lecteur de CD sur Super Nintendo.",
+      "explanation": "Cette console est la première PlayStation. Le projet est né d'un partenariat raté entre Sony et Nintendo pour un lecteur de CD sur Super Nintendo.",
       "en": {
-        "text": "Buzzer 🔔 Which Sony console came out in Japan in late 1994, then in Europe in 1995?",
-        "explanation": "The PlayStation. The project was born from a failed partnership between Sony and Nintendo for a CD drive on the Super Nintendo."
+        "text": "Buzzer 🔔 Which games console did Sony launch in Japan in 1994, then in Europe in 1995?",
+        "explanation": "This console is the first PlayStation. The project was born from a failed partnership between Sony and Nintendo for a CD drive on the Super Nintendo."
       }
     },
     {
       "type": "ORDER",
-      "text": "Remettez ces événements des années 90 dans l'ordre.",
+      "text": "Remettez ces quatre événements des années 90 dans l'ordre, du plus ancien au plus récent.",
       "timeLimitSec": 40,
       "basePoints": 1000,
       "items": [
@@ -250,16 +250,16 @@
         "Sortie du Tamagotchi au Japon",
         "Victoire des Bleus au Mondial"
       ],
-      "explanation": "Avril 1992 (aujourd'hui Disneyland Paris), mai 1994, novembre 1996, juillet 1998.",
+      "explanation": "Euro Disney (aujourd'hui Disneyland Paris) a ouvert en avril 1992, le tunnel sous la Manche en mai 1994, le Tamagotchi est sorti au Japon en novembre 1996 et la France a gagné le Mondial en juillet 1998.",
       "en": {
-        "text": "Put these 90s events in order.",
+        "text": "Put these four events of the 90s in order, from the oldest to the most recent.",
         "items": [
           "Euro Disney opens",
           "Channel Tunnel opens",
           "Tamagotchi released in Japan",
           "France wins the World Cup"
         ],
-        "explanation": "April 1992 (now Disneyland Paris), May 1994, November 1996, July 1998."
+        "explanation": "Euro Disney (now Disneyland Paris) opened in April 1992, the Channel Tunnel in May 1994, the Tamagotchi came out in Japan in November 1996 and France won the World Cup in July 1998."
       }
     },
     {
@@ -285,28 +285,28 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Le Roi lion, avec « Hakuna Matata » et « L'Histoire de la vie ». En VF, c'est Jean Reno qui double Mufasa.",
+      "explanation": "Ce film est Le Roi lion, connu pour les chansons « Hakuna Matata » et « L'Histoire de la vie ». Dans la version française, l'acteur Jean Reno est la voix de Mufasa, le père de Simba.",
       "en": {
         "text": "Which 1994 Disney film tells the story of the lion cub Simba?",
         "choices": ["The Jungle Book", "Tarzan", "Bambi", "The Lion King"],
-        "explanation": "The Lion King, with \"Hakuna Matata\" and \"Circle of Life\". In the French dub, Jean Reno voices Mufasa."
+        "explanation": "This film is The Lion King, known for the songs \"Hakuna Matata\" and \"Circle of Life\". In the French version, the actor Jean Reno is the voice of Mufasa, Simba's father."
       }
     },
     {
       "type": "WHO_OF_US",
-      "text": "Qui de nous ? 🥏 Qui a encore une collection de Pogs cachée quelque part ?",
+      "text": "Votez pour un joueur 🥏 Qui de nous a encore une collection de Pogs cachée quelque part ?",
       "timeLimitSec": 20,
       "basePoints": 0,
       "majorityBonus": true,
-      "explanation": "Les Pogs, ces petits disques en carton qu'on retournait avec un « kini », ont envahi les cours de récré vers 1995… avant d'être interdits dans beaucoup d'écoles.",
+      "explanation": "Les Pogs sont des petits disques en carton qu'il fallait retourner avec un disque plus lourd, le « kini ». Vers 1995, ils étaient dans toutes les cours de récréation, et beaucoup d'écoles les ont interdits.",
       "en": {
-        "text": "Who of us? 🥏 Who still has a collection of Pogs hidden somewhere?",
-        "explanation": "Pogs, those little cardboard discs you flipped with a slammer, took over playgrounds around 1995… before being banned in many schools."
+        "text": "Vote for a player 🥏 Which one of us still has a collection of Pogs hidden somewhere?",
+        "explanation": "Pogs are small cardboard discs that you had to flip over with a heavier disc, the \"slammer\". Around 1995 they were in every playground, and many schools banned them."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Vrai ou faux : les pièces et les billets en euros sont arrivés dans nos poches en 1999.",
+      "text": "Vrai ou faux : on a commencé à payer avec des pièces et des billets en euros en 1999.",
       "timeLimitSec": 15,
       "basePoints": 1000,
       "choices": [
@@ -319,16 +319,16 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Faux : l'euro existe depuis 1999 pour les banques et les marchés, mais les pièces et les billets n'arrivent que le 1er janvier 2002.",
+      "explanation": "C'est faux. Les pièces et les billets en euros sont arrivés le 1er janvier 2002. En 1999, l'euro existait déjà, mais seulement pour les banques et les marchés financiers.",
       "en": {
-        "text": "True or false: euro coins and notes arrived in our pockets in 1999.",
+        "text": "True or false: people started paying with euro coins and notes in 1999.",
         "choices": ["True", "False"],
-        "explanation": "False: the euro has existed since 1999 for banks and markets, but coins and notes only arrived on 1 January 2002."
+        "explanation": "It is false. Euro coins and notes arrived on 1 January 2002. In 1999 the euro already existed, but only for banks and financial markets."
       }
     },
     {
       "type": "SLIDER",
-      "text": "Pokémon Rouge et Bleu 🎒 Combien de Pokémon compte la toute première génération ?",
+      "text": "Combien de Pokémon existe-t-il dans la toute première génération, celle des jeux Rouge et Bleu ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "slider": {
@@ -339,15 +339,15 @@
         "margin": 0,
         "unit": "Pokémon"
       },
-      "explanation": "151, de Bulbizarre à Mew, que l'on ne pouvait pas attraper normalement dans le jeu.",
+      "explanation": "La première génération compte 151 Pokémon, de Bulbizarre à Mew. Mew était un Pokémon secret : on ne pouvait pas l'attraper normalement dans le jeu.",
       "en": {
-        "text": "Pokémon Red and Blue 🎒 How many Pokémon are there in the very first generation?",
-        "explanation": "151, from Bulbasaur to Mew, which couldn't normally be caught in the game."
+        "text": "How many Pokémon are there in the very first generation, the one from the Red and Blue games?",
+        "explanation": "The first generation has 151 Pokémon, from Bulbasaur to Mew. Mew was a secret Pokémon: it could not be caught normally in the game."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quelle chanteuse québécoise interprète « My Heart Will Go On », la chanson de Titanic ?",
+      "text": "Quelle chanteuse québécoise a chanté « My Heart Will Go On », la chanson du film « Titanic » ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -368,28 +368,28 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Céline Dion. La chanson a reçu l'Oscar de la meilleure chanson originale en 1998.",
+      "explanation": "« My Heart Will Go On » est chantée par Céline Dion. Elle a reçu l'Oscar de la meilleure chanson originale en 1998.",
       "en": {
-        "text": "Which Quebec singer performs \"My Heart Will Go On\", the Titanic song?",
-        "explanation": "Céline Dion. The song won the Oscar for Best Original Song in 1998."
+        "text": "Which singer from Quebec sang \"My Heart Will Go On\", the song from the film \"Titanic\"?",
+        "explanation": "\"My Heart Will Go On\" is sung by Céline Dion. It won the Oscar for Best Original Song in 1998."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quel boys band français chante « Partir un jour » (1996) ?",
+      "text": "Quel boys band français a chanté « Partir un jour » en 1996 ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["2Be3", "2 Be 3", "Two Be Three"],
       "typoTolerance": true,
-      "explanation": "2Be3 (Filip, Adel et Frank), le boys band français le plus populaire des années 90. Leurs fans les attendaient par milliers à chaque concert.",
+      "explanation": "« Partir un jour » est une chanson des 2Be3, un groupe formé par Filip, Adel et Frank. C'était l'un des boys bands français les plus populaires des années 90.",
       "en": {
-        "text": "Which French boy band sang \"Partir un jour\" (1996)?",
-        "explanation": "2Be3 (Filip, Adel and Frank), the most popular French boy band of the 90s. Thousands of fans waited for them at every concert."
+        "text": "Which French boy band sang \"Partir un jour\" in 1996?",
+        "explanation": "\"Partir un jour\" is a song by 2Be3, a group formed by Filip, Adel and Frank. They were one of the most popular French boy bands of the 90s."
       }
     },
     {
       "type": "DRAW",
-      "text": "Dessine-moi ✏️ Un objet des années 90 (à faire deviner !)",
+      "text": "Un joueur dessine en secret un objet des années 90. Les autres, écrivez ce que vous devinez !",
       "timeLimitSec": 90,
       "basePoints": 1000,
       "words": [
@@ -405,12 +405,12 @@
         "bob"
       ],
       "en": {
-        "text": "Draw it ✏️ A 90s object (make them guess!)"
+        "text": "One player secretly draws an object from the 90s. Everyone else, type what you think it is!"
       }
     },
     {
       "type": "MCQ",
-      "text": "Sur quelle marque de téléphones portables jouait-on au fameux jeu du serpent, Snake ?",
+      "text": "Sur les téléphones de quelle marque le jeu du serpent, « Snake », est-il devenu célèbre ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -431,36 +431,36 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Nokia, à partir de 1997. Le Nokia 3310 (2000) l'a rendu encore plus célèbre, avec sa batterie qui tenait une semaine.",
+      "explanation": "Le jeu Snake est devenu célèbre sur les téléphones Nokia, à partir de 1997. On y jouait encore sur le Nokia 3310, sorti en 2000 et connu pour sa batterie très longue durée.",
       "en": {
-        "text": "On which brand of mobile phone did we play the famous snake game, Snake?",
-        "explanation": "Nokia, from 1997. The Nokia 3310 (2000) made it even more famous, with a battery that lasted a week."
+        "text": "On which brand's mobile phones did the snake game, \"Snake\", become famous?",
+        "explanation": "The game Snake became famous on Nokia phones, from 1997. People still played it on the Nokia 3310, released in 2000 and known for its very long battery life."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 Le Prince de Bel-Air : comment s'appelle le majordome britannique de la famille Banks ?",
+      "text": "Mytho ! 🤥 Comment s'appelle le majordome de la famille Banks dans la série « Le Prince de Bel-Air » ?",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "Geoffrey",
       "voteTimeSec": 20,
-      "explanation": "Geoffrey, le majordome pince-sans-rire qui ne supporte pas Will. La série a lancé la carrière d'acteur de Will Smith en 1990.",
+      "explanation": "Le majordome s'appelle Geoffrey. Il est britannique et se moque souvent de Will avec un grand sérieux. Cette série a lancé la carrière d'acteur de Will Smith en 1990.",
       "en": {
-        "text": "Bluff! 🤥 The Fresh Prince of Bel-Air: what is the name of the Banks family's British butler?",
-        "explanation": "Geoffrey, the deadpan butler who can't stand Will. The series launched Will Smith's acting career in 1990."
+        "text": "Bluff! 🤥 What is the name of the Banks family's butler in the series \"The Fresh Prince of Bel-Air\"?",
+        "explanation": "The butler is called Geoffrey. He is British and often mocks Will with a straight face. This series launched Will Smith's acting career in 1990."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Finale 🏆 Quel joueur marque deux buts de la tête en finale de la Coupe du monde 1998 ?",
+      "text": "Finale 🏆 Quel joueur français a marqué deux buts de la tête en finale de la Coupe du monde 1998 ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "acceptedAnswers": ["Zinédine Zidane", "Zidane", "Zizou"],
       "typoTolerance": true,
-      "explanation": "Zinédine Zidane, sur deux corners. Le soir même, son visage était projeté sur l'Arc de triomphe : « Zidane président ! ».",
+      "explanation": "Zinédine Zidane a marqué ces deux buts de la tête, sur deux corners. Le soir même, son visage a été projeté sur l'Arc de triomphe à Paris.",
       "en": {
-        "text": "Final 🏆 Which player scored two headers in the 1998 World Cup final?",
-        "explanation": "Zinédine Zidane, from two corners. That same evening his face was projected on the Arc de Triomphe: « Zidane président ! »."
+        "text": "Final 🏆 Which French player scored two headers in the final of the 1998 World Cup?",
+        "explanation": "Zinédine Zidane scored these two headers, both from corners. That same evening, his face was projected onto the Arc de Triomphe in Paris."
       }
     }
   ]

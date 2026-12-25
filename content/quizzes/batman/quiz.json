@@ -6,7 +6,7 @@
   "questions": [
     {
       "type": "MCQ",
-      "text": "Rébus 🎬 : 🎭 + 👻 = quel film de l'univers de la série ?",
+      "text": "Quel film de l'univers de la série se cache derrière ce rébus : 🎭 + 👻 ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -28,18 +28,20 @@
         }
       ],
       "en": {
-        "text": "Rebus 🎬: 🎭 + 👻 = which film from the series' universe?",
+        "text": "Which film from the series' universe is hidden in this picture puzzle: 🎭 + 👻?",
         "choices": [
           "Batman & Mr. Freeze: SubZero",
           "Batman: Mystery of the Batwoman",
           "Batman Beyond: Return of the Joker",
           "Batman: Mask of the Phantasm"
-        ]
-      }
+        ],
+        "explanation": "The mask and the ghost give \"Batman: Mask of the Phantasm\". It is a film based on the series."
+      },
+      "explanation": "Le masque et le fantôme donnent « Batman contre le fantôme masqué » (Mask of the Phantasm). C'est un film tiré de la série."
     },
     {
       "type": "MCQ",
-      "text": "Le générique de la série reprend le thème du film Batman de 1989. Qui l'a composé ?",
+      "text": "Quel compositeur a écrit le thème du film Batman de 1989, repris dans le générique de la série ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -61,23 +63,27 @@
         }
       ],
       "en": {
-        "text": "The series' opening uses the theme from the 1989 Batman film. Who composed it?"
-      }
+        "text": "Which composer wrote the theme of the 1989 Batman film, which is reused in the series' opening?",
+        "explanation": "This theme was composed by Danny Elfman for Tim Burton's film. Shirley Walker composed the music for the episodes of the series."
+      },
+      "explanation": "Ce thème a été composé par Danny Elfman pour le film de Tim Burton. Shirley Walker, elle, a composé la musique des épisodes de la série."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quel comédien, aussi voix française de Buzz l'Éclair, double Batman en VF dans la série ?",
+      "text": "Quel comédien est la voix française de Batman dans la série, et aussi celle de Buzz l'Éclair ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Richard Darbois", "Darbois"],
       "typoTolerance": true,
       "en": {
-        "text": "Which actor, also the French voice of Buzz Lightyear, voices Batman in the French dub of the series?"
-      }
+        "text": "Which actor is the French voice of Batman in the series, and also of Buzz Lightyear?",
+        "explanation": "Batman's French voice is Richard Darbois. He also dubs Buzz Lightyear in \"Toy Story\". In the original version, Batman is voiced by Kevin Conroy."
+      },
+      "explanation": "La voix française de Batman est Richard Darbois. Il double aussi Buzz l'Éclair dans « Toy Story ». Dans la version originale, Batman est joué par Kevin Conroy."
     },
     {
       "type": "SLIDER",
-      "text": "Combien d'épisodes compte Batman, la série animée (1992–1995), sans les « New Batman Adventures » ?",
+      "text": "Combien d'épisodes compte la série animée Batman de 1992, sans compter sa suite de 1997 ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "slider": {
@@ -89,13 +95,15 @@
         "unit": "épisodes"
       },
       "en": {
-        "text": "How many episodes does Batman: The Animated Series (1992–1995) have, without \"The New Batman Adventures\"?",
-        "unit": "episodes"
-      }
+        "text": "How many episodes does the 1992 Batman animated series have, not counting its 1997 sequel?",
+        "unit": "episodes",
+        "explanation": "The series has 85 episodes, shown from 1992 to 1995. Its sequel, \"The New Batman Adventures\", started in 1997 and is not counted here."
+      },
+      "explanation": "La série compte 85 épisodes, diffusés de 1992 à 1995. Sa suite, « The New Batman Adventures », a commencé en 1997 et n'est pas comptée ici."
     },
     {
       "type": "DRAW",
-      "text": "Dessine-moi ✏️ Un joueur dessine en secret un objet de Gotham, les autres devinent en l'écrivant !",
+      "text": "Un joueur dessine en secret un objet de l'univers de Batman. Les autres, écrivez ce que vous devinez !",
       "timeLimitSec": 90,
       "basePoints": 1000,
       "words": [
@@ -111,12 +119,12 @@
         "Masque de Batman"
       ],
       "en": {
-        "text": "Draw it ✏️ One player secretly draws an object from Gotham, the others guess by typing!"
+        "text": "One player secretly draws an object from Batman's world. Everyone else, type what you think it is!"
       }
     },
     {
       "type": "MCQ",
-      "text": "Dans quel épisode Harley Quinn apparaît-elle pour la toute première fois (septembre 1992) ?",
+      "text": "Dans quel épisode le personnage de Harley Quinn apparaît-il pour la toute première fois, en 1992 ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -138,36 +146,42 @@
         }
       ],
       "en": {
-        "text": "In which episode does Harley Quinn first appear (September 1992)?",
-        "choices": ["Harley and Ivy", "Joker's Favor", "Mad Love", "Harlequinade"]
-      }
+        "text": "In which episode does the character Harley Quinn appear for the very first time, in 1992?",
+        "choices": ["Harley and Ivy", "Joker's Favor", "Mad Love", "Harlequinade"],
+        "explanation": "Harley Quinn first appears in \"Joker's Favor\", shown on 11 September 1992. The other three episodes came later."
+      },
+      "explanation": "Harley Quinn apparaît pour la première fois dans « Joker's Favor » (« Chantage à crédit »), diffusé le 11 septembre 1992. Les trois autres épisodes sont plus récents."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Avant de tomber sous le charme du Joker, Harley Quinn était psychiatre à Arkham. Quel est son vrai nom ?",
+      "text": "Avant de rencontrer le Joker, Harley Quinn était psychiatre. Quel est son vrai nom ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Harleen Quinzel", "Quinzel", "Harleen Frances Quinzel"],
       "typoTolerance": true,
       "en": {
-        "text": "Before falling for the Joker, Harley Quinn was a psychiatrist at Arkham. What is her real name?"
-      }
+        "text": "Before meeting the Joker, Harley Quinn was a psychiatrist. What is her real name?",
+        "explanation": "Harley Quinn's real name is Harleen Quinzel. She was a psychiatrist at Arkham Asylum, where she fell in love with the Joker, who was her patient."
+      },
+      "explanation": "Le vrai nom de Harley Quinn est Harleen Quinzel. Elle était psychiatre à l'asile d'Arkham, où elle est tombée amoureuse du Joker, qui était son patient."
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 Comment s'appellent les deux hyènes de Harley Quinn ?",
+      "text": "Mytho ! 🤥 Comment s'appellent les deux hyènes de compagnie de Harley Quinn ?",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "Bud et Lou",
       "voteTimeSec": 20,
       "en": {
-        "text": "Bluff! 🤥 What are the names of Harley Quinn's two hyenas?",
-        "truth": "Bud and Lou"
-      }
+        "text": "Bluff! 🤥 What are the names of Harley Quinn's two pet hyenas?",
+        "truth": "Bud and Lou",
+        "explanation": "The two hyenas are called Bud and Lou. Their names pay tribute to Bud Abbott and Lou Costello, a famous American comedy duo."
+      },
+      "explanation": "Les deux hyènes s'appellent Bud et Lou. Leurs noms rendent hommage à Bud Abbott et Lou Costello, un célèbre duo comique américain."
     },
     {
       "type": "PIN",
-      "text": "Point sur l'image 📍 Trouve le méchant dont l'épisode « Amour on Ice » a valu un Emmy à son scénariste.",
+      "text": "Touchez sur l'image le méchant de l'épisode « Amour on Ice », qui a gagné un Emmy Award.",
       "imageUrl": "images/mosaique.jpg",
       "timeLimitSec": 25,
       "basePoints": 1000,
@@ -177,12 +191,14 @@
         "radius": 0.085
       },
       "en": {
-        "text": "Pin it 📍 Find the villain whose episode \"Heart of Ice\" won its writer an Emmy."
-      }
+        "text": "On the picture, tap the villain of the episode \"Heart of Ice\", which won an Emmy Award.",
+        "explanation": "You had to tap Mr. Freeze. The episode \"Heart of Ice\" tells why he became a villain. It won the Emmy Award for best writing."
+      },
+      "explanation": "Il fallait toucher Mr. Freeze. L'épisode « Amour on Ice » (« Heart of Ice ») raconte pourquoi il est devenu un méchant. Il a reçu l'Emmy Award du meilleur scénario."
     },
     {
       "type": "MCQ",
-      "text": "Le style « Dark Deco » de la série : sur quoi les décors étaient-ils peints ?",
+      "text": "Sur quel support les décors de la série étaient-ils peints, pour obtenir une ambiance très sombre ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -204,9 +220,11 @@
         }
       ],
       "en": {
-        "text": "The series' \"Dark Deco\" style: what were the backgrounds painted on?",
-        "choices": ["White paper", "Blue celluloid", "Black paper", "Brown kraft paper"]
-      }
+        "text": "What were the backgrounds of the series painted on, to get a very dark atmosphere?",
+        "choices": ["White paper", "Blue celluloid", "Black paper", "Brown kraft paper"],
+        "explanation": "The backgrounds were painted on black paper, whereas white paper is normally used. The creators called this dark style \"Dark Deco\"."
+      },
+      "explanation": "Les décors étaient peints sur du papier noir, alors qu'on utilise d'habitude du papier blanc. Les créateurs ont appelé ce style sombre le « Dark Deco »."
     },
     {
       "type": "ORDER",
@@ -221,19 +239,21 @@
         "La Ligue des justiciers (Justice League)"
       ],
       "en": {
-        "text": "Put these series in order of their first US broadcast, oldest first.",
+        "text": "Put these series in order of their first broadcast in the US, from the oldest to the most recent.",
         "items": [
           "Batman: The Animated Series",
           "Superman: The Animated Series",
           "The New Batman Adventures",
           "Batman Beyond",
           "Justice League"
-        ]
-      }
+        ],
+        "explanation": "Batman: The Animated Series dates from 1992, Superman from 1996, The New Batman Adventures from 1997, Batman Beyond from 1999 and Justice League from 2001."
+      },
+      "explanation": "Batman, la série animée date de 1992, Superman de 1996, The New Batman Adventures de 1997, Batman, la relève de 1999 et La Ligue des justiciers de 2001."
     },
     {
       "type": "MCQ",
-      "text": "Qui a dit ? « Je suis la vengeance ! Je suis la nuit ! Je suis Batman ! » — Batman, mais drogué par quel méchant ?",
+      "text": "Batman, drogué, crie « Je suis la vengeance ! Je suis la nuit ! ». Quel méchant l'a drogué ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -255,35 +275,41 @@
         }
       ],
       "en": {
-        "text": "Who said it? \"I am vengeance! I am the night! I am Batman!\" — Batman, but drugged by which villain?",
-        "choices": ["The Mad Hatter", "Poison Ivy", "The Scarecrow", "The Joker"]
-      }
+        "text": "Batman, drugged, shouts \"I am vengeance! I am the night!\". Which villain drugged him?",
+        "choices": ["The Mad Hatter", "Poison Ivy", "The Scarecrow", "The Joker"],
+        "explanation": "The Scarecrow drugged Batman, in the episode \"Nothing to Fear\". His gas makes his victims live their worst fears. Batman shouts this line to resist it."
+      },
+      "explanation": "C'est l'Épouvantail qui a drogué Batman, dans l'épisode « Nothing to Fear ». Son gaz fait vivre à ses victimes leurs pires peurs. Batman crie cette phrase pour lui résister."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quels sont le prénom et le nom du Pingouin ?",
+      "text": "Quel est le vrai nom du Pingouin, l'ennemi de Batman ? Écris son prénom et son nom.",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Oswald Cobblepot", "Cobblepot", "Oswald Chesterfield Cobblepot"],
       "typoTolerance": true,
       "en": {
-        "text": "What are the Penguin's first name and surname?"
-      }
+        "text": "What is the real name of the Penguin, Batman's enemy? Type his first name and surname.",
+        "explanation": "The Penguin's name is Oswald Cobblepot. His full name is Oswald Chesterfield Cobblepot."
+      },
+      "explanation": "Le Pingouin s'appelle Oswald Cobblepot. Son nom complet est Oswald Chesterfield Cobblepot."
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 Quel est le vrai nom du Ventriloque, le maître de la marionnette Scarface ?",
+      "text": "Mytho ! 🤥 Quel est le vrai nom du Ventriloque, le méchant qui obéit à sa marionnette Scarface ?",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "Arnold Wesker",
       "voteTimeSec": 20,
       "en": {
-        "text": "Bluff! 🤥 What is the real name of the Ventriloquist, the master of the puppet Scarface?"
-      }
+        "text": "Bluff! 🤥 What is the real name of the Ventriloquist, the villain who obeys his puppet Scarface?",
+        "explanation": "The Ventriloquist's name is Arnold Wesker. He is a shy man who believes his puppet Scarface is a real gang boss."
+      },
+      "explanation": "Le Ventriloque s'appelle Arnold Wesker. C'est un homme timide, qui croit que sa marionnette Scarface est un vrai chef de gang."
     },
     {
       "type": "MCQ",
-      "text": "Plusieurs réponses ✅ Lesquels de ces personnages ont été créés pour la série (et non dans les comics) ?",
+      "text": "Lesquels de ces personnages ont été inventés pour la série, et non dans les comics ? Coche toutes les réponses.",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
@@ -305,13 +331,15 @@
         }
       ],
       "en": {
-        "text": "Several answers ✅ Which of these characters were created for the series (not in the comics)?",
-        "choices": ["Renee Montoya", "Lock-Up", "Killer Croc", "Harley Quinn"]
-      }
+        "text": "Which of these characters were invented for the series, not in the comics? Tick all the right answers.",
+        "choices": ["Renee Montoya", "Lock-Up", "Killer Croc", "Harley Quinn"],
+        "explanation": "You had to tick Renee Montoya, Lock-Up and Harley Quinn, all three invented for the series. Killer Croc had already been in the comics since 1983."
+      },
+      "explanation": "Il fallait cocher Renee Montoya, Lock-Up et Harley Quinn, tous les trois inventés pour la série. Killer Croc existait déjà dans les comics depuis 1983."
     },
     {
       "type": "SLIDER",
-      "text": "En quelle année « Batman contre le fantôme masqué » est-il sorti au cinéma aux États-Unis ?",
+      "text": "En quelle année le film « Batman contre le fantôme masqué » est-il sorti aux États-Unis ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "slider": {
@@ -322,19 +350,23 @@
         "margin": 1
       },
       "en": {
-        "text": "In which year was \"Mask of the Phantasm\" released in US cinemas?"
-      }
+        "text": "In which year was the film \"Batman: Mask of the Phantasm\" released in the United States?",
+        "explanation": "The film was released in the United States in 1993, on Christmas Day."
+      },
+      "explanation": "Le film est sorti aux États-Unis en 1993, le jour de Noël."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Dans « Batman contre le fantôme masqué », qui est l'ancienne fiancée de Bruce Wayne (prénom et nom) ?",
+      "text": "Dans « Batman contre le fantôme masqué », comment s'appelle l'ancienne fiancée de Bruce Wayne ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "acceptedAnswers": ["Andrea Beaumont", "Beaumont", "Andrea"],
       "typoTolerance": true,
       "en": {
-        "text": "In \"Mask of the Phantasm\", who is Bruce Wayne's former fiancée (first name and surname)?"
-      }
+        "text": "In \"Batman: Mask of the Phantasm\", what is the name of Bruce Wayne's former fiancée?",
+        "explanation": "His former fiancée is Andrea Beaumont. At the end of the film, we discover that she is the one behind the Phantasm's mask."
+      },
+      "explanation": "Son ancienne fiancée s'appelle Andrea Beaumont. À la fin du film, on découvre que c'est elle qui se cache derrière le masque du Fantôme."
     },
     {
       "type": "ORDER",
@@ -348,18 +380,20 @@
         "La Mystérieuse Batwoman"
       ],
       "en": {
-        "text": "Put these films in release order, oldest first.",
+        "text": "Put these films in the order they were released, from the oldest to the most recent.",
         "items": [
           "Batman: Mask of the Phantasm",
           "Batman & Mr. Freeze: SubZero",
           "Batman Beyond: Return of the Joker",
           "Batman: Mystery of the Batwoman"
-        ]
-      }
+        ],
+        "explanation": "Mask of the Phantasm dates from 1993, SubZero from 1998, Return of the Joker from 2000 and Mystery of the Batwoman from 2003."
+      },
+      "explanation": "Batman contre le fantôme masqué date de 1993, SubZero de 1998, Le Retour du Joker de 2000 et La Mystérieuse Batwoman de 2003."
     },
     {
       "type": "PIN",
-      "text": "Point sur l'image 📍 Trouve la policière créée pour la série par Bruce Timm, Paul Dini et Mitch Brian.",
+      "text": "Touchez sur l'image la policière de Gotham qui a été inventée spécialement pour la série.",
       "imageUrl": "images/mosaique.jpg",
       "timeLimitSec": 25,
       "basePoints": 1000,
@@ -369,12 +403,14 @@
         "radius": 0.085
       },
       "en": {
-        "text": "Pin it 📍 Find the police officer created for the series by Bruce Timm, Paul Dini and Mitch Brian."
-      }
+        "text": "On the picture, tap the Gotham police officer who was invented specially for the series.",
+        "explanation": "You had to tap Renee Montoya. This police officer was created for the series by Bruce Timm, Paul Dini and Mitch Brian, and then appeared in the comics."
+      },
+      "explanation": "Il fallait toucher Renee Montoya. Cette policière a été créée pour la série par Bruce Timm, Paul Dini et Mitch Brian, puis elle est apparue dans les comics."
     },
     {
       "type": "DRAW",
-      "text": "Dessine-moi ✏️ Cette fois, un lieu ou une créature de Gotham. À tes crayons !",
+      "text": "Un joueur dessine en secret un lieu ou une créature de Gotham. Les autres, écrivez ce que vous devinez !",
       "timeLimitSec": 90,
       "basePoints": 1000,
       "words": [
@@ -390,12 +426,12 @@
         "Gratte-ciel"
       ],
       "en": {
-        "text": "Draw it ✏️ This time, a place or a creature from Gotham. Get your pencils!"
+        "text": "One player secretly draws a place or a creature from Gotham. Everyone else, type what you think it is!"
       }
     },
     {
       "type": "MCQ",
-      "text": "Qui prête sa voix (VO) à Mr. Freeze dans la série ?",
+      "text": "Quel acteur est la voix de Mr. Freeze dans la version originale (en anglais) de la série ?",
       "timeLimitSec": 20,
       "basePoints": 2000,
       "choices": [
@@ -417,34 +453,40 @@
         }
       ],
       "en": {
-        "text": "Who voices Mr. Freeze (original English version) in the series?"
-      }
+        "text": "Which actor is the voice of Mr. Freeze in the original English version of the series?",
+        "explanation": "Mr. Freeze is voiced by Michael Ansara. Ron Perlman plays Clayface, Roddy McDowall the Mad Hatter and John Glover the Riddler."
+      },
+      "explanation": "La voix de Mr. Freeze est celle de Michael Ansara. Ron Perlman joue Clayface, Roddy McDowall le Chapelier fou et John Glover l'Homme-Mystère."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Dans la VF de la série, quel est le nom français de Clayface, l'homme d'argile ?",
+      "text": "Clayface est un méchant fait d'argile. Comment s'appelle-t-il dans la version française de la série ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Gueule d'argile"],
       "typoTolerance": true,
       "en": {
-        "text": "In the French dub of the series, what is Clayface's French name?"
-      }
+        "text": "Clayface is a villain made of clay. What is he called in the French version of the series?",
+        "explanation": "In French, Clayface is called \"Gueule d'argile\". It is a direct translation: \"gueule\" is slang for face and \"argile\" means clay."
+      },
+      "explanation": "En français, Clayface s'appelle « Gueule d'argile ». C'est une traduction directe : en anglais, « clay » veut dire argile et « face » veut dire visage."
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 Quel est le vrai nom de Lock-Up (Double Tour), le gardien d'Arkham devenu justicier ?",
+      "text": "Mytho ! 🤥 Quel est le vrai nom de Lock-Up (Double Tour), l'ancien gardien de l'asile d'Arkham ?",
       "timeLimitSec": 45,
       "basePoints": 2000,
       "truth": "Lyle Bolton",
       "voteTimeSec": 20,
       "en": {
-        "text": "Bluff! 🤥 What is the real name of Lock-Up, the Arkham guard turned vigilante?"
-      }
+        "text": "Bluff! 🤥 What is the real name of Lock-Up, the former guard at Arkham Asylum?",
+        "explanation": "Lock-Up's name is Lyle Bolton. Fired from Arkham for being too cruel to the patients, he decides to lock up the people he finds guilty himself."
+      },
+      "explanation": "Lock-Up s'appelle Lyle Bolton. Renvoyé d'Arkham parce qu'il était trop cruel avec les patients, il décide d'enfermer lui-même ceux qu'il juge coupables."
     },
     {
       "type": "SLIDER",
-      "text": "Combien de minutes dure « Batman contre le fantôme masqué » ?",
+      "text": "Combien de minutes dure le film « Batman contre le fantôme masqué » ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "slider": {
@@ -456,12 +498,14 @@
         "unit": "min"
       },
       "en": {
-        "text": "How many minutes does \"Mask of the Phantasm\" last?"
-      }
+        "text": "How many minutes long is the film \"Batman: Mask of the Phantasm\"?",
+        "explanation": "The film is 76 minutes long, which is 1 hour and 16 minutes."
+      },
+      "explanation": "Le film dure 76 minutes, soit 1 heure et 16 minutes."
     },
     {
       "type": "ORDER",
-      "text": "Finale 🏆 Remets la chronologie de la Bat-famille dans l'ordre, du plus ancien au plus récent.",
+      "text": "Finale 🏆 Remets ces événements de la vie de Batman et de ses alliés dans l'ordre, du premier au dernier.",
       "timeLimitSec": 45,
       "basePoints": 2000,
       "items": [
@@ -473,7 +517,7 @@
         "Terry McGinnis devient Batman"
       ],
       "en": {
-        "text": "Final 🏆 Put the Bat-family timeline in order, oldest first.",
+        "text": "Final 🏆 Put these events in the lives of Batman and his allies in order, from first to last.",
         "items": [
           "Bruce Wayne's parents are murdered",
           "Dick Grayson becomes Robin",
@@ -481,8 +525,10 @@
           "Tim Drake becomes Robin",
           "The Joker kidnaps Tim Drake",
           "Terry McGinnis becomes Batman"
-        ]
-      }
+        ],
+        "explanation": "After his parents' death, Bruce Wayne becomes Batman. Dick Grayson is the first Robin, then he quits. Tim Drake replaces him, and the Joker kidnaps him. Much later, Terry McGinnis becomes the new Batman."
+      },
+      "explanation": "Après la mort de ses parents, Bruce Wayne devient Batman. Dick Grayson est le premier Robin, puis il arrête. Tim Drake le remplace, et le Joker l'enlève. Bien plus tard, Terry McGinnis devient le nouveau Batman."
     }
   ]
 }

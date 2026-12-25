@@ -6,7 +6,7 @@
   "questions": [
     {
       "type": "POLL",
-      "text": "Sondage 📼 Tes années 80, c'était plutôt…",
+      "text": "Sondage 📼 Quel objet représente le mieux tes années 80 ?",
       "timeLimitSec": 15,
       "basePoints": 0,
       "choices": [
@@ -25,7 +25,7 @@
       ],
       "explanation": "Le Walkman de Sony, sorti en 1979, a été vendu à plus de 200 millions d'exemplaires toutes versions confondues.",
       "en": {
-        "text": "Poll 📼 Your 80s were more…",
+        "text": "Poll 📼 Which object best represents your 80s?",
         "choices": [
           "Walkman and cassettes",
           "Minitel and 3615",
@@ -58,7 +58,7 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Les Chevaliers du Zodiaque (Saint Seiya), diffusés en France à partir de 1988. Pégase, Dragon, Cygne, Andromède et Phénix !",
+      "explanation": "Il s'agit des Chevaliers du Zodiaque (Saint Seiya), diffusés en France à partir de 1988. Les cinq héros sont les chevaliers de Pégase, du Dragon, du Cygne, d'Andromède et du Phénix.",
       "en": {
         "text": "Which 80s Japanese cartoon features armoured knights protecting the goddess Athena?",
         "choices": [
@@ -67,12 +67,12 @@
           "Saint Seiya (Knights of the Zodiac)",
           "Captain Harlock"
         ],
-        "explanation": "Saint Seiya, shown in France from 1988 as « Les Chevaliers du Zodiaque ». Pegasus, Dragon, Cygnus, Andromeda and Phoenix!"
+        "explanation": "It is Saint Seiya (Knights of the Zodiac), shown in France from 1988. The five heroes are the knights of Pegasus, Dragon, Cygnus, Andromeda and Phoenix."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quel casse-tête hongrois à six faces colorées a fait fureur au début des années 80 ?",
+      "text": "Comment s'appelle le casse-tête hongrois en forme de cube, à six faces colorées, à la mode au début des années 80 ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": [
@@ -83,10 +83,10 @@
         "Le Rubik's Cube"
       ],
       "typoTolerance": true,
-      "explanation": "Le Rubik's Cube, inventé en 1974 par le Hongrois Ernő Rubik. Il a plus de 43 milliards de milliards de combinaisons possibles.",
+      "explanation": "C'est le Rubik's Cube, inventé en 1974 par le Hongrois Ernő Rubik. Il a plus de 43 milliards de milliards de combinaisons possibles.",
       "en": {
-        "text": "Which Hungarian six-coloured puzzle was all the rage in the early 80s?",
-        "explanation": "The Rubik's Cube, invented in 1974 by Hungarian Ernő Rubik. It has over 43 quintillion possible combinations."
+        "text": "What is the name of the Hungarian cube puzzle with six coloured faces that was all the rage in the early 80s?",
+        "explanation": "It is the Rubik's Cube, invented in 1974 by the Hungarian Ernő Rubik. It has over 43 quintillion possible combinations."
       }
     },
     {
@@ -101,15 +101,15 @@
         "correct": 1989,
         "margin": 0
       },
-      "explanation": "Le 9 novembre 1989. Mstislav Rostropovitch est venu jouer du violoncelle au pied du mur deux jours plus tard.",
+      "explanation": "Le mur de Berlin est tombé le 9 novembre 1989. Deux jours plus tard, le musicien Mstislav Rostropovitch est venu jouer du violoncelle au pied du mur.",
       "en": {
         "text": "In which year did the Berlin Wall fall?",
-        "explanation": "On 9 November 1989. Mstislav Rostropovich came to play the cello at the foot of the wall two days later."
+        "explanation": "The Berlin Wall fell on 9 November 1989. Two days later, the musician Mstislav Rostropovich came to play the cello at the foot of the wall."
       }
     },
     {
       "type": "MATCH",
-      "text": "Associer 🎤 Reliez chaque artiste à son tube des années 80.",
+      "text": "Reliez chaque artiste à la chanson qu'il a rendue célèbre dans les années 80.",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "pairs": [
@@ -154,15 +154,15 @@
           }
         }
       ],
-      "explanation": "1986, 1986, 1982, 1984 et 1982. Voyage, voyage s'est classé dans les hit-parades de toute l'Europe.",
+      "explanation": "Desireless a chanté « Voyage, voyage » (1986), Images « Les Démons de minuit » (1986), Indochine « L'Aventurier » (1982), Étienne Daho « Week-end à Rome » (1984) et Jean-Jacques Goldman « Quand la musique est bonne » (1982).",
       "en": {
-        "text": "Match 🎤 Link each artist to their 80s hit.",
-        "explanation": "1986, 1986, 1982, 1984 and 1982. Voyage, voyage climbed the charts all over Europe."
+        "text": "Link each artist to the song they made famous in the 80s.",
+        "explanation": "Desireless sang \"Voyage, voyage\" (1986), Images \"Les Démons de minuit\" (1986), Indochine \"L'Aventurier\" (1982), Étienne Daho \"Week-end à Rome\" (1984) and Jean-Jacques Goldman \"Quand la musique est bonne\" (1982)."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Vrai ou faux : le Minitel a été lancé en France dans les années 80.",
+      "text": "Vrai ou faux : le Minitel, ancêtre français d'Internet, a été lancé dans les années 80.",
       "timeLimitSec": 15,
       "basePoints": 1000,
       "choices": [
@@ -175,29 +175,29 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Vrai : testé dès 1980, il se répand dans tout le pays à partir de 1983. Il n'a été arrêté qu'en 2012 !",
+      "explanation": "C'est vrai. Le Minitel a été testé dès 1980, puis distribué dans tout le pays à partir de 1983. Le service n'a été arrêté qu'en 2012.",
       "en": {
-        "text": "True or false: the Minitel was launched in France in the 80s.",
+        "text": "True or false: the Minitel, a French forerunner of the Internet, was launched in the 80s.",
         "choices": ["True", "False"],
-        "explanation": "True: trialled from 1980, it spread across the country from 1983. It was only switched off in 2012!"
+        "explanation": "It is true. The Minitel was tested from 1980, then rolled out across the country from 1983. The service was only switched off in 2012."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 Qui présentait le Top 50 à sa création sur Canal+, en 1984 ?",
+      "text": "Mytho ! 🤥 Qui présentait le Top 50, le classement des disques de Canal+, à sa création en 1984 ?",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "Marc Toesca",
       "voteTimeSec": 20,
-      "explanation": "Marc Toesca, avec son célèbre « Salut les petits clous ! ». Le Top 50 a été le premier classement officiel des ventes de disques en France.",
+      "explanation": "Le Top 50 était présenté par Marc Toesca, connu pour sa phrase « Salut les petits clous ! ». C'était le premier classement officiel des ventes de disques en France.",
       "en": {
-        "text": "Bluff! 🤥 Who hosted the Top 50 when it started on Canal+ in 1984?",
-        "explanation": "Marc Toesca, with his famous « Salut les petits clous ! ». The Top 50 was France's first official record sales chart."
+        "text": "Bluff! 🤥 Who hosted the Top 50, the French record chart show on Canal+, when it began in 1984?",
+        "explanation": "The Top 50 was hosted by Marc Toesca, known for his greeting \"Salut les petits clous!\". It was France's first official record sales chart."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quel jeu vidéo de 1980 met en scène un rond jaune qui avale des pac-gommes en fuyant des fantômes ?",
+      "text": "Dans quel jeu vidéo de 1980 un rond jaune mange-t-il des pac-gommes en fuyant des fantômes ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -218,29 +218,29 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Pac-Man, de Namco. Son créateur, Tōru Iwatani, se serait inspiré d'une pizza à laquelle il manquait une part.",
+      "explanation": "Ce jeu est Pac-Man, de la société japonaise Namco. Son créateur, Tōru Iwatani, se serait inspiré d'une pizza à laquelle il manquait une part.",
       "en": {
-        "text": "Which 1980 video game features a yellow circle eating dots while running from ghosts?",
-        "explanation": "Pac-Man, by Namco. Its creator, Tōru Iwatani, was supposedly inspired by a pizza with a slice missing."
+        "text": "In which 1980 video game does a yellow circle eat dots while running away from ghosts?",
+        "explanation": "This game is Pac-Man, by the Japanese company Namco. Its creator, Tōru Iwatani, was supposedly inspired by a pizza with a slice missing."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Au buzzer 🔔 Quel président de la République est élu en mai 1981 ?",
+      "text": "Au buzzer 🔔 Qui a été élu président de la République française en mai 1981 ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["François Mitterrand", "Mitterrand"],
       "typoTolerance": true,
       "buzzer": true,
-      "explanation": "François Mitterrand, premier président de gauche de la Ve République, réélu en 1988.",
+      "explanation": "François Mitterrand a été élu président le 10 mai 1981. C'était le premier président de gauche de la Ve République, et il a été réélu en 1988.",
       "en": {
-        "text": "Buzzer 🔔 Which French president was elected in May 1981?",
-        "explanation": "François Mitterrand, the first left-wing president of the Fifth Republic, re-elected in 1988."
+        "text": "Buzzer 🔔 Who was elected President of France in May 1981?",
+        "explanation": "François Mitterrand was elected president on 10 May 1981. He was the first left-wing president of the Fifth Republic, and he was re-elected in 1988."
       }
     },
     {
       "type": "ORDER",
-      "text": "Remettez ces événements des années 80 dans l'ordre.",
+      "text": "Remettez ces quatre événements des années 80 dans l'ordre, du plus ancien au plus récent.",
       "timeLimitSec": 40,
       "basePoints": 1000,
       "items": [
@@ -249,16 +249,16 @@
         "Catastrophe de Tchernobyl",
         "Chute du mur de Berlin"
       ],
-      "explanation": "1981, 1984, 1986, 1989.",
+      "explanation": "François Mitterrand a été élu en 1981, Canal+ a été lancé en 1984, la catastrophe de Tchernobyl a eu lieu en 1986 et le mur de Berlin est tombé en 1989.",
       "en": {
-        "text": "Put these 80s events in order.",
+        "text": "Put these four events of the 80s in order, from the oldest to the most recent.",
         "items": [
           "François Mitterrand elected",
           "Canal+ launched",
           "Chernobyl disaster",
           "Fall of the Berlin Wall"
         ],
-        "explanation": "1981, 1984, 1986, 1989."
+        "explanation": "François Mitterrand was elected in 1981, Canal+ was launched in 1984, the Chernobyl disaster happened in 1986 and the Berlin Wall fell in 1989."
       }
     },
     {
@@ -284,28 +284,28 @@
           "isCorrect": true
         }
       ],
-      "explanation": "E.T. de Steven Spielberg, et sa scène culte du vélo devant la Lune.",
+      "explanation": "Ce film est E.T. l'extra-terrestre, réalisé par Steven Spielberg. Sa scène la plus célèbre montre un vélo qui vole devant la Lune.",
       "en": {
         "text": "Which 1982 film tells the story of an alien who wants to \"phone home\"?",
         "choices": ["Gremlins", "Alien", "The Goonies", "E.T. the Extra-Terrestrial"],
-        "explanation": "Steven Spielberg's E.T., with its iconic bike scene in front of the Moon."
+        "explanation": "This film is E.T. the Extra-Terrestrial, directed by Steven Spielberg. Its most famous scene shows a bike flying in front of the Moon."
       }
     },
     {
       "type": "WHO_OF_US",
-      "text": "Qui de nous ? 💇 Qui aurait eu la plus belle coupe mulet ?",
+      "text": "Votez pour un joueur 💇 Qui de nous aurait eu la plus belle coupe mulet dans les années 80 ?",
       "timeLimitSec": 20,
       "basePoints": 0,
       "majorityBonus": true,
-      "explanation": "Court devant, long derrière : la coupe mulet a régné sur les années 80, des stades de foot aux plateaux télé.",
+      "explanation": "La coupe mulet est courte devant et longue derrière. Elle était très à la mode dans les années 80, des stades de foot aux plateaux de télévision.",
       "en": {
-        "text": "Who of us? 💇 Who would have had the best mullet?",
-        "explanation": "Business in the front, party in the back: the mullet ruled the 80s, from football pitches to TV studios."
+        "text": "Vote for a player 💇 Which one of us would have had the best mullet in the 80s?",
+        "explanation": "A mullet is short at the front and long at the back. It was very fashionable in the 80s, from football pitches to TV studios."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Vrai ou faux : les Restos du Cœur ont été créés par Coluche.",
+      "text": "Vrai ou faux : l'association des Restos du Cœur a été créée par l'humoriste Coluche.",
       "timeLimitSec": 15,
       "basePoints": 1000,
       "choices": [
@@ -318,16 +318,16 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Vrai, en 1985. L'hymne, La Chanson des Restos, a été écrit par Jean-Jacques Goldman.",
+      "explanation": "C'est vrai. Coluche a créé les Restos du Cœur en 1985 pour offrir des repas aux plus pauvres. Jean-Jacques Goldman a écrit la chanson de l'association.",
       "en": {
-        "text": "True or false: the Restos du Cœur charity was founded by Coluche.",
+        "text": "True or false: the French food charity Restos du Cœur was founded by the comedian Coluche.",
         "choices": ["True", "False"],
-        "explanation": "True, in 1985. Its anthem, La Chanson des Restos, was written by Jean-Jacques Goldman."
+        "explanation": "It is true. Coluche founded the Restos du Cœur in 1985 to give meals to the poorest people. Jean-Jacques Goldman wrote the charity's song."
       }
     },
     {
       "type": "SLIDER",
-      "text": "En quelle année Michael Jackson sort-il l'album Thriller ?",
+      "text": "En quelle année Michael Jackson a-t-il sorti l'album « Thriller » ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "slider": {
@@ -337,15 +337,15 @@
         "correct": 1982,
         "margin": 1
       },
-      "explanation": "En 1982. C'est l'album le plus vendu de tous les temps, et le clip de Thriller, près de 14 minutes, a révolutionné MTV.",
+      "explanation": "L'album « Thriller » est sorti en 1982. C'est l'album le plus vendu de tous les temps. Le clip de la chanson « Thriller » dure près de 14 minutes.",
       "en": {
-        "text": "In which year did Michael Jackson release the album Thriller?",
-        "explanation": "In 1982. It's the best-selling album of all time, and the nearly 14-minute Thriller video revolutionised MTV."
+        "text": "In which year did Michael Jackson release the album \"Thriller\"?",
+        "explanation": "The album \"Thriller\" came out in 1982. It is the best-selling album of all time. The video for the song \"Thriller\" lasts nearly 14 minutes."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quelle émission jeunesse de TF1, animée par Dorothée, a été diffusée de 1987 à 1997 ?",
+      "text": "Quelle émission pour enfants Dorothée a-t-elle présentée sur TF1 de 1987 à 1997 ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -366,28 +366,28 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Le Club Dorothée, avec Jacky, Corbier, Ariane et Patrick. Avant, Dorothée animait Récré A2 sur Antenne 2.",
+      "explanation": "Cette émission s'appelait Le Club Dorothée. Dorothée la présentait avec Jacky, Corbier, Ariane et Patrick. Avant cela, elle animait Récré A2 sur Antenne 2.",
       "en": {
-        "text": "Which TF1 kids' show, hosted by Dorothée, ran from 1987 to 1997?",
-        "explanation": "Le Club Dorothée, with Jacky, Corbier, Ariane and Patrick. Before that, Dorothée hosted Récré A2 on Antenne 2."
+        "text": "Which children's show did Dorothée host on the French channel TF1 from 1987 to 1997?",
+        "explanation": "This show was called Le Club Dorothée. Dorothée hosted it with Jacky, Corbier, Ariane and Patrick. Before that, she hosted Récré A2 on Antenne 2."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quel duo chante « Marcia Baila » (1984) ?",
+      "text": "Quel duo français a chanté la chanson « Marcia Baila », sortie en 1984 ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Les Rita Mitsouko", "Rita Mitsouko"],
       "typoTolerance": true,
-      "explanation": "Les Rita Mitsouko, Catherine Ringer et Fred Chichin. La chanson rend hommage à la chorégraphe Marcia Moretto.",
+      "explanation": "« Marcia Baila » est une chanson des Rita Mitsouko, le duo de Catherine Ringer et Fred Chichin. Elle rend hommage à la danseuse et chorégraphe Marcia Moretto.",
       "en": {
-        "text": "Which duo sang \"Marcia Baila\" (1984)?",
-        "explanation": "Les Rita Mitsouko, Catherine Ringer and Fred Chichin. The song pays tribute to choreographer Marcia Moretto."
+        "text": "Which French duo sang the song \"Marcia Baila\", released in 1984?",
+        "explanation": "\"Marcia Baila\" is a song by Les Rita Mitsouko, the duo of Catherine Ringer and Fred Chichin. It pays tribute to the dancer and choreographer Marcia Moretto."
       }
     },
     {
       "type": "DRAW",
-      "text": "Dessine-moi ✏️ Un objet des années 80 (à faire deviner !)",
+      "text": "Un joueur dessine en secret un objet des années 80. Les autres, écrivez ce que vous devinez !",
       "timeLimitSec": 90,
       "basePoints": 1000,
       "words": [
@@ -403,12 +403,12 @@
         "disque vinyle"
       ],
       "en": {
-        "text": "Draw it ✏️ An 80s object (make them guess!)"
+        "text": "One player secretly draws an object from the 80s. Everyone else, type what you think it is!"
       }
     },
     {
       "type": "MCQ",
-      "text": "Quelle série met en scène Michael Knight et KITT, une voiture qui parle ?",
+      "text": "Dans quelle série le héros Michael Knight conduit-il KITT, une voiture qui parle ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -429,37 +429,37 @@
           "isCorrect": false
         }
       ],
-      "explanation": "K 2000 (Knight Rider), avec David Hasselhoff. KITT, une Pontiac Firebird, a un scanner rouge qui va et vient.",
+      "explanation": "Cette série est K 2000 (Knight Rider en anglais), avec l'acteur David Hasselhoff. La voiture KITT est une Pontiac Firebird noire avec une lumière rouge qui bouge à l'avant.",
       "en": {
-        "text": "Which series stars Michael Knight and KITT, a talking car?",
+        "text": "In which series does the hero Michael Knight drive KITT, a talking car?",
         "choices": ["The A-Team", "Knight Rider", "MacGyver", "Airwolf"],
-        "explanation": "Knight Rider (K 2000 in French), with David Hasselhoff. KITT, a Pontiac Firebird, has a red scanner sweeping back and forth."
+        "explanation": "This series is Knight Rider (K 2000 in French), with the actor David Hasselhoff. The car KITT is a black Pontiac Firebird with a moving red light at the front."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 Quel est le prénom de MacGyver, révélé seulement dans la dernière saison ?",
+      "text": "Mytho ! 🤥 Quel est le prénom du héros MacGyver, révélé seulement dans la dernière saison de la série ?",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "Angus",
       "voteTimeSec": 20,
-      "explanation": "Angus ! Il préférait qu'on l'appelle MacGyver… ou Mac. Son arme : un couteau suisse et du ruban adhésif.",
+      "explanation": "Le prénom de MacGyver est Angus. Il préférait qu'on l'appelle MacGyver ou Mac. Il se sort de tous les dangers avec un couteau suisse et du ruban adhésif.",
       "en": {
-        "text": "Bluff! 🤥 What is MacGyver's first name, only revealed in the last season?",
-        "explanation": "Angus! He preferred to be called MacGyver… or Mac. His weapons: a Swiss Army knife and duct tape."
+        "text": "Bluff! 🤥 What is the first name of the hero MacGyver, only revealed in the show's last season?",
+        "explanation": "MacGyver's first name is Angus. He preferred to be called MacGyver or Mac. He gets out of every danger with a Swiss Army knife and duct tape."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Finale 🏆 Quel groupe chante « Take On Me » (1985) ?",
+      "text": "Finale 🏆 Quel groupe norvégien a chanté « Take On Me », un tube de 1985 ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "acceptedAnswers": ["a-ha", "aha", "a ha"],
       "typoTolerance": true,
-      "explanation": "a-ha, un groupe norvégien, et non britannique. Le clip mélangeant dessin et images réelles a mis plusieurs mois à être réalisé.",
+      "explanation": "« Take On Me » est une chanson du groupe norvégien a-ha. Son clip, qui mélange dessins et images réelles, a demandé plusieurs mois de travail.",
       "en": {
-        "text": "Final 🏆 Which band sang \"Take On Me\" (1985)?",
-        "explanation": "a-ha, a Norwegian band, not a British one. The video mixing drawings and live action took months to make."
+        "text": "Final 🏆 Which Norwegian band sang \"Take On Me\", a hit from 1985?",
+        "explanation": "\"Take On Me\" is a song by the Norwegian band a-ha. Its video, which mixes drawings and live action, took several months to make."
       }
     }
   ]

@@ -5,7 +5,7 @@
   "questions": [
     {
       "type": "POLL",
-      "text": "Sondage 🥐 Le débat qui divise la France : on dit…",
+      "text": "Sondage 🥐 Comment appelles-tu cette viennoiserie fourrée au chocolat ?",
       "timeLimitSec": 15,
       "basePoints": 0,
       "choices": [
@@ -19,16 +19,16 @@
           "text": "Peu importe, tant que j'en mange"
         }
       ],
-      "explanation": "« Chocolatine » se dit surtout dans le Sud-Ouest et au Québec, « pain au chocolat » presque partout ailleurs. Des députés ont même déposé un amendement en 2018 pour faire reconnaître le mot « chocolatine » !",
+      "explanation": "On dit « chocolatine » surtout dans le sud-ouest de la France et au Québec, et « pain au chocolat » presque partout ailleurs en France.",
       "en": {
-        "text": "Poll 🥐 The debate that splits France: you say…",
+        "text": "Poll 🥐 What do you call the French pastry filled with chocolate?",
         "choices": ["Pain au chocolat", "Chocolatine", "Who cares, as long as I get one"],
-        "explanation": "« Chocolatine » is mostly said in the South-West and Quebec, « pain au chocolat » almost everywhere else. MPs even tabled an amendment in 2018 to have « chocolatine » recognised!"
+        "explanation": "People say \"chocolatine\" mostly in south-west France and in Quebec, and \"pain au chocolat\" almost everywhere else in France."
       }
     },
     {
       "type": "MCQ",
-      "text": "Le kouign-amann, ce gâteau très beurré, est une spécialité de quelle région ?",
+      "text": "De quelle région de France vient le kouign-amann, un gâteau très riche en beurre ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -49,29 +49,29 @@
           "isCorrect": false
         }
       ],
-      "explanation": "La Bretagne, et plus précisément Douarnenez, vers 1860. Son nom veut dire « gâteau au beurre » en breton : il y a presque autant de beurre que de pâte.",
+      "explanation": "Le kouign-amann vient de Bretagne, de la ville de Douarnenez, vers 1860. En breton, son nom veut dire « gâteau au beurre ».",
       "en": {
-        "text": "Kouign-amann, that very buttery cake, is a speciality of which region?",
+        "text": "Which region of France does the kouign-amann, a very buttery cake, come from?",
         "choices": ["Normandy", "Alsace", "Brittany", "The Basque Country"],
-        "explanation": "Brittany, more precisely Douarnenez, around 1860. Its name means « butter cake » in Breton: there's almost as much butter as dough."
+        "explanation": "The kouign-amann comes from Brittany, from the town of Douarnenez, around 1860. In Breton, its name means \"butter cake\"."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quel fromage est surnommé « le roi des fromages et le fromage des rois » ?",
+      "text": "Quel fromage est surnommé « le roi des fromages » ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Brie de Meaux", "Brie", "Le brie"],
       "typoTolerance": true,
-      "explanation": "Le brie de Meaux. Selon la légende, il fut sacré « roi des fromages » au congrès de Vienne en 1815, lors d'un concours proposé par Talleyrand.",
+      "explanation": "C'est le brie de Meaux. Selon la légende, il a gagné ce titre en 1815, lors d'un concours de fromages organisé pendant le congrès de Vienne.",
       "en": {
-        "text": "Which cheese is nicknamed \"the king of cheeses and the cheese of kings\"?",
-        "explanation": "Brie de Meaux. Legend has it that it was crowned « king of cheeses » at the Congress of Vienna in 1815, in a contest suggested by Talleyrand."
+        "text": "Which cheese is nicknamed \"the king of cheeses\"?",
+        "explanation": "It is Brie de Meaux. Legend says it won this title in 1815, in a cheese contest held during the Congress of Vienna."
       }
     },
     {
       "type": "SLIDER",
-      "text": "En quelle année le savoir-faire de la baguette a-t-il été inscrit au patrimoine immatériel de l'UNESCO ?",
+      "text": "En quelle année la baguette française est-elle entrée au patrimoine immatériel de l'UNESCO ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "slider": {
@@ -81,15 +81,15 @@
         "correct": 2022,
         "margin": 1
       },
-      "explanation": "En novembre 2022 : les « savoir-faire artisanaux et la culture de la baguette de pain ». La baguette ne contient que farine, eau, sel et levure.",
+      "explanation": "C'était en novembre 2022. L'UNESCO a reconnu le savoir-faire des boulangers. Une baguette de tradition ne contient que de la farine, de l'eau, du sel et de la levure ou du levain.",
       "en": {
-        "text": "In which year was the craft of the baguette added to UNESCO's intangible heritage list?",
-        "explanation": "In November 2022: the « artisanal know-how and culture of baguette bread ». A baguette contains only flour, water, salt and yeast."
+        "text": "In which year was the French baguette added to UNESCO's intangible cultural heritage list?",
+        "explanation": "It was in November 2022. UNESCO recognised the bakers' know-how. A traditional baguette contains only flour, water, salt and yeast or sourdough."
       }
     },
     {
       "type": "MATCH",
-      "text": "Associer 🗺️ Reliez chaque douceur à sa ville.",
+      "text": "Reliez chaque spécialité à la ville française d'où elle vient.",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "pairs": [
@@ -142,10 +142,10 @@
           }
         }
       ],
-      "explanation": "Les bêtises de Cambrai seraient nées d'une erreur d'un apprenti confiseur. Et les canelés de Bordeaux utiliseraient les jaunes d'œufs laissés par le collage du vin, qui n'emploie que les blancs.",
+      "explanation": "Les calissons viennent d'Aix-en-Provence, les bêtises de Cambrai, le nougat de Montélimar, les canelés de Bordeaux, la moutarde de Dijon et la tarte aux pralines roses de Lyon.",
       "en": {
-        "text": "Match 🗺️ Link each sweet treat to its town.",
-        "explanation": "Cambrai's bêtises were supposedly born from an apprentice confectioner's mistake. And Bordeaux's canelés are said to use the yolks left over from fining wine, which only uses the whites.",
+        "text": "Link each speciality to the French town it comes from.",
+        "explanation": "Calissons come from Aix-en-Provence, bêtises from Cambrai, nougat from Montélimar, canelés from Bordeaux, mustard from Dijon and pink praline tart from Lyon.",
         "pairs": [
           {
             "left": "Calissons"
@@ -183,30 +183,30 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Faux : il descend du kipferl autrichien. On l'attribue à August Zang, un Viennois qui ouvre une boulangerie à Paris vers 1838 ; d'où le nom de « viennoiseries ».",
+      "explanation": "C'est faux. Le croissant vient d'une pâtisserie autrichienne, le kipferl. August Zang l'a fait connaître à Paris vers 1838. C'est pour cela qu'on parle de « viennoiseries ».",
       "en": {
         "text": "True or false: the croissant was invented in France.",
         "choices": ["True", "False"],
-        "explanation": "False: it descends from the Austrian kipferl. It's credited to August Zang, a Viennese man who opened a bakery in Paris around 1838 — hence the name « viennoiseries »."
+        "explanation": "It is false. The croissant comes from an Austrian pastry, the kipferl. August Zang made it known in Paris around 1838. That is why the French call such pastries \"viennoiseries\", after Vienna."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 Quel poisson est indispensable dans une vraie bouillabaisse marseillaise ?",
+      "text": "Mytho ! 🤥 Quel poisson faut-il absolument mettre dans une vraie bouillabaisse de Marseille ?",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "La rascasse",
       "voteTimeSec": 20,
-      "explanation": "La rascasse ! La charte de la bouillabaisse marseillaise (1980) liste les poissons de roche autorisés ; on la sert avec une rouille et des croûtons frottés à l'ail.",
+      "explanation": "Il faut de la rascasse, un poisson de roche de la Méditerranée. La bouillabaisse se mange avec de la rouille, une sauce à l'ail, et du pain grillé.",
       "en": {
-        "text": "Bluff! 🤥 Which fish is essential in a real Marseille bouillabaisse?",
+        "text": "Bluff! 🤥 Which fish must be in a real bouillabaisse, the fish soup from Marseille?",
         "truth": "Scorpionfish",
-        "explanation": "Scorpionfish (rascasse)! The Marseille bouillabaisse charter (1980) lists the rockfish allowed; it's served with rouille and garlic-rubbed croutons."
+        "explanation": "It must contain scorpionfish (rascasse), a rockfish from the Mediterranean. Bouillabaisse is eaten with rouille, a garlic sauce, and toasted bread."
       }
     },
     {
       "type": "MCQ",
-      "text": "Lequel de ces fromages n'est PAS fabriqué avec du lait de vache ?",
+      "text": "Lequel de ces fromages n'est PAS fait avec du lait de vache ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -227,43 +227,43 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Le roquefort, au lait cru de brebis, affiné dans les caves naturelles de Roquefort-sur-Soulzon. C'est la première AOC fromagère, en 1925.",
+      "explanation": "C'est le roquefort, qui est fait avec du lait de brebis. Il est affiné dans des grottes naturelles, dans le village de Roquefort-sur-Soulzon.",
       "en": {
-        "text": "Which of these cheeses is NOT made with cow's milk?",
+        "text": "Which of these cheeses is NOT made from cow's milk?",
         "choices": ["Roquefort", "Comté", "Reblochon", "Munster"],
-        "explanation": "Roquefort, made from raw sheep's milk, aged in the natural caves of Roquefort-sur-Soulzon. It was the first cheese AOC, in 1925."
+        "explanation": "It is Roquefort, which is made from sheep's milk. It is aged in natural caves, in the village of Roquefort-sur-Soulzon."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Au buzzer 🔔 Quel apéritif mélange de la crème de cassis et du vin blanc ?",
+      "text": "Au buzzer 🔔 Comment s'appelle l'apéritif qui mélange du vin blanc et de la crème de cassis ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Kir", "Le kir", "Un kir"],
       "typoTolerance": true,
       "buzzer": true,
-      "explanation": "Le kir, du nom du chanoine Félix Kir, maire de Dijon, qui le servait à ses invités. Avec du champagne, c'est un kir royal.",
+      "explanation": "Cet apéritif s'appelle le kir. Il porte le nom de Félix Kir, un maire de Dijon qui le servait à ses invités. Avec du champagne, on l'appelle un kir royal.",
       "en": {
-        "text": "Buzzer 🔔 Which aperitif mixes blackcurrant liqueur and white wine?",
-        "explanation": "Kir, named after Canon Félix Kir, mayor of Dijon, who served it to his guests. With champagne, it's a kir royal."
+        "text": "Buzzer 🔔 What is the name of the drink that mixes white wine and blackcurrant liqueur?",
+        "explanation": "This drink is called a kir. It is named after Félix Kir, a mayor of Dijon who served it to his guests. With champagne, it is called a kir royal."
       }
     },
     {
       "type": "ORDER",
-      "text": "Remettez ce repas à la française dans l'ordre, du début à la fin.",
+      "text": "Remettez les étapes d'un repas français traditionnel dans l'ordre, du début à la fin.",
       "timeLimitSec": 40,
       "basePoints": 1000,
       "items": ["Apéritif", "Entrée", "Plat", "Fromage", "Dessert"],
-      "explanation": "En France, le fromage arrive avant le dessert ! Le « repas gastronomique des Français » est inscrit au patrimoine immatériel de l'UNESCO depuis 2010.",
+      "explanation": "On commence par l'apéritif, puis viennent l'entrée, le plat, le fromage et enfin le dessert. En France, on mange donc le fromage avant le dessert.",
       "en": {
-        "text": "Put this French meal in order, from start to finish.",
+        "text": "Put the steps of a traditional French meal in order, from start to finish.",
         "items": ["Aperitif", "Starter", "Main course", "Cheese", "Dessert"],
-        "explanation": "In France, cheese comes before dessert! The « gastronomic meal of the French » has been on UNESCO's intangible heritage list since 2010."
+        "explanation": "It starts with the aperitif, then come the starter, the main course, the cheese and finally the dessert. So in France, cheese is eaten before dessert."
       }
     },
     {
       "type": "MCQ",
-      "text": "La tarte Tatin, c'est…",
+      "text": "Qu'est-ce que la tarte Tatin, un célèbre dessert français ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -284,21 +284,21 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Une tarte aux pommes cuite à l'envers, pâte par-dessus, puis retournée. On l'attribue aux sœurs Tatin, qui tenaient un hôtel à Lamotte-Beuvron (Loir-et-Cher).",
+      "explanation": "C'est une tarte aux pommes caramélisées, cuite à l'envers avec la pâte sur le dessus, puis retournée. Elle porte le nom des sœurs Tatin, qui tenaient un hôtel à Lamotte-Beuvron.",
       "en": {
-        "text": "Tarte Tatin is…",
+        "text": "What is tarte Tatin, a famous French dessert?",
         "choices": [
           "a flambéed pear tart",
           "a strawberry tart without pastry",
           "a lemon meringue tart",
           "an upside-down caramelised apple tart"
         ],
-        "explanation": "An apple tart baked upside down, pastry on top, then turned over. It's credited to the Tatin sisters, who ran a hotel in Lamotte-Beuvron (Loir-et-Cher)."
+        "explanation": "It is a caramelised apple tart, baked upside down with the pastry on top, then turned over. It is named after the Tatin sisters, who ran a hotel in Lamotte-Beuvron."
       }
     },
     {
       "type": "SLIDER",
-      "text": "De Gaulle : « Comment voulez-vous gouverner un pays qui a … variétés de fromage ? » Combien ?",
+      "text": "De Gaulle a dit que la France était difficile à gouverner à cause de ses fromages. Combien en citait-il ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "slider": {
@@ -308,27 +308,27 @@
         "correct": 246,
         "margin": 20
       },
-      "explanation": "246 dans la version la plus connue de la citation. En réalité, la France compte bien plus de fromages : plus de 1 000 selon certains comptages.",
+      "explanation": "Il parlait de 246 variétés de fromage, dans la version la plus connue de sa phrase. En réalité, la France en compte beaucoup plus, peut-être plus de 1 000.",
       "en": {
-        "text": "De Gaulle: \"How can you govern a country that has … varieties of cheese?\" How many?",
-        "explanation": "246 in the best-known version of the quote. In fact France has far more cheeses: over 1,000 by some counts."
+        "text": "De Gaulle said France was hard to govern because of its many cheeses. How many did he mention?",
+        "explanation": "He mentioned 246 kinds of cheese, in the best-known version of his sentence. In reality France has many more, perhaps over 1,000."
       }
     },
     {
       "type": "WHO_OF_US",
-      "text": "Qui de nous ? 🧀 Qui finirait le plateau de fromages tout seul ?",
+      "text": "Votez pour un joueur 🧀 Qui de nous finirait le plateau de fromages tout seul ?",
       "timeLimitSec": 20,
       "basePoints": 0,
       "majorityBonus": true,
       "explanation": "Les Français mangent en moyenne plus de 25 kg de fromage par an et par personne, parmi les plus gros consommateurs au monde.",
       "en": {
-        "text": "Who of us? 🧀 Who would finish the cheese board alone?",
+        "text": "Vote for a player 🧀 Which one of us would finish the cheese board alone?",
         "explanation": "The French eat on average more than 25 kg of cheese per person per year, among the biggest consumers in the world."
       }
     },
     {
       "type": "MCQ",
-      "text": "Le comté est produit dans quel massif ?",
+      "text": "Dans quelles montagnes de France fabrique-t-on le comté ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -349,16 +349,16 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Le massif du Jura. Il faut environ 400 litres de lait pour une meule de comté d'une quarantaine de kilos, affinée au moins 4 mois.",
+      "explanation": "Le comté est fabriqué dans le Jura, à l'est de la France. Il faut environ 400 litres de lait pour une seule meule, qui est ensuite affinée pendant au moins 4 mois.",
       "en": {
-        "text": "In which mountain range is Comté made?",
+        "text": "In which French mountains is Comté cheese made?",
         "choices": ["The Alps", "The Jura", "The Massif Central", "The Vosges"],
-        "explanation": "The Jura. It takes about 400 litres of milk for a wheel of Comté of around forty kilos, aged at least 4 months."
+        "explanation": "Comté is made in the Jura, in eastern France. It takes about 400 litres of milk to make a single wheel, which is then aged for at least 4 months."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Vrai ou faux : seul un vin effervescent produit en Champagne a le droit de s'appeler « champagne ».",
+      "text": "Vrai ou faux : seul un vin fabriqué en Champagne a le droit de s'appeler « champagne ».",
       "timeLimitSec": 15,
       "basePoints": 1000,
       "choices": [
@@ -371,29 +371,29 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Vrai : c'est une appellation d'origine protégée. Ailleurs, on parle de crémant, de mousseux ou, en Espagne, de cava.",
+      "explanation": "C'est vrai. Ce nom est protégé par la loi. Les vins à bulles des autres régions portent d'autres noms, comme le crémant en France ou le cava en Espagne.",
       "en": {
-        "text": "True or false: only a sparkling wine made in Champagne may be called \"champagne\".",
+        "text": "True or false: only a wine made in the Champagne region may be called \"champagne\".",
         "choices": ["True", "False"],
-        "explanation": "True: it's a protected designation of origin. Elsewhere it's crémant, mousseux or, in Spain, cava."
+        "explanation": "It is true. This name is protected by law. Sparkling wines from other regions have other names, such as crémant in France or cava in Spain."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quel grand chef lyonnais a donné son nom au plus prestigieux concours de cuisine du monde ?",
+      "text": "Quel grand cuisinier de Lyon a donné son nom à un célèbre concours de cuisine mondial ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Paul Bocuse", "Bocuse"],
       "typoTolerance": true,
-      "explanation": "Paul Bocuse, avec le Bocuse d'Or, créé en 1987 à Lyon. Son restaurant de Collonges-au-Mont-d'Or a gardé trois étoiles Michelin de 1965 à 2019.",
+      "explanation": "C'est Paul Bocuse, qui a créé le concours du Bocuse d'Or en 1987. Son restaurant de Collonges-au-Mont-d'Or a gardé trois étoiles Michelin de 1965 à 2019.",
       "en": {
-        "text": "Which great Lyon chef gave his name to the world's most prestigious cooking contest?",
-        "explanation": "Paul Bocuse, with the Bocuse d'Or, created in Lyon in 1987. His restaurant in Collonges-au-Mont-d'Or kept three Michelin stars from 1965 to 2019."
+        "text": "Which great chef from Lyon gave his name to a famous world cooking contest?",
+        "explanation": "It is Paul Bocuse, who created the Bocuse d'Or contest in 1987. His restaurant in Collonges-au-Mont-d'Or kept three Michelin stars from 1965 to 2019."
       }
     },
     {
       "type": "DRAW",
-      "text": "Dessine-moi ✏️ Une spécialité française (à faire deviner !)",
+      "text": "Un joueur dessine en secret une spécialité française. Les autres, écrivez ce que vous devinez !",
       "timeLimitSec": 90,
       "basePoints": 1000,
       "words": [
@@ -409,12 +409,12 @@
         "cuisse de grenouille"
       ],
       "en": {
-        "text": "Draw it ✏️ A French speciality (make them guess!)"
+        "text": "One player secretly draws a French speciality. Everyone else, type what you think it is!"
       }
     },
     {
       "type": "MCQ",
-      "text": "Qu'est-ce que la « fleur de sel » ?",
+      "text": "Qu'est-ce que la « fleur de sel », que l'on utilise en cuisine ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -435,43 +435,43 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Des cristaux qui se forment à la surface de l'eau des marais salants (Guérande, île de Ré, Camargue…) et qui sont ramassés à la main avec une lousse.",
+      "explanation": "C'est une fine couche de sel qui se forme à la surface de l'eau dans les marais salants, par exemple à Guérande ou sur l'île de Ré. On la ramasse à la main.",
       "en": {
-        "text": "What is \"fleur de sel\"?",
+        "text": "What is \"fleur de sel\", which is used in cooking?",
         "choices": [
           "Salt scented with rose petals",
           "A thin layer of salt harvested from the surface of salt marshes",
           "Salt mined underground",
           "A dried, salted lavender flower"
         ],
-        "explanation": "Crystals that form on the surface of the water in salt marshes (Guérande, Île de Ré, Camargue…) and are gathered by hand with a rake called a lousse."
+        "explanation": "It is a thin layer of salt that forms on the surface of the water in salt marshes, for example in Guérande or on the Île de Ré. It is gathered by hand."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 Le Paris-Brest, gâteau en forme de roue, a été créé en hommage à…",
+      "text": "Mytho ! 🤥 À quoi le Paris-Brest, un gâteau rond en forme de roue, rend-il hommage ?",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "Une course cycliste",
       "voteTimeSec": 20,
-      "explanation": "À la course cycliste Paris-Brest-Paris : le pâtissier Louis Durand l'a imaginé en 1910, à la demande de Pierre Giffard, le fondateur de la course.",
+      "explanation": "Ce gâteau rend hommage à la course cycliste Paris-Brest-Paris. Le pâtissier Louis Durand l'a créé en 1910, avec la forme d'une roue de vélo.",
       "en": {
-        "text": "Bluff! 🤥 The Paris-Brest, a wheel-shaped cake, was created as a tribute to…",
+        "text": "Bluff! 🤥 What does the Paris-Brest, a round cake shaped like a wheel, pay tribute to?",
         "truth": "A cycling race",
-        "explanation": "The Paris-Brest-Paris cycling race: pastry chef Louis Durand came up with it in 1910, at the request of Pierre Giffard, the race's founder."
+        "explanation": "This cake pays tribute to the Paris-Brest-Paris cycling race. The pastry chef Louis Durand created it in 1910, in the shape of a bicycle wheel."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Finale 🏆 Quel fromage normand porte le nom d'un village de l'Orne, et aurait été mis au point par Marie Harel ?",
+      "text": "Finale 🏆 Quel fromage de Normandie, vendu dans une boîte ronde, porte le nom d'un village ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "acceptedAnswers": ["Camembert", "Le camembert"],
       "typoTolerance": true,
-      "explanation": "Le camembert. Sa célèbre boîte ronde en bois de peuplier, inventée en 1890, lui a permis de voyager jusqu'à l'autre bout du monde.",
+      "explanation": "C'est le camembert. On raconte que Marie Harel a mis au point sa recette. La boîte ronde en bois, inventée en 1890, a permis de le transporter et de le vendre très loin.",
       "en": {
-        "text": "Final 🏆 Which Normandy cheese is named after a village in the Orne, and was supposedly perfected by Marie Harel?",
-        "explanation": "Camembert. Its famous round poplar-wood box, invented in 1890, let it travel to the other side of the world."
+        "text": "Final 🏆 Which cheese from Normandy, sold in a round box, is named after a village?",
+        "explanation": "It is Camembert. Marie Harel is said to have developed its recipe. The round wooden box, invented in 1890, made it possible to carry it and sell it far away."
       }
     }
   ]

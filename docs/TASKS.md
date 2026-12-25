@@ -3736,6 +3736,19 @@ both phones carry no answer before the reveal. Screenshots of every type on an i
 
 ---
 
+### T71 — Clearer quizzes: full-sentence questions, clear answers
+- **Status:** done
+- **Scope:** `content/quizzes/*/quiz.json`, `packages/shared/src/demo-quiz.ts` (explanations),
+  `apps/server/scripts/contentQuizzes.test.ts`.
+- **Summary:** (user request 2026-12-25) every question of the 24 bundled quizzes is a full, simple
+  sentence that stands on its own, in French and English; every answer has an explanation that
+  states the right answer first, then the fact (Batman, « Blind test », Harry Potter and Tim Burton
+  had none). Titles, right answers, sounds, pictures, times and points unchanged. Wrong facts
+  fixed (Rhône longer than the Loire, Killua's yo-yos, Golemastoc's evolution, Caratroc's weakness,
+  explanations of « Halloween Pop » 9, 10 and 16). « Halloween Pop » 10 accepts more spellings.
+  A test requires an explanation on every question with an answer.
+- **To apply:** re-import each quiz (`quiz:import`): it replaces the quiz of the same title.
+
 ## Contract changes / cross-task notes
 _(Append here: date, agent, what changed in `packages/shared` or outside your scope, why.)_
 

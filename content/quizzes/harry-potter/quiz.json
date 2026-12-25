@@ -6,7 +6,7 @@
   "questions": [
     {
       "type": "MCQ",
-      "text": "Rébus 🎬 : 👑 + 🩸 + ½ = quel tome de Harry Potter ?",
+      "text": "Quel livre de Harry Potter se cache derrière ce rébus : 👑 + 🩸 + ½ ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -28,18 +28,20 @@
         }
       ],
       "en": {
-        "text": "Rebus 🎬: 👑 + 🩸 + ½ = which Harry Potter book?",
+        "text": "Which Harry Potter book is hidden in this picture puzzle: 👑 + 🩸 + ½?",
         "choices": [
           "The Deathly Hallows",
           "The Order of the Phoenix",
           "The Goblet of Fire",
           "The Half-Blood Prince"
-        ]
-      }
+        ],
+        "explanation": "It is \"Harry Potter and the Half-Blood Prince\", the sixth book. In it, Harry finds an old potions book full of notes written by a mysterious \"Prince\"."
+      },
+      "explanation": "C'est « Harry Potter et le Prince de Sang-Mêlé », le sixième tome. Harry y trouve un vieux livre de potions, rempli de notes écrites par un mystérieux « Prince »."
     },
     {
       "type": "POLL",
-      "text": "Sondage 🗳️ Dans quelle maison le Choixpeau t'enverrait-il ?",
+      "text": "Sondage 🗳️ Dans quelle maison de Poudlard aimerais-tu être envoyé par le Choixpeau ?",
       "timeLimitSec": 15,
       "basePoints": 0,
       "choices": [
@@ -57,13 +59,13 @@
         }
       ],
       "en": {
-        "text": "Poll 🗳️ Which house would the Sorting Hat put you in?",
+        "text": "Poll 🗳️ Which Hogwarts house would you like the Sorting Hat to put you in?",
         "choices": ["Gryffindor", "Ravenclaw", "Hufflepuff", "Slytherin"]
       }
     },
     {
       "type": "MCQ",
-      "text": "Blind test 🎵 Comment s'appelle ce thème composé par John Williams ?",
+      "text": "Écoutez 🎵 Quel est le titre de cette musique de John Williams, le thème principal des films ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "audio": {
@@ -90,12 +92,14 @@
         }
       ],
       "en": {
-        "text": "Blind test 🎵 What is the name of this theme composed by John Williams?"
-      }
+        "text": "Listen 🎵 What is the title of this John Williams piece, the main theme of the films?",
+        "explanation": "This music is called \"Hedwig's Theme\", after Harry's owl. It is heard right at the start of the first film, released in 2001."
+      },
+      "explanation": "Cette musique s'appelle « Hedwig's Theme », c'est-à-dire « le thème d'Hedwige », du nom de la chouette de Harry. On l'entend dès le début du premier film, sorti en 2001."
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Vrai ou faux : la plume de phénix de la baguette de Harry vient de Fumseck, le phénix de Dumbledore.",
+      "text": "Vrai ou faux : la baguette de Harry contient une plume de Fumseck, le phénix de Dumbledore.",
       "timeLimitSec": 15,
       "basePoints": 1000,
       "choices": [
@@ -109,13 +113,15 @@
         }
       ],
       "en": {
-        "text": "True or false: the phoenix feather in Harry's wand comes from Fawkes, Dumbledore's phoenix.",
-        "choices": ["True", "False"]
-      }
+        "text": "True or false: Harry's wand contains a feather from Fawkes, Dumbledore's phoenix.",
+        "choices": ["True", "False"],
+        "explanation": "It is true. Fawkes only gave two feathers: one is in Harry's wand and the other in Voldemort's. So the two wands are \"twins\"."
+      },
+      "explanation": "C'est vrai. Fumseck n'a donné que deux plumes : l'une est dans la baguette de Harry et l'autre dans celle de Voldemort. Les deux baguettes sont donc « jumelles »."
     },
     {
       "type": "MCQ",
-      "text": "Plusieurs réponses ✅ Lesquels de ces sorciers sont des Animagi ?",
+      "text": "Lesquels de ces sorciers peuvent se transformer en animal (Animagi) ? Coche toutes les bonnes réponses.",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
@@ -137,12 +143,14 @@
         }
       ],
       "en": {
-        "text": "Several answers ✅ Which of these witches and wizards are Animagi?"
-      }
+        "text": "Which of these wizards can turn into an animal (Animagi)? Tick all the right answers.",
+        "explanation": "Rita Skeeter turns into a beetle, Minerva McGonagall into a cat and Peter Pettigrow into a rat. Nymphadora Tonks is a Metamorphmagus: she only changes her appearance."
+      },
+      "explanation": "Rita Skeeter se change en scarabée, Minerva McGonagall en chat et Peter Pettigrow en rat. Nymphadora Tonks, elle, est une Métamorphomage : elle change seulement son apparence."
     },
     {
       "type": "MCQ",
-      "text": "Flou 🌫️ Ce château a servi de Poudlard dans les deux premiers films. Lequel est-ce ?",
+      "text": "Quel château, sur cette photo, a servi à filmer Poudlard dans les deux premiers films ?",
       "imageUrl": "images/alnwick-castle.jpg",
       "imageEffect": "blur",
       "timeLimitSec": 20,
@@ -166,34 +174,38 @@
         }
       ],
       "en": {
-        "text": "Blur 🌫️ This castle was Hogwarts in the first two films. Which one is it?",
-        "choices": ["Edinburgh Castle", "Stirling Castle", "Alnwick Castle", "Eilean Donan Castle"]
-      }
+        "text": "Which castle, in this photo, was used to film Hogwarts in the first two films?",
+        "choices": ["Edinburgh Castle", "Stirling Castle", "Alnwick Castle", "Eilean Donan Castle"],
+        "explanation": "It is Alnwick Castle, in the north of England. This is where Harry learns to fly on a broom in the first film."
+      },
+      "explanation": "C'est le château d'Alnwick, dans le nord de l'Angleterre. C'est là que Harry apprend à voler sur un balai dans le premier film."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quelle formule fait apparaître la Marque des Ténèbres dans le ciel ?",
+      "text": "Quelle formule magique fait apparaître la Marque des Ténèbres, le signe de Voldemort, dans le ciel ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Morsmordre"],
       "typoTolerance": true,
       "en": {
-        "text": "Which incantation makes the Dark Mark appear in the sky?"
-      }
+        "text": "Which spell makes the Dark Mark, Voldemort's sign, appear in the sky?",
+        "explanation": "This spell is \"Morsmordre\". It is heard in \"The Goblet of Fire\", during the Quidditch World Cup. The Mark shows a skull with a snake coming out of its mouth."
+      },
+      "explanation": "Cette formule est « Morsmordre ». On l'entend dans « La Coupe de Feu », pendant la Coupe du monde de Quidditch. La Marque montre un crâne avec un serpent qui sort de sa bouche."
     },
     {
       "type": "WHO_OF_US",
-      "text": "Qui de nous serait envoyé à Serpentard par le Choixpeau ?",
+      "text": "Votez pour un joueur 🐍 Qui de nous serait envoyé à Serpentard par le Choixpeau ?",
       "timeLimitSec": 20,
       "basePoints": 0,
       "majorityBonus": true,
       "en": {
-        "text": "Who of us would the Sorting Hat put in Slytherin?"
+        "text": "Vote for a player 🐍 Which one of us would the Sorting Hat put in Slytherin?"
       }
     },
     {
       "type": "SLIDER",
-      "text": "Combien de points rapporte le Vif d'or à l'attrapeur qui le capture ?",
+      "text": "Au Quidditch, combien de points gagne une équipe quand son attrapeur attrape le Vif d'or ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "slider": {
@@ -205,12 +217,14 @@
         "unit": "points"
       },
       "en": {
-        "text": "How many points does the Golden Snitch earn the Seeker who catches it?"
-      }
+        "text": "In Quidditch, how many points does a team win when its Seeker catches the Golden Snitch?",
+        "explanation": "The team wins 150 points, and the match ends at once. A normal goal is only worth 10 points."
+      },
+      "explanation": "L'équipe gagne 150 points, et le match se termine aussitôt. Un but normal ne rapporte que 10 points."
     },
     {
       "type": "PIN",
-      "text": "Point sur la carte 📍 Où se trouve le viaduc de Glenfinnan, que traverse le Poudlard Express ?",
+      "text": "Touchez sur la carte l'endroit où se trouve le viaduc de Glenfinnan, le pont du Poudlard Express.",
       "imageUrl": "images/scotland-map.jpg",
       "timeLimitSec": 30,
       "basePoints": 1000,
@@ -220,12 +234,14 @@
         "radius": 0.05
       },
       "en": {
-        "text": "Pin it on the map 📍 Where is the Glenfinnan Viaduct, crossed by the Hogwarts Express?"
-      }
+        "text": "On the map, tap the place where the Glenfinnan Viaduct, the Hogwarts Express bridge, is.",
+        "explanation": "The Glenfinnan Viaduct is in the Highlands, in the west of Scotland. A real steam train still crosses this bridge."
+      },
+      "explanation": "Le viaduc de Glenfinnan se trouve dans les Highlands, à l'ouest de l'Écosse. Un vrai train à vapeur passe encore sur ce pont."
     },
     {
       "type": "MCQ",
-      "text": "Qui a dit ? « Il faut beaucoup de bravoure pour affronter ses ennemis, mais tout autant pour affronter ses amis. »",
+      "text": "Qui dit qu'il faut du courage pour affronter ses ennemis, mais tout autant pour affronter ses amis ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -247,12 +263,14 @@
         }
       ],
       "en": {
-        "text": "Who said it? \"It takes a great deal of bravery to stand up to our enemies, but just as much to stand up to our friends.\""
-      }
+        "text": "Who says it takes bravery to stand up to our enemies, but just as much to stand up to our friends?",
+        "explanation": "It is Albus Dumbledore, at the end of the first book. He is talking about Neville, who tried to stop his friends, and gives him 10 points. Thanks to them, Gryffindor wins the Cup."
+      },
+      "explanation": "C'est Albus Dumbledore, à la fin du premier livre. Il parle de Neville, qui a essayé d'arrêter ses amis, et lui donne 10 points. Grâce à eux, Gryffondor gagne la Coupe."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Zoom 🔍 Quel personnage cet acteur a-t-il incarné dans les huit films ?",
+      "text": "Quel personnage l'acteur de cette photo joue-t-il dans les huit films Harry Potter ?",
       "imageUrl": "images/alan-rickman.jpg",
       "imageEffect": "zoom",
       "timeLimitSec": 30,
@@ -260,9 +278,11 @@
       "acceptedAnswers": ["Severus Rogue", "Rogue", "Severus Snape"],
       "typoTolerance": true,
       "en": {
-        "text": "Zoom 🔍 Which character did this actor play in all eight films?",
-        "acceptedAnswers": ["Snape"]
-      }
+        "text": "Which character does the actor in this photo play in all eight Harry Potter films?",
+        "acceptedAnswers": ["Snape"],
+        "explanation": "This actor is Alan Rickman, who plays Professor Severus Snape in all eight films, from 2001 to 2011."
+      },
+      "explanation": "Cet acteur est Alan Rickman, qui joue le professeur Severus Rogue (Severus Snape en anglais) dans les huit films, de 2001 à 2011."
     },
     {
       "type": "BLUFF",
@@ -272,12 +292,14 @@
       "truth": "Bilius",
       "voteTimeSec": 20,
       "en": {
-        "text": "Bluff! 🤥 What is Ron Weasley's middle name?"
-      }
+        "text": "Bluff! 🤥 What is Ron Weasley's middle name?",
+        "explanation": "Ron's full name is Ronald Bilius Weasley. Bilius was also the name of one of his uncles."
+      },
+      "explanation": "Le nom complet de Ron est Ronald Bilius Weasley. Bilius était aussi le nom d'un de ses oncles."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Blind test au buzzer 🔔 De quel film vient ce chœur aux paroles tirées de Macbeth ?",
+      "text": "Écoutez, puis buzzez 🔔 Dans quel film Harry Potter entend-on ce chœur d'élèves ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "buzzer": true,
@@ -293,26 +315,28 @@
       ],
       "typoTolerance": true,
       "en": {
-        "text": "Buzzer blind test 🔔 Which film is this choir, with lyrics taken from Macbeth, from?",
+        "text": "Listen, then buzz 🔔 In which Harry Potter film do we hear this choir of students?",
         "acceptedAnswers": [
           "Prisoner of Azkaban",
           "Harry Potter and the Prisoner of Azkaban",
           "The Prisoner of Azkaban"
-        ]
-      }
+        ],
+        "explanation": "It is heard in the third film, \"The Prisoner of Azkaban\". This song, \"Double Trouble\", uses the words of the witches in \"Macbeth\", Shakespeare's play."
+      },
+      "explanation": "On l'entend dans le troisième film, « Le Prisonnier d'Azkaban ». Cette chanson, « Double Trouble », reprend les paroles des sorcières de « Macbeth », la pièce de Shakespeare."
     },
     {
       "type": "WORD_CLOUD",
-      "text": "Nuage de mots ☁️ Ton sortilège préféré ?",
+      "text": "Quel est ton sortilège préféré dans Harry Potter ? Écris son nom.",
       "timeLimitSec": 20,
       "basePoints": 0,
       "en": {
-        "text": "Word cloud ☁️ Your favourite spell?"
+        "text": "What is your favourite spell in Harry Potter? Type its name."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Vrai ou faux : Neville Londubat est né le 31 juillet 1980, le même jour que Harry.",
+      "text": "Vrai ou faux : Neville Londubat est né exactement le même jour que Harry Potter.",
       "timeLimitSec": 15,
       "basePoints": 2000,
       "choices": [
@@ -326,13 +350,15 @@
         }
       ],
       "en": {
-        "text": "True or false: Neville Longbottom was born on 31 July 1980, the same day as Harry.",
-        "choices": ["True", "False"]
-      }
+        "text": "True or false: Neville Longbottom was born on exactly the same day as Harry Potter.",
+        "choices": ["True", "False"],
+        "explanation": "It is false. Neville was born on 30 July 1980, one day before Harry, who was born on 31 July. So the prophecy about Voldemort could also have been about Neville."
+      },
+      "explanation": "C'est faux. Neville est né le 30 juillet 1980, un jour avant Harry, né le 31 juillet. La prophétie sur Voldemort aurait donc aussi pu parler de Neville."
     },
     {
       "type": "MCQ",
-      "text": "Pixels 👾 Dans quelle gare londonienne se cache la voie 9 ¾ ?",
+      "text": "Dans quelle gare de Londres faut-il aller pour trouver la voie 9 ¾, où part le Poudlard Express ?",
       "imageUrl": "images/kings-cross.jpg",
       "imageEffect": "pixelate",
       "timeLimitSec": 20,
@@ -356,12 +382,14 @@
         }
       ],
       "en": {
-        "text": "Pixels 👾 Which London station hides Platform 9 ¾?"
-      }
+        "text": "Which London station do you go to for Platform 9 ¾, where the Hogwarts Express leaves from?",
+        "explanation": "You go to King's Cross station. Platform 9 ¾ is hidden between platforms 9 and 10. In the real station, a trolley half stuck in a wall amuses visitors."
+      },
+      "explanation": "Il faut aller à la gare de King's Cross. La voie 9 ¾ est cachée entre les voies 9 et 10. Dans la vraie gare, un chariot à moitié enfoncé dans un mur amuse les visiteurs."
     },
     {
       "type": "MCQ",
-      "text": "Quel groupe sorcier fait danser Poudlard au bal de Noël de La Coupe de Feu ? (écoutez à la révélation 🎵)",
+      "text": "Quel groupe de musique joue au bal de Noël de Poudlard, dans « La Coupe de Feu » ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "audio": {
@@ -389,13 +417,20 @@
         }
       ],
       "en": {
-        "text": "Which wizarding band gets Hogwarts dancing at the Yule Ball in The Goblet of Fire? (listen at the reveal 🎵)",
-        "choices": ["The Cornish Pixies", "The Grindylows", "The Weird Sisters", "The Howling Owls"]
-      }
+        "text": "Which band plays at the Hogwarts Yule Ball, in \"The Goblet of Fire\"?",
+        "choices": [
+          "The Cornish Pixies",
+          "The Grindylows",
+          "The Weird Sisters",
+          "The Howling Owls"
+        ],
+        "explanation": "It is the Weird Sisters. The song you are hearing, \"Do the Hippogriff\", is the one they play in the film."
+      },
+      "explanation": "Ce sont les Bizarr' Sisters (Weird Sisters en anglais). La chanson que vous entendez, « Do the Hippogriff », est celle qu'ils jouent dans le film."
     },
     {
       "type": "SLIDER",
-      "text": "En quelle année Tom Jedusor a-t-il ouvert la Chambre des secrets, tuant Mimi Geignarde ?",
+      "text": "En quelle année Mimi Geignarde a-t-elle été tuée par le monstre de la Chambre des secrets ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "slider": {
@@ -406,12 +441,14 @@
         "margin": 3
       },
       "en": {
-        "text": "In which year did Tom Riddle open the Chamber of Secrets, killing Moaning Myrtle?"
-      }
+        "text": "In which year was Moaning Myrtle killed by the monster in the Chamber of Secrets?",
+        "explanation": "Moaning Myrtle died in 1943. The future Voldemort, then a student at Hogwarts, had opened the Chamber and released the Basilisk, a giant snake with a deadly gaze."
+      },
+      "explanation": "Mimi Geignarde est morte en 1943. Le futur Voldemort, alors élève à Poudlard, avait ouvert la Chambre et libéré le Basilic, un serpent géant au regard mortel."
     },
     {
       "type": "MCQ",
-      "text": "Quel objet Dumbledore lègue-t-il à Ron dans son testament ?",
+      "text": "Quel objet Dumbledore donne-t-il à Ron dans son testament ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -439,23 +476,27 @@
           "Harry's first Snitch",
           "The Sword of Gryffindor",
           "The Deluminator"
-        ]
-      }
+        ],
+        "explanation": "Ron receives the Deluminator, which turns lights off and on again. Hermione receives \"The Tales of Beedle the Bard\", and Harry his first Snitch."
+      },
+      "explanation": "Ron reçoit le Déluminateur, qui sert à éteindre et à rallumer les lumières. Hermione reçoit « Les Contes de Beedle le Barde », et Harry son premier Vif d'or."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quel est le nom complet de naissance de Voldemort (prénom, deuxième prénom et nom) ?",
+      "text": "Quel nom complet Voldemort a-t-il reçu à sa naissance ? Écris ses deux prénoms et son nom.",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "acceptedAnswers": ["Tom Elvis Jedusor", "Tom Marvolo Jedusor", "Tom Marvolo Riddle"],
       "typoTolerance": true,
       "en": {
-        "text": "What is Voldemort's full birth name (first name, middle name and surname)?"
-      }
+        "text": "What full name was Voldemort given at birth? Type his two first names and his surname.",
+        "explanation": "His name is Tom Marvolo Riddle. By mixing up the letters of this name, you get \"I am Lord Voldemort\". In French, he is called Tom Elvis Jedusor."
+      },
+      "explanation": "En français, il s'appelle Tom Elvis Jedusor. En mélangeant les lettres de ce nom, on obtient « Je suis Voldemort ». En anglais, son nom est Tom Marvolo Riddle."
     },
     {
       "type": "DRAW",
-      "text": "Dessine-moi ✏️ Un joueur dessine en secret un objet magique, les autres devinent en l'écrivant !",
+      "text": "Un joueur dessine en secret un objet de Harry Potter. Les autres, écrivez ce que vous devinez !",
       "timeLimitSec": 90,
       "basePoints": 1000,
       "words": [
@@ -471,12 +512,12 @@
         "Mandragore"
       ],
       "en": {
-        "text": "Draw it ✏️ One player secretly draws a magical object, the others guess by typing!"
+        "text": "One player secretly draws an object from Harry Potter. Everyone else, type what you think it is!"
       }
     },
     {
       "type": "ORDER",
-      "text": "Finale 🏆 Remets les Horcruxes dans l'ordre de leur destruction, du premier au dernier.",
+      "text": "Finale 🏆 Remets ces Horcruxes de Voldemort dans l'ordre où ils sont détruits, du premier au dernier.",
       "timeLimitSec": 45,
       "basePoints": 2000,
       "items": [
@@ -488,7 +529,7 @@
         "Nagini"
       ],
       "en": {
-        "text": "Final 🏆 Put the Horcruxes in the order they were destroyed, first to last.",
+        "text": "Final 🏆 Put these Horcruxes of Voldemort's in the order they are destroyed, from first to last.",
         "items": [
           "Tom Riddle's diary",
           "Marvolo Gaunt's ring",
@@ -496,8 +537,10 @@
           "Hufflepuff's cup",
           "Ravenclaw's diadem",
           "Nagini"
-        ]
-      }
+        ],
+        "explanation": "Harry destroys the diary, Dumbledore the ring, Ron the locket and Hermione the cup. The diadem burns in a magical fire, then Neville kills the snake Nagini with the Sword of Gryffindor."
+      },
+      "explanation": "Harry détruit le journal, Dumbledore la bague, Ron le médaillon et Hermione la coupe. Le diadème brûle dans un feu magique, puis Neville tue le serpent Nagini avec l'épée de Gryffondor."
     }
   ]
 }

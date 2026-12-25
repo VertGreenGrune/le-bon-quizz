@@ -5,7 +5,7 @@
   "questions": [
     {
       "type": "POLL",
-      "text": "Sondage 📺 Ta série doudou, celle que tu revois en boucle ?",
+      "text": "Sondage 📺 Parmi ces séries, laquelle aimes-tu le plus revoir ?",
       "timeLimitSec": 15,
       "basePoints": 0,
       "choices": [
@@ -24,13 +24,13 @@
       ],
       "explanation": "Friends (1994-2004) reste l'une des séries les plus regardées en streaming, vingt ans après son dernier épisode.",
       "en": {
-        "text": "Poll 📺 Your comfort series, the one you rewatch over and over?",
+        "text": "Poll 📺 Which of these series do you most enjoy watching again?",
         "explanation": "Friends (1994-2004) is still one of the most-watched series on streaming, twenty years after its last episode."
       }
     },
     {
       "type": "MCQ",
-      "text": "Friends ☕ Comment s'appelle le café où se retrouve la bande ?",
+      "text": "Dans la série « Friends », comment s'appelle le café où les amis se retrouvent ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -51,28 +51,28 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Central Perk, où Gunther est secrètement amoureux de Rachel. Monk's est le café de Seinfeld, Luke's celui de Gilmore Girls, MacLaren's le bar de How I Met Your Mother.",
+      "explanation": "Ce café s'appelle le Central Perk. Monk's Café est dans « Seinfeld », Luke's Diner dans « Gilmore Girls », et le MacLaren's est le bar de « How I Met Your Mother ».",
       "en": {
-        "text": "Friends ☕ What is the name of the café where the gang meets?",
-        "explanation": "Central Perk, where Gunther is secretly in love with Rachel. Monk's is Seinfeld's café, Luke's is Gilmore Girls', MacLaren's is the bar in How I Met Your Mother."
+        "text": "In the series \"Friends\", what is the name of the café where the friends meet?",
+        "explanation": "This café is called Central Perk. Monk's Café is in \"Seinfeld\", Luke's Diner in \"Gilmore Girls\", and MacLaren's is the bar in \"How I Met Your Mother\"."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Breaking Bad 🧪 Quel pseudonyme Walter White se donne-t-il dans le monde de la drogue ?",
+      "text": "Dans « Breaking Bad », quel faux nom Walter White utilise-t-il quand il vend de la drogue ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Heisenberg"],
       "typoTolerance": true,
-      "explanation": "Heisenberg, en clin d'œil au physicien Werner Heisenberg et à son principe d'incertitude. « Say my name. »",
+      "explanation": "Walter White se fait appeler Heisenberg. Ce nom vient de Werner Heisenberg, un célèbre physicien allemand, car Walter est professeur de chimie.",
       "en": {
-        "text": "Breaking Bad 🧪 What alias does Walter White take in the drug world?",
-        "explanation": "Heisenberg, a nod to physicist Werner Heisenberg and his uncertainty principle. \"Say my name.\""
+        "text": "In \"Breaking Bad\", which false name does Walter White use when he sells drugs?",
+        "explanation": "Walter White calls himself Heisenberg. The name comes from Werner Heisenberg, a famous German physicist, because Walter is a chemistry teacher."
       }
     },
     {
       "type": "SLIDER",
-      "text": "Combien de saisons compte Friends ?",
+      "text": "Combien de saisons compte la série « Friends » ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "slider": {
@@ -83,16 +83,16 @@
         "margin": 0,
         "unit": "saisons"
       },
-      "explanation": "10 saisons et 236 épisodes, de 1994 à 2004. Le dernier épisode a été suivi par plus de 52 millions de téléspectateurs aux États-Unis.",
+      "explanation": "« Friends » compte 10 saisons et 236 épisodes, diffusés de 1994 à 2004. Le dernier épisode a été suivi par plus de 52 millions de téléspectateurs aux États-Unis.",
       "en": {
-        "text": "How many seasons does Friends have?",
+        "text": "How many seasons does the series \"Friends\" have?",
         "unit": "seasons",
-        "explanation": "10 seasons and 236 episodes, from 1994 to 2004. The final episode was watched by more than 52 million viewers in the US."
+        "explanation": "\"Friends\" has 10 seasons and 236 episodes, shown from 1994 to 2004. The final episode was watched by more than 52 million viewers in the US."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quel film a remporté l'Oscar du meilleur film en février 2020 ?",
+      "text": "Quel film a gagné l'Oscar du meilleur film en février 2020 ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -113,15 +113,15 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Parasite, de Bong Joon-ho : le premier film non anglophone à remporter l'Oscar du meilleur film. Il avait aussi eu la Palme d'or en 2019.",
+      "explanation": "C'est « Parasite », du réalisateur sud-coréen Bong Joon-ho. C'était la première fois que l'Oscar du meilleur film allait à un film qui n'est pas en anglais.",
       "en": {
         "text": "Which film won the Oscar for Best Picture in February 2020?",
-        "explanation": "Parasite, by Bong Joon-ho: the first non-English-language film to win Best Picture. It had also won the Palme d'Or in 2019."
+        "explanation": "It is \"Parasite\", by the South Korean director Bong Joon-ho. It was the first time the Oscar for Best Picture went to a film that is not in English."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Vrai ou faux : dans L'Empire contre-attaque, Dark Vador dit « Luke, je suis ton père ».",
+      "text": "Vrai ou faux : dans « L'Empire contre-attaque », Dark Vador dit « Luke, je suis ton père ».",
       "timeLimitSec": 15,
       "basePoints": 1000,
       "choices": [
@@ -134,16 +134,16 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Faux ! Il dit « Non, je suis ton père » (« No, I am your father »), en réponse à Luke qui l'accuse d'avoir tué son père. La version « Luke, je suis… » est une erreur collective célèbre.",
+      "explanation": "C'est faux. La vraie phrase est « Non, je suis ton père ». Dark Vador répond à Luke, qui l'accuse d'avoir tué son père. Beaucoup de gens se souviennent mal de cette phrase.",
       "en": {
-        "text": "True or false: in The Empire Strikes Back, Darth Vader says \"Luke, I am your father\".",
+        "text": "True or false: in \"The Empire Strikes Back\", Darth Vader says \"Luke, I am your father\".",
         "choices": ["True", "False"],
-        "explanation": "False! He says \"No, I am your father\", answering Luke, who accuses him of killing his father. The \"Luke, I am…\" version is a famous collective mistake."
+        "explanation": "It is false. The real line is \"No, I am your father\". Darth Vader is answering Luke, who accuses him of killing his father. Many people remember this line wrongly."
       }
     },
     {
       "type": "MATCH",
-      "text": "Associer 📺 Reliez chaque personnage à sa série.",
+      "text": "Reliez chaque personnage à la série dans laquelle il apparaît.",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "pairs": [
@@ -188,29 +188,29 @@
           }
         }
       ],
-      "explanation": "Eleven et ses pouvoirs à Hawkins, la Mère des dragons, le physicien maniaque, le pire patron du monde chez Dunder Mifflin, et le chef de gang de Birmingham.",
+      "explanation": "Eleven est dans Stranger Things, Daenerys Targaryen dans Game of Thrones, Sheldon Cooper dans The Big Bang Theory, Michael Scott dans The Office et Thomas Shelby dans Peaky Blinders.",
       "en": {
-        "text": "Match 📺 Link each character to their series.",
-        "explanation": "Eleven and her powers in Hawkins, the Mother of Dragons, the obsessive physicist, the world's worst boss at Dunder Mifflin, and the Birmingham gang leader."
+        "text": "Link each character to the series they appear in.",
+        "explanation": "Eleven is in Stranger Things, Daenerys Targaryen in Game of Thrones, Sheldon Cooper in The Big Bang Theory, Michael Scott in The Office and Thomas Shelby in Peaky Blinders."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 Game of Thrones : comment s'appelle le loup géant blanc de Jon Snow (en VF) ?",
+      "text": "Mytho ! 🤥 Dans la VF de « Game of Thrones », comment s'appelle le loup blanc de Jon Snow ?",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "Fantôme",
       "voteTimeSec": 20,
-      "explanation": "Fantôme (Ghost en VO), un loup géant albinos aux yeux rouges, le plus petit de la portée trouvée par les enfants Stark au premier épisode.",
+      "explanation": "Ce loup s'appelle Fantôme (Ghost en anglais). Il a le poil blanc et les yeux rouges. Les enfants Stark trouvent six bébés loups dans le premier épisode, et Fantôme est le plus petit.",
       "en": {
-        "text": "Bluff! 🤥 Game of Thrones: what is the name of Jon Snow's white direwolf?",
+        "text": "Bluff! 🤥 In \"Game of Thrones\", what is the name of Jon Snow's white wolf?",
         "truth": "Ghost",
-        "explanation": "Ghost (Fantôme in French), a red-eyed albino direwolf, the runt of the litter found by the Stark children in the first episode."
+        "explanation": "This wolf is called Ghost. He has white fur and red eyes. The Stark children find six wolf pups in the first episode, and Ghost is the smallest."
       }
     },
     {
       "type": "MCQ",
-      "text": "Au buzzer 🔔 Quel réalisateur a signé Les Dents de la mer, E.T. et Jurassic Park ?",
+      "text": "Au buzzer 🔔 Quel réalisateur a fait « Les Dents de la mer », « E.T. » et « Jurassic Park » ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -232,15 +232,15 @@
         }
       ],
       "buzzer": true,
-      "explanation": "Steven Spielberg. Les Dents de la mer (1975) est souvent considéré comme le tout premier « blockbuster » de l'été.",
+      "explanation": "Ces trois films sont de Steven Spielberg. « Les Dents de la mer » (1975) est souvent considéré comme le premier grand « blockbuster » de l'été.",
       "en": {
-        "text": "Buzzer 🔔 Which director made Jaws, E.T. and Jurassic Park?",
-        "explanation": "Steven Spielberg. Jaws (1975) is often seen as the very first summer \"blockbuster\"."
+        "text": "Buzzer 🔔 Which director made \"Jaws\", \"E.T.\" and \"Jurassic Park\"?",
+        "explanation": "These three films are by Steven Spielberg. \"Jaws\" (1975) is often seen as the first big summer \"blockbuster\"."
       }
     },
     {
       "type": "ORDER",
-      "text": "Remettez ces films dans l'ordre de sortie, du plus ancien au plus récent.",
+      "text": "Remettez ces films dans l'ordre de leur sortie, du plus ancien au plus récent.",
       "timeLimitSec": 40,
       "basePoints": 1000,
       "items": [
@@ -250,16 +250,16 @@
         "Titanic",
         "Avatar"
       ],
-      "explanation": "1975, 1977, 1985, 1997, 2009. Titanic puis Avatar, tous deux de James Cameron, ont chacun battu le record du plus gros succès de l'histoire.",
+      "explanation": "« Les Dents de la mer » date de 1975, « La Guerre des étoiles » de 1977, « Retour vers le futur » de 1985, « Titanic » de 1997 et « Avatar » de 2009.",
       "en": {
-        "text": "Put these films in release order, oldest first.",
+        "text": "Put these films in the order they were released, from the oldest to the most recent.",
         "items": ["Jaws", "Star Wars", "Back to the Future", "Titanic", "Avatar"],
-        "explanation": "1975, 1977, 1985, 1997, 2009. Titanic then Avatar, both by James Cameron, each broke the record for the biggest hit in history."
+        "explanation": "\"Jaws\" dates from 1975, \"Star Wars\" from 1977, \"Back to the Future\" from 1985, \"Titanic\" from 1997 and \"Avatar\" from 2009."
       }
     },
     {
       "type": "SLIDER",
-      "text": "Retour vers le futur (1985) ⚡ En quelle année Marty McFly se retrouve-t-il projeté ?",
+      "text": "Dans « Retour vers le futur » (1985), dans quelle année du passé Marty McFly arrive-t-il ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "slider": {
@@ -269,28 +269,28 @@
         "correct": 1955,
         "margin": 0
       },
-      "explanation": "En 1955, à 88 miles à l'heure dans la DeLorean du Doc. Il y croise ses parents adolescents… et sa mère tombe amoureuse de lui.",
+      "explanation": "Marty arrive en 1955, avec la voiture à voyager dans le temps de Doc, une DeLorean. Il y rencontre ses parents quand ils étaient adolescents.",
       "en": {
-        "text": "Back to the Future (1985) ⚡ To which year is Marty McFly sent back?",
-        "explanation": "To 1955, at 88 miles per hour in Doc's DeLorean. He meets his teenage parents… and his mother falls in love with him."
+        "text": "In \"Back to the Future\" (1985), in which year of the past does Marty McFly arrive?",
+        "explanation": "Marty arrives in 1955, in Doc's time machine, a DeLorean car. There he meets his parents when they were teenagers."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Stranger Things 🚲 Comment s'appelle la petite ville de l'Indiana où se passe la série ?",
+      "text": "Comment s'appelle la petite ville américaine où se passe la série « Stranger Things » ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Hawkins"],
       "typoTolerance": true,
-      "explanation": "Hawkins, avec son laboratoire secret et le Monde à l'envers. La ville est inventée : les scènes ont été tournées en Géorgie.",
+      "explanation": "Cette ville s'appelle Hawkins, dans l'Indiana. Elle n'existe pas en vrai : la série a été tournée dans un autre État, la Géorgie.",
       "en": {
-        "text": "Stranger Things 🚲 What is the name of the small Indiana town where the series is set?",
-        "explanation": "Hawkins, with its secret lab and the Upside Down. The town is made up: the scenes were shot in Georgia."
+        "text": "What is the name of the small American town where the series \"Stranger Things\" is set?",
+        "explanation": "This town is called Hawkins, in Indiana. It does not really exist: the series was filmed in another state, Georgia."
       }
     },
     {
       "type": "MCQ",
-      "text": "Le Seigneur des anneaux 💍 Qui porte l'Anneau unique jusqu'à la montagne du Destin ?",
+      "text": "Dans « Le Seigneur des anneaux », qui porte l'Anneau jusqu'à la montagne du Destin ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -311,28 +311,28 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Frodon Sacquet, avec son fidèle Sam. Bilbon, son oncle, avait trouvé l'Anneau chez Gollum dans Le Hobbit.",
+      "explanation": "C'est Frodon qui porte l'Anneau, avec l'aide de son ami Sam. Bilbon, un parent plus âgé de Frodon, avait trouvé l'Anneau dans l'histoire précédente, « Le Hobbit ».",
       "en": {
-        "text": "The Lord of the Rings 💍 Who carries the One Ring to Mount Doom?",
+        "text": "In \"The Lord of the Rings\", who carries the Ring to Mount Doom?",
         "choices": ["Bilbo", "Frodo", "Gandalf", "Legolas"],
-        "explanation": "Frodo Baggins, with his loyal Sam. Bilbo, his uncle, had found the Ring at Gollum's in The Hobbit."
+        "explanation": "Frodo carries the Ring, with the help of his friend Sam. Bilbo, an older relative of Frodo's, had found the Ring in the earlier story, \"The Hobbit\"."
       }
     },
     {
       "type": "WHO_OF_US",
-      "text": "Qui de nous ? 🔪 Qui mourrait en premier dans un film d'horreur ?",
+      "text": "Votez pour un joueur 🔪 Qui de nous mourrait en premier dans un film d'horreur ?",
       "timeLimitSec": 20,
       "basePoints": 0,
       "majorityBonus": true,
-      "explanation": "Dans Scream (1996), les personnages listent eux-mêmes les règles pour survivre dans un film d'horreur… avant de les enfreindre une par une.",
+      "explanation": "Dans le film « Scream » (1996), un personnage donne les règles pour survivre dans un film d'horreur. L'une d'elles est de ne jamais dire « Je reviens tout de suite ».",
       "en": {
-        "text": "Who of us? 🔪 Who would die first in a horror film?",
-        "explanation": "In Scream (1996), the characters themselves list the rules for surviving a horror film… before breaking them one by one."
+        "text": "Vote for a player 🔪 Which one of us would die first in a horror film?",
+        "explanation": "In the film \"Scream\" (1996), a character lists the rules for surviving a horror film. One of them is never to say \"I'll be right back\"."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Vrai ou faux : Squid Game est une série sud-coréenne.",
+      "text": "Vrai ou faux : la série « Squid Game » vient de Corée du Sud.",
       "timeLimitSec": 15,
       "basePoints": 1000,
       "choices": [
@@ -345,16 +345,16 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Vrai. Diffusée en 2021, elle est devenue la série la plus regardée de l'histoire de Netflix. Son créateur Hwang Dong-hyuk avait écrit le scénario plus de dix ans plus tôt.",
+      "explanation": "C'est vrai. Sortie en 2021, « Squid Game » est devenue la série la plus regardée de l'histoire de Netflix. Son créateur, Hwang Dong-hyuk, y pensait depuis plus de dix ans.",
       "en": {
-        "text": "True or false: Squid Game is a South Korean series.",
+        "text": "True or false: the series \"Squid Game\" comes from South Korea.",
         "choices": ["True", "False"],
-        "explanation": "True. Released in 2021, it became the most-watched series in Netflix history. Its creator Hwang Dong-hyuk had written the script more than ten years earlier."
+        "explanation": "It is true. Released in 2021, \"Squid Game\" became the most-watched series in Netflix history. Its creator, Hwang Dong-hyuk, had been thinking about it for more than ten years."
       }
     },
     {
       "type": "MCQ",
-      "text": "Combien d'Oscars Titanic (1997) a-t-il remportés ?",
+      "text": "Combien d'Oscars le film « Titanic » a-t-il gagnés ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "choices": [
@@ -375,15 +375,15 @@
           "isCorrect": false
         }
       ],
-      "explanation": "11 Oscars, le record, à égalité avec Ben-Hur et Le Retour du roi. 14, c'est son nombre de nominations.",
+      "explanation": "« Titanic » a gagné 11 Oscars. C'est le record, à égalité avec « Ben-Hur » et « Le Seigneur des anneaux : Le Retour du roi ». Le film avait reçu 14 nominations.",
       "en": {
-        "text": "How many Oscars did Titanic (1997) win?",
-        "explanation": "11 Oscars, the record, tied with Ben-Hur and The Return of the King. 14 is its number of nominations."
+        "text": "How many Oscars did the film \"Titanic\" win?",
+        "explanation": "\"Titanic\" won 11 Oscars. It is the record, shared with \"Ben-Hur\" and \"The Lord of the Rings: The Return of the King\". The film had received 14 nominations."
       }
     },
     {
       "type": "DRAW",
-      "text": "Dessine-moi ✏️ Un objet ou une créature de film (à faire deviner !)",
+      "text": "Un joueur dessine en secret un objet ou une créature de film. Les autres, écrivez votre réponse !",
       "timeLimitSec": 90,
       "basePoints": 1000,
       "words": [
@@ -399,25 +399,25 @@
         "pop-corn"
       ],
       "en": {
-        "text": "Draw it ✏️ An object or a creature from a film (make them guess!)"
+        "text": "One player secretly draws an object or a creature from a film. Everyone else, type your guess!"
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Pirates des Caraïbes 🏴‍☠️ Quel acteur joue le capitaine Jack Sparrow ?",
+      "text": "Quel acteur joue le capitaine Jack Sparrow dans les films « Pirates des Caraïbes » ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Johnny Depp", "Depp"],
       "typoTolerance": true,
-      "explanation": "Johnny Depp, qui s'est inspiré de Keith Richards, le guitariste des Rolling Stones. Ce dernier joue d'ailleurs le père de Jack Sparrow dans les suites.",
+      "explanation": "Jack Sparrow est joué par Johnny Depp. Il s'est inspiré de Keith Richards, le guitariste des Rolling Stones, qui joue le père de Jack dans la suite de la série.",
       "en": {
-        "text": "Pirates of the Caribbean 🏴‍☠️ Which actor plays Captain Jack Sparrow?",
-        "explanation": "Johnny Depp, who based him on Keith Richards, the Rolling Stones guitarist. Richards actually plays Jack Sparrow's father in the sequels."
+        "text": "Which actor plays Captain Jack Sparrow in the \"Pirates of the Caribbean\" films?",
+        "explanation": "Jack Sparrow is played by Johnny Depp. He took inspiration from Keith Richards, the Rolling Stones guitarist, who plays Jack's father in the later films."
       }
     },
     {
       "type": "MCQ",
-      "text": "La Casa de Papel 🎭 Comment se fait appeler le cerveau du braquage ?",
+      "text": "Dans « La Casa de Papel », quel surnom porte le chef qui organise le braquage ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -438,16 +438,16 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Le Professeur (Sergio Marquina). Les braqueurs portent des noms de villes, des masques de Dalí et chantent Bella Ciao.",
+      "explanation": "Le chef se fait appeler « Le Professeur ». Son vrai nom est Sergio Marquina. Les autres braqueurs portent des noms de villes, comme Tokyo, Berlin ou Rio.",
       "en": {
-        "text": "Money Heist (La Casa de Papel) 🎭 What does the mastermind of the heist call himself?",
+        "text": "In \"Money Heist\" (La Casa de Papel), what is the nickname of the leader who plans the robbery?",
         "choices": ["Berlin", "Tokyo", "Rio", "The Professor"],
-        "explanation": "The Professor (Sergio Marquina). The robbers go by city names, wear Dalí masks and sing Bella Ciao."
+        "explanation": "The leader is called \"The Professor\". His real name is Sergio Marquina. The other robbers have the names of cities, such as Tokyo, Berlin or Rio."
       }
     },
     {
       "type": "MCQ",
-      "text": "Finale 🏆 Quel film détient le record du box-office mondial (sans tenir compte de l'inflation) ?",
+      "text": "Finale 🏆 Quel film a rapporté le plus d'argent au cinéma dans le monde, sans compter l'inflation ?",
       "timeLimitSec": 20,
       "basePoints": 2000,
       "choices": [
@@ -468,16 +468,16 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Avatar, de James Cameron, avec plus de 2,9 milliards de dollars grâce à ses ressorties. Avengers : Endgame l'avait dépassé de 2019 à 2021.",
+      "explanation": "Le record appartient à « Avatar » (2009), de James Cameron, avec plus de 2,9 milliards de dollars. « Avengers : Endgame » a eu le record de 2019 à 2021, avant qu'« Avatar » ressorte en salles.",
       "en": {
-        "text": "Final 🏆 Which film holds the worldwide box-office record (not adjusted for inflation)?",
+        "text": "Final 🏆 Which film has made the most money in cinemas worldwide, not counting inflation?",
         "choices": [
           "Avatar (2009)",
           "Avengers: Endgame",
           "Titanic",
           "Star Wars: The Force Awakens"
         ],
-        "explanation": "James Cameron's Avatar, with over $2.9 billion thanks to its re-releases. Avengers: Endgame had overtaken it from 2019 to 2021."
+        "explanation": "The record belongs to \"Avatar\" (2009), by James Cameron, with more than 2.9 billion dollars. \"Avengers: Endgame\" held the record from 2019 to 2021, before \"Avatar\" was shown again in cinemas."
       }
     }
   ]

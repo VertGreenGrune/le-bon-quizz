@@ -7,7 +7,7 @@
   "questions": [
     {
       "type": "TYPE_ANSWER",
-      "text": "Blind test au buzzer 🔔 Buzzez et nommez ce film d'animation !",
+      "text": "Écoutez la musique, puis buzzez 🔔 De quel film d'animation vient-elle ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "buzzer": true,
@@ -19,12 +19,14 @@
       "acceptedAnswers": ["Hôtel Transylvanie", "Hotel Transylvania", "Hôtel Transylvania"],
       "typoTolerance": true,
       "en": {
-        "text": "Buzzer blind test 🔔 Buzz and name this animated film!"
-      }
+        "text": "Listen to the music, then buzz 🔔 Which animated film does it come from?",
+        "explanation": "This music comes from the film \"Hotel Transylvania\" (2012). It was composed by Mark Mothersbaugh. In this film, Count Dracula runs a hotel for monsters only."
+      },
+      "explanation": "Cette musique vient du film « Hôtel Transylvanie » (2012). Elle a été composée par Mark Mothersbaugh. Dans ce film, le comte Dracula tient un hôtel réservé aux monstres."
     },
     {
       "type": "MCQ",
-      "text": "Blind test au buzzer 🔔 Dans la scène de cette chanson, on fête la mort d'une sorcière. Laquelle ?",
+      "text": "Écoutez, puis buzzez 🔔 Cette chanson fête la mort d'une sorcière. De quelle sorcière s'agit-il ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "buzzer": true,
@@ -52,18 +54,20 @@
         }
       ],
       "en": {
-        "text": "Buzzer blind test 🔔 In this song's scene, a witch's death is celebrated. Which one?",
+        "text": "Listen, then buzz 🔔 This song celebrates the death of a witch. Which witch is it?",
         "choices": [
           "The Wicked Witch of the West",
           "Glinda, the Good Witch of the North",
           "The Wicked Witch of the East",
           "The White Witch of Narnia"
-        ]
-      }
+        ],
+        "explanation": "It is the Wicked Witch of the East, crushed by Dorothy's house. The song \"Ding-Dong! The Witch Is Dead\" comes from the film \"The Wizard of Oz\" (1939)."
+      },
+      "explanation": "C'est la Méchante Sorcière de l'Est, écrasée par la maison de Dorothy. La chanson « Ding-Dong! The Witch Is Dead » vient du film « Le Magicien d'Oz » (1939)."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "🎵 Qui a écrit la musique et les paroles de cette chanson de comédie musicale ?",
+      "text": "Écoutez 🎵 Qui a écrit les paroles et la musique de cette chanson de comédie musicale ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "audio": {
@@ -74,12 +78,14 @@
       "acceptedAnswers": ["Stephen Schwartz", "Schwartz"],
       "typoTolerance": true,
       "en": {
-        "text": "🎵 Who wrote the music and lyrics of this musical's song?"
-      }
+        "text": "Listen 🎵 Who wrote the words and music of this song from a musical?",
+        "explanation": "This song was written by Stephen Schwartz. It is \"Defying Gravity\", from the musical \"Wicked\", which was made into a film in 2024."
+      },
+      "explanation": "Cette chanson a été écrite par Stephen Schwartz. C'est « Defying Gravity », de la comédie musicale « Wicked », adaptée au cinéma en 2024."
     },
     {
       "type": "MCQ",
-      "text": "🎵 En quelle année ce film culte est-il sorti au cinéma ?",
+      "text": "Écoutez 🎵 En quelle année le film qui contient cette chanson est-il sorti au cinéma ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "audio": {
@@ -106,12 +112,14 @@
         }
       ],
       "en": {
-        "text": "🎵 In which year was this cult film released in cinemas?"
-      }
+        "text": "Listen 🎵 In which year was the film that features this song released in cinemas?",
+        "explanation": "The film was released in 1975. It is \"The Rocky Horror Picture Show\", with the song \"Time Warp\". It is based on a stage show first performed in London in 1973."
+      },
+      "explanation": "Le film est sorti en 1975. C'est « The Rocky Horror Picture Show », avec la chanson « Time Warp ». Il est tiré d'un spectacle joué à Londres dès 1973."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Blind test au buzzer 🔔 Qui interprète ce morceau, récompensé… par un Razzie Award ?",
+      "text": "Écoutez, puis buzzez 🔔 Quel rappeur chante ce morceau, élu pire chanson de film aux Razzie Awards ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "buzzer": true,
@@ -123,12 +131,14 @@
       "acceptedAnswers": ["MC Hammer", "Hammer", "M C Hammer"],
       "typoTolerance": true,
       "en": {
-        "text": "Buzzer blind test 🔔 Who performs this track, which won… a Razzie Award?"
-      }
+        "text": "Listen, then buzz 🔔 Which rapper performs this track, voted worst film song at the Razzie Awards?",
+        "explanation": "This track is performed by MC Hammer. It is \"Addams Groove\", the song from the film \"The Addams Family\" (1991)."
+      },
+      "explanation": "Ce morceau est chanté par MC Hammer. Il s'agit de « Addams Groove », la chanson du film « La Famille Addams » (1991)."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "🎵 Dans la version originale, qui prête sa voix chantée au héros de ce film ?",
+      "text": "Écoutez 🎵 Dans la version anglaise du film, qui chante à la place du héros ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "audio": {
@@ -139,12 +149,14 @@
       "acceptedAnswers": ["Danny Elfman", "Elfman"],
       "typoTolerance": true,
       "en": {
-        "text": "🎵 In the original version, who provides the hero's singing voice in this film?"
-      }
+        "text": "Listen 🎵 In the English version of the film, who sings for the hero?",
+        "explanation": "Danny Elfman, the film's composer, sings for Jack Skellington. The song \"Jack's Lament\" comes from \"The Nightmare Before Christmas\" (1993)."
+      },
+      "explanation": "C'est Danny Elfman, le compositeur du film, qui chante pour Jack Skellington. La chanson « Jack's Lament » vient de « L'Étrange Noël de monsieur Jack » (1993)."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "🎵 Ce film d'animation a mis des images sur une œuvre classique. Qui en est le compositeur ?",
+      "text": "Écoutez 🎵 Un film de Disney a mis en images cette œuvre classique. Quel compositeur l'a écrite ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "audio": {
@@ -155,13 +167,15 @@
       "acceptedAnswers": ["Moussorgski", "Modeste Moussorgski", "Mussorgsky"],
       "typoTolerance": true,
       "en": {
-        "text": "🎵 This animated film set pictures to a classical piece. Who is its composer?",
-        "acceptedAnswers": ["Modest Mussorgsky"]
-      }
+        "text": "Listen 🎵 A Disney film set pictures to this classical piece. Which composer wrote it?",
+        "acceptedAnswers": ["Modest Mussorgsky"],
+        "explanation": "This piece is by the Russian composer Modest Mussorgsky. It is \"Night on Bald Mountain\", heard in Disney's film \"Fantasia\" (1940)."
+      },
+      "explanation": "Cette œuvre est du compositeur russe Modeste Moussorgski. C'est « Une nuit sur le mont Chauve », que l'on entend dans le film « Fantasia » de Disney (1940)."
     },
     {
       "type": "PIN",
-      "text": "📍 Écoutez ! Dans quel pays se déroule ce film ? Touchez-le sur la carte.",
+      "text": "Écoutez 📍 Dans quel pays se passe le film d'où vient cette chanson ? Touchez ce pays sur la carte.",
       "imageUrl": "images/world-map.jpg",
       "timeLimitSec": 30,
       "basePoints": 1000,
@@ -176,12 +190,14 @@
         "radius": 0.04
       },
       "en": {
-        "text": "📍 Listen! In which country is this film set? Tap it on the map."
-      }
+        "text": "Listen 📍 In which country does the film with this song take place? Tap that country on the map.",
+        "explanation": "You had to tap Mexico. The song \"Remember Me\" comes from the film \"Coco\" (2017), which takes place during the Day of the Dead, Mexico's great festival for the departed."
+      },
+      "explanation": "Il fallait toucher le Mexique. La chanson « Remember Me » vient du film « Coco » (2017), qui se passe pendant le Jour des morts, la grande fête mexicaine des défunts."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Blind test au buzzer 🔔 Buzzez et nommez le film !",
+      "text": "Écoutez la musique, puis buzzez 🔔 De quel film de 1995 vient-elle ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "buzzer": true,
@@ -193,12 +209,14 @@
       "acceptedAnswers": ["Casper"],
       "typoTolerance": true,
       "en": {
-        "text": "Buzzer blind test 🔔 Buzz and name the film!"
-      }
+        "text": "Listen to the music, then buzz 🔔 Which 1995 film does it come from?",
+        "explanation": "This music comes from the film \"Casper\" (1995), the story of a friendly ghost. It is called \"Casper's Lullaby\" and was composed by James Horner."
+      },
+      "explanation": "Cette musique vient du film « Casper » (1995), l'histoire d'un gentil fantôme. Elle s'appelle « Casper's Lullaby » et a été composée par James Horner."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Blind test au buzzer 🔔 Buzzez et nommez le compositeur de cette musique !",
+      "text": "Écoutez, puis buzzez 🔔 Quel compositeur britannique a écrit cette musique de comédie musicale ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "buzzer": true,
@@ -210,12 +228,14 @@
       "acceptedAnswers": ["Andrew Lloyd Webber", "Lloyd Webber"],
       "typoTolerance": true,
       "en": {
-        "text": "Buzzer blind test 🔔 Buzz and name the composer of this music!"
-      }
+        "text": "Listen, then buzz 🔔 Which British composer wrote this music from a musical?",
+        "explanation": "This music is by Andrew Lloyd Webber. It is the theme of \"The Phantom of the Opera\", his 1986 musical, which was made into a film in 2004."
+      },
+      "explanation": "Cette musique est d'Andrew Lloyd Webber. C'est le thème du « Fantôme de l'Opéra », sa comédie musicale de 1986, adaptée au cinéma en 2004."
     },
     {
       "type": "PIN",
-      "text": "📍 Écoutez ! Dans quelle ville se déroule ce film ? Touchez-la sur la carte.",
+      "text": "Écoutez 📍 Dans quelle ville se passe le film d'où vient cette musique ? Touchez-la sur la carte.",
       "imageUrl": "images/world-map.jpg",
       "timeLimitSec": 30,
       "basePoints": 1000,
@@ -230,12 +250,14 @@
         "radius": 0.03
       },
       "en": {
-        "text": "📍 Listen! In which town is this film set? Tap it on the map."
-      }
+        "text": "Listen 📍 In which town does the film with this music take place? Tap it on the map.",
+        "explanation": "You had to tap Salem, in Massachusetts, in the north-east of the United States. The music comes from the film \"Hocus Pocus\" (1993)."
+      },
+      "explanation": "Il fallait toucher Salem, dans le Massachusetts, au nord-est des États-Unis. La musique vient du film « Hocus Pocus : Les Trois Sorcières » (1993)."
     },
     {
       "type": "MCQ",
-      "text": "🎵 De quel film de la saga vient ce morceau joué à la flûte à bec ?",
+      "text": "Écoutez 🎵 De quel film de la saga Harry Potter vient cette musique ?",
       "timeLimitSec": 20,
       "basePoints": 2000,
       "audio": {
@@ -262,18 +284,20 @@
         }
       ],
       "en": {
-        "text": "🎵 Which film in the saga is this recorder piece from?",
+        "text": "Listen 🎵 Which film in the Harry Potter series does this music come from?",
         "choices": [
           "Harry Potter and the Philosopher's Stone",
           "Harry Potter and the Prisoner of Azkaban",
           "Harry Potter and the Chamber of Secrets",
           "Harry Potter and the Goblet of Fire"
-        ]
-      }
+        ],
+        "explanation": "This music comes from the third film, \"Harry Potter and the Prisoner of Azkaban\" (2004). It is called \"A Window to the Past\" and was composed by John Williams."
+      },
+      "explanation": "Cette musique vient du troisième film, « Harry Potter et le Prisonnier d'Azkaban » (2004). Elle s'appelle « A Window to the Past » et a été composée par John Williams."
     },
     {
       "type": "MCQ",
-      "text": "🎵 Ce thème accompagne l'arrivée de l'héroïne dans une ville au bord de la mer. Quel métier y exerce-t-elle ?",
+      "text": "Écoutez 🎵 Dans ce film, une jeune fille s'installe dans une ville au bord de la mer. Quel est son métier ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "audio": {
@@ -300,18 +324,20 @@
         }
       ],
       "en": {
-        "text": "🎵 This theme plays as the heroine arrives in a seaside town. What job does she do there?",
+        "text": "Listen 🎵 In this film, a young girl moves to a town by the sea. What is her job?",
         "choices": [
           "She delivers parcels on her broom",
           "She runs a bakery",
           "She sells potions at the market",
           "She's an apprentice clockmaker"
-        ]
-      }
+        ],
+        "explanation": "Kiki is a young witch who delivers parcels by flying on her broom. The music comes from the film \"Kiki's Delivery Service\" (1989) and was composed by Joe Hisaishi."
+      },
+      "explanation": "Kiki est une jeune sorcière qui livre des colis en volant sur son balai. La musique vient du film « Kiki la petite sorcière » (1989) et a été composée par Joe Hisaishi."
     },
     {
       "type": "MCQ",
-      "text": "🎵 Quelle actrice joue la Grande Sorcière dans ce film ?",
+      "text": "Écoutez 🎵 Quelle actrice joue le rôle de la Grande Sorcière dans le film d'où vient cette musique ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "audio": {
@@ -338,12 +364,14 @@
         }
       ],
       "en": {
-        "text": "🎵 Which actress plays the Grand High Witch in this film?"
-      }
+        "text": "Listen 🎵 Which actress plays the Grand High Witch in the film this music comes from?",
+        "explanation": "The Grand High Witch is played by Anjelica Huston, in the film \"The Witches\" (1990). The film is based on a children's book by Roald Dahl."
+      },
+      "explanation": "La Grande Sorcière est jouée par Anjelica Huston, dans le film « Les Sorcières » (1990). Le film est tiré d'un roman pour enfants de Roald Dahl."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Blind test au buzzer 🔔 Buzzez et nommez le film !",
+      "text": "Écoutez la musique, puis buzzez 🔔 De quel film d'animation japonais vient-elle ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "buzzer": true,
@@ -355,12 +383,14 @@
       "acceptedAnswers": ["Le Château ambulant", "Château ambulant", "Howl's Moving Castle"],
       "typoTolerance": true,
       "en": {
-        "text": "Buzzer blind test 🔔 Buzz and name the film!"
-      }
+        "text": "Listen to the music, then buzz 🔔 Which Japanese animated film does it come from?",
+        "explanation": "This music comes from the film \"Howl's Moving Castle\" (2004), directed by Hayao Miyazaki. It is called \"Merry-Go-Round of Life\" and was composed by Joe Hisaishi."
+      },
+      "explanation": "Cette musique vient du film « Le Château ambulant » (2004), réalisé par Hayao Miyazaki. Elle s'appelle « Merry-Go-Round of Life » et a été composée par Joe Hisaishi."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "🎵 Qui a réalisé le film dont voici le générique ?",
+      "text": "Écoutez 🎵 Quel réalisateur a fait le film qui commence par cette musique ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "audio": {
@@ -371,12 +401,14 @@
       "acceptedAnswers": ["Tim Burton", "Burton"],
       "typoTolerance": true,
       "en": {
-        "text": "🎵 Who directed the film whose opening theme this is?"
-      }
+        "text": "Listen 🎵 Which director made the film that opens with this music?",
+        "explanation": "The director is Tim Burton. This music by Danny Elfman opens his film \"Sleepy Hollow\" (1999), the story of a headless horseman."
+      },
+      "explanation": "Le réalisateur est Tim Burton. Cette musique de Danny Elfman ouvre son film « Sleepy Hollow » (1999), l'histoire d'un cavalier sans tête."
     },
     {
       "type": "MCQ",
-      "text": "🎵 Cette musique de film d'animation est signée par un compositeur français. Lequel ?",
+      "text": "Écoutez 🎵 Quel compositeur français a écrit cette musique de film d'animation ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "audio": {
@@ -403,12 +435,14 @@
         }
       ],
       "en": {
-        "text": "🎵 This animated film's score is by a French composer. Which one?"
-      }
+        "text": "Listen 🎵 Which French composer wrote this music for an animated film?",
+        "explanation": "This music was composed by Bruno Coulais for the film \"Coraline\" (2009). He also composed the music for the French film \"The Chorus\" (Les Choristes)."
+      },
+      "explanation": "Cette musique a été composée par Bruno Coulais pour le film « Coraline » (2009). Il a aussi composé la musique du film « Les Choristes »."
     },
     {
       "type": "MCQ",
-      "text": "🎵 Quel compositeur, deux fois oscarisé, signe cette musique ?",
+      "text": "Écoutez 🎵 Quel compositeur, qui a gagné deux Oscars, a écrit cette musique de film ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "audio": {
@@ -435,12 +469,14 @@
         }
       ],
       "en": {
-        "text": "🎵 Which composer, a two-time Oscar winner, wrote this music?"
-      }
+        "text": "Listen 🎵 Which composer, who has won two Oscars, wrote this film music?",
+        "explanation": "This music is by Gustavo Santaolalla, for the film \"The Book of Life\" (2014). He won his Oscars with \"Brokeback Mountain\" and \"Babel\"."
+      },
+      "explanation": "Cette musique est de Gustavo Santaolalla, pour le film « La Légende de Manolo » (2014). Il a gagné ses Oscars avec « Le Secret de Brokeback Mountain » et « Babel »."
     },
     {
       "type": "PIN",
-      "text": "📍 Écoutez cette berceuse ! Dans quelle région se déroule ce film ? Touchez-la sur la carte.",
+      "text": "Écoutez 📍 Dans quelle région d'Europe se passe ce film ? Touchez-la sur la carte.",
       "imageUrl": "images/world-map.jpg",
       "timeLimitSec": 30,
       "basePoints": 1000,
@@ -455,12 +491,14 @@
         "radius": 0.025
       },
       "en": {
-        "text": "📍 Listen to this lullaby! In which region is this film set? Tap it on the map."
-      }
+        "text": "Listen 📍 In which region of Europe does this film take place? Tap it on the map.",
+        "explanation": "You had to tap Transylvania, a region of Romania. This lullaby comes from \"Young Frankenstein\" (1974), a comedy by Mel Brooks."
+      },
+      "explanation": "Il fallait toucher la Transylvanie, une région de Roumanie. Cette berceuse vient de « Frankenstein Junior » (1974), une comédie de Mel Brooks."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "🎵 Qui a réalisé ce film ?",
+      "text": "Écoutez 🎵 Quel réalisateur a fait le film de 1992 d'où vient cette musique ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "audio": {
@@ -471,12 +509,14 @@
       "acceptedAnswers": ["Francis Ford Coppola", "Coppola"],
       "typoTolerance": true,
       "en": {
-        "text": "🎵 Who directed this film?"
-      }
+        "text": "Listen 🎵 Which director made the 1992 film this music comes from?",
+        "explanation": "The director is Francis Ford Coppola. The music comes from his film \"Bram Stoker's Dracula\" (1992) and was composed by the Polish composer Wojciech Kilar."
+      },
+      "explanation": "Le réalisateur est Francis Ford Coppola. La musique vient de son film « Dracula » (1992) et a été composée par le Polonais Wojciech Kilar."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "🎵 Ce dessin animé Disney de 1949 est raconté et chanté par un célèbre crooner. Lequel ?",
+      "text": "Écoutez 🎵 Quel célèbre chanteur américain raconte et chante ce dessin animé Disney de 1949 ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "audio": {
@@ -487,12 +527,14 @@
       "acceptedAnswers": ["Bing Crosby", "Crosby"],
       "typoTolerance": true,
       "en": {
-        "text": "🎵 This 1949 Disney cartoon is narrated and sung by a famous crooner. Which one?"
-      }
+        "text": "Listen 🎵 Which famous American singer narrates and sings in this 1949 Disney cartoon?",
+        "explanation": "This singer is Bing Crosby. The song comes from the film \"The Adventures of Ichabod and Mr. Toad\" (1949), which also tells the legend of the headless horseman."
+      },
+      "explanation": "Ce chanteur est Bing Crosby. La chanson vient du film « Le Crapaud et le Maître d'école » (1949), qui raconte aussi la légende du cavalier sans tête."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Blind test au buzzer 🔔 De quelle bande dessinée viennent les personnages de ce dessin animé ?",
+      "text": "Écoutez, puis buzzez 🔔 De quelle bande dessinée viennent les personnages de ce dessin animé ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "buzzer": true,
@@ -504,12 +546,14 @@
       "acceptedAnswers": ["Peanuts", "Snoopy", "Charlie Brown"],
       "typoTolerance": true,
       "en": {
-        "text": "Buzzer blind test 🔔 Which comic strip do this cartoon's characters come from?"
-      }
+        "text": "Listen, then buzz 🔔 Which comic strip do the characters of this cartoon come from?",
+        "explanation": "They are the characters of \"Peanuts\", the comic strip with Snoopy and Charlie Brown. This Halloween cartoon, \"It's the Great Pumpkin, Charlie Brown\", dates from 1966."
+      },
+      "explanation": "Ce sont les personnages de « Peanuts », la bande dessinée avec Snoopy et Charlie Brown. Ce dessin animé d'Halloween, « La Grande Citrouille », date de 1966."
     },
     {
       "type": "PIN",
-      "text": "📍 Écoutez ! Dans quel pays se déroule ce film ? Touchez-le sur la carte.",
+      "text": "Écoutez 📍 Dans quel pays se passe le film d'où vient cette musique ? Touchez ce pays sur la carte.",
       "imageUrl": "images/world-map.jpg",
       "timeLimitSec": 30,
       "basePoints": 1000,
@@ -524,12 +568,14 @@
         "radius": 0.03
       },
       "en": {
-        "text": "📍 Listen! In which country is this film set? Tap it on the map."
-      }
+        "text": "Listen 📍 In which country does the film with this music take place? Tap that country on the map.",
+        "explanation": "You had to tap Egypt. The music comes from the film \"The Mummy\" (1999) and was composed by Jerry Goldsmith."
+      },
+      "explanation": "Il fallait toucher l'Égypte. La musique vient du film « La Momie » (1999) et a été composée par Jerry Goldsmith."
     },
     {
       "type": "MCQ",
-      "text": "🎵 Dans quel État américain se déroule ce film ?",
+      "text": "Écoutez 🎵 Dans quel État des États-Unis se passe le film d'où vient cette musique ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "audio": {
@@ -556,12 +602,14 @@
         }
       ],
       "en": {
-        "text": "🎵 In which US state is this film set?"
-      }
+        "text": "Listen 🎵 In which US state does the film this music comes from take place?",
+        "explanation": "The film takes place in the state of Washington, in the small town of Forks. It is \"Twilight\" (2008), and this piano piece is called \"Bella's Lullaby\"."
+      },
+      "explanation": "Le film se passe dans l'État de Washington, dans la petite ville de Forks. C'est « Twilight » (2008), et ce morceau de piano s'appelle « Bella's Lullaby »."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Grande finale au buzzer 🔔 Buzzez et nommez le film !",
+      "text": "Finale 🏆 Écoutez, puis buzzez 🔔 De quel film des années 80 vient cette chanson ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "buzzer": true,
@@ -573,8 +621,10 @@
       "acceptedAnswers": ["Labyrinthe", "Labyrinth"],
       "typoTolerance": true,
       "en": {
-        "text": "Grand final, buzzer 🔔 Buzz and name the film!"
-      }
+        "text": "Final 🏆 Listen, then buzz 🔔 Which 1980s film does this song come from?",
+        "explanation": "This song comes from the film \"Labyrinth\" (1986). It is called \"Magic Dance\" and it is sung by David Bowie, who plays the Goblin King."
+      },
+      "explanation": "Cette chanson vient du film « Labyrinthe » (1986). Elle s'appelle « Magic Dance » et elle est chantée par David Bowie, qui joue le roi des gobelins."
     }
   ]
 }

@@ -7,7 +7,7 @@
   "questions": [
     {
       "type": "MCQ",
-      "text": "Dans quelle publication Batman apparaît-il pour la première fois ?",
+      "text": "Dans quel magazine de bande dessinée Batman apparaît-il pour la toute première fois ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -28,15 +28,15 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Detective Comics #27, daté de mai 1939 mais sorti le 30 mars. Action Comics #1, c'est Superman ; All-Star Comics #8, Wonder Woman.",
+      "explanation": "Batman apparaît pour la première fois dans Detective Comics #27. Action Comics #1 est le premier numéro avec Superman, et All-Star Comics #8 le premier avec Wonder Woman.",
       "en": {
-        "text": "In which publication does Batman first appear?",
-        "explanation": "Detective Comics #27, dated May 1939 but released on 30 March. Action Comics #1 is Superman; All-Star Comics #8, Wonder Woman."
+        "text": "In which comic book does Batman appear for the very first time?",
+        "explanation": "Batman first appears in Detective Comics #27. Action Comics #1 is the first issue with Superman, and All-Star Comics #8 the first with Wonder Woman."
       }
     },
     {
       "type": "SLIDER",
-      "text": "En quelle année Batman est-il apparu pour la première fois ?",
+      "text": "En quelle année Batman est-il apparu pour la première fois dans un comics ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "slider": {
@@ -46,10 +46,10 @@
         "correct": 1939,
         "margin": 1
       },
-      "explanation": "1939, un an après Superman. Batman n'aura son propre titre, Batman, qu'au printemps 1940.",
+      "explanation": "Batman est apparu en 1939, un an après Superman. Il a eu son propre magazine, simplement appelé « Batman », au printemps 1940.",
       "en": {
-        "text": "In which year did Batman first appear?",
-        "explanation": "1939, a year after Superman. Batman only got his own title, Batman, in spring 1940."
+        "text": "In which year did Batman first appear in a comic book?",
+        "explanation": "Batman appeared in 1939, a year after Superman. He got his own magazine, simply called \"Batman\", in spring 1940."
       }
     },
     {
@@ -75,7 +75,7 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Bob Kane et Bill Finger. Siegel et Shuster ont créé Superman ; Miller et Mazzucchelli signeront Year One près de cinquante ans plus tard.",
+      "explanation": "Batman a été créé par le dessinateur Bob Kane et le scénariste Bill Finger. Siegel et Shuster ont créé Superman. Stan Lee et Jack Kirby ont créé des héros de Marvel, comme les Quatre Fantastiques.",
       "en": {
         "text": "Who are the two creators of Batman?",
         "choices": [
@@ -84,12 +84,12 @@
           "Frank Miller and David Mazzucchelli",
           "Bob Kane and Bill Finger"
         ],
-        "explanation": "Bob Kane and Bill Finger. Siegel and Shuster created Superman; Miller and Mazzucchelli would make Year One almost fifty years later."
+        "explanation": "Batman was created by the artist Bob Kane and the writer Bill Finger. Siegel and Shuster created Superman. Stan Lee and Jack Kirby created Marvel heroes, such as the Fantastic Four."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Bill Finger n'a été officiellement crédité comme co-créateur de Batman qu'à partir de 2015.",
+      "text": "Vrai ou faux : Bill Finger n'est officiellement reconnu comme co-créateur de Batman que depuis 2015.",
       "timeLimitSec": 20,
       "basePoints": 2000,
       "choices": [
@@ -102,16 +102,16 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Bob Kane revendiquait seul la création. DC n'a crédité Finger qu'en 2015, après une action en justice de sa famille — il était mort en 1974.",
+      "explanation": "C'est vrai. Bob Kane disait avoir créé Batman tout seul. L'éditeur DC n'a reconnu le rôle de Bill Finger qu'en 2015, grâce à sa famille. Il était mort en 1974.",
       "en": {
-        "text": "Bill Finger was only officially credited as Batman's co-creator from 2015.",
+        "text": "True or false: Bill Finger has only been officially recognised as Batman's co-creator since 2015.",
         "choices": ["True", "False"],
-        "explanation": "Bob Kane claimed sole credit. DC only credited Finger in 2015, after his family took action — he had died in 1974."
+        "explanation": "It is true. Bob Kane claimed he had created Batman alone. The publisher DC only recognised Bill Finger's role in 2015, thanks to his family. He had died in 1974."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quelles œuvres ont inspiré le personnage et son costume ? Coche-les toutes !",
+      "text": "Quelles œuvres ont inspiré Batman et son costume ? Coche toutes les bonnes réponses.",
       "timeLimitSec": 35,
       "basePoints": 2000,
       "choices": [
@@ -132,21 +132,21 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Zorro pour le justicier masqué, The Bat Whispers pour la chauve-souris, The Shadow et Sherlock Holmes pour le ton. Dracula, non.",
+      "explanation": "Trois œuvres ont inspiré Batman : « Le Signe de Zorro » pour le justicier masqué, « The Bat Whispers » pour la chauve-souris et « The Shadow » pour l'ambiance. « Dracula » n'en fait pas partie.",
       "en": {
-        "text": "Which works inspired the character and his costume? Tick them all!",
+        "text": "Which works inspired Batman and his costume? Tick all the right answers.",
         "choices": [
           "The film The Mark of Zorro (1920)",
           "The film The Bat Whispers (1930)",
           "The pulp The Shadow",
           "Bram Stoker's novel Dracula"
         ],
-        "explanation": "Zorro for the masked vigilante, The Bat Whispers for the bat, The Shadow and Sherlock Holmes for the tone. Not Dracula."
+        "explanation": "Three works inspired Batman: \"The Mark of Zorro\" for the masked hero, \"The Bat Whispers\" for the bat and \"The Shadow\" for the mood. \"Dracula\" is not one of them."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quand Alfred, le majordome des Wayne, fait-il sa première apparition ?",
+      "text": "Dans quel numéro Alfred, le majordome de Batman, apparaît-il pour la première fois ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "choices": [
@@ -167,21 +167,21 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Alfred Pennyworth arrive tard : quatre ans après Batman, en 1943. Le manoir fonctionnait sans majordome jusque-là.",
+      "explanation": "Alfred apparaît pour la première fois dans Batman #16, en 1943. C'est quatre ans après Batman : au début, le manoir des Wayne n'avait donc pas de majordome.",
       "en": {
-        "text": "When does Alfred, the Waynes' butler, first appear?",
+        "text": "In which issue does Alfred, Batman's butler, appear for the first time?",
         "choices": [
           "In Batman #16, in 1943",
           "In Detective Comics #27, in 1939",
           "In Batman #1, in 1940",
           "In Detective Comics #38, in 1940"
         ],
-        "explanation": "Alfred Pennyworth arrives late: four years after Batman, in 1943. Until then the manor ran without a butler."
+        "explanation": "Alfred first appears in Batman #16, in 1943. That is four years after Batman: at the start, Wayne Manor had no butler."
       }
     },
     {
       "type": "MCQ",
-      "text": "Dans quel numéro Robin apparaît-il pour la première fois ?",
+      "text": "Dans quel numéro Robin, le jeune partenaire de Batman, apparaît-il pour la première fois ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
@@ -202,15 +202,15 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Detective Comics #38, en avril 1940. Bob Kane voulait garder Batman solitaire ; les ventes ont tranché.",
+      "explanation": "Robin apparaît pour la première fois dans Detective Comics #38, en avril 1940, moins d'un an après Batman.",
       "en": {
-        "text": "In which issue does Robin first appear?",
-        "explanation": "Detective Comics #38, in April 1940. Bob Kane wanted Batman to stay a loner; sales decided otherwise."
+        "text": "In which issue does Robin, Batman's young partner, appear for the first time?",
+        "explanation": "Robin first appears in Detective Comics #38, in April 1940, less than a year after Batman."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "L'arrivée de Robin a fait presque doubler les ventes du magazine.",
+      "text": "Vrai ou faux : l'arrivée de Robin a presque doublé les ventes du magazine de Batman.",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -223,42 +223,42 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Les ventes ont quasiment doublé — ce qui a lancé la mode du side-kick adolescent dans tous les comics de l'époque.",
+      "explanation": "C'est vrai. Les ventes ont presque doublé. Beaucoup d'autres super-héros ont alors reçu, eux aussi, un jeune partenaire.",
       "en": {
-        "text": "Robin's arrival nearly doubled the magazine's sales.",
+        "text": "True or false: Robin's arrival nearly doubled the sales of Batman's magazine.",
         "choices": ["True", "False"],
-        "explanation": "Sales nearly doubled — which launched the teen sidekick craze across all the comics of the time."
+        "explanation": "It is true. Sales nearly doubled. Many other superheroes were then given a young partner too."
       }
     },
     {
       "type": "ORDER",
-      "text": "Remets les cinq Robin dans l'ordre où ils ont porté le costume.",
+      "text": "Cinq personnages ont été Robin. Remets-les dans l'ordre, du premier au dernier.",
       "timeLimitSec": 50,
       "basePoints": 2000,
       "items": ["Dick Grayson", "Jason Todd", "Tim Drake", "Stephanie Brown", "Damian Wayne"],
-      "explanation": "Dick Grayson devient Nightwing, Jason Todd meurt puis revient, Tim Drake est le plus détective, Stephanie Brown ne reste que peu de temps, et Damian est le fils de Bruce.",
+      "explanation": "Le premier Robin est Dick Grayson. Jason Todd le remplace, puis viennent Tim Drake, Stephanie Brown, qui ne reste que peu de temps, et enfin Damian Wayne, le fils de Bruce Wayne.",
       "en": {
-        "text": "Put the five Robins in the order they wore the costume.",
-        "explanation": "Dick Grayson becomes Nightwing, Jason Todd dies then returns, Tim Drake is the best detective, Stephanie Brown only stays briefly, and Damian is Bruce's son."
+        "text": "Five characters have been Robin. Put them in order, from first to last.",
+        "explanation": "The first Robin is Dick Grayson. Jason Todd replaces him, then come Tim Drake, Stephanie Brown, who only stays a short time, and finally Damian Wayne, Bruce Wayne's son."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Sous quel nom de héros Dick Grayson poursuit-il sa carrière après avoir quitté Robin ?",
+      "text": "Dick Grayson a été le premier Robin. Quel nom de super-héros prend-il ensuite ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "buzzer": true,
       "acceptedAnswers": ["Nightwing", "Night Wing"],
       "typoTolerance": true,
-      "explanation": "Nightwing. Le nom lui vient d'une légende kryptonienne racontée par Superman — un clin d'œil rarement relevé.",
+      "explanation": "Dick Grayson devient Nightwing. Il choisit ce nom d'après une légende de la planète Krypton que lui a racontée Superman.",
       "en": {
-        "text": "Under which hero name does Dick Grayson carry on after leaving Robin behind?",
-        "explanation": "Nightwing. The name comes from a Kryptonian legend told by Superman — a nod few readers notice."
+        "text": "Dick Grayson was the first Robin. Which superhero name does he take afterwards?",
+        "explanation": "Dick Grayson becomes Nightwing. He chooses this name from a legend of the planet Krypton that Superman told him."
       }
     },
     {
       "type": "MCQ",
-      "text": "Le Joker et Catwoman sont tous les deux apparus dans le même numéro. Lequel ?",
+      "text": "Dans quel numéro le Joker et Catwoman apparaissent-ils tous les deux pour la première fois ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
@@ -279,54 +279,54 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Batman #1, au printemps 1940 : un seul numéro offre à Batman ses deux adversaires les plus durables.",
+      "explanation": "Le Joker et Catwoman apparaissent tous les deux pour la première fois dans Batman #1, au printemps 1940.",
       "en": {
-        "text": "The Joker and Catwoman both first appeared in the same issue. Which one?",
-        "explanation": "Batman #1, spring 1940: a single issue gives Batman his two most enduring foes."
+        "text": "In which issue do the Joker and Catwoman both appear for the first time?",
+        "explanation": "The Joker and Catwoman both appear for the first time in Batman #1, in spring 1940."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Sous quel nom Catwoman apparaît-elle dans ce tout premier numéro ?",
+      "text": "Dans sa toute première histoire, Catwoman porte un autre nom. Lequel ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "acceptedAnswers": ["The Cat", "la Chatte", "Cat"],
       "typoTolerance": true,
-      "explanation": "Simplement « The Cat » — la Chatte. Le nom Catwoman, et le costume, viendront ensuite.",
+      "explanation": "Elle s'appelle d'abord « The Cat », c'est-à-dire « la Chatte ». Le nom de Catwoman et son costume sont arrivés plus tard.",
       "en": {
-        "text": "Under which name does Catwoman appear in that very first issue?",
-        "explanation": "Simply \"The Cat\". The name Catwoman, and the costume, came later."
+        "text": "In her very first story, Catwoman goes by another name. Which one?",
+        "explanation": "She is first called simply \"The Cat\". The name Catwoman and her costume came later."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Quel prénom féminin complète le nom officiel de l'asile d'Arkham ?",
+      "text": "Le nom complet de l'asile d'Arkham contient un prénom de femme. Quel est ce prénom ?",
       "timeLimitSec": 45,
       "voteTimeSec": 25,
       "basePoints": 2000,
       "truth": "Elizabeth",
-      "explanation": "« Elizabeth Arkham Asylum for the Criminally Insane » : son fondateur l'a nommé d'après sa mère, Elizabeth Arkham.",
+      "explanation": "Ce prénom est Elizabeth. L'asile s'appelle « Elizabeth Arkham Asylum for the Criminally Insane », car son fondateur lui a donné le nom de sa mère.",
       "en": {
-        "text": "Which woman's first name completes Arkham Asylum's official name?",
-        "explanation": "\"Elizabeth Arkham Asylum for the Criminally Insane\": its founder named it after his mother, Elizabeth Arkham."
+        "text": "The full name of Arkham Asylum contains a woman's first name. What is it?",
+        "explanation": "This first name is Elizabeth. The asylum is called \"Elizabeth Arkham Asylum for the Criminally Insane\", because its founder named it after his mother."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Qui a fondé l'asile d'Arkham ?",
+      "text": "Quel personnage a fondé l'asile d'Arkham, où sont enfermés les ennemis de Batman ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "acceptedAnswers": ["Amadeus Arkham", "Amadeus"],
       "typoTolerance": true,
-      "explanation": "Amadeus Arkham, qui finira lui-même enfermé dans son établissement — une des plus belles idées noires du mythe.",
+      "explanation": "L'asile a été fondé par Amadeus Arkham. Il a lui-même perdu la raison et a fini enfermé dans son propre asile.",
       "en": {
-        "text": "Who founded Arkham Asylum?",
-        "explanation": "Amadeus Arkham, who ends up locked up in his own asylum — one of the darkest ideas in the mythos."
+        "text": "Which character founded Arkham Asylum, where Batman's enemies are locked up?",
+        "explanation": "The asylum was founded by Amadeus Arkham. He lost his own mind and ended up locked in his own asylum."
       }
     },
     {
       "type": "MCQ",
-      "text": "Sous quel nom Mr. Freeze a-t-il d'abord été présenté aux lecteurs ?",
+      "text": "Le méchant Mr. Freeze portait un autre nom à ses débuts, en 1959. Lequel ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "choices": [
@@ -347,15 +347,15 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Mister Zero, en 1959. Captain Cold existe bien, mais c'est un adversaire de Flash.",
+      "explanation": "Mr. Freeze s'appelait d'abord Mister Zero. Captain Cold existe aussi, mais c'est un ennemi d'un autre super-héros, Flash.",
       "en": {
-        "text": "Under which name was Mr. Freeze first introduced to readers?",
-        "explanation": "Mister Zero, in 1959. Captain Cold exists too, but he's a Flash villain."
+        "text": "The villain Mr. Freeze had a different name when he first appeared, in 1959. Which one?",
+        "explanation": "Mr. Freeze was first called Mister Zero. Captain Cold exists too, but he is an enemy of another superhero, the Flash."
       }
     },
     {
       "type": "MCQ",
-      "text": "En quelle année le Sphinx (le Riddler) fait-il sa première apparition ?",
+      "text": "En quelle année le Sphinx (Riddler), le méchant aux énigmes, est-il apparu pour la première fois ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "choices": [
@@ -376,23 +376,23 @@
           "isCorrect": false
         }
       ],
-      "explanation": "1948, dans Detective Comics #140 — bien après le Pingouin (1941) et Double-Face (1942).",
+      "explanation": "Le Sphinx est apparu en 1948, dans Detective Comics #140, soit neuf ans après Batman.",
       "en": {
-        "text": "In which year does the Riddler first appear?",
-        "explanation": "1948, in Detective Comics #140 — well after the Penguin (1941) and Two-Face (1942)."
+        "text": "In which year did the Riddler, the villain who loves riddles, first appear?",
+        "explanation": "The Riddler appeared in 1948, in Detective Comics #140, nine years after Batman."
       }
     },
     {
       "type": "ORDER",
-      "text": "Remets ces premières apparitions dans l'ordre chronologique.",
+      "text": "Remets ces personnages dans l'ordre de leur première apparition, du plus ancien au plus récent.",
       "timeLimitSec": 50,
       "basePoints": 2000,
       "items": ["Batman", "Le Pingouin", "Double-Face", "Batgirl (Barbara Gordon)", "Ra's al Ghul"],
-      "explanation": "1939, décembre 1941, août 1942, janvier 1967 et juin 1971 : trente ans séparent la chauve-souris du maître des Assassins.",
+      "explanation": "Batman est apparu en 1939, le Pingouin en 1941, Double-Face en 1942, Batgirl (Barbara Gordon) en 1967 et Ra's al Ghul en 1971.",
       "en": {
-        "text": "Put these first appearances in chronological order.",
+        "text": "Put these characters in order of their first appearance, from the oldest to the most recent.",
         "items": ["Batman", "The Penguin", "Two-Face", "Batgirl (Barbara Gordon)", "Ra's al Ghul"],
-        "explanation": "1939, December 1941, August 1942, January 1967 and June 1971: thirty years between the bat and the master of the Assassins."
+        "explanation": "Batman appeared in 1939, the Penguin in 1941, Two-Face in 1942, Batgirl (Barbara Gordon) in 1967 and Ra's al Ghul in 1971."
       }
     },
     {
@@ -402,15 +402,15 @@
       "voteTimeSec": 25,
       "basePoints": 2000,
       "truth": "Joe Chill",
-      "explanation": "Joe Chill. Le tueur apparaît sans nom dès 1939 ; il ne sera baptisé qu'en 1948, dans Batman #47, par Bill Finger lui-même.",
+      "explanation": "Le tueur des parents de Bruce Wayne s'appelle Joe Chill. L'histoire du meurtre est racontée dès 1939, mais le tueur n'a reçu un nom qu'en 1948, dans Batman #47.",
       "en": {
         "text": "What is the name of the man who killed Bruce Wayne's parents?",
-        "explanation": "Joe Chill. The killer appears unnamed in 1939; he was only named in 1948, in Batman #47, by Bill Finger himself."
+        "explanation": "The killer of Bruce Wayne's parents is called Joe Chill. The story of the murder was told in 1939, but the killer was only given a name in 1948, in Batman #47."
       }
     },
     {
       "type": "MCQ",
-      "text": "Qui a écrit et dessiné The Dark Knight Returns, en 1986 ?",
+      "text": "Qui a écrit et dessiné « The Dark Knight Returns », une célèbre BD de Batman sortie en 1986 ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
@@ -431,30 +431,30 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Frank Miller, qui imagine un Bruce Wayne vieillissant reprenant le costume. Il enchaînera dès l'année suivante avec Year One.",
+      "explanation": "« The Dark Knight Returns » est l'œuvre de Frank Miller. Il y imagine un Bruce Wayne âgé qui redevient Batman. L'année suivante, il a écrit « Year One ».",
       "en": {
-        "text": "Who wrote and drew The Dark Knight Returns, in 1986?",
-        "explanation": "Frank Miller, who imagines an ageing Bruce Wayne putting the costume back on. He followed it with Year One the next year."
+        "text": "Who wrote and drew \"The Dark Knight Returns\", a famous Batman comic released in 1986?",
+        "explanation": "\"The Dark Knight Returns\" is the work of Frank Miller. He imagines an ageing Bruce Wayne who becomes Batman again. The next year, he wrote \"Year One\"."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Qui a écrit The Killing Joke ? La photo se précise…",
+      "text": "Quel auteur, sur cette photo, a écrit « The Killing Joke », une célèbre BD sur le Joker ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "imageUrl": "images/20-alan-moore.jpg",
       "imageEffect": "blur",
       "acceptedAnswers": ["Alan Moore", "Moore"],
       "typoTolerance": true,
-      "explanation": "Alan Moore, en 1988, deux ans après Watchmen. Un one-shot qui donne au Joker une origine possible — sans jamais la confirmer.",
+      "explanation": "C'est Alan Moore, qui a écrit « The Killing Joke » en 1988. Cette BD raconte comment le Joker est peut-être devenu fou, sans jamais dire si c'est la vérité.",
       "en": {
-        "text": "Who wrote The Killing Joke? The photo is getting clearer…",
-        "explanation": "Alan Moore, in 1988, two years after Watchmen. A one-shot that gives the Joker a possible origin — without ever confirming it."
+        "text": "Which author, in this photo, wrote \"The Killing Joke\", a famous comic about the Joker?",
+        "explanation": "It is Alan Moore, who wrote \"The Killing Joke\" in 1988. This comic tells how the Joker may have gone mad, without ever saying if it is the truth."
       }
     },
     {
       "type": "MCQ",
-      "text": "Qui a dessiné The Killing Joke ?",
+      "text": "Quel dessinateur a dessiné « The Killing Joke », la célèbre BD de 1988 sur le Joker ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "choices": [
@@ -475,15 +475,15 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Brian Bolland, dont le trait glacé fait toute la force de l'album. Tim Sale dessinera The Long Halloween, Jim Lee Hush et Greg Capullo la Cour des Hiboux.",
+      "explanation": "Les dessins sont de Brian Bolland. Les trois autres ont aussi dessiné Batman : Tim Sale « The Long Halloween », Jim Lee « Hush » et Greg Capullo « La Cour des Hiboux ».",
       "en": {
-        "text": "Who drew The Killing Joke?",
-        "explanation": "Brian Bolland, whose icy line gives the book its power. Tim Sale drew The Long Halloween, Jim Lee Hush and Greg Capullo the Court of Owls."
+        "text": "Which artist drew \"The Killing Joke\", the famous 1988 comic about the Joker?",
+        "explanation": "The art is by Brian Bolland. The other three also drew Batman: Tim Sale \"The Long Halloween\", Jim Lee \"Hush\" and Greg Capullo \"The Court of Owls\"."
       }
     },
     {
       "type": "MCQ",
-      "text": "Qui a dessiné Batman : Year One, sur un scénario de Frank Miller ?",
+      "text": "Quel dessinateur a dessiné « Batman : Year One », une histoire écrite par Frank Miller ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "choices": [
@@ -504,15 +504,15 @@
           "isCorrect": false
         }
       ],
-      "explanation": "David Mazzucchelli, dans Batman #404 à #407, de février à mai 1987 : la première année de Bruce Wayne et de Jim Gordon à Gotham.",
+      "explanation": "Les dessins sont de David Mazzucchelli. Cette histoire de 1987 raconte la première année de Batman et du policier Jim Gordon à Gotham.",
       "en": {
-        "text": "Who drew Batman: Year One, from a script by Frank Miller?",
-        "explanation": "David Mazzucchelli, in Batman #404 to #407, February to May 1987: Bruce Wayne's and Jim Gordon's first year in Gotham."
+        "text": "Which artist drew \"Batman: Year One\", a story written by Frank Miller?",
+        "explanation": "The art is by David Mazzucchelli. This 1987 story tells the first year of Batman and the police officer Jim Gordon in Gotham."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Ce sont les lecteurs qui, par un vote téléphonique, ont décidé de la mort de Jason Todd.",
+      "text": "Vrai ou faux : les lecteurs ont décidé par téléphone de faire mourir Jason Todd, le deuxième Robin.",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
@@ -525,16 +525,16 @@
           "isCorrect": false
         }
       ],
-      "explanation": "En 1988, DC a ouvert deux numéros de téléphone pendant 35 heures : un pour sauver Robin, un pour le laisser mourir.",
+      "explanation": "C'est vrai. En 1988, l'éditeur DC a ouvert deux numéros de téléphone : un pour sauver Robin et un pour le laisser mourir. Les lecteurs ont choisi sa mort.",
       "en": {
-        "text": "Readers decided Jason Todd's death in a phone vote.",
+        "text": "True or false: readers decided by phone to kill off Jason Todd, the second Robin.",
         "choices": ["True", "False"],
-        "explanation": "In 1988, DC opened two phone lines for 35 hours: one to save Robin, one to let him die."
+        "explanation": "It is true. In 1988, the publisher DC opened two phone numbers: one to save Robin and one to let him die. Readers chose his death."
       }
     },
     {
       "type": "SLIDER",
-      "text": "De combien de voix la mort de Jason Todd a-t-elle été décidée ?",
+      "text": "Les lecteurs ont voté la mort du Robin Jason Todd. Avec combien de voix d'écart ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "slider": {
@@ -545,44 +545,44 @@
         "margin": 10,
         "unit": "voix"
       },
-      "explanation": "72 voix d'écart : 5 343 contre 5 271. Robin est mort à une poignée d'appels près.",
+      "explanation": "L'écart était de 72 voix seulement : 5 343 lecteurs ont voté pour sa mort et 5 271 pour le sauver.",
       "en": {
-        "text": "By how many votes was Jason Todd's death decided?",
+        "text": "Readers voted for the death of Jason Todd's Robin. By how many votes?",
         "unit": "votes",
-        "explanation": "A 72-vote margin: 5,343 to 5,271. Robin died by a handful of calls."
+        "explanation": "The gap was only 72 votes: 5,343 readers voted for his death and 5,271 to save him."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Sous quel nom Jason Todd revient-il des années plus tard ?",
+      "text": "Jason Todd, le Robin mort, revient des années plus tard. Quel nouveau nom porte-t-il ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "acceptedAnswers": ["Red Hood", "le Red Hood", "Capuche Rouge"],
       "typoTolerance": true,
-      "explanation": "Red Hood — l'identité qu'avait justement portée le Joker avant sa chute dans la cuve de produits chimiques.",
+      "explanation": "Jason Todd revient sous le nom de Red Hood, ou Capuche Rouge en français. Le Joker avait utilisé ce nom avant de tomber dans une cuve de produits chimiques.",
       "en": {
-        "text": "Under which name does Jason Todd return years later?",
+        "text": "Jason Todd, the Robin who died, returns years later. What new name does he use?",
         "acceptedAnswers": ["Red Hood", "The Red Hood"],
-        "explanation": "Red Hood — the very identity the Joker had worn before falling into the vat of chemicals."
+        "explanation": "Jason Todd returns as Red Hood. The Joker had used this name before falling into a vat of chemicals."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quel adversaire brise le dos de Batman pendant Knightfall ?",
+      "text": "Quel ennemi casse le dos de Batman dans l'histoire « Knightfall », en 1993 ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "buzzer": true,
       "acceptedAnswers": ["Bane"],
       "typoTolerance": true,
-      "explanation": "Bane, dans Batman #497, en juillet 1993. Il avait d'abord vidé Arkham pour épuiser Batman avant de l'affronter.",
+      "explanation": "C'est Bane qui casse le dos de Batman, dans Batman #497. Il avait d'abord libéré tous les prisonniers d'Arkham pour que Batman s'épuise à les arrêter.",
       "en": {
-        "text": "Which foe breaks Batman's back during Knightfall?",
-        "explanation": "Bane, in Batman #497, July 1993. He first emptied Arkham to wear Batman down before facing him."
+        "text": "Which enemy breaks Batman's back in the story \"Knightfall\", in 1993?",
+        "explanation": "Bane breaks Batman's back, in Batman #497. He had first freed all the prisoners from Arkham so that Batman would exhaust himself catching them."
       }
     },
     {
       "type": "MCQ",
-      "text": "De qui Damian Wayne est-il le fils, avec Bruce Wayne ?",
+      "text": "Damian Wayne est le fils de Bruce Wayne. Qui est sa mère ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
@@ -603,30 +603,30 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Talia al Ghul, la fille de Ra's al Ghul. Damian a été élevé par la Ligue des Assassins avant d'arriver à Gotham.",
+      "explanation": "Sa mère est Talia al Ghul, la fille du méchant Ra's al Ghul. Damian a été élevé par la Ligue des Assassins avant de venir vivre à Gotham.",
       "en": {
-        "text": "Who is Damian Wayne's mother, with Bruce Wayne as his father?",
-        "explanation": "Talia al Ghul, Ra's al Ghul's daughter. Damian was raised by the League of Assassins before coming to Gotham."
+        "text": "Damian Wayne is Bruce Wayne's son. Who is his mother?",
+        "explanation": "His mother is Talia al Ghul, the daughter of the villain Ra's al Ghul. Damian was raised by the League of Assassins before coming to live in Gotham."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quel scénariste a lancé La Cour des Hiboux avec le dessinateur Greg Capullo ?",
+      "text": "Quel scénariste a écrit « La Cour des Hiboux », une histoire de Batman dessinée par Greg Capullo ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "imageUrl": "images/28-scott-snyder.jpg",
       "imageEffect": "pixelate",
       "acceptedAnswers": ["Scott Snyder", "Snyder"],
       "typoTolerance": true,
-      "explanation": "Scott Snyder, dans les onze premiers numéros de la série Batman relancée en 2011 : une société secrète qui tenait Gotham bien avant Bruce Wayne.",
+      "explanation": "Le scénariste est Scott Snyder. Son histoire, commencée en 2011, parle d'une société secrète qui dirige Gotham depuis très longtemps.",
       "en": {
-        "text": "Which writer launched the Court of Owls with artist Greg Capullo?",
-        "explanation": "Scott Snyder, in the first eleven issues of the Batman series relaunched in 2011: a secret society that ruled Gotham long before Bruce Wayne."
+        "text": "Which writer wrote \"The Court of Owls\", a Batman story drawn by Greg Capullo?",
+        "explanation": "The writer is Scott Snyder. His story, started in 2011, is about a secret society that has ruled Gotham for a very long time."
       }
     },
     {
       "type": "ORDER",
-      "text": "Remets ces récits dans leur ordre de publication.",
+      "text": "Remets ces histoires de Batman dans l'ordre de leur publication, de la plus ancienne à la plus récente.",
       "timeLimitSec": 55,
       "basePoints": 2000,
       "items": [
@@ -637,9 +637,9 @@
         "Hush",
         "La Cour des Hiboux"
       ],
-      "explanation": "1986, 1987, 1988, 1993, 2002-2003 et 2011-2012 : vingt-cinq ans de Batman en six récits.",
+      "explanation": "The Dark Knight Returns date de 1986, Year One de 1987, The Killing Joke de 1988, Knightfall de 1993, Hush de 2002 et La Cour des Hiboux de 2011.",
       "en": {
-        "text": "Put these stories in publication order.",
+        "text": "Put these Batman stories in order of publication, from the oldest to the most recent.",
         "items": [
           "The Dark Knight Returns",
           "Year One",
@@ -648,12 +648,12 @@
           "Hush",
           "The Court of Owls"
         ],
-        "explanation": "1986, 1987, 1988, 1993, 2002-2003 and 2011-2012: twenty-five years of Batman in six stories."
+        "explanation": "The Dark Knight Returns dates from 1986, Year One from 1987, The Killing Joke from 1988, Knightfall from 1993, Hush from 2002 and The Court of Owls from 2011."
       }
     },
     {
       "type": "SLIDER",
-      "text": "Combien coûtait Detective Comics #27 en 1939, en cents ?",
+      "text": "Combien de cents coûtait en 1939 Detective Comics #27, le premier magazine avec Batman ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "slider": {
@@ -664,15 +664,15 @@
         "margin": 2,
         "unit": "cents"
       },
-      "explanation": "10 cents. Un exemplaire en bon état se négocie aujourd'hui en millions de dollars.",
+      "explanation": "Ce magazine coûtait 10 cents en 1939. Aujourd'hui, un exemplaire en bon état se vend plus d'un million de dollars.",
       "en": {
-        "text": "How much did Detective Comics #27 cost in 1939, in cents?",
-        "explanation": "10 cents. A copy in good condition now sells for millions of dollars."
+        "text": "How many cents did Detective Comics #27, the first comic with Batman, cost in 1939?",
+        "explanation": "This magazine cost 10 cents in 1939. Today, a copy in good condition sells for more than a million dollars."
       }
     },
     {
       "type": "DRAW",
-      "text": "Dessine-moi un élément de l'univers de Batman !",
+      "text": "Un joueur dessine en secret un élément de l'univers de Batman. Les autres, écrivez ce que vous devinez !",
       "timeLimitSec": 90,
       "basePoints": 1000,
       "words": [
@@ -689,10 +689,10 @@
         "un chat",
         "un joker"
       ],
-      "explanation": "Le Bat-signal, le parapluie du Pingouin, la pièce de Double-Face et le point d'interrogation du Sphinx : quatre objets qui suffisent à désigner un personnage.",
+      "explanation": "Dans Batman, un objet suffit souvent à reconnaître un personnage : le parapluie pour le Pingouin, la pièce pour Double-Face, le point d'interrogation pour le Sphinx.",
       "en": {
-        "text": "Draw an element of Batman's universe!",
-        "explanation": "The Bat-Signal, the Penguin's umbrella, Two-Face's coin and the Riddler's question mark: four objects that are enough to name a character."
+        "text": "One player secretly draws something from Batman's world. Everyone else, type what you think it is!",
+        "explanation": "In Batman, one object is often enough to recognise a character: the umbrella for the Penguin, the coin for Two-Face, the question mark for the Riddler."
       }
     }
   ]

@@ -6,7 +6,7 @@
   "questions": [
     {
       "type": "MCQ",
-      "text": "Dans « Maman, j’ai raté l’avion » (1990), où la famille McCallister part-elle en vacances, en oubliant Kevin ?",
+      "text": "Dans « Maman, j’ai raté l’avion », où la famille part-elle en vacances en oubliant Kevin ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -27,29 +27,29 @@
           "isCorrect": false
         }
       ],
-      "explanation": "À Paris. Dans le deuxième film, en 1992, la famille part à Miami et Kevin se retrouve seul à New York.",
+      "explanation": "La famille part à Paris. Dans le deuxième film, sorti en 1992, elle part à Miami, et Kevin se retrouve seul à New York.",
       "en": {
-        "text": "In \"Home Alone\" (1990), where do the McCallisters go on holiday, forgetting Kevin?",
+        "text": "In \"Home Alone\", where does the family go on holiday, leaving Kevin behind by mistake?",
         "choices": ["London", "Paris", "Rome", "Miami"],
-        "explanation": "Paris. In the second film, in 1992, the family goes to Miami and Kevin ends up alone in New York."
+        "explanation": "The family goes to Paris. In the second film, released in 1992, they go to Miami, and Kevin ends up alone in New York."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Dans « Love Actually », Billy Mack chante « Christmas Is All Around ». Quel est le titre de la chanson d’origine ?",
+      "text": "Dans « Love Actually », un chanteur transforme une vieille chanson en chanson de Noël. Quel est son titre ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Love Is All Around"],
       "typoTolerance": true,
-      "explanation": "« Love Is All Around », des Troggs (1967), reprise par Wet Wet Wet en 1994 pour « Quatre mariages et un enterrement », un autre film de Richard Curtis.",
+      "explanation": "La chanson d’origine est « Love Is All Around », du groupe The Troggs (1967). Dans le film, le chanteur Billy Mack en fait « Christmas Is All Around ».",
       "en": {
-        "text": "In \"Love Actually\", Billy Mack sings \"Christmas Is All Around\". What is the title of the original song?",
-        "explanation": "« Love Is All Around », by the Troggs (1967), covered by Wet Wet Wet in 1994 for « Four Weddings and a Funeral », another Richard Curtis film."
+        "text": "In \"Love Actually\", a singer turns an old song into a Christmas song. What is the original title?",
+        "explanation": "The original song is \"Love Is All Around\", by the group The Troggs (1967). In the film, the singer Billy Mack turns it into \"Christmas Is All Around\"."
       }
     },
     {
       "type": "MATCH",
-      "text": "Associer 💞 Reliez chaque comédie romantique des fêtes à son couple.",
+      "text": "Reliez chaque film romantique aux deux acteurs qui y forment un couple.",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "pairs": [
@@ -94,10 +94,10 @@
           }
         }
       ],
-      "explanation": "Un amour à New York (« Serendipity », 2001) commence par une rencontre pendant les achats de Noël. Quand Harry rencontre Sally se termine sur la déclaration d’Harry le soir du Nouvel An.",
+      "explanation": "Love Actually : Hugh Grant et Martine McCutcheon. The Holiday : Cameron Diaz et Jude Law. Un amour à New York : John Cusack et Kate Beckinsale. Last Christmas : Emilia Clarke et Henry Golding. Quand Harry rencontre Sally : Billy Crystal et Meg Ryan.",
       "en": {
-        "text": "Match 💞 Link each holiday rom-com to its couple.",
-        "explanation": "Serendipity (2001) starts with a meeting during the Christmas shopping. When Harry Met Sally ends with Harry's declaration on New Year's Eve.",
+        "text": "Link each romantic film to the two actors who play a couple in it.",
+        "explanation": "Love Actually: Hugh Grant and Martine McCutcheon. The Holiday: Cameron Diaz and Jude Law. Serendipity: John Cusack and Kate Beckinsale. Last Christmas: Emilia Clarke and Henry Golding. When Harry Met Sally: Billy Crystal and Meg Ryan.",
         "pairs": [
           {
             "right": "Hugh Grant and Martine McCutcheon"
@@ -121,7 +121,7 @@
     },
     {
       "type": "SLIDER",
-      "text": "En quelle année est sorti « La vie est belle » (« It’s a Wonderful Life ») de Frank Capra, avec James Stewart ?",
+      "text": "En quelle année le film « La vie est belle », de Frank Capra, est-il sorti au cinéma ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "slider": {
@@ -131,15 +131,15 @@
         "correct": 1946,
         "margin": 2
       },
-      "explanation": "En 1946. Ce fut un échec au cinéma ; il est devenu un classique quand les télévisions américaines l’ont diffusé chaque Noël, à partir des années 1970.",
+      "explanation": "Le film est sorti en 1946, sans grand succès. Il est devenu un classique plus tard, quand la télévision américaine l’a montré chaque année à Noël.",
       "en": {
-        "text": "In which year was Frank Capra's \"It's a Wonderful Life\", with James Stewart, released?",
-        "explanation": "In 1946. It flopped in cinemas; it became a classic when American TV channels showed it every Christmas, from the 1970s."
+        "text": "In which year was Frank Capra's film \"It's a Wonderful Life\" released in cinemas?",
+        "explanation": "The film was released in 1946, without much success. It became a classic later, when American television showed it every year at Christmas."
       }
     },
     {
       "type": "MCQ",
-      "text": "Dans « La vie est belle », que se passe-t-il chaque fois qu’une cloche sonne ?",
+      "text": "Dans le film « La vie est belle » (1946), que se passe-t-il chaque fois qu’une cloche sonne ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -160,35 +160,35 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Un ange gagne ses ailes, comme le dit la petite Zuzu à la fin. Clarence, l’ange gardien de George Bailey, gagne enfin les siennes.",
+      "explanation": "Chaque fois qu’une cloche sonne, un ange gagne ses ailes. À la fin du film, Clarence, l’ange qui a aidé le héros, reçoit enfin les siennes.",
       "en": {
-        "text": "In \"It's a Wonderful Life\", what happens every time a bell rings?",
+        "text": "In the film \"It's a Wonderful Life\" (1946), what happens every time a bell rings?",
         "choices": [
           "A wish comes true",
           "A dead person returns to Earth",
           "It starts to snow",
           "An angel gets his wings"
         ],
-        "explanation": "An angel gets his wings, as little Zuzu says at the end. Clarence, George Bailey's guardian angel, finally gets his."
+        "explanation": "Every time a bell rings, an angel gets his wings. At the end of the film, Clarence, the angel who helped the hero, finally gets his."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 Dans « Love Actually », quel instrument le petit Sam apprend-il pour impressionner Joanna ?",
+      "text": "Mytho ! 🤥 Dans « Love Actually », de quel instrument le jeune Sam joue-t-il pour plaire à Joanna ?",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "La batterie",
       "voteTimeSec": 20,
-      "explanation": "La batterie : il joue avec Joanna, qui chante « All I Want for Christmas Is You », au spectacle de Noël de l’école.",
+      "explanation": "Sam apprend à jouer de la batterie. Il accompagne Joanna quand elle chante « All I Want for Christmas Is You » au spectacle de l’école.",
       "en": {
-        "text": "Bluff! 🤥 In \"Love Actually\", which instrument does little Sam learn to impress Joanna?",
+        "text": "Bluff! 🤥 In \"Love Actually\", which instrument does young Sam play to impress Joanna?",
         "truth": "The drums",
-        "explanation": "The drums: he plays with Joanna, who sings « All I Want for Christmas Is You », at the school Christmas show."
+        "explanation": "Sam learns to play the drums. He plays while Joanna sings \"All I Want for Christmas Is You\" at the school show."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Vrai ou faux : « Piège de cristal » (« Die Hard ») se déroule pendant la fête de Noël d’une entreprise.",
+      "text": "Vrai ou faux : le film d’action « Piège de cristal » se passe pendant une fête de Noël.",
       "timeLimitSec": 15,
       "basePoints": 1000,
       "choices": [
@@ -201,16 +201,16 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Vrai : John McClane rejoint sa femme à la fête de Noël de la société Nakatomi, à Los Angeles, le 24 décembre. D’où le grand débat : est-ce un film de Noël ?",
+      "explanation": "C’est vrai. Le policier John McClane rejoint sa femme à la fête de Noël de son entreprise, à Los Angeles, quand des bandits attaquent l’immeuble.",
       "en": {
-        "text": "True or false: \"Die Hard\" takes place during a company Christmas party.",
+        "text": "True or false: the action film \"Die Hard\" takes place during a Christmas party.",
         "choices": ["True", "False"],
-        "explanation": "True: John McClane joins his wife at the Nakatomi Christmas party, in Los Angeles, on 24 December. Hence the great debate: is it a Christmas film?"
+        "explanation": "It is true. The police officer John McClane joins his wife at her company's Christmas party, in Los Angeles, when criminals attack the building."
       }
     },
     {
       "type": "ORDER",
-      "text": "Remettez ces films dans l’ordre de leur sortie.",
+      "text": "Remettez ces films de Noël dans l’ordre de leur sortie, du plus ancien au plus récent.",
       "timeLimitSec": 40,
       "basePoints": 1000,
       "items": [
@@ -221,9 +221,9 @@
         "L’Étrange Noël de Monsieur Jack",
         "Love Actually"
       ],
-      "explanation": "1946, 1947, 1982, 1990, 1993 et 2003.",
+      "explanation": "« La vie est belle » date de 1946, « Miracle sur la 34e rue » de 1947, « Le Père Noël est une ordure » de 1982, « Maman, j’ai raté l’avion » de 1990, « Monsieur Jack » de 1993 et « Love Actually » de 2003.",
       "en": {
-        "text": "Put these films in release order.",
+        "text": "Put these Christmas films in the order they were released, from the oldest to the most recent.",
         "items": [
           "It's a Wonderful Life",
           "Miracle on 34th Street",
@@ -232,26 +232,26 @@
           "The Nightmare Before Christmas",
           "Love Actually"
         ],
-        "explanation": "1946, 1947, 1982, 1990, 1993 and 2003."
+        "explanation": "\"It's a Wonderful Life\" dates from 1946, \"Miracle on 34th Street\" from 1947, \"Le Père Noël est une ordure\" from 1982, \"Home Alone\" from 1990, \"The Nightmare Before Christmas\" from 1993 and \"Love Actually\" from 2003."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "🔔 Buzzer ! Dans « Le Père Noël est une ordure », quel personnage joue Christian Clavier ?",
+      "text": "Au buzzer 🔔 Quel est le nom du personnage de Christian Clavier dans « Le Père Noël est une ordure » ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Katia"],
       "typoTolerance": true,
       "buzzer": true,
-      "explanation": "Katia, le travesti dépressif qui débarque à SOS Détresse Amitié. La pièce de la troupe du Splendid a été créée en 1979, le film est sorti en 1982.",
+      "explanation": "Christian Clavier joue Katia, un personnage triste et seul qui vient chercher de l’aide le soir de Noël. Le film date de 1982. Il est tiré d’une pièce de théâtre.",
       "en": {
-        "text": "🔔 Buzzer! In \"Le Père Noël est une ordure\" (Santa Claus Is a Stinker), which character does Christian Clavier play?",
-        "explanation": "Katia, the depressed cross-dresser who turns up at the SOS Détresse Amitié helpline. The Splendid troupe's play premiered in 1979, the film came out in 1982."
+        "text": "Buzzer 🔔 What is the name of Christian Clavier's character in \"Le Père Noël est une ordure\"?",
+        "explanation": "Christian Clavier plays Katia, a sad and lonely character who comes looking for help on Christmas Eve. The film dates from 1982. It is based on a stage play."
       }
     },
     {
       "type": "MCQ",
-      "text": "Dans « Love Actually », comment Mark déclare-t-il son amour à Juliet, devant sa porte ?",
+      "text": "Dans « Love Actually », comment Mark dit-il à Juliet qu’il l’aime, devant sa porte ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -272,21 +272,21 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Avec des pancartes, pendant qu’une chorale de Noël joue sur un poste de radio, pour que le mari de Juliet, son meilleur ami, ne se doute de rien. « Pour moi, tu es parfaite. »",
+      "explanation": "Il lui montre des pancartes sur lesquelles il a écrit son message. Il ne parle pas, car le mari de Juliet, qui est son meilleur ami, est dans la maison.",
       "en": {
-        "text": "In \"Love Actually\", how does Mark declare his love to Juliet, at her door?",
+        "text": "In \"Love Actually\", how does Mark tell Juliet that he loves her, at her front door?",
         "choices": [
           "With handwritten cards",
           "With a song on the guitar",
           "With a letter slipped under the door",
           "With a video on a computer"
         ],
-        "explanation": "With cards, while a Christmas choir plays on a radio, so that Juliet's husband, his best friend, suspects nothing. « To me, you are perfect. »"
+        "explanation": "He shows her cards on which he has written his message. He does not speak, because Juliet's husband, who is his best friend, is in the house."
       }
     },
     {
       "type": "PIN",
-      "text": "📍 Dans « The Holiday », Iris (Kate Winslet) prête sa maison. Touchez le pays où se trouve son cottage.",
+      "text": "Dans « The Holiday », Iris prête sa maison. Touchez sur la carte le pays où se trouve cette maison.",
       "imageUrl": "images/world-map.jpg",
       "timeLimitSec": 25,
       "basePoints": 1000,
@@ -295,15 +295,15 @@
         "y": 0.215,
         "radius": 0.02
       },
-      "explanation": "L’Angleterre : le petit cottage de Rosehill est dans le Surrey. Amanda, elle, vit à Los Angeles. Le cottage a été construit exprès pour le film.",
+      "explanation": "La maison est en Angleterre, dans la région du Surrey, près de Londres. Iris l’échange avec Amanda, qui habite à Los Angeles. La maison a été construite pour le film.",
       "en": {
-        "text": "📍 In \"The Holiday\", Iris (Kate Winslet) lends her house. Tap the country where her cottage is.",
-        "explanation": "England: the little Rosehill cottage is in Surrey. Amanda lives in Los Angeles. The cottage was built especially for the film."
+        "text": "In \"The Holiday\", Iris lends her house to a stranger. On the map, tap the country where this house is.",
+        "explanation": "The house is in England, in the county of Surrey, near London. Iris swaps it with Amanda, who lives in Los Angeles. The house was built for the film."
       }
     },
     {
       "type": "WAGER",
-      "text": "Paris 💰 Combien de minutes dure « Love Actually » ?",
+      "text": "Combien de minutes dure le film « Love Actually » ? Donnez votre estimation, puis pariez sur la meilleure.",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "wager": {
@@ -311,15 +311,15 @@
         "unit": "minutes"
       },
       "betTimeSec": 20,
-      "explanation": "135 minutes, soit 2 h 15. Richard Curtis a dû couper plusieurs histoires au montage, dont une en Afrique.",
+      "explanation": "Le film dure 135 minutes, soit 2 heures et 15 minutes.",
       "en": {
-        "text": "Bets 💰 How many minutes does \"Love Actually\" last?",
-        "explanation": "135 minutes, i.e. 2 h 15. Richard Curtis had to cut several stories in the edit, including one in Africa."
+        "text": "How many minutes long is the film \"Love Actually\"? Give your guess, then bet on the best one.",
+        "explanation": "The film is 135 minutes long, which is 2 hours and 15 minutes."
       }
     },
     {
       "type": "POINTLESS",
-      "text": "Pas évident ! 💎 Citez un acteur ou une actrice de « Love Actually » (le plus rare possible).",
+      "text": "Citez un acteur ou une actrice de « Love Actually ». Plus votre réponse est rare, plus elle rapporte !",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "items": [
@@ -351,15 +351,15 @@
         "Shannon Elizabeth"
       ],
       "typoTolerance": true,
-      "explanation": "Le film compte plus de 20 rôles importants. Rowan Atkinson y joue le vendeur de bijoux qui emballe le collier… beaucoup trop lentement.",
+      "explanation": "Le film a plus de 20 rôles importants, avec par exemple Hugh Grant, Emma Thompson ou Colin Firth. Rowan Atkinson, connu pour Mr. Bean, y joue un vendeur de bijoux très lent.",
       "en": {
-        "text": "Pointless 💎 Name an actor or actress from \"Love Actually\" (as rare as possible).",
-        "explanation": "The film has more than 20 major roles. Rowan Atkinson plays the jewellery salesman who wraps the necklace… far too slowly."
+        "text": "Name an actor or actress from \"Love Actually\". The rarer your answer, the more points you win!",
+        "explanation": "The film has more than 20 important roles, with for example Hugh Grant, Emma Thompson or Colin Firth. Rowan Atkinson, known as Mr. Bean, plays a very slow jewellery salesman."
       }
     },
     {
       "type": "MCQ",
-      "text": "Dans « Miracle sur la 34e rue » (1947), dans quel grand magasin Kris Kringle est-il embauché comme Père Noël ?",
+      "text": "Dans « Miracle sur la 34e rue » (1947), quel grand magasin engage Kris Kringle comme Père Noël ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -380,15 +380,15 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Chez Macy’s, à New York, après avoir remplacé un Père Noël ivre au défilé de Thanksgiving. Il envoie même des clients chez Gimbels, le grand concurrent !",
+      "explanation": "C’est le magasin Macy’s, à New York. Kris Kringle dit qu’il est le vrai Père Noël. Il envoie même des clients chez Gimbels, le magasin concurrent.",
       "en": {
-        "text": "In \"Miracle on 34th Street\" (1947), which department store hires Kris Kringle as Santa?",
-        "explanation": "Macy's, in New York, after he replaced a drunk Santa at the Thanksgiving parade. He even sends customers to Gimbels, the big rival!"
+        "text": "In \"Miracle on 34th Street\" (1947), which department store hires Kris Kringle as Santa Claus?",
+        "explanation": "It is Macy's, in New York. Kris Kringle says he is the real Santa Claus. He even sends customers to Gimbels, the rival store."
       }
     },
     {
       "type": "DRAW",
-      "text": "Dessine-moi ✏️ Quelque chose d’un film de Noël (à faire deviner !)",
+      "text": "Un joueur dessine en secret un élément de film de Noël. Les autres, écrivez ce que vous devinez !",
       "timeLimitSec": 90,
       "basePoints": 1000,
       "words": [
@@ -406,12 +406,12 @@
         "sapin"
       ],
       "en": {
-        "text": "Draw it ✏️ Something from a Christmas film (make them guess!)"
+        "text": "One player secretly draws something from a Christmas film. Everyone else, type what you think it is!"
       }
     },
     {
       "type": "SLIDER",
-      "text": "Quel âge a Kevin McCallister dans « Maman, j’ai raté l’avion » ?",
+      "text": "Quel âge a Kevin, le héros du film « Maman, j’ai raté l’avion » ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "slider": {
@@ -422,16 +422,16 @@
         "margin": 0,
         "unit": "ans"
       },
-      "explanation": "8 ans. Macaulay Culkin, lui, avait 9 ans et demi pendant le tournage, et 10 ans à la sortie du film.",
+      "explanation": "Kevin a 8 ans dans le film. L’acteur qui le joue, Macaulay Culkin, avait 9 ans pendant le tournage.",
       "en": {
-        "text": "How old is Kevin McCallister in \"Home Alone\"?",
+        "text": "How old is Kevin, the hero of the film \"Home Alone\"?",
         "unit": "years",
-        "explanation": "8. Macaulay Culkin was nine and a half during filming, and 10 when the film came out."
+        "explanation": "Kevin is 8 years old in the film. The actor who plays him, Macaulay Culkin, was 9 during filming."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Vrai ou faux : dans « Fantômes en fête » (« Scrooged », 1988), Bill Murray joue un personnage nommé Ebenezer Scrooge.",
+      "text": "Vrai ou faux : dans « Fantômes en fête » (1988), le personnage de Bill Murray s’appelle Scrooge.",
       "timeLimitSec": 15,
       "basePoints": 1000,
       "choices": [
@@ -444,16 +444,16 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Faux : il joue Frank Cross, un patron de télévision odieux, version moderne de Scrooge, qui reçoit la visite de trois fantômes.",
+      "explanation": "C’est faux. Il s’appelle Frank Cross. C’est un patron de télévision méchant et avare. Comme Scrooge, le héros de Dickens, il reçoit la visite de trois fantômes à Noël.",
       "en": {
-        "text": "True or false: in \"Scrooged\" (1988), Bill Murray plays a character named Ebenezer Scrooge.",
+        "text": "True or false: in \"Scrooged\" (1988), Bill Murray's character is named Ebenezer Scrooge.",
         "choices": ["True", "False"],
-        "explanation": "False: he plays Frank Cross, a nasty TV executive, a modern Scrooge, who is visited by three ghosts."
+        "explanation": "It is false. His name is Frank Cross. He is a mean and greedy TV boss. Like Scrooge, Dickens's hero, he is visited by three ghosts at Christmas."
       }
     },
     {
       "type": "MCQ",
-      "text": "Le film « Last Christmas » (2019) est construit autour des chansons de quel artiste ?",
+      "text": "De quel chanteur entend-on les chansons dans le film « Last Christmas » (2019) ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -474,24 +474,24 @@
           "isCorrect": false
         }
       ],
-      "explanation": "George Michael : le titre vient de « Last Christmas » de Wham! (1984). Emma Thompson, qui a coécrit le film, en avait parlé avec lui avant sa mort en 2016.",
+      "explanation": "On entend les chansons de George Michael. Le titre du film vient de « Last Christmas », qu’il a chantée en 1984 avec son groupe Wham!.",
       "en": {
-        "text": "The film \"Last Christmas\" (2019) is built around the songs of which artist?",
-        "explanation": "George Michael: the title comes from Wham!'s « Last Christmas » (1984). Emma Thompson, who co-wrote the film, had talked about it with him before his death in 2016."
+        "text": "Which singer's songs are heard in the film \"Last Christmas\" (2019)?",
+        "explanation": "The songs are by George Michael. The title of the film comes from \"Last Christmas\", which he sang in 1984 with his group Wham!."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 Dans « Elfe », que met Buddy sur ses spaghettis au petit-déjeuner ?",
+      "text": "Mytho ! 🤥 Dans le film « Elfe », que verse Buddy sur ses spaghettis ?",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "Du sirop d’érable",
       "voteTimeSec": 20,
-      "explanation": "Du sirop d’érable, avec des bonbons, des marshmallows et des pâtes à tartiner. Les elfes, dit-il, s’en tiennent aux quatre groupes d’aliments : bonbons, cannes en sucre, sucreries et sirop.",
+      "explanation": "Buddy verse du sirop d’érable sur ses spaghettis, et il ajoute aussi des bonbons. Il a grandi chez les elfes, qui ne mangent que des choses sucrées.",
       "en": {
-        "text": "Bluff! 🤥 In \"Elf\", what does Buddy put on his spaghetti at breakfast?",
+        "text": "Bluff! 🤥 In the film \"Elf\", what does Buddy pour on his spaghetti?",
         "truth": "Maple syrup",
-        "explanation": "Maple syrup, with sweets, marshmallows and spreads. Elves, he says, stick to the four main food groups: candy, candy canes, candy corn and syrup."
+        "explanation": "Buddy pours maple syrup on his spaghetti, and he adds sweets too. He grew up with the elves, who only eat sugary things."
       }
     },
     {
@@ -519,11 +519,11 @@
       ],
       "auction": true,
       "auctionTopic": "Love Actually",
-      "explanation": "À Wandsworth, « le coin mal famé de Wandsworth », comme le dit Natalie. Notting Hill, c’est l’autre comédie romantique de Hugh Grant et Richard Curtis.",
+      "explanation": "Natalie habite à Wandsworth, au sud de Londres. Le Premier ministre, joué par Hugh Grant, frappe à toutes les portes de sa rue pour la retrouver.",
       "en": {
         "text": "Final 🏆 In \"Love Actually\", in which part of London does the Prime Minister find Natalie?",
         "auctionTopic": "Love Actually",
-        "explanation": "Wandsworth, « the dodgy end of Wandsworth », as Natalie says. Notting Hill is Hugh Grant and Richard Curtis's other rom-com."
+        "explanation": "Natalie lives in Wandsworth, in south London. The Prime Minister, played by Hugh Grant, knocks on every door in her street to find her."
       }
     }
   ]
