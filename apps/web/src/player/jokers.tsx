@@ -72,7 +72,7 @@ export function jokerBarMode(s: PlayerState, screen: PlayerScreen): JokerBarMode
   const type = s.prompt?.index === s.questionIndex ? s.prompt.type : undefined;
   const fullHeight =
     (type !== undefined && FULL_HEIGHT_TYPES.has(type)) ||
-    bluffStage(s) === 'write' ||
+    bluffStage(s) !== null ||
     colorsStage(s) === 'answer' ||
     missingStage(s) === 'answer';
   return fullHeight ? 'chip' : 'bar';

@@ -7,7 +7,6 @@ import {
   JOKERS,
   JOKERS_AT_START,
   JOKERS_MAX,
-  THIEF_SHARE,
   jokerAvailability,
   jokerRefusal,
   listItemLabel,
@@ -124,8 +123,12 @@ export class Jokers {
 
   // ---------- Game hooks ----------
 
-  /** Start of the game: JOKERS_AT_START different random jokers each. */
+  /** Start of the game: the same JOKERS_AT_START different random jokers for everyone. */
   deal(): void {
+    const pool = [...JOKER_TYPES];
+    const start: JokerType[] = [];
+    while (start.length < JOKERS_AT_START && pool.length > 0)
+      start.push(pool.splice(Math.floor(this.random() * pool.length), 1)[0]!);
     for (const p of this.ctx.players().values()) {
       if (!this.withHands) {
         this.hands.set(p.id, newHand([]));
@@ -135,11 +138,7 @@ export class Jokers {
         this.hands.set(p.id, newHand(this.startHand.slice(0, JOKERS_MAX)));
         continue;
       }
-      const pool = [...JOKER_TYPES];
-      const hand: JokerType[] = [];
-      while (hand.length < JOKERS_AT_START && pool.length > 0)
-        hand.push(pool.splice(Math.floor(this.random() * pool.length), 1)[0]!);
-      this.hands.set(p.id, newHand(hand));
+      this.hands.set(p.id, newHand([...start]));
     }
   }
 
@@ -295,8 +294,8 @@ export class Jokers {
 
   /**
    * Voleur (T51): one wheel per thief of this question, in the order they were played, among
-   * every player of the game (the thief included). Another player loses
-   * `THIEF_SHARE` of their total to the thief; the thief drawn loses it; a Bouclier of the drawn
+   * every player of the game (the thief included). Another player loses what they earned on this
+   * question (when positive) to the thief; the thief drawn loses their own; a Bouclier of the drawn
    * player blocks it. Draws come from the settlement's random source (a T44 re-settlement draws
    * the same players).
    */
@@ -322,7 +321,10 @@ export class Jokers {
         if (drawn !== thief) h.results.push({ kind: 'stealBlocked', player: member(drawn) });
         dh.results.push({ kind: 'wheelShielded', player: member(thief) });
       } else {
-        const points = Math.round(Math.max(0, drawn.totalScore) * THIEF_SHARE);
+        const points = Math.min(
+          Math.max(0, drawn.lastResult?.pointsEarned ?? 0),
+          Math.max(0, drawn.totalScore),
+        );
         wheel.points = points;
         drawn.totalScore -= points;
         if (drawn.lastResult) drawn.lastResult.pointsEarned -= points;

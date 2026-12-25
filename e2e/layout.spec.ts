@@ -126,6 +126,16 @@ test('« Valider » stays reachable with jokers on 2 phone sizes; gains on the T
   await alice.getByTestId('fullscreen-button').click();
   await expect(alice.getByTestId('fullscreen-button')).toHaveText(/Plein écran/);
 
+  // ---- 🔍 Display size (iPhone: no full screen, no zoom out): shrinks the page, remembered ----
+  const rootSize = () => bob.evaluate(() => getComputedStyle(document.documentElement).fontSize);
+  await expect(bob.getByTestId('display-size')).toBeVisible();
+  await bob.getByTestId('display-size').click();
+  await expect.poll(rootSize).toBe('14.4px'); // 90 % of 16 px
+  await bob.reload();
+  await expect.poll(rootSize).toBe('14.4px');
+  for (let i = 0; i < 3; i++) await bob.getByTestId('display-size').click(); // 80, 70, back to 100
+  await expect.poll(rootSize).toBe('16px');
+
   await host.getByRole('button', { name: 'Commencer' }).click();
 
   // ---- 1. Point sur l'image: the hand is in the header, « Valider » reachable ----

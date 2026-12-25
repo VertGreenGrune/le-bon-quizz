@@ -3,7 +3,7 @@ import type { QuestionType } from './quiz.js';
 
 /**
  * Jokers (power-ups, PLAN.md §3 "Jokers"): host option of `host:create`. Each player gets
- * JOKERS_AT_START random jokers, + 1 every JOKER_STREAK_STEP correct answers in a row (at most
+ * the same JOKERS_AT_START random jokers, + 1 every JOKER_STREAK_STEP correct answers in a row (at most
  * JOKERS_MAX in hand); one joker per question, during QUESTION_INTRO / ANSWERING — after answering
  * too for the jokers marked `afterAnswer` (T42).
  */
@@ -99,7 +99,7 @@ export const JOKERS: Record<JokerType, JokerInfo> = {
     name: 'Voleur',
     icon: '🦹',
     description:
-      'À la réponse, une roue désigne un joueur au hasard : tu lui voles 10 % de ses points. Si elle tombe sur toi, c’est toi qui perds 10 % !',
+      'À la réponse, une roue désigne un joueur au hasard : tu lui voles les points qu’il vient de gagner sur cette question. Si elle tombe sur toi, tu perds les tiens !',
     target: false,
     attack: false,
     afterAnswer: true,
@@ -118,14 +118,12 @@ export const JOKERS: Record<JokerType, JokerInfo> = {
 export const JOKER_TYPES = JokerType.options;
 export const JOKERS_AT_START = 3;
 export const JOKERS_MAX = 5;
-/** One more joker every this many correct answers in a row (3, 6, 9…). */
-export const JOKER_STREAK_STEP = 3;
+/** One more joker every this many correct answers in a row (4, 8, 12…). */
+export const JOKER_STREAK_STEP = 4;
 /** Gel: the target's answers are refused this long (from ANSWERING's start, or from when it lands). */
 export const FREEZE_MS = 5000;
 /** Double ou rien: points lost on a wrong / missing answer (the score never goes below 0). */
 export const DOUBLE_PENALTY = 500;
-/** Voleur (T51): share of the drawn player's score moved by the wheel. */
-export const THIEF_SHARE = 0.1;
 /** Copieur: the copied answer counts this much slower than the original. */
 export const COPY_DELAY_MS = 1000;
 

@@ -275,10 +275,12 @@ describe('« Enchères » (T64)', () => {
     answer(alice!, WRONG);
     answer(bob!, RIGHT);
     toReveal();
-    // Alice: 1000 − 500 (Double) = 500, − 300 (bid) = 200, − 20 (10 % stolen) = 180.
-    expect(result(alice!)).toMatchObject({ pointsEarned: -820, totalScore: 180 });
-    // Bob: 1000 + 1000 + 100 (streak) + 20.
-    expect(result(bob!)).toMatchObject({ totalScore: 2120 });
+    // Alice: 1000 − 500 (Double) = 500, − 300 (bid) = 200; she lost points on this question, so
+    // the Voleur has nothing to take.
+    expect(result(alice!)).toMatchObject({ pointsEarned: -800, totalScore: 200 });
+    expect(reveal().wheels![0]).toMatchObject({ drawn: { nickname: 'Alice' }, points: 0 });
+    // Bob: 1000 + 1000 + 100 (streak).
+    expect(result(bob!)).toMatchObject({ totalScore: 2100 });
   });
 
   it('a host accept turns − bid into + bid', () => {

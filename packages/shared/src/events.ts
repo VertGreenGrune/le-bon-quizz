@@ -1544,7 +1544,7 @@ export type JokerResult =
   | { kind: 'copied'; player: LobbyMember }
   | { kind: 'copyMissed'; player: LobbyMember }
   | { kind: 'hourglass'; points: number } // extra points thanks to the Sablier
-  | { kind: 'earned'; joker: JokerType }; // new joker for a streak of 3, 6, 9…
+  | { kind: 'earned'; joker: JokerType }; // new joker for a streak of 4, 8, 12…
 
 export interface ServerToClientEvents {
   'game:state': (p: GameStatePayload) => void; // all

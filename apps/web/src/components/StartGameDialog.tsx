@@ -253,8 +253,8 @@ export function StartGameDialog({
           <span>
             <span className="font-black">🃏 Jokers</span>
             <span className="block text-sm text-gray-500">
-              3 jokers par joueur (50/50, Gel, Copieur, Voleur…), +1 toutes les 3 bonnes réponses
-              d'affilée.
+              Les 3 mêmes jokers pour tous (50/50, Gel, Copieur, Voleur…), +1 toutes les 4 bonnes
+              réponses d'affilée.
             </span>
           </span>
         </label>

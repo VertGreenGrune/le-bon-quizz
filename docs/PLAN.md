@@ -419,8 +419,9 @@ LOBBY → QUESTION_INTRO → ANSWERING → REVEAL → LEADERBOARD ─┐
   rank (competition ranks, like players).
 - **Jokers** (T25; `host:create` with `jokers: true` — the start dialog's « 🃏 Jokers », on by
   default there; code `apps/server/src/game/jokers.ts`, ids/names/constants
-  `packages/shared/src/jokers.ts`). Each player gets 3 different random jokers at the start and
-  1 random one more each time their streak reaches 3, 6, 9… (max 5 in hand). One joker per
+  `packages/shared/src/jokers.ts`). Everyone gets **the same** 3 different random jokers at the start
+  (drawn once per game, 2026-12-25) and 1 random one more each time their streak reaches 4, 8, 12…
+  (max 5 in hand). One joker per
   question, played during `QUESTION_INTRO` / `ANSWERING`, not while paused (`JOKER_REFUSED` /
   `GAME_PAUSED` otherwise; a refused joker stays in hand). **After answering** (T42), during
   `ANSWERING`, the player can still play one (still one per question) among the jokers marked
@@ -457,9 +458,10 @@ LOBBY → QUESTION_INTRO → ANSWERING → REVEAL → LEADERBOARD ─┐
     (announced `blocked`), and a wrong answer on this question keeps the streak.
   - 🦹 **Voleur** (`thief`, T51: no target, not an attack): at the REVEAL a **wheel** of every player
     of the game (the thief included, ghosts too; kicked players out) is drawn on the server, through
-    the settlement's random source (a T44 accept draws the same player). `round(10 % × drawn player's
-    total)` after this question's points (and Double) moves to the thief — right answer or not; drawn
-    = the thief → the thief loses it; a Bouclier of the drawn player blocks it (used up). Several
+    the settlement's random source (a T44 accept draws the same player). What the drawn player earned on
+    **this question** (after Double, Enchères and earlier wheels; nothing when ≤ 0, never more than
+    their total) moves to the thief — right answer or not (2026-12-25, was 10 % of the total); drawn
+    = the thief → the thief loses their own; a Bouclier of the drawn player blocks it (used up). Several
     thieves: one wheel each, in the order played. The TV spins each wheel (`question:reveal.wheels`)
     ~3 s after the reveal, then keeps the result lines; after a reload only the lines.
   - ⏳ **Sablier** (`hourglass`): speed points computed with `responseMs / 2` (played after
