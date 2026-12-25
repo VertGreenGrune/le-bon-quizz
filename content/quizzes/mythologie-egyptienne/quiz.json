@@ -7,7 +7,7 @@
   "questions": [
     {
       "type": "MCQ",
-      "text": "Quel dieu tient la balance lors de la pesée du cœur ?",
+      "text": "Dans l'Égypte ancienne, quel dieu tient la balance qui pèse le cœur des morts ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "imageUrl": "images/anubis.jpg",
@@ -29,24 +29,24 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Anubis, à tête de chacal, règle la balance. Thot note le résultat, Osiris préside le tribunal : chacun son office.",
+      "explanation": "C'est Anubis, le dieu à tête de chacal. Pendant ce jugement, Thot écrit le résultat et Osiris préside le tribunal.",
       "en": {
-        "text": "Which god holds the scales during the weighing of the heart?",
+        "text": "In ancient Egypt, which god holds the scales that weigh the hearts of the dead?",
         "choices": ["Thoth", "Osiris", "Anubis", "Horus"],
-        "explanation": "Anubis, jackal-headed, adjusts the scales. Thoth records the result, Osiris presides over the court: each has his job."
+        "explanation": "It is Anubis, the god with the head of a jackal. During this judgement, Thoth writes down the result and Osiris presides over the court."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Contre quoi le cœur du défunt est-il pesé ?",
+      "text": "Pendant le jugement des morts, le cœur est posé sur une balance. Que met-on de l'autre côté ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "buzzer": true,
       "acceptedAnswers": ["la plume de Maât", "plume de Maat", "une plume", "plume", "la plume"],
       "typoTolerance": true,
-      "explanation": "La plume d'autruche de Maât, déesse de l'ordre, de la vérité et de la justice. Un cœur plus lourd qu'une plume, et tout est perdu.",
+      "explanation": "On met la plume de Maât, la déesse de la vérité et de la justice. Si le cœur est plus lourd que la plume, le mort a mal agi et il est condamné.",
       "en": {
-        "text": "What is the dead person's heart weighed against?",
+        "text": "In the judgement of the dead, the heart is placed on scales. What is placed on the other side?",
         "acceptedAnswers": [
           "the feather of Maat",
           "feather of Maat",
@@ -54,12 +54,12 @@
           "feather",
           "the feather"
         ],
-        "explanation": "The ostrich feather of Maat, goddess of order, truth and justice. A heart heavier than a feather, and all is lost."
+        "explanation": "The feather of Maat, the goddess of truth and justice, is placed there. If the heart is heavier than the feather, the dead person has done wrong and is condemned."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quelle créature dévore le cœur jugé trop lourd ?",
+      "text": "Quelle créature mange le cœur des morts qui ont mal agi ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
@@ -80,16 +80,16 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Ammit « la Dévoreuse » : tête de crocodile, avant-train de lion, arrière-train d'hippopotame. Être dévoré par elle, c'est la seconde mort, définitive.",
+      "explanation": "C'est Ammit, « la Dévoreuse ». Elle a une tête de crocodile, un avant de lion et un arrière d'hippopotame. Le mort dont le cœur est mangé disparaît pour toujours.",
       "en": {
-        "text": "Which creature devours a heart judged too heavy?",
+        "text": "Which creature eats the hearts of the dead who have done wrong?",
         "choices": ["Ammit", "Apophis", "Sobek", "Bastet"],
-        "explanation": "Ammit « the Devourer »: crocodile head, lion forequarters, hippopotamus hindquarters. Being devoured by her is the second, final death."
+        "explanation": "It is Ammit, \"the Devourer\". She has the head of a crocodile, the front of a lion and the back of a hippopotamus. A dead person whose heart is eaten disappears forever."
       }
     },
     {
       "type": "PIN",
-      "text": "Sur ce papyrus, montre Ammit la Dévoreuse.",
+      "text": "Sur ce papyrus, touche Ammit, le monstre qui dévore les cœurs trop lourds.",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "imageUrl": "images/pin-pesee-du-coeur.jpg",
@@ -98,15 +98,15 @@
         "y": 0.73,
         "radius": 0.085
       },
-      "explanation": "Elle attend tout à droite, juste derrière Thot. Ce papyrus est celui du scribe Ani, conservé au British Museum : la plus célèbre version de la scène.",
+      "explanation": "Ammit se trouve tout à droite, derrière le dieu Thot. Ce papyrus a été fait pour un scribe appelé Ani. On peut le voir au British Museum, à Londres.",
       "en": {
-        "text": "On this papyrus, show Ammit the Devourer.",
-        "explanation": "She waits on the far right, just behind Thoth. This is the papyrus of the scribe Ani, kept in the British Museum: the most famous version of the scene."
+        "text": "On this papyrus, tap Ammit, the monster that devours hearts that are too heavy.",
+        "explanation": "Ammit is on the far right, behind the god Thoth. This papyrus was made for a scribe called Ani. It is kept at the British Museum, in London."
       }
     },
     {
       "type": "SLIDER",
-      "text": "Combien de dieux assesseurs siègent dans la salle du jugement ?",
+      "text": "Combien de dieux juges entourent Osiris pendant le jugement des morts ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "slider": {
@@ -116,15 +116,15 @@
         "correct": 42,
         "margin": 2
       },
-      "explanation": "Quarante-deux. Le défunt leur adresse quarante-deux déclarations d'innocence — la « confession négative » du chapitre 125.",
+      "explanation": "Ils sont 42. Le mort devait dire à chacun d'eux une mauvaise action qu'il n'avait pas commise, par exemple « Je n'ai pas volé ».",
       "en": {
-        "text": "How many assessor gods sit in the hall of judgement?",
-        "explanation": "Forty-two. The dead person makes forty-two declarations of innocence to them — the « negative confession » of chapter 125."
+        "text": "How many judge gods surround Osiris during the judgement of the dead?",
+        "explanation": "There are 42 of them. The dead person had to tell each one a bad deed they had not done, for example \"I have not stolen\"."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Comment s'appelle la salle où se déroule le jugement des morts ?",
+      "text": "Comment s'appelle la salle où les morts sont jugés, dans la mythologie égyptienne ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "acceptedAnswers": [
@@ -134,16 +134,16 @@
         "Maaty"
       ],
       "typoTolerance": true,
-      "explanation": "La salle des Deux Vérités (Maâty). On y entre après avoir traversé la Douat, le monde souterrain.",
+      "explanation": "Elle s'appelle la salle des Deux Vérités. Pour y arriver, le mort doit d'abord traverser la Douat, le monde souterrain plein de dangers.",
       "en": {
-        "text": "What is the hall where the judgement of the dead takes place called?",
+        "text": "What is the name of the hall where the dead are judged, in Egyptian mythology?",
         "acceptedAnswers": ["the Hall of Two Truths", "Hall of Two Truths", "Two Truths"],
-        "explanation": "The Hall of the Two Truths (Maaty). You enter it after crossing the Duat, the underworld."
+        "explanation": "It is called the Hall of the Two Truths. To get there, the dead person must first cross the Duat, the underworld full of dangers."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quel est le titre égyptien de ce que nous appelons le « Livre des Morts » ?",
+      "text": "Quel titre les Égyptiens donnaient-ils au texte que nous appelons le « Livre des Morts » ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "choices": [
@@ -164,21 +164,21 @@
           "isCorrect": false
         }
       ],
-      "explanation": "« Formules pour sortir au jour ». Le nom « Livre des Morts » vient de l'égyptologue allemand Karl Richard Lepsius, en 1842. Les trois autres titres existent bel et bien : ce sont d'autres textes funéraires.",
+      "explanation": "Ils l'appelaient « Le Livre pour sortir au jour ». Ses formules magiques aidaient les morts à vivre dans l'au-delà. Le nom « Livre des Morts » a été choisi par un savant allemand en 1842.",
       "en": {
-        "text": "What is the Egyptian title of what we call the \"Book of the Dead\"?",
+        "text": "What title did the Egyptians give to the text we call the \"Book of the Dead\"?",
         "choices": [
           "The Book of Gates",
           "The Book of Coming Forth by Day",
           "The Book of the Night",
           "The Book of Caverns"
         ],
-        "explanation": "« Spells for Coming Forth by Day ». The name « Book of the Dead » comes from the German Egyptologist Karl Richard Lepsius, in 1842. The other three titles really exist: they're other funerary texts."
+        "explanation": "They called it \"The Book of Coming Forth by Day\". Its spells helped the dead live in the afterlife. The name \"Book of the Dead\" was chosen by a German scholar in 1842."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quels organes étaient placés dans les vases canopes ? Coche-les tous !",
+      "text": "Quels organes des momies plaçait-on dans des vases ? Coche toutes les bonnes réponses.",
       "timeLimitSec": 35,
       "basePoints": 2000,
       "imageUrl": "images/vases-canopes.jpg",
@@ -200,16 +200,16 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Quatre vases pour quatre organes : le foie (Amset), les poumons (Hâpi), l'estomac (Douamoutef) et les intestins (Qebehsenouf). Le cœur, lui, restait dans le corps.",
+      "explanation": "On y plaçait le foie, les poumons et l'estomac, ainsi que les intestins. Ces récipients s'appellent des vases canopes. Le cœur, lui, restait dans le corps.",
       "en": {
-        "text": "Which organs were placed in the canopic jars? Tick them all!",
+        "text": "Which organs of the mummies were placed in jars? Tick all the right answers.",
         "choices": ["The liver", "The lungs", "The stomach", "The heart"],
-        "explanation": "Four jars for four organs: the liver (Imsety), the lungs (Hapi), the stomach (Duamutef) and the intestines (Qebehsenuef). The heart stayed in the body."
+        "explanation": "The liver, the lungs and the stomach were placed there, as well as the intestines. These containers are called canopic jars. The heart stayed in the body."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Le cœur était retiré du corps et conservé dans un vase canope.",
+      "text": "Vrai ou faux : pendant la momification, on retirait le cœur pour le mettre dans un vase.",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -222,16 +222,16 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Il restait en place : c'est lui qu'on pèsera au jugement. Siège de la pensée et de la mémoire pour les Égyptiens, il ne pouvait pas quitter le corps.",
+      "explanation": "C'est faux. Le cœur restait dans le corps. Pour les Égyptiens, il servait à penser et à se souvenir, et le mort en avait besoin pour son jugement.",
       "en": {
-        "text": "The heart was removed from the body and kept in a canopic jar.",
+        "text": "True or false: during mummification, the heart was removed and put in a jar.",
         "choices": ["True", "False"],
-        "explanation": "It stayed in place: it's what gets weighed at the judgement. Seat of thought and memory for the Egyptians, it couldn't leave the body."
+        "explanation": "It is false. The heart stayed in the body. For the Egyptians, it was used for thinking and remembering, and the dead person needed it for their judgement."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quel organe les embaumeurs jetaient-ils, le jugeant sans utilité ?",
+      "text": "Quel organe les Égyptiens jetaient-ils pendant la momification, car ils le croyaient inutile ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "choices": [
@@ -252,16 +252,16 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Le cerveau était extrait par les narines, puis jeté. Pour les Égyptiens, l'intelligence siégeait dans le cœur, pas dans la tête.",
+      "explanation": "Ils jetaient le cerveau, après l'avoir retiré par le nez avec un crochet. Pour eux, on pensait avec le cœur et non avec la tête.",
       "en": {
-        "text": "Which organ did embalmers throw away, thinking it useless?",
+        "text": "Which organ did the Egyptians throw away during mummification, because they thought it was useless?",
         "choices": ["The liver", "The brain", "The lungs", "The kidneys"],
-        "explanation": "The brain was pulled out through the nostrils, then thrown away. For the Egyptians, intelligence lived in the heart, not the head."
+        "explanation": "They threw away the brain, after pulling it out through the nose with a hook. For them, people thought with the heart and not with the head."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Les quatre fils d'Horus ont tous une tête humaine.",
+      "text": "Vrai ou faux : les quatre fils du dieu Horus ont tous une tête d'homme.",
       "timeLimitSec": 20,
       "basePoints": 2000,
       "choices": [
@@ -274,16 +274,16 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Seul Amset est à tête humaine. Hâpi est un babouin, Douamoutef un chacal et Qebehsenouf un faucon.",
+      "explanation": "C'est faux. Seul Amset a une tête d'homme. Hâpi a une tête de babouin, Douamoutef une tête de chacal et Qebehsenouf une tête de faucon.",
       "en": {
-        "text": "The four sons of Horus all have human heads.",
+        "text": "True or false: the four sons of the god Horus all have the head of a man.",
         "choices": ["True", "False"],
-        "explanation": "Only Imsety has a human head. Hapi is a baboon, Duamutef a jackal and Qebehsenuef a falcon."
+        "explanation": "It is false. Only Imsety has a man's head. Hapi has the head of a baboon, Duamutef that of a jackal and Qebehsenuef that of a falcon."
       }
     },
     {
       "type": "SLIDER",
-      "text": "Combien de jours durait une momification complète ?",
+      "text": "Combien de jours fallait-il pour préparer une momie, du début à la fin ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "slider": {
@@ -294,16 +294,16 @@
         "margin": 5,
         "unit": "jours"
       },
-      "explanation": "Soixante-dix jours, dont une quarantaine de dessiccation dans le natron. Le reste, ce sont les bandelettes, les onguents et les rites.",
+      "explanation": "Il fallait 70 jours. Le corps séchait d'abord dans du sel pendant environ 40 jours. Ensuite, on l'enveloppait dans des bandes de tissu.",
       "en": {
-        "text": "How many days did a full mummification take?",
+        "text": "How many days did it take to prepare a mummy, from start to finish?",
         "unit": "days",
-        "explanation": "Seventy days, about forty of them drying in natron. The rest is bandages, ointments and rites."
+        "explanation": "It took 70 days. The body first dried in salt for about 40 days. Then it was wrapped in strips of cloth."
       }
     },
     {
       "type": "MCQ",
-      "text": "Selon Plutarque, en combien de morceaux Seth a-t-il découpé le corps d'Osiris ?",
+      "text": "Selon l'auteur grec Plutarque, en combien de morceaux Seth a-t-il coupé son frère Osiris ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "choices": [
@@ -324,69 +324,69 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Quatorze morceaux, dispersés dans toute l'Égypte. Isis et Nephtys les ont tous retrouvés… ou presque.",
+      "explanation": "Seth l'a coupé en 14 morceaux et les a dispersés dans toute l'Égypte. La femme d'Osiris est partie les chercher un par un.",
       "en": {
-        "text": "According to Plutarch, into how many pieces did Set cut Osiris's body?",
-        "explanation": "Fourteen pieces, scattered all over Egypt. Isis and Nephthys found them all… or almost."
+        "text": "According to the Greek author Plutarch, into how many pieces did Set cut his brother Osiris?",
+        "explanation": "Set cut him into 14 pieces and scattered them all over Egypt. Osiris's wife set out to find them one by one."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Quel est le seul morceau d'Osiris qu'Isis n'a jamais pu retrouver ?",
+      "text": "Mytho ! 🤥 Quel est le seul morceau du corps d'Osiris qui n'a jamais été retrouvé ?",
       "timeLimitSec": 45,
       "voteTimeSec": 25,
       "basePoints": 2000,
       "truth": "le phallus",
-      "explanation": "Avalé par un poisson du Nil, selon Plutarque. Isis en fabriquera un de remplacement — et concevra Horus avec le corps reconstitué de son époux.",
+      "explanation": "On n'a jamais retrouvé son phallus, car un poisson du Nil l'avait mangé. La femme d'Osiris en a fabriqué un autre par magie et a pu avoir un fils.",
       "en": {
-        "text": "What is the only piece of Osiris that Isis never found?",
+        "text": "Bluff! 🤥 What is the only piece of Osiris's body that was never found?",
         "truth": "the phallus",
-        "explanation": "Swallowed by a Nile fish, according to Plutarch. Isis made a replacement — and conceived Horus with her husband's rebuilt body."
+        "explanation": "His phallus was never found, because a fish from the Nile had eaten it. Osiris's wife made another one by magic and was able to have a son."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quelle déesse rassemble les morceaux d'Osiris et le ramène à la vie ?",
+      "text": "Quelle déesse a rassemblé les morceaux d'Osiris pour le ramener à la vie ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Isis", "Isis et Nephtys"],
       "typoTolerance": true,
-      "explanation": "Isis, sa sœur et son épouse, aidée de leur sœur Nephtys. Osiris ne reviendra pas chez les vivants : il règnera sur les morts.",
+      "explanation": "C'est Isis, sa femme, qui était aussi sa sœur. Osiris n'est pas revenu chez les vivants : il est devenu le roi des morts.",
       "en": {
-        "text": "Which goddess gathers the pieces of Osiris and brings him back to life?",
+        "text": "Which goddess gathered the pieces of Osiris to bring him back to life?",
         "acceptedAnswers": ["Isis and Nephthys"],
-        "explanation": "Isis, his sister and wife, helped by their sister Nephthys. Osiris doesn't return to the living: he rules over the dead."
+        "explanation": "It is Isis, his wife, who was also his sister. Osiris did not return to the living: he became the king of the dead."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quel dieu à tête de faucon, fils d'Isis et d'Osiris, affronte Seth pour le trône ?",
+      "text": "Quel dieu à tête de faucon s'est battu contre Seth pour devenir roi d'Égypte ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Horus", "Hor"],
       "typoTolerance": true,
-      "explanation": "Horus. Leur querelle dure quatre-vingts ans dans certaines versions ; Horus y perd un œil, qui deviendra l'oudjat, amulette de protection.",
+      "explanation": "C'est Horus, le fils d'Isis et d'Osiris. Il a perdu un œil dans ce combat, puis l'œil a été guéri. « L'œil d'Horus » est devenu un symbole de protection.",
       "en": {
-        "text": "Which falcon-headed god, son of Isis and Osiris, fights Set for the throne?",
-        "explanation": "Horus. Their quarrel lasts eighty years in some versions; Horus loses an eye, which becomes the wedjat, a protective amulet."
+        "text": "Which god with a falcon's head fought Set to become king of Egypt?",
+        "explanation": "It is Horus, the son of Isis and Osiris. He lost an eye in this fight, then the eye was healed. The \"Eye of Horus\" became a symbol of protection."
       }
     },
     {
       "type": "ORDER",
-      "text": "Remets ces quatre générations de l'Ennéade d'Héliopolis dans l'ordre.",
+      "text": "Remets ces dieux dans l'ordre, du premier ancêtre au plus jeune descendant.",
       "timeLimitSec": 45,
       "basePoints": 2000,
       "items": ["Atoum", "Shou", "Geb", "Osiris"],
-      "explanation": "Atoum le créateur engendre Shou (l'air), père de Geb (la terre), lui-même père d'Osiris. Neuf dieux en tout : d'où le nom d'Ennéade.",
+      "explanation": "Atoum a créé le monde. Son fils est Shou, le dieu de l'air. Shou est le père de Geb, le dieu de la terre, et Geb est le père d'Osiris.",
       "en": {
-        "text": "Put these four generations of the Ennead of Heliopolis in order.",
+        "text": "Put these gods in order, from the first ancestor to the youngest descendant.",
         "items": ["Atum", "Shu", "Geb", "Osiris"],
-        "explanation": "Atum the creator fathers Shu (air), father of Geb (earth), himself father of Osiris. Nine gods in all: hence the name Ennead."
+        "explanation": "Atum created the world. His son is Shu, the god of air. Shu is the father of Geb, the god of the earth, and Geb is the father of Osiris."
       }
     },
     {
       "type": "MCQ",
-      "text": "De quoi Seth est-il le dieu ?",
+      "text": "De quoi Seth est-il le dieu, dans la mythologie égyptienne ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
@@ -407,42 +407,42 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Seth règne sur les terres rouges, hostiles, par opposition aux terres noires fertiles d'Osiris. Il n'est pas qu'un méchant : c'est lui qui défend la barque solaire contre Apophis.",
+      "explanation": "Seth est le dieu du désert, de l'orage et du chaos. Il n'est pas seulement méchant : chaque nuit, il protège aussi le bateau du Soleil contre un serpent géant.",
       "en": {
-        "text": "What is Set the god of?",
+        "text": "What is Set the god of, in Egyptian mythology?",
         "choices": [
           "The desert, storms and chaos",
           "The Nile flood and harvests",
           "Writing and arithmetic",
           "Music and drunkenness"
         ],
-        "explanation": "Set rules the hostile red lands, as opposed to Osiris's fertile black lands. He's not just a villain: he defends the sun boat against Apophis."
+        "explanation": "Set is the god of the desert, storms and chaos. He is not only evil: every night, he also protects the boat of the Sun against a giant serpent."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quel serpent géant attaque chaque nuit la barque solaire de Rê ?",
+      "text": "Comment s'appelle le serpent géant qui attaque chaque nuit le bateau du Soleil ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "acceptedAnswers": ["Apophis", "Apep", "Apopis"],
       "typoTolerance": true,
-      "explanation": "Apophis, l'ennemi du soleil, repoussé chaque nuit puis renaissant chaque nuit suivante : le désordre n'est jamais vaincu, seulement contenu.",
+      "explanation": "Ce serpent s'appelle Apophis. Il veut empêcher le Soleil de se lever. Les dieux le battent chaque nuit, mais il revient toujours.",
       "en": {
-        "text": "Which giant serpent attacks Ra's sun boat every night?",
-        "explanation": "Apophis, the sun's enemy, driven back every night and reborn the next: disorder is never defeated, only held back."
+        "text": "What is the name of the giant serpent that attacks the boat of the Sun every night?",
+        "explanation": "This serpent is called Apophis. He wants to stop the Sun from rising. The gods defeat him every night, but he always comes back."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quelle déesse à tête de lionne incarne la fureur guerrière et les épidémies ?",
+      "text": "Finale 🏆 Quelle déesse à tête de lionne est la déesse de la guerre et des maladies ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "acceptedAnswers": ["Sekhmet", "Sakhmet", "Sekhmet la lionne"],
       "typoTolerance": true,
-      "explanation": "Sekhmet, « la Puissante ». Envoyée par Rê punir les hommes, elle ne s'arrête que soûlée de bière teintée en rouge pour ressembler à du sang.",
+      "explanation": "C'est Sekhmet, dont le nom veut dire « la Puissante ». Dans un mythe, elle veut tuer tous les humains. Les dieux l'arrêtent en lui faisant boire de la bière colorée en rouge comme du sang.",
       "en": {
-        "text": "Which lioness-headed goddess embodies the fury of war and epidemics?",
-        "explanation": "Sekhmet, « the Powerful One ». Sent by Ra to punish humans, she only stops when drunk on beer dyed red to look like blood."
+        "text": "Final 🏆 Which goddess with the head of a lioness is the goddess of war and disease?",
+        "explanation": "It is Sekhmet, whose name means \"the Powerful One\". In one myth, she wants to kill all humans. The gods stop her by making her drink beer coloured red like blood."
       }
     }
   ]

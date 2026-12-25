@@ -77,7 +77,9 @@ Several Claude agents work on this repo in parallel. To avoid conflicts:
 - Validate every incoming socket payload / HTTP body with the zod schemas from `packages/shared`.
 - Socket event names: `domain:action` (e.g. `player:join`, `game:state`).
 - Tests: Vitest (unit), Playwright (e2e, phone + host flows).
-- Quiz content (`content/quizzes`): give each question its English texts (`en`, and `titleEn`
+- Quiz content (`content/quizzes`): write each question as a full, simple sentence that can be
+  understood on its own (≤ 120 characters), and an `explanation` that first states the right answer
+  in a full sentence, then the fact (never the answer of a later question); give each question its English texts (`en`, and `titleEn`
   for the quiz) — see `docs/PLAN.md` « Bilingual mode »; spread the right answer over the 4 choice slots (never mostly
   the first / red one) and keep slider answers away from the middle of their range — checked by
   `apps/server/scripts/contentQuizzes.test.ts`.

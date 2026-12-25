@@ -5,7 +5,7 @@
   "questions": [
     {
       "type": "POLL",
-      "text": "Sondage 💬 Ta BD préférée ?",
+      "text": "Sondage 💬 Quelle est ta bande dessinée préférée ?",
       "timeLimitSec": 15,
       "basePoints": 0,
       "choices": [
@@ -24,14 +24,14 @@
       ],
       "explanation": "Astérix est la BD la plus vendue au monde en langue française : près de 400 millions d'albums vendus, traduits dans plus de 100 langues et dialectes.",
       "en": {
-        "text": "Poll 💬 Your favourite comic?",
+        "text": "Poll 💬 What is your favourite comic?",
         "choices": ["Asterix", "Tintin", "Gaston Lagaffe", "Manga, obviously"],
         "explanation": "Asterix is the best-selling French-language comic in the world: nearly 400 million albums sold, translated into more than 100 languages and dialects."
       }
     },
     {
       "type": "MCQ",
-      "text": "Comment s'appelle le chien de Tintin ?",
+      "text": "Comment s'appelle le chien blanc de Tintin ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -52,30 +52,30 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Milou (Snowy en anglais). Hergé lui aurait donné le surnom d'une ancienne petite amie, Marie-Louise, dite « Milou ».",
+      "explanation": "Le chien de Tintin s'appelle Milou (Snowy en anglais). Son nom viendrait du surnom d'une ancienne petite amie d'Hergé, l'auteur de Tintin.",
       "en": {
-        "text": "What is the name of Tintin's dog (in French)?",
+        "text": "What is the name of Tintin's white dog, in the original French books?",
         "choices": ["Idéfix (Dogmatix)", "Rantanplan", "Milou (Snowy)", "Pif"],
-        "explanation": "Milou (Snowy in English). Hergé supposedly named him after an old girlfriend, Marie-Louise, known as « Milou »."
+        "explanation": "Tintin's dog is called Milou (Snowy in English). His name is said to come from the nickname of an old girlfriend of Hergé, Tintin's author."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Et le petit chien d'Obélix, comment s'appelle-t-il ?",
+      "text": "Comment s'appelle le petit chien d'Obélix, dans les albums d'Astérix ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Idéfix", "Idefix"],
       "typoTolerance": true,
-      "explanation": "Idéfix, apparu dans Le Tour de Gaule d'Astérix (1965). Écologiste avant l'heure, il hurle quand on abat un arbre. Il a même sa propre série depuis 2021.",
+      "explanation": "Le chien d'Obélix s'appelle Idéfix. Il apparaît pour la première fois dans « Le Tour de Gaule d'Astérix », en 1965. Il adore la nature et hurle quand on abat un arbre.",
       "en": {
-        "text": "And what is the name of Obelix's little dog?",
+        "text": "What is the name of Obelix's little dog, in the Asterix books?",
         "acceptedAnswers": ["Dogmatix"],
-        "explanation": "Idéfix (Dogmatix in English), who first appeared in Asterix and the Banquet (1965). An early ecologist, he howls when a tree is cut down. He has had his own series since 2021."
+        "explanation": "Obelix's dog is called Idéfix (Dogmatix in English). He first appears in \"Asterix and the Banquet\", in 1965. He loves nature and howls when a tree is cut down."
       }
     },
     {
       "type": "MATCH",
-      "text": "Associer ✍️ Reliez chaque héros à son créateur.",
+      "text": "Reliez chaque héros de bande dessinée à l'auteur qui l'a créé.",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "pairs": [
@@ -128,10 +128,10 @@
           }
         }
       ],
-      "explanation": "Que des Belges sauf Zep, qui est suisse ! Morris a dessiné Lucky Luke dès 1946, avec René Goscinny au scénario à partir de 1955.",
+      "explanation": "Tintin est de Hergé, Gaston Lagaffe de Franquin, Lucky Luke de Morris, Les Schtroumpfs de Peyo, Le Petit Spirou de Tome et Janry, et Titeuf de Zep. Zep est suisse, les autres sont belges.",
       "en": {
-        "text": "Match ✍️ Link each hero to their creator.",
-        "explanation": "All Belgian except Zep, who is Swiss! Morris drew Lucky Luke from 1946, with René Goscinny writing from 1955.",
+        "text": "Link each comic hero to the author who created them.",
+        "explanation": "Tintin is by Hergé, Gaston Lagaffe by Franquin, Lucky Luke by Morris, The Smurfs by Peyo, Le Petit Spirou by Tome and Janry, and Titeuf by Zep. Zep is Swiss, the others are Belgian.",
         "pairs": [
           {
             "left": "Tintin"
@@ -156,7 +156,7 @@
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Vrai ou faux : Lucky Luke est « l'homme qui tire plus vite que son ombre ».",
+      "text": "Vrai ou faux : Lucky Luke est surnommé « l'homme qui tire plus vite que son ombre ».",
       "timeLimitSec": 15,
       "basePoints": 1000,
       "choices": [
@@ -169,16 +169,16 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Vrai ! Et depuis 1983, il mâchouille un brin d'herbe : Morris lui a fait arrêter la cigarette.",
+      "explanation": "C'est vrai. Autre particularité : depuis 1983, Lucky Luke ne fume plus. Son auteur, Morris, a remplacé sa cigarette par un brin d'herbe.",
       "en": {
-        "text": "True or false: Lucky Luke is \"the man who shoots faster than his shadow\".",
+        "text": "True or false: Lucky Luke is nicknamed \"the man who shoots faster than his shadow\".",
         "choices": ["True", "False"],
-        "explanation": "True! And since 1983 he chews a blade of grass: Morris made him quit smoking."
+        "explanation": "It is true. Another detail: since 1983, Lucky Luke no longer smokes. His author, Morris, replaced his cigarette with a blade of grass."
       }
     },
     {
       "type": "SLIDER",
-      "text": "En quelle année Astérix apparaît-il pour la première fois, dans le journal Pilote ?",
+      "text": "En quelle année Astérix est-il apparu pour la première fois, dans le journal « Pilote » ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "slider": {
@@ -188,28 +188,28 @@
         "correct": 1959,
         "margin": 2
       },
-      "explanation": "En 1959, dans le premier numéro de Pilote. Le premier album, Astérix le Gaulois, sort en 1961.",
+      "explanation": "Astérix est apparu en 1959, dans le premier numéro du journal « Pilote ». Son premier album, « Astérix le Gaulois », est sorti en 1961.",
       "en": {
-        "text": "In which year did Asterix first appear, in the magazine Pilote?",
-        "explanation": "In 1959, in the first issue of Pilote. The first album, Asterix the Gaul, came out in 1961."
+        "text": "In which year did Asterix first appear, in the French magazine \"Pilote\"?",
+        "explanation": "Asterix appeared in 1959, in the first issue of the magazine \"Pilote\". His first album, \"Asterix the Gaul\", came out in 1961."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 Quel est le prénom du capitaine Haddock ?",
+      "text": "Mytho ! 🤥 Quel est le prénom du capitaine Haddock, l'ami de Tintin ?",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "Archibald",
       "voteTimeSec": 20,
-      "explanation": "Archibald, révélé seulement dans Tintin et les Picaros (1976), l'avant-dernier album. « Mille millions de mille sabords ! »",
+      "explanation": "Le prénom du capitaine Haddock est Archibald. On ne l'apprend qu'en 1976, dans « Tintin et les Picaros », le dernier album terminé par Hergé.",
       "en": {
-        "text": "Bluff! 🤥 What is Captain Haddock's first name?",
-        "explanation": "Archibald, only revealed in Tintin and the Picaros (1976), the second-to-last album. \"Billions of blue blistering barnacles!\""
+        "text": "Bluff! 🤥 What is the first name of Captain Haddock, Tintin's friend?",
+        "explanation": "Captain Haddock's first name is Archibald. We only learn it in 1976, in \"Tintin and the Picaros\", the last album Hergé completed."
       }
     },
     {
       "type": "MCQ",
-      "text": "Lucky Luke 🐴 Comment s'appelle son cheval ?",
+      "text": "Comment s'appelle le cheval blanc de Lucky Luke ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -230,41 +230,41 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Jolly Jumper, qui joue aux échecs et pêche à la ligne. Rantanplan est le chien le plus bête de l'Ouest, Tornado le cheval de Zorro.",
+      "explanation": "Le cheval de Lucky Luke s'appelle Jolly Jumper. Il est très intelligent et sait même jouer aux échecs. Rantanplan est le chien de la série, et Tornado est le cheval de Zorro.",
       "en": {
-        "text": "Lucky Luke 🐴 What is the name of his horse?",
-        "explanation": "Jolly Jumper, who plays chess and goes fishing. Rantanplan is the dumbest dog in the West, Tornado is Zorro's horse."
+        "text": "What is the name of Lucky Luke's white horse?",
+        "explanation": "Lucky Luke's horse is called Jolly Jumper. He is very clever and can even play chess. Rantanplan is the dog in the series, and Tornado is Zorro's horse."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Au buzzer 🔔 Quel sorcier est l'ennemi juré des Schtroumpfs ?",
+      "text": "Au buzzer 🔔 Comment s'appelle le sorcier qui veut capturer les Schtroumpfs ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Gargamel"],
       "typoTolerance": true,
       "buzzer": true,
-      "explanation": "Gargamel, toujours accompagné de son chat Azraël. Il veut capturer les Schtroumpfs pour, entre autres, fabriquer de l'or.",
+      "explanation": "Ce sorcier s'appelle Gargamel. Il vit avec son chat Azraël et veut attraper les Schtroumpfs, notamment pour fabriquer de l'or.",
       "en": {
-        "text": "Buzzer 🔔 Which wizard is the Smurfs' sworn enemy?",
-        "explanation": "Gargamel, always with his cat Azrael. He wants to catch the Smurfs to, among other things, make gold."
+        "text": "Buzzer 🔔 What is the name of the wizard who wants to catch the Smurfs?",
+        "explanation": "This wizard is called Gargamel. He lives with his cat Azrael and wants to catch the Smurfs, notably to make gold."
       }
     },
     {
       "type": "ORDER",
-      "text": "Les Dalton 🤠 Remettez-les dans l'ordre, du plus petit au plus grand.",
+      "text": "Remettez les quatre frères Dalton, de Lucky Luke, dans l'ordre, du plus petit au plus grand.",
       "timeLimitSec": 40,
       "basePoints": 1000,
       "items": ["Joe", "William", "Jack", "Averell"],
-      "explanation": "Joe le plus petit (et le plus teigneux), Averell le plus grand (et le plus affamé). Ils sont les cousins des vrais Dalton, des bandits qui ont existé.",
+      "explanation": "Joe est le plus petit et le plus coléreux. Viennent ensuite William, puis Jack, et enfin Averell, le plus grand, qui a toujours faim.",
       "en": {
-        "text": "The Daltons 🤠 Put them in order, from shortest to tallest.",
-        "explanation": "Joe the shortest (and the meanest), Averell the tallest (and the hungriest). They are cousins of the real Daltons, outlaws who really existed."
+        "text": "Put the four Dalton brothers, from Lucky Luke, in order, from the shortest to the tallest.",
+        "explanation": "Joe is the shortest and the most bad-tempered. Next come William, then Jack, and finally Averell, the tallest, who is always hungry."
       }
     },
     {
       "type": "MCQ",
-      "text": "Combien d'albums compte la série Tintin, en comptant Tintin et l'Alph-Art, resté inachevé ?",
+      "text": "Combien d'albums de Tintin existe-t-il, en comptant le dernier, qui est resté inachevé ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "choices": [
@@ -285,27 +285,27 @@
           "isCorrect": false
         }
       ],
-      "explanation": "24, de Tintin au pays des Soviets (1930) à Tintin et l'Alph-Art, publié après la mort d'Hergé en 1983. Hergé ne voulait pas que quelqu'un d'autre continue Tintin.",
+      "explanation": "Il existe 24 albums de Tintin. Le premier est « Tintin au pays des Soviets ». Le dernier, « Tintin et l'Alph-Art », est resté inachevé à la mort d'Hergé, en 1983.",
       "en": {
-        "text": "How many albums are there in the Tintin series, counting Tintin and Alph-Art, left unfinished?",
-        "explanation": "24, from Tintin in the Land of the Soviets (1930) to Tintin and Alph-Art, published after Hergé's death in 1983. Hergé didn't want anyone else to carry on Tintin."
+        "text": "How many Tintin albums are there, counting the last one, which was left unfinished?",
+        "explanation": "There are 24 Tintin albums. The first is \"Tintin in the Land of the Soviets\". The last, \"Tintin and Alph-Art\", was left unfinished when Hergé died in 1983."
       }
     },
     {
       "type": "WHO_OF_US",
-      "text": "Qui de nous ? ☕ Qui est le plus Gaston Lagaffe (sieste au bureau et inventions douteuses) ?",
+      "text": "Votez pour un joueur ☕ Qui de nous ressemble le plus à Gaston Lagaffe, roi de la sieste au bureau ?",
       "timeLimitSec": 20,
       "basePoints": 0,
       "majorityBonus": true,
-      "explanation": "Gaston, garçon de bureau aux éditions Dupuis, invente le gaffophone et fait tout pour éviter M. De Mesmaeker et ses contrats.",
+      "explanation": "Gaston Lagaffe est un employé de bureau très paresseux et très maladroit. Il a inventé le gaffophone, un instrument de musique qui détruit tout autour de lui.",
       "en": {
-        "text": "Who of us? ☕ Who is the most Gaston Lagaffe (office naps and dubious inventions)?",
-        "explanation": "Gaston, office boy at Dupuis publishing, invents the gaffophone and does everything to avoid Mr De Mesmaeker and his contracts."
+        "text": "Vote for a player ☕ Which one of us is most like Gaston Lagaffe, the king of naps at the office?",
+        "explanation": "Gaston Lagaffe is a very lazy and very clumsy office worker. He invented the gaffophone, a musical instrument that destroys everything around it."
       }
     },
     {
       "type": "MCQ",
-      "text": "Dans quelle ville se tient le plus grand festival de BD de France, qui remet le Fauve d'or ?",
+      "text": "Dans quelle ville a lieu, chaque année en janvier, le plus grand festival de bande dessinée de France ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -326,15 +326,15 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Angoulême, chaque fin janvier depuis 1974. Annecy est la capitale du film d'animation.",
+      "explanation": "Ce festival a lieu à Angoulême depuis 1974. Sa plus grande récompense est le Fauve d'or. À Annecy, c'est un festival de films d'animation.",
       "en": {
-        "text": "Which town hosts France's biggest comics festival, which awards the Fauve d'or?",
-        "explanation": "Angoulême, every late January since 1974. Annecy is the capital of animated film."
+        "text": "In which town does France's biggest comics festival take place every January?",
+        "explanation": "This festival has taken place in Angoulême since 1974. Its top prize is the Fauve d'or. In Annecy, there is a festival of animated films."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Vrai ou faux : Obélix est tombé dans la marmite de potion magique quand il était petit.",
+      "text": "Vrai ou faux : quand il était petit, Obélix est tombé dans la marmite de potion magique.",
       "timeLimitSec": 15,
       "basePoints": 1000,
       "choices": [
@@ -347,29 +347,29 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Vrai, et c'est pour ça que Panoramix refuse de lui en redonner : l'effet est permanent chez lui.",
+      "explanation": "C'est vrai. Depuis ce jour, Obélix a toujours une force extraordinaire. C'est pourquoi le druide Panoramix refuse de lui redonner de la potion.",
       "en": {
-        "text": "True or false: Obelix fell into the cauldron of magic potion when he was little.",
+        "text": "True or false: when he was little, Obelix fell into the cauldron of magic potion.",
         "choices": ["True", "False"],
-        "explanation": "True, and that's why Getafix refuses to give him more: the effect is permanent for him."
+        "explanation": "It is true. Since that day, Obelix has always been extraordinarily strong. That is why the druid Getafix refuses to give him more potion."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Qui est le fidèle ami journaliste de Spirou ?",
+      "text": "Comment s'appelle le journaliste qui est le meilleur ami de Spirou ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Fantasio"],
       "typoTolerance": true,
-      "explanation": "Fantasio, toujours accompagné de Spirou et de l'écureuil Spip. C'est dans leurs aventures qu'est apparu le Marsupilami, en 1952.",
+      "explanation": "Le meilleur ami de Spirou s'appelle Fantasio. Ils voyagent avec l'écureuil Spip. Le Marsupilami est apparu dans leurs aventures en 1952.",
       "en": {
-        "text": "Who is Spirou's loyal journalist friend?",
-        "explanation": "Fantasio, always with Spirou and Spip the squirrel. The Marsupilami first appeared in their adventures, in 1952."
+        "text": "What is the name of the journalist who is Spirou's best friend?",
+        "explanation": "Spirou's best friend is called Fantasio. They travel with Spip the squirrel. The Marsupilami first appeared in their adventures in 1952."
       }
     },
     {
       "type": "SLIDER",
-      "text": "En quelle année paraît la toute première aventure de Tintin, Tintin au pays des Soviets ?",
+      "text": "En quelle année la première aventure de Tintin a-t-elle commencé à paraître dans un journal ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "slider": {
@@ -379,15 +379,15 @@
         "correct": 1929,
         "margin": 1
       },
-      "explanation": "En 1929, en feuilleton dans Le Petit Vingtième, le supplément jeunesse d'un journal belge. L'album sort en 1930.",
+      "explanation": "Tintin est apparu en 1929, dans « Le Petit Vingtième », le supplément pour enfants d'un journal belge. Cette aventure est sortie en album en 1930 : « Tintin au pays des Soviets ».",
       "en": {
-        "text": "In which year did Tintin's very first adventure, Tintin in the Land of the Soviets, appear?",
-        "explanation": "In 1929, as a serial in Le Petit Vingtième, the children's supplement of a Belgian newspaper. The album came out in 1930."
+        "text": "In which year did Tintin's first adventure begin to appear in a newspaper?",
+        "explanation": "Tintin appeared in 1929, in \"Le Petit Vingtième\", the children's supplement of a Belgian newspaper. This adventure came out as an album in 1930: \"Tintin in the Land of the Soviets\"."
       }
     },
     {
       "type": "DRAW",
-      "text": "Dessine-moi ✏️ Un objet ou un personnage de BD (à faire deviner !)",
+      "text": "Un joueur dessine en secret un mot lié à la BD. Les autres, écrivez ce que vous devinez !",
       "timeLimitSec": 90,
       "basePoints": 1000,
       "words": [
@@ -403,12 +403,12 @@
         "chapeau de cowboy"
       ],
       "en": {
-        "text": "Draw it ✏️ An object or a character from a comic (make them guess!)"
+        "text": "One player secretly draws a word linked to comics. Everyone else, type what you think it is!"
       }
     },
     {
       "type": "MCQ",
-      "text": "Quel petit écolier a été créé par René Goscinny et Jean-Jacques Sempé ?",
+      "text": "Quel petit écolier est né de l'imagination de René Goscinny et du dessinateur Sempé ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -429,28 +429,28 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Le Petit Nicolas, en 1959. Titeuf est de Zep, Cédric de Laudec et Cauvin, Boule (et Bill) de Roba.",
+      "explanation": "Cet écolier est Le Petit Nicolas, créé dans les années 1950. Titeuf est de Zep, Cédric de Laudec et Cauvin, et Boule (avec son chien Bill) de Roba.",
       "en": {
-        "text": "Which little schoolboy was created by René Goscinny and Jean-Jacques Sempé?",
-        "explanation": "Le Petit Nicolas (Little Nicholas), in 1959. Titeuf is by Zep, Cédric by Laudec and Cauvin, Boule (and Bill) by Roba."
+        "text": "Which little schoolboy was created by the writer René Goscinny and the artist Sempé?",
+        "explanation": "This schoolboy is Le Petit Nicolas (Little Nicholas), created in the 1950s. Titeuf is by Zep, Cédric by Laudec and Cauvin, and Boule (with his dog Bill) by Roba."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 Titeuf est amoureux d'une fille de sa classe. Comment s'appelle-t-elle ?",
+      "text": "Mytho ! 🤥 Comment s'appelle la fille de la classe dont Titeuf est amoureux ?",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "Nadia",
       "voteTimeSec": 20,
-      "explanation": "Nadia, qui le trouve « trop nul ». Titeuf, avec sa mèche jaune et son « Tchô ! », est apparu en 1992.",
+      "explanation": "Titeuf est amoureux de Nadia, mais elle le trouve souvent ridicule. Titeuf, le garçon à la grande mèche jaune, est apparu en 1992.",
       "en": {
-        "text": "Bluff! 🤥 Titeuf is in love with a girl from his class. What is her name?",
-        "explanation": "Nadia, who thinks he's « trop nul ». Titeuf, with his yellow quiff and his « Tchô ! », first appeared in 1992."
+        "text": "Bluff! 🤥 What is the name of the girl in Titeuf's class that he is in love with?",
+        "explanation": "Titeuf is in love with Nadia, but she often finds him ridiculous. Titeuf, the boy with the big yellow quiff, first appeared in 1992."
       }
     },
     {
       "type": "MCQ",
-      "text": "Finale 🏆 Dans quel album Tintin marche-t-il vraiment sur la Lune ?",
+      "text": "Finale 🏆 Dans quel album Tintin marche-t-il pour la première fois sur la Lune ?",
       "timeLimitSec": 20,
       "basePoints": 2000,
       "choices": [
@@ -471,16 +471,16 @@
           "isCorrect": true
         }
       ],
-      "explanation": "On a marché sur la Lune (1954) : Objectif Lune raconte la préparation et le décollage de la fusée. Tintin y marche donc sur la Lune quinze ans avant Neil Armstrong.",
+      "explanation": "Tintin marche sur la Lune dans « On a marché sur la Lune », sorti en 1954, quinze ans avant Neil Armstrong. L'album d'avant, « Objectif Lune », raconte la préparation du voyage.",
       "en": {
-        "text": "Final 🏆 In which album does Tintin really walk on the Moon?",
+        "text": "Final 🏆 In which album does Tintin walk on the Moon for the first time?",
         "choices": [
           "Destination Moon",
           "Flight 714 to Sydney",
           "The Shooting Star",
           "Explorers on the Moon"
         ],
-        "explanation": "Explorers on the Moon (1954): Destination Moon tells the preparation and launch of the rocket. So Tintin walked on the Moon fifteen years before Neil Armstrong."
+        "explanation": "Tintin walks on the Moon in \"Explorers on the Moon\", published in 1954, fifteen years before Neil Armstrong. The album before, \"Destination Moon\", tells of the preparations."
       }
     }
   ]

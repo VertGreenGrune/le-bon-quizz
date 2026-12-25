@@ -5,10 +5,10 @@
   "questions": [
     {
       "type": "MCQ",
-      "text": "Quel roi a signé l'ordonnance de Villers-Cotterêts (1539), qui impose le français dans les actes officiels ?",
+      "text": "Quel roi a signé en 1539 la loi qui impose le français dans les documents officiels ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
-      "explanation": "François Ier, en août 1539. C'est le plus ancien texte législatif encore en vigueur en France : ses articles sur la langue française n'ont jamais été abrogés.",
+      "explanation": "Cette loi, l'ordonnance de Villers-Cotterêts, a été signée par François Ier. C'est le plus ancien texte de loi encore appliqué en France.",
       "choices": [
         {
           "text": "Henri II",
@@ -28,30 +28,30 @@
         }
       ],
       "en": {
-        "text": "Which king signed the Ordinance of Villers-Cotterêts (1539), making French mandatory in official documents?",
+        "text": "Which king signed the 1539 law that made French compulsory in official documents?",
         "choices": ["Henry II", "Louis XII", "Francis I", "Charles IX"],
-        "explanation": "Francis I, in August 1539. It's the oldest law still in force in France: its articles on the French language have never been repealed."
+        "explanation": "This law, the Ordinance of Villers-Cotterêts, was signed by Francis I. It is the oldest law still applied in France."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quel est le point culminant du Massif central ?",
+      "text": "Comment s'appelle la plus haute montagne du Massif central, au centre de la France ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "explanation": "Le puy de Sancy (1 886 m), dans le massif des monts Dore, en Auvergne. Il dépasse le plomb du Cantal (1 855 m) et le puy de Dôme (1 465 m).",
+      "explanation": "C'est le puy de Sancy, en Auvergne, avec 1 886 mètres. Il est plus haut que le plomb du Cantal (1 855 m) et que le puy de Dôme (1 465 m).",
       "acceptedAnswers": ["Puy de Sancy", "Sancy", "Le Sancy"],
       "typoTolerance": true,
       "en": {
-        "text": "What is the highest point of the Massif Central?",
-        "explanation": "The Puy de Sancy (1,886 m), in the Monts Dore, in Auvergne. It beats the Plomb du Cantal (1,855 m) and the Puy de Dôme (1,465 m)."
+        "text": "What is the name of the highest mountain in the Massif Central, in the centre of France?",
+        "explanation": "It is the Puy de Sancy, in Auvergne, at 1,886 metres. It is higher than the Plomb du Cantal (1,855 m) and the Puy de Dôme (1,465 m)."
       }
     },
     {
       "type": "SLIDER",
-      "text": "En quelle année l'esclavage a-t-il été aboli définitivement en France ?",
+      "text": "En quelle année la France a-t-elle définitivement aboli l'esclavage ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "explanation": "En 1848, par le décret du 27 avril porté par Victor Schœlcher. Une première abolition, votée en 1794, avait été annulée par Bonaparte en 1802.",
+      "explanation": "La France a définitivement aboli l'esclavage en 1848, grâce à Victor Schœlcher. Elle l'avait déjà aboli en 1794, mais Bonaparte l'avait rétabli en 1802.",
       "slider": {
         "min": 1750,
         "max": 1870,
@@ -60,16 +60,16 @@
         "margin": 2
       },
       "en": {
-        "text": "In which year was slavery finally abolished in France?",
-        "explanation": "In 1848, by the decree of 27 April championed by Victor Schœlcher. A first abolition, voted in 1794, had been cancelled by Bonaparte in 1802."
+        "text": "In which year did France abolish slavery for good?",
+        "explanation": "France abolished slavery for good in 1848, thanks to Victor Schœlcher. It had already abolished it in 1794, but Bonaparte had restored it in 1802."
       }
     },
     {
       "type": "MCQ",
-      "text": "Qui a écrit Les Liaisons dangereuses (1782) ?",
+      "text": "Qui a écrit le roman « Les Liaisons dangereuses », publié en 1782 ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
-      "explanation": "Pierre Choderlos de Laclos, officier d'artillerie. Ce roman épistolaire raconte les manipulations de la marquise de Merteuil et du vicomte de Valmont.",
+      "explanation": "Ce roman est de Pierre Choderlos de Laclos, qui était officier dans l'armée. Il est écrit sous forme de lettres et raconte comment deux nobles manipulent leur entourage.",
       "choices": [
         {
           "text": "Choderlos de Laclos",
@@ -89,16 +89,16 @@
         }
       ],
       "en": {
-        "text": "Who wrote Dangerous Liaisons (1782)?",
-        "explanation": "Pierre Choderlos de Laclos, an artillery officer. This novel in letters tells the schemes of the Marquise de Merteuil and the Vicomte de Valmont."
+        "text": "Who wrote the novel \"Dangerous Liaisons\", published in 1782?",
+        "explanation": "This novel is by Pierre Choderlos de Laclos, who was an army officer. It is written as a series of letters and tells how two nobles manipulate the people around them."
       }
     },
     {
       "type": "ORDER",
-      "text": "Remettez ces régimes dans l'ordre chronologique, du plus ancien au plus récent.",
+      "text": "Remettez ces régimes politiques français dans l'ordre, du plus ancien au plus récent.",
       "timeLimitSec": 40,
       "basePoints": 2000,
-      "explanation": "Premier Empire (1804), Restauration (1814-1815), Monarchie de Juillet (1830), Deuxième République (1848), Second Empire (1852).",
+      "explanation": "Le Premier Empire commence en 1804, la Restauration en 1814, la Monarchie de Juillet en 1830, la Deuxième République en 1848 et le Second Empire en 1852.",
       "items": [
         "Premier Empire",
         "Restauration",
@@ -107,7 +107,7 @@
         "Second Empire"
       ],
       "en": {
-        "text": "Put these regimes in chronological order, oldest first.",
+        "text": "Put these French political regimes in order, from the oldest to the most recent.",
         "items": [
           "First Empire",
           "Bourbon Restoration",
@@ -115,15 +115,15 @@
           "Second Republic",
           "Second Empire"
         ],
-        "explanation": "First Empire (1804), Restoration (1814-1815), July Monarchy (1830), Second Republic (1848), Second Empire (1852)."
+        "explanation": "The First Empire began in 1804, the Restoration in 1814, the July Monarchy in 1830, the Second Republic in 1848 and the Second Empire in 1852."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Vrai ou faux : La Marseillaise a été composée à Marseille.",
+      "text": "Vrai ou faux : La Marseillaise, l'hymne national français, a été écrite à Marseille.",
       "timeLimitSec": 15,
       "basePoints": 1000,
-      "explanation": "Faux ! Rouget de Lisle l'a composée à Strasbourg en avril 1792, sous le titre « Chant de guerre pour l'armée du Rhin ». Elle doit son nom aux volontaires marseillais qui la chantaient en montant à Paris.",
+      "explanation": "C'est faux. Rouget de Lisle l'a écrite à Strasbourg, en avril 1792. Son nom vient des soldats volontaires de Marseille, qui la chantaient en marchant vers Paris.",
       "choices": [
         {
           "text": "Vrai",
@@ -135,31 +135,31 @@
         }
       ],
       "en": {
-        "text": "True or false: La Marseillaise was composed in Marseille.",
+        "text": "True or false: La Marseillaise, the French national anthem, was written in Marseille.",
         "choices": ["True", "False"],
-        "explanation": "False! Rouget de Lisle wrote it in Strasbourg in April 1792, as the « War Song for the Army of the Rhine ». It's named after the volunteers from Marseille who sang it as they marched to Paris."
+        "explanation": "It is false. Rouget de Lisle wrote it in Strasbourg, in April 1792. Its name comes from the volunteer soldiers from Marseille, who sang it while marching to Paris."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quel est le plus long fleuve coulant entièrement en France ?",
+      "text": "Quel est le plus long fleuve qui coule entièrement en France ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "explanation": "La Loire, environ 1 000 km, du mont Gerbier-de-Jonc (Ardèche) à l'estuaire de Saint-Nazaire. Le Rhin et le Rhône sont plus longs mais prennent leur source en Suisse.",
+      "explanation": "C'est la Loire, longue d'environ 1 000 km. Elle prend sa source en Ardèche et se jette dans l'Atlantique à Saint-Nazaire. Le Rhin est plus long, mais il traverse plusieurs pays.",
       "acceptedAnswers": ["Loire", "La Loire"],
       "typoTolerance": true,
       "en": {
-        "text": "What is the longest river flowing entirely within France?",
+        "text": "What is the longest river that flows entirely within France?",
         "acceptedAnswers": ["The Loire", "Loire River"],
-        "explanation": "The Loire, about 1,000 km, from Mont Gerbier-de-Jonc (Ardèche) to the estuary at Saint-Nazaire. The Rhine and the Rhône are longer but rise in Switzerland."
+        "explanation": "It is the Loire, about 1,000 km long. It rises in the Ardèche and flows into the Atlantic at Saint-Nazaire. The Rhine is longer, but it crosses several countries."
       }
     },
     {
       "type": "MCQ",
-      "text": "À qui a été attribué le prix Nobel de littérature ? Cochez toutes les bonnes réponses.",
+      "text": "Lesquels de ces écrivains ont reçu le prix Nobel de littérature ? Cochez toutes les bonnes réponses.",
       "timeLimitSec": 30,
       "basePoints": 2000,
-      "explanation": "Camus (1957), Sartre (1964, qui l'a refusé) et Modiano (2014). Proust est mort en 1922 sans l'avoir reçu ; il avait obtenu le prix Goncourt en 1919.",
+      "explanation": "Albert Camus (1957), Jean-Paul Sartre (1964) et Patrick Modiano (2014) ont reçu ce prix, mais Sartre l'a refusé. Marcel Proust ne l'a jamais eu : il avait gagné le prix Goncourt en 1919.",
       "choices": [
         {
           "text": "Marcel Proust",
@@ -179,16 +179,16 @@
         }
       ],
       "en": {
-        "text": "Who was awarded the Nobel Prize in Literature? Tick every right answer.",
-        "explanation": "Camus (1957), Sartre (1964, who turned it down) and Modiano (2014). Proust died in 1922 without it; he had won the Prix Goncourt in 1919."
+        "text": "Which of these writers were awarded the Nobel Prize in Literature? Tick all the right answers.",
+        "explanation": "Albert Camus (1957), Jean-Paul Sartre (1964) and Patrick Modiano (2014) were awarded it, but Sartre turned it down. Marcel Proust never won it: he had won the Prix Goncourt in 1919."
       }
     },
     {
       "type": "SLIDER",
-      "text": "Combien de départements compte la France (métropole et outre-mer) ?",
+      "text": "Combien de départements y a-t-il en France, en comptant ceux d'outre-mer ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "explanation": "101 : 96 en métropole et 5 en outre-mer (Guadeloupe, Martinique, Guyane, La Réunion, Mayotte).",
+      "explanation": "La France compte 101 départements : 96 en Europe et 5 outre-mer (la Guadeloupe, la Martinique, la Guyane, La Réunion et Mayotte).",
       "slider": {
         "min": 70,
         "max": 110,
@@ -198,30 +198,30 @@
         "unit": "dép."
       },
       "en": {
-        "text": "How many departments does France have (mainland and overseas)?",
+        "text": "How many departments are there in France, counting the overseas ones?",
         "unit": "depts",
-        "explanation": "101: 96 on the mainland and 5 overseas (Guadeloupe, Martinique, French Guiana, Réunion, Mayotte)."
+        "explanation": "France has 101 departments: 96 in Europe and 5 overseas (Guadeloupe, Martinique, French Guiana, Réunion and Mayotte)."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 Quel était le vrai prénom de Molière ?",
+      "text": "Mytho ! 🤥 Molière est un nom de scène. Quel était le vrai prénom de l'écrivain ?",
       "timeLimitSec": 45,
       "voteTimeSec": 20,
       "basePoints": 1000,
-      "explanation": "Jean-Baptiste Poquelin, fils d'un tapissier du roi. Il prend le nom de scène « Molière » vers 1644, sans jamais expliquer pourquoi.",
+      "explanation": "Molière s'appelait en réalité Jean-Baptiste Poquelin. Il a choisi le nom de Molière vers 1644 et n'a jamais expliqué pourquoi.",
       "truth": "Jean-Baptiste",
       "en": {
-        "text": "Bluff! 🤥 What was Molière's real first name?",
-        "explanation": "Jean-Baptiste Poquelin, son of a royal upholsterer. He took the stage name « Molière » around 1644, without ever explaining why."
+        "text": "Bluff! 🤥 Molière is a stage name. What was the writer's real first name?",
+        "explanation": "Molière's real name was Jean-Baptiste Poquelin. He chose the name Molière around 1644 and never explained why."
       }
     },
     {
       "type": "MCQ",
-      "text": "Qui a peint Le Radeau de la Méduse (1819) ?",
+      "text": "Quel peintre a réalisé « Le Radeau de la Méduse », un grand tableau de 1819 ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
-      "explanation": "Théodore Géricault. Le tableau, au Louvre, montre les survivants du naufrage de la frégate La Méduse (1816), un scandale politique sous la Restauration.",
+      "explanation": "Ce tableau est de Théodore Géricault. Il montre les survivants d'un vrai naufrage, celui du bateau La Méduse, en 1816. On peut le voir au musée du Louvre.",
       "choices": [
         {
           "text": "Eugène Delacroix",
@@ -241,30 +241,30 @@
         }
       ],
       "en": {
-        "text": "Who painted The Raft of the Medusa (1819)?",
-        "explanation": "Théodore Géricault. The painting, in the Louvre, shows the survivors of the wreck of the frigate Méduse (1816), a political scandal under the Restoration."
+        "text": "Which painter created \"The Raft of the Medusa\", a huge painting from 1819?",
+        "explanation": "This painting is by Théodore Géricault. It shows the survivors of a real shipwreck, that of the ship Méduse, in 1816. It can be seen at the Louvre museum."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Qui a fondé l'Académie française en 1635 ?",
+      "text": "Qui a fondé l'Académie française, l'institution qui veille sur la langue française, en 1635 ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "explanation": "Le cardinal de Richelieu, principal ministre de Louis XIII. Les lettres patentes de 1635 lui donnent pour mission de fixer la langue française.",
+      "explanation": "L'Académie française a été fondée par le cardinal de Richelieu, le principal ministre du roi Louis XIII. Elle devait fixer les règles de la langue française.",
       "acceptedAnswers": ["Richelieu", "Cardinal de Richelieu", "Le cardinal de Richelieu"],
       "typoTolerance": true,
       "en": {
-        "text": "Who founded the Académie française in 1635?",
+        "text": "Who founded the Académie française, the institution that watches over the French language, in 1635?",
         "acceptedAnswers": ["Cardinal Richelieu"],
-        "explanation": "Cardinal Richelieu, Louis XIII's chief minister. The letters patent of 1635 gave it the task of setting the rules of the French language."
+        "explanation": "The Académie française was founded by Cardinal Richelieu, the chief minister of King Louis XIII. Its task was to set the rules of the French language."
       }
     },
     {
       "type": "SLIDER",
-      "text": "Combien de membres (« immortels ») compte l'Académie française ?",
+      "text": "Combien de sièges y a-t-il à l'Académie française ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "explanation": "40 fauteuils, numérotés. On les appelle « immortels » à cause de la devise « À l'immortalité », gravée sur le sceau donné par Richelieu.",
+      "explanation": "L'Académie française compte 40 sièges. Ses membres sont surnommés les « immortels », à cause de sa devise : « À l'immortalité ».",
       "slider": {
         "min": 20,
         "max": 100,
@@ -274,17 +274,17 @@
         "unit": "membres"
       },
       "en": {
-        "text": "How many members (\"immortals\") does the Académie française have?",
+        "text": "How many seats are there at the Académie française?",
         "unit": "members",
-        "explanation": "40 numbered seats. They're called « immortals » because of the motto « À l'immortalité » engraved on the seal given by Richelieu."
+        "explanation": "The Académie française has 40 seats. Its members are nicknamed the \"immortals\", because of its motto: \"To immortality\"."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quel physicien français a découvert la radioactivité en 1896 ?",
+      "text": "Quel savant français a découvert la radioactivité, en 1896 ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
-      "explanation": "Henri Becquerel, avec des sels d'uranium. Il partage le prix Nobel de physique 1903 avec Pierre et Marie Curie.",
+      "explanation": "La radioactivité a été découverte par Henri Becquerel, qui étudiait l'uranium. En 1903, il a partagé le prix Nobel de physique avec Pierre et Marie Curie.",
       "choices": [
         {
           "text": "Pierre Curie",
@@ -304,16 +304,16 @@
         }
       ],
       "en": {
-        "text": "Which French physicist discovered radioactivity in 1896?",
-        "explanation": "Henri Becquerel, with uranium salts. He shared the 1903 Nobel Prize in Physics with Pierre and Marie Curie."
+        "text": "Which French scientist discovered radioactivity, in 1896?",
+        "explanation": "Radioactivity was discovered by Henri Becquerel, who was studying uranium. In 1903 he shared the Nobel Prize in Physics with Pierre and Marie Curie."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Vrai ou faux : le Mont-Saint-Michel se trouve en Normandie.",
+      "text": "Vrai ou faux : le Mont-Saint-Michel se trouve en Normandie, et non en Bretagne.",
       "timeLimitSec": 15,
       "basePoints": 1000,
-      "explanation": "Vrai : il est dans la Manche. Le Couesnon, qui marque la frontière avec la Bretagne, se jette dans la baie juste à côté, d'où la vieille querelle entre Bretons et Normands.",
+      "explanation": "C'est vrai. Le Mont-Saint-Michel est dans le département de la Manche, en Normandie. La Bretagne est juste à côté, c'est pourquoi les deux régions se le disputent souvent.",
       "choices": [
         {
           "text": "Vrai",
@@ -325,17 +325,17 @@
         }
       ],
       "en": {
-        "text": "True or false: Mont-Saint-Michel is in Normandy.",
+        "text": "True or false: Mont-Saint-Michel is in Normandy, not in Brittany.",
         "choices": ["True", "False"],
-        "explanation": "True: it's in the Manche department. The Couesnon river, which marks the border with Brittany, flows into the bay right next to it — hence the old quarrel between Bretons and Normans."
+        "explanation": "It is true. Mont-Saint-Michel is in the Manche department, in Normandy. Brittany is right next to it, which is why the two regions often argue over it."
       }
     },
     {
       "type": "ORDER",
-      "text": "Remettez ces monuments parisiens dans l'ordre de leur achèvement, du plus ancien au plus récent.",
+      "text": "Remettez ces monuments de Paris dans l'ordre de leur construction, du plus ancien au plus récent.",
       "timeLimitSec": 40,
       "basePoints": 1000,
-      "explanation": "Notre-Dame (XIVe siècle), l'Arc de triomphe (1836), l'Opéra Garnier (1875), la tour Eiffel (1889), le Centre Pompidou (1977).",
+      "explanation": "Notre-Dame a été achevée au XIVe siècle, l'Arc de triomphe en 1836, l'Opéra Garnier en 1875, la tour Eiffel en 1889 et le Centre Pompidou en 1977.",
       "items": [
         "Cathédrale Notre-Dame",
         "Arc de triomphe de l'Étoile",
@@ -344,7 +344,7 @@
         "Centre Pompidou"
       ],
       "en": {
-        "text": "Put these Paris monuments in order of completion, oldest first.",
+        "text": "Put these Paris monuments in the order they were completed, from the oldest to the most recent.",
         "items": [
           "Notre-Dame Cathedral",
           "Arc de Triomphe",
@@ -352,29 +352,29 @@
           "Eiffel Tower",
           "Centre Pompidou"
         ],
-        "explanation": "Notre-Dame (14th century), the Arc de Triomphe (1836), the Opéra Garnier (1875), the Eiffel Tower (1889), the Centre Pompidou (1977)."
+        "explanation": "Notre-Dame was completed in the 14th century, the Arc de Triomphe in 1836, the Opéra Garnier in 1875, the Eiffel Tower in 1889 and the Centre Pompidou in 1977."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 Avant d'entrer dans la Résistance, quel était le métier de Jean Moulin ?",
+      "text": "Mytho ! 🤥 Quel était le métier de Jean Moulin avant de devenir un héros de la Résistance ?",
       "timeLimitSec": 45,
       "voteTimeSec": 20,
       "basePoints": 1000,
-      "explanation": "Préfet : en 1940 il était préfet d'Eure-et-Loir, le plus jeune de France lors de sa première nomination (1937, Aveyron). Il dessinait aussi sous le pseudonyme de Romanin.",
+      "explanation": "Jean Moulin était préfet, c'est-à-dire le représentant de l'État dans un département. En 1937, il était le plus jeune préfet de France.",
       "truth": "Préfet",
       "en": {
-        "text": "Bluff! 🤥 Before joining the Resistance, what was Jean Moulin's job?",
+        "text": "Bluff! 🤥 What was Jean Moulin's job before he became a hero of the French Resistance?",
         "truth": "Prefect",
-        "explanation": "Prefect: in 1940 he was prefect of Eure-et-Loir, the youngest in France when first appointed (1937, Aveyron). He also drew under the pen name Romanin."
+        "explanation": "Jean Moulin was a prefect, which means the State's representative in a department. In 1937 he was the youngest prefect in France."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quelle est la devise de la ville de Paris ?",
+      "text": "Quelle est la devise en latin de la ville de Paris ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
-      "explanation": "« Fluctuat nec mergitur » : il est battu par les flots mais ne sombre pas. Elle vient de la puissante corporation des marchands de l'eau ; « Nec pluribus impar » était celle de Louis XIV.",
+      "explanation": "La devise de Paris est « Fluctuat nec mergitur ». Cela veut dire « Il est battu par les flots, mais ne coule pas ». Le blason de la ville montre d'ailleurs un bateau.",
       "choices": [
         {
           "text": "Nec pluribus impar",
@@ -394,35 +394,35 @@
         }
       ],
       "en": {
-        "text": "What is the motto of the city of Paris?",
+        "text": "What is the motto, in Latin, of the city of Paris?",
         "choices": [
           "Nec pluribus impar",
           "Montjoie Saint-Denis",
           "Fluctuat nec mergitur",
           "Liberty, Equality, Fraternity"
         ],
-        "explanation": "« Fluctuat nec mergitur »: tossed by the waves but never sunk. It comes from the powerful guild of water merchants; « Nec pluribus impar » was Louis XIV's."
+        "explanation": "The motto of Paris is \"Fluctuat nec mergitur\". It means \"It is tossed by the waves, but does not sink\". The city's coat of arms shows a ship."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quel compositeur français a écrit le Boléro (1928) ?",
+      "text": "Quel compositeur français a écrit le « Boléro », en 1928 ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "explanation": "Maurice Ravel, pour la danseuse Ida Rubinstein. Le même thème est répété en crescendo pendant environ un quart d'heure.",
+      "explanation": "Le « Boléro » a été composé par Maurice Ravel. La même mélodie se répète pendant environ quinze minutes, de plus en plus fort.",
       "acceptedAnswers": ["Maurice Ravel", "Ravel"],
       "typoTolerance": true,
       "en": {
-        "text": "Which French composer wrote the Boléro (1928)?",
-        "explanation": "Maurice Ravel, for the dancer Ida Rubinstein. The same theme is repeated in a crescendo for about a quarter of an hour."
+        "text": "Which French composer wrote the \"Boléro\", in 1928?",
+        "explanation": "The \"Boléro\" was composed by Maurice Ravel. The same melody is repeated for about fifteen minutes, louder and louder."
       }
     },
     {
       "type": "SLIDER",
-      "text": "Avec combien de pays la France métropolitaine a-t-elle une frontière terrestre ?",
+      "text": "Combien de pays touchent la France métropolitaine (la France d'Europe) par une frontière terrestre ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "explanation": "8 : Belgique, Luxembourg, Allemagne, Suisse, Italie, Monaco, Andorre et Espagne. Avec l'outre-mer, il faut ajouter le Brésil, le Suriname et les Pays-Bas (Saint-Martin).",
+      "explanation": "Il y en a 8 : la Belgique, le Luxembourg, l'Allemagne, la Suisse, l'Italie, Monaco, l'Espagne et Andorre.",
       "slider": {
         "min": 3,
         "max": 20,
@@ -432,17 +432,17 @@
         "unit": "pays"
       },
       "en": {
-        "text": "With how many countries does mainland France share a land border?",
+        "text": "How many countries share a land border with mainland France (France in Europe)?",
         "unit": "countries",
-        "explanation": "8: Belgium, Luxembourg, Germany, Switzerland, Italy, Monaco, Andorra and Spain. Counting overseas, add Brazil, Suriname and the Netherlands (Saint Martin)."
+        "explanation": "There are 8: Belgium, Luxembourg, Germany, Switzerland, Italy, Monaco, Spain and Andorra."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quel roi de France est surnommé « le Bien-Aimé » ?",
+      "text": "Quel roi de France était surnommé « le Bien-Aimé » ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
-      "explanation": "Louis XV, surnommé ainsi en 1744 quand le royaume priait pour sa guérison à Metz. Louis XII, lui, était « le Père du peuple », et Louis XIV « le Roi-Soleil ».",
+      "explanation": "Ce surnom est celui de Louis XV. Les Français le lui ont donné en 1744, quand il a guéri d'une grave maladie. Louis XIV, lui, était surnommé « le Roi-Soleil ».",
       "choices": [
         {
           "text": "Louis XIV",
@@ -462,17 +462,17 @@
         }
       ],
       "en": {
-        "text": "Which French king was nicknamed \"the Beloved\"?",
+        "text": "Which king of France was nicknamed \"the Beloved\"?",
         "choices": ["Louis XIV", "Henry IV", "Louis XII", "Louis XV"],
-        "explanation": "Louis XV, nicknamed so in 1744 when the kingdom prayed for his recovery in Metz. Louis XII was « the Father of the People », and Louis XIV « the Sun King »."
+        "explanation": "This nickname is Louis XV's. The French gave it to him in 1744, when he recovered from a serious illness. Louis XIV was nicknamed \"the Sun King\"."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quelle distinction honorifique Napoléon Bonaparte a-t-il créée en 1802 ?",
+      "text": "Quelle décoration Napoléon Bonaparte a-t-il créée en 1802 pour récompenser les Français méritants ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "explanation": "La Légion d'honneur, créée le 19 mai 1802 par le Premier consul. C'est toujours la plus haute distinction française.",
+      "explanation": "Bonaparte a créé la Légion d'honneur, le 19 mai 1802. C'est encore aujourd'hui la plus haute décoration française.",
       "acceptedAnswers": [
         "Légion d'honneur",
         "La Légion d'honneur",
@@ -480,17 +480,17 @@
       ],
       "typoTolerance": true,
       "en": {
-        "text": "Which honour did Napoleon Bonaparte create in 1802?",
+        "text": "Which award did Napoleon Bonaparte create in 1802 to reward deserving French people?",
         "acceptedAnswers": ["Legion of Honour", "Legion of Honor", "The Legion of Honour"],
-        "explanation": "The Legion of Honour, created on 19 May 1802 by the First Consul. It's still France's highest distinction."
+        "explanation": "Bonaparte created the Legion of Honour, on 19 May 1802. It is still the highest French award today."
       }
     },
     {
       "type": "MCQ",
-      "text": "Depuis la réforme de 2016, combien de régions compte la France métropolitaine ?",
+      "text": "Combien de régions compte la France métropolitaine (sans l'outre-mer) depuis la réforme de 2016 ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
-      "explanation": "13 régions métropolitaines (dont la Corse), contre 22 avant 2016. Avec les 5 régions d'outre-mer, la France en compte 18 au total.",
+      "explanation": "La France métropolitaine compte 13 régions, avec la Corse. Elle en avait 22 avant 2016. Avec les 5 régions d'outre-mer, le total est de 18.",
       "choices": [
         {
           "text": "12",
@@ -510,8 +510,8 @@
         }
       ],
       "en": {
-        "text": "Since the 2016 reform, how many regions does mainland France have?",
-        "explanation": "13 mainland regions (including Corsica), against 22 before 2016. With the 5 overseas regions, France has 18 in total."
+        "text": "How many regions has mainland France (without overseas) had since the 2016 reform?",
+        "explanation": "Mainland France has 13 regions, including Corsica. It had 22 before 2016. With the 5 overseas regions, the total is 18."
       }
     },
     {
@@ -519,7 +519,7 @@
       "text": "Vrai ou faux : la Corse est devenue française après la Révolution de 1789.",
       "timeLimitSec": 15,
       "basePoints": 1000,
-      "explanation": "Faux : Gênes cède la Corse à la France par le traité de Versailles de 1768. Napoléon, né à Ajaccio en 1769, est donc né français, à un an près.",
+      "explanation": "C'est faux. La Corse est devenue française en 1768, quand la république de Gênes l'a cédée à la France. Napoléon est né à Ajaccio l'année suivante, en 1769.",
       "choices": [
         {
           "text": "Vrai",
@@ -531,17 +531,17 @@
         }
       ],
       "en": {
-        "text": "True or false: Corsica became French after the 1789 Revolution.",
+        "text": "True or false: Corsica became French after the Revolution of 1789.",
         "choices": ["True", "False"],
-        "explanation": "False: Genoa ceded Corsica to France by the Treaty of Versailles in 1768. So Napoleon, born in Ajaccio in 1769, was born French, by a year."
+        "explanation": "It is false. Corsica became French in 1768, when the Republic of Genoa ceded it to France. Napoleon was born in Ajaccio the following year, in 1769."
       }
     },
     {
       "type": "MCQ",
-      "text": "Finale 🏆 Qui fut la première femme élue à l'Académie française, en 1980 ?",
+      "text": "Finale 🏆 Quelle écrivaine a été la première femme élue à l'Académie française, en 1980 ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
-      "explanation": "Marguerite Yourcenar, autrice des Mémoires d'Hadrien. Suivront Jacqueline de Romilly (1988), Hélène Carrère d'Encausse (1990) et Simone Veil (2008).",
+      "explanation": "C'est Marguerite Yourcenar, l'autrice des « Mémoires d'Hadrien ». Les trois autres ont été élues plus tard : Jacqueline de Romilly en 1988, Hélène Carrère d'Encausse en 1990 et Simone Veil en 2008.",
       "choices": [
         {
           "text": "Marguerite Yourcenar",
@@ -562,7 +562,7 @@
       ],
       "en": {
         "text": "Final 🏆 Who was the first woman elected to the Académie française, in 1980?",
-        "explanation": "Marguerite Yourcenar, author of Memoirs of Hadrian. Then came Jacqueline de Romilly (1988), Hélène Carrère d'Encausse (1990) and Simone Veil (2008)."
+        "explanation": "It is Marguerite Yourcenar, the author of \"Memoirs of Hadrian\". The other three were elected later: Jacqueline de Romilly in 1988, Hélène Carrère d'Encausse in 1990 and Simone Veil in 2008."
       }
     }
   ]

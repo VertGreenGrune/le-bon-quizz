@@ -5,7 +5,7 @@
   "questions": [
     {
       "type": "POLL",
-      "text": "Sondage 🍿 Pour bien commencer : ce soir, tu es plutôt…",
+      "text": "Sondage 🍿 Quel genre de film ou de série aimerais-tu regarder ce soir ?",
       "timeLimitSec": 15,
       "basePoints": 0,
       "choices": [
@@ -22,21 +22,21 @@
           "text": "Dessin animé avec un plaid"
         }
       ],
-      "explanation": "Pas de mauvaise réponse ! Les plus gros succès français au box-office sont pourtant presque tous des comédies : Bienvenue chez les Ch'tis, Intouchables, La Grande Vadrouille…",
+      "explanation": "Les films français qui ont eu le plus de succès au cinéma en France sont presque tous des comédies : « Bienvenue chez les Ch'tis », « Intouchables », « La Grande Vadrouille »…",
       "en": {
-        "text": "Poll 🍿 To get started: tonight, you're more into…",
+        "text": "Poll 🍿 What kind of film or series would you like to watch tonight?",
         "choices": [
           "A cult French comedy",
           "A Hollywood blockbuster",
           "Binge-watching a series",
           "A cartoon under a blanket"
         ],
-        "explanation": "No wrong answer! France's biggest box-office hits are nearly all comedies though: Welcome to the Sticks, The Intouchables, Don't Look Now… We're Being Shot At!"
+        "explanation": "The most successful French films in French cinemas are nearly all comedies: \"Welcome to the Sticks\", \"The Intouchables\", \"La Grande Vadrouille\"…"
       }
     },
     {
       "type": "MCQ",
-      "text": "Les Visiteurs (1993) 🏰 Quel personnage lance son célèbre « Okayyy ! » ?",
+      "text": "Dans le film « Les Visiteurs » (1993), quel personnage crie souvent « Okayyy ! » ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -57,28 +57,28 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Jacquouille la Fripouille, l'écuyer joué par Christian Clavier, qui joue aussi son descendant Jacques-Henri Jacquart. Jean Reno est Godefroy de Montmirail.",
+      "explanation": "C'est Jacquouille la Fripouille, l'écuyer du Moyen Âge joué par Christian Clavier. Son maître, Godefroy de Montmirail, est joué par Jean Reno.",
       "en": {
-        "text": "The Visitors (1993) 🏰 Which character shouts his famous « Okayyy ! »?",
-        "explanation": "Jacquouille la Fripouille, the squire played by Christian Clavier, who also plays his descendant Jacques-Henri Jacquart. Jean Reno is Godefroy de Montmirail."
+        "text": "In the film \"The Visitors\" (1993), which character often shouts \"Okayyy!\"?",
+        "explanation": "It is Jacquouille la Fripouille, the medieval squire played by Christian Clavier. His master, Godefroy de Montmirail, is played by Jean Reno."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Le Dîner de cons (1998) 🍽️ Quel est le nom complet du personnage joué par Jacques Villeret ?",
+      "text": "Dans « Le Dîner de cons » (1998), comment s'appelle le personnage joué par Jacques Villeret ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["François Pignon", "Pignon"],
       "typoTolerance": true,
-      "explanation": "François Pignon, passionné de maquettes en allumettes. Francis Veber a donné ce nom à de nombreux héros de ses films : Pierre Richard, Jacques Villeret ou Daniel Auteuil ont tous été « François Pignon ».",
+      "explanation": "Ce personnage s'appelle François Pignon. Il construit des maquettes avec des allumettes. Le réalisateur Francis Veber a donné ce même nom au héros de plusieurs de ses films.",
       "en": {
-        "text": "The Dinner Game (1998) 🍽️ What is the full name of the character played by Jacques Villeret?",
-        "explanation": "François Pignon, who builds models out of matchsticks. Francis Veber gave this name to many heroes of his films: Pierre Richard, Jacques Villeret and Daniel Auteuil have all been « François Pignon »."
+        "text": "In the film \"The Dinner Game\" (1998), what is the name of the character played by Jacques Villeret?",
+        "explanation": "This character is called François Pignon. He builds models out of matchsticks. The director Francis Veber gave this same name to the hero of several of his films."
       }
     },
     {
       "type": "SLIDER",
-      "text": "Bienvenue chez les Ch'tis (2008) 🍟 Combien de millions d'entrées a fait le film au cinéma en France ?",
+      "text": "Combien de millions de spectateurs ont vu « Bienvenue chez les Ch'tis » au cinéma en France ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "slider": {
@@ -89,15 +89,15 @@
         "margin": 2,
         "unit": "millions"
       },
-      "explanation": "Environ 20,5 millions d'entrées : le plus gros succès d'un film français en France, juste derrière Titanic, tous films confondus.",
+      "explanation": "Environ 20,5 millions de spectateurs ont vu ce film en 2008. C'est le film français qui a eu le plus de succès en France. Seul « Titanic » a fait mieux, tous pays confondus.",
       "en": {
-        "text": "Welcome to the Sticks (2008) 🍟 How many million tickets did the film sell in French cinemas?",
-        "explanation": "About 20.5 million tickets: the biggest success of a French film in France, just behind Titanic among all films."
+        "text": "How many million people saw the film \"Welcome to the Sticks\" (2008) in French cinemas?",
+        "explanation": "About 20.5 million people saw this film in 2008. It is the most successful French film in France. Only \"Titanic\" did better, among films from all countries."
       }
     },
     {
       "type": "MCQ",
-      "text": "Qui a réalisé Astérix & Obélix : Mission Cléopâtre (2002) ?",
+      "text": "Qui a réalisé le film « Astérix et Obélix : Mission Cléopâtre », sorti en 2002 ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -118,15 +118,15 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Alain Chabat, qui joue aussi Jules César. Claude Zidi avait réalisé le premier film, Astérix et Obélix contre César (1999).",
+      "explanation": "Ce film a été réalisé par Alain Chabat, qui joue aussi Jules César. Claude Zidi avait réalisé le film précédent, « Astérix et Obélix contre César » (1999).",
       "en": {
-        "text": "Who directed Asterix & Obelix: Mission Cleopatra (2002)?",
-        "explanation": "Alain Chabat, who also plays Julius Caesar. Claude Zidi directed the first film, Asterix & Obelix Take On Caesar (1999)."
+        "text": "Who directed the film \"Asterix & Obelix: Mission Cleopatra\", released in 2002?",
+        "explanation": "This film was directed by Alain Chabat, who also plays Julius Caesar. Claude Zidi had directed the previous film, \"Asterix & Obelix Take On Caesar\" (1999)."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Vrai ou faux : Intouchables (2011) est inspiré d'une histoire vraie.",
+      "text": "Vrai ou faux : le film « Intouchables » (2011) raconte une histoire inspirée de faits réels.",
       "timeLimitSec": 15,
       "basePoints": 1000,
       "choices": [
@@ -139,29 +139,29 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Vrai : celle de Philippe Pozzo di Borgo, devenu tétraplégique après un accident de parapente, et de son auxiliaire de vie Abdel Sellou.",
+      "explanation": "C'est vrai. Le film s'inspire de Philippe Pozzo di Borgo, devenu tétraplégique après un accident de parapente, et d'Abdel Sellou, l'homme qui s'occupait de lui.",
       "en": {
-        "text": "True or false: The Intouchables (2011) is based on a true story.",
+        "text": "True or false: the film \"The Intouchables\" (2011) is based on a true story.",
         "choices": ["True", "False"],
-        "explanation": "True: that of Philippe Pozzo di Borgo, left quadriplegic after a paragliding accident, and his carer Abdel Sellou."
+        "explanation": "It is true. The film is inspired by Philippe Pozzo di Borgo, who became quadriplegic after a paragliding accident, and Abdel Sellou, the man who looked after him."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 La Cité de la peur (1994) : de quel film d'horreur Odile Deray est-elle l'attachée de presse ?",
+      "text": "Mytho ! 🤥 Dans la comédie « La Cité de la peur », comment s'appelle le film d'horreur présenté à Cannes ?",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "Red is Dead",
       "voteTimeSec": 20,
-      "explanation": "« Red is Dead », l'histoire d'un tueur au marteau et à la faucille. La Cité de la peur est le seul long métrage de la troupe des Nuls, tourné à Cannes pendant le festival.",
+      "explanation": "Ce faux film d'horreur s'appelle « Red is Dead ». Il raconte l'histoire d'un tueur armé d'un marteau et d'une faucille. « La Cité de la peur » (1994) est le film de la troupe des Nuls.",
       "en": {
-        "text": "Bluff! 🤥 La Cité de la peur (1994): which horror film is Odile Deray the press officer for?",
-        "explanation": "\"Red is Dead\", the story of a killer with a hammer and sickle. La Cité de la peur is the only feature film by the Les Nuls troupe, shot in Cannes during the festival."
+        "text": "Bluff! 🤥 In the comedy \"La Cité de la peur\", what is the name of the horror film shown in Cannes?",
+        "explanation": "This fake horror film is called \"Red is Dead\". It tells the story of a killer armed with a hammer and a sickle. \"La Cité de la peur\" (1994) is the film by the Les Nuls comedy troupe."
       }
     },
     {
       "type": "MATCH",
-      "text": "Associer 🎬 Reliez chaque réplique culte à son film.",
+      "text": "Reliez chaque réplique célèbre au film français dont elle vient.",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "pairs": [
@@ -206,10 +206,10 @@
           }
         }
       ],
-      "explanation": "Audiard pour les Tontons (1963), Godefroy de Montmirail dans Les Visiteurs, OSS 117 (2006), le monologue d'Otis (Édouard Baer) chez Chabat, et la partie de cartes de Marius (Pagnol).",
+      "explanation": "Les cons qui osent tout viennent des Tontons flingueurs, la gueuse des Visiteurs, la blanquette d'OSS 117, la « bonne ou mauvaise situation » de Mission Cléopâtre et « Tu me fends le cœur » de Marius.",
       "en": {
-        "text": "Match 🎬 Link each cult line to its film.",
-        "explanation": "Audiard for Les Tontons (1963), Godefroy de Montmirail in The Visitors, OSS 117 (2006), Otis's monologue (Édouard Baer) for Chabat, and Marius's card game (Pagnol).",
+        "text": "Link each famous line to the French film it comes from.",
+        "explanation": "The line about idiots is from Les Tontons flingueurs, the ugly wench from The Visitors, the blanquette from OSS 117, the good or bad situation from Mission Cleopatra and the broken heart from Marius.",
         "pairs": [
           {
             "left": "\"Idiots will dare anything. That's how you…\"",
@@ -235,20 +235,20 @@
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Le Gendarme de Saint-Tropez 👮 Quel est le prénom du maréchal des logis-chef Cruchot, joué par Louis de Funès ?",
+      "text": "Quel est le prénom du gendarme Cruchot, joué par Louis de Funès dans « Le Gendarme de Saint-Tropez » ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Ludovic"],
       "typoTolerance": true,
-      "explanation": "Ludovic Cruchot ! La saga compte six films, de 1964 à 1982. Sa fille s'appelle Nicole et son chef, l'adjudant Gerber, est joué par Michel Galabru.",
+      "explanation": "Son prénom est Ludovic. Ce personnage est le héros de six films, sortis entre 1964 et 1982. Son chef, l'adjudant Gerber, est joué par Michel Galabru.",
       "en": {
-        "text": "The Troops of St. Tropez 👮 What is the first name of Sergeant Cruchot, played by Louis de Funès?",
-        "explanation": "Ludovic Cruchot! The saga has six films, from 1964 to 1982. His daughter is Nicole and his boss, Warrant Officer Gerber, is played by Michel Galabru."
+        "text": "What is the first name of Sergeant Cruchot, played by Louis de Funès in \"The Troops of St. Tropez\"?",
+        "explanation": "His first name is Ludovic. This character is the hero of six films, released between 1964 and 1982. His boss, Warrant Officer Gerber, is played by Michel Galabru."
       }
     },
     {
       "type": "SLIDER",
-      "text": "En quelle année est sorti Le Fabuleux Destin d'Amélie Poulain ?",
+      "text": "En quelle année le film « Le Fabuleux Destin d'Amélie Poulain » est-il sorti au cinéma ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "slider": {
@@ -258,15 +258,15 @@
         "correct": 2001,
         "margin": 1
       },
-      "explanation": "En 2001. Le film de Jean-Pierre Jeunet a fait plus de 8 millions d'entrées en France et reçu 5 nominations aux Oscars.",
+      "explanation": "Ce film de Jean-Pierre Jeunet est sorti en 2001. Il a attiré plus de 8 millions de spectateurs en France et a été nommé cinq fois aux Oscars.",
       "en": {
-        "text": "In which year was Amélie released?",
-        "explanation": "In 2001. Jean-Pierre Jeunet's film sold over 8 million tickets in France and got 5 Oscar nominations."
+        "text": "In which year was the French film \"Amélie\" released in cinemas?",
+        "explanation": "This film by Jean-Pierre Jeunet was released in 2001. It drew more than 8 million people to cinemas in France and received five Oscar nominations."
       }
     },
     {
       "type": "MCQ",
-      "text": "La série Dix pour cent se déroule…",
+      "text": "Dans quel lieu de travail se passe la série française « Dix pour cent » ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -287,35 +287,35 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Chez ASK, une agence parisienne d'agents d'acteurs. Chaque épisode invite une star dans son propre rôle : Isabelle Adjani, Jean Dujardin, Monica Bellucci…",
+      "explanation": "La série se passe à Paris, chez ASK, une agence qui s'occupe de la carrière des acteurs. Dans chaque épisode, une vraie star joue son propre rôle, comme Isabelle Adjani ou Jean Dujardin.",
       "en": {
-        "text": "The series Call My Agent! (Dix pour cent) is set…",
+        "text": "In which workplace is the French series \"Call My Agent!\" (Dix pour cent) set?",
         "choices": [
           "in a law firm",
           "in a magazine newsroom",
           "in a Michelin-starred restaurant",
-          "in an agency for actors' agents"
+          "in a talent agency for actors"
         ],
-        "explanation": "At ASK, a Parisian talent agency. Each episode invites a star to play themselves: Isabelle Adjani, Jean Dujardin, Monica Bellucci…"
+        "explanation": "The series is set in Paris, at ASK, an agency that manages actors' careers. In each episode, a real star plays themselves, such as Isabelle Adjani or Jean Dujardin."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Au buzzer 🔔 Quel acteur joue Assane Diop dans la série Lupin (Netflix) ?",
+      "text": "Au buzzer 🔔 Quel acteur joue Assane Diop, le héros de la série « Lupin » sur Netflix ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Omar Sy", "Omar"],
       "typoTolerance": true,
       "buzzer": true,
-      "explanation": "Omar Sy. Lupin a été en 2021 la première série française à se hisser dans le top 10 de Netflix aux États-Unis.",
+      "explanation": "Assane Diop est joué par Omar Sy. En 2021, « Lupin » a été la première série française à entrer dans le top 10 de Netflix aux États-Unis.",
       "en": {
-        "text": "Buzzer 🔔 Which actor plays Assane Diop in the series Lupin (Netflix)?",
-        "explanation": "Omar Sy. In 2021 Lupin was the first French series to make Netflix's top 10 in the United States."
+        "text": "Buzzer 🔔 Which actor plays Assane Diop, the hero of the Netflix series \"Lupin\"?",
+        "explanation": "Assane Diop is played by Omar Sy. In 2021, \"Lupin\" was the first French series to enter Netflix's top 10 in the United States."
       }
     },
     {
       "type": "ORDER",
-      "text": "Remettez ces comédies dans l'ordre de sortie, de la plus ancienne à la plus récente.",
+      "text": "Remettez ces comédies françaises dans l'ordre de leur sortie, de la plus ancienne à la plus récente.",
       "timeLimitSec": 40,
       "basePoints": 1000,
       "items": [
@@ -325,9 +325,9 @@
         "Le Dîner de cons",
         "Bienvenue chez les Ch'tis"
       ],
-      "explanation": "1978, 1982, 1993, 1998, 2008. Les deux premiers sont signés par la troupe du Splendid (Clavier, Jugnot, Lhermitte, Balasko…).",
+      "explanation": "« Les Bronzés » date de 1978, « Le père Noël est une ordure » de 1982, « Les Visiteurs » de 1993, « Le Dîner de cons » de 1998 et « Bienvenue chez les Ch'tis » de 2008.",
       "en": {
-        "text": "Put these comedies in release order, oldest first.",
+        "text": "Put these French comedies in the order they were released, from the oldest to the most recent.",
         "items": [
           "Les Bronzés (French Fried Vacation)",
           "Le père Noël est une ordure (Santa Claus Is a Stinker)",
@@ -335,24 +335,24 @@
           "The Dinner Game",
           "Welcome to the Sticks"
         ],
-        "explanation": "1978, 1982, 1993, 1998, 2008. The first two are by the Splendid troupe (Clavier, Jugnot, Lhermitte, Balasko…)."
+        "explanation": "\"Les Bronzés\" dates from 1978, \"Santa Claus Is a Stinker\" from 1982, \"The Visitors\" from 1993, \"The Dinner Game\" from 1998 and \"Welcome to the Sticks\" from 2008."
       }
     },
     {
       "type": "WHO_OF_US",
-      "text": "Qui de nous ? 🍽️ Qui se ferait inviter au dîner de cons… sans s'en rendre compte ?",
+      "text": "Votez pour un joueur 🍽️ Qui de nous serait invité à un « dîner de cons » sans s'en rendre compte ?",
       "timeLimitSec": 20,
       "basePoints": 0,
       "majorityBonus": true,
-      "explanation": "Dans le film, le « con » de la semaine est choisi par un petit groupe d'amis parisiens. Le piège se retourne contre Pierre Brochant… et son tour de reins.",
+      "explanation": "Dans le film « Le Dîner de cons », des amis invitent chaque semaine une personne qu'ils trouvent ridicule pour se moquer d'elle. Mais cette fois, c'est Pierre Brochant qui est pris à son propre piège.",
       "en": {
-        "text": "Who of us? 🍽️ Who would get invited to the idiots' dinner… without realising?",
-        "explanation": "In the film, the week's « idiot » is picked by a small group of Parisian friends. The trap backfires on Pierre Brochant… and his bad back."
+        "text": "Vote for a player 🍽️ Which one of us would be invited to the \"idiots' dinner\" without realising it?",
+        "explanation": "In the film \"The Dinner Game\", some friends invite a person they find ridiculous every week, to make fun of them. But this time, Pierre Brochant is the one caught in his own trap."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quelle actrice joue Amélie Poulain ?",
+      "text": "Quelle actrice joue Amélie dans le film « Le Fabuleux Destin d'Amélie Poulain » ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -373,15 +373,15 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Audrey Tautou. Le rôle avait d'abord été écrit pour l'actrice britannique Emily Watson.",
+      "explanation": "Amélie est jouée par Audrey Tautou. Le réalisateur avait d'abord écrit le rôle pour une actrice britannique, Emily Watson.",
       "en": {
-        "text": "Which actress plays Amélie Poulain?",
-        "explanation": "Audrey Tautou. The role was first written for British actress Emily Watson."
+        "text": "Which actress plays Amélie in the French film \"Amélie\"?",
+        "explanation": "Amélie is played by Audrey Tautou. The director had first written the role for a British actress, Emily Watson."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Vrai ou faux : le Festival de Cannes a lieu chaque année en septembre.",
+      "text": "Vrai ou faux : le Festival de Cannes, le grand festival de cinéma, a lieu chaque année en septembre.",
       "timeLimitSec": 15,
       "basePoints": 1000,
       "choices": [
@@ -394,30 +394,30 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Faux : il a lieu en mai. Septembre, c'est la Mostra de Venise (fin août-début septembre).",
+      "explanation": "C'est faux. Le Festival de Cannes a lieu chaque année en mai. Le grand festival de cinéma de la fin de l'été est la Mostra de Venise, en Italie.",
       "en": {
         "text": "True or false: the Cannes Film Festival takes place every year in September.",
         "choices": ["True", "False"],
-        "explanation": "False: it's in May. September is the Venice Film Festival (late August to early September)."
+        "explanation": "It is false. The Cannes Film Festival takes place every year in May. The big film festival at the end of summer is the one in Venice, Italy."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 Le père Noël est une ordure : quelle spécialité bulgare M. Preskovic apporte-t-il ?",
+      "text": "Mytho ! 🤥 Quel dessert bulgare M. Preskovic offre-t-il dans « Le père Noël est une ordure » ?",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "Des doubitchous",
       "voteTimeSec": 20,
-      "explanation": "Des doubitchous de Sofia, « roulés à la main sous les aisselles » ! Personne ne veut y goûter… Les dialogues viennent de la pièce de la troupe du Splendid.",
+      "explanation": "M. Preskovic offre des doubitchous de Sofia, qu'il dit « roulés à la main sous les aisselles ». Ce dessert n'existe pas : il a été inventé par la troupe du Splendid.",
       "en": {
-        "text": "Bluff! 🤥 Santa Claus Is a Stinker: which Bulgarian speciality does Mr Preskovic bring?",
+        "text": "Bluff! 🤥 Which Bulgarian dessert does Mr Preskovic offer in the film \"Santa Claus Is a Stinker\"?",
         "truth": "Doubitchous",
-        "explanation": "Doubitchous from Sofia, « rolled by hand under the armpits »! Nobody wants to try them… The dialogue comes from the Splendid troupe's play."
+        "explanation": "Mr Preskovic offers doubitchous from Sofia, which he says are \"rolled by hand under the armpits\". This dessert does not exist: it was invented by the Splendid comedy troupe."
       }
     },
     {
       "type": "DRAW",
-      "text": "Dessine-moi ✏️ Un objet ou un personnage du cinéma (à faire deviner !)",
+      "text": "Un joueur dessine en secret un mot lié au cinéma ou à la France. Les autres, écrivez votre réponse !",
       "timeLimitSec": 90,
       "basePoints": 1000,
       "words": [
@@ -433,12 +433,12 @@
         "caméra"
       ],
       "en": {
-        "text": "Draw it ✏️ An object or a character from the movies (make them guess!)"
+        "text": "One player secretly draws a word linked to cinema or France. Everyone else, type your guess!"
       }
     },
     {
       "type": "MCQ",
-      "text": "Quelle récompense est remise au meilleur film du Festival de Cannes ?",
+      "text": "Quelle récompense le meilleur film reçoit-il au Festival de Cannes ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -459,24 +459,24 @@
           "isCorrect": false
         }
       ],
-      "explanation": "La Palme d'or. Le Lion d'or récompense le meilleur film à Venise et l'Ours d'or à Berlin ; les César sont les récompenses françaises.",
+      "explanation": "Le meilleur film du Festival de Cannes reçoit la Palme d'or. Le Lion d'or est remis à Venise et l'Ours d'or à Berlin. Les César sont des récompenses du cinéma français.",
       "en": {
-        "text": "Which award goes to the best film at the Cannes Film Festival?",
+        "text": "Which prize does the best film receive at the Cannes Film Festival?",
         "choices": ["The Golden Lion", "The Palme d'Or", "The Golden Bear", "The Honorary César"],
-        "explanation": "The Palme d'Or. The Golden Lion is for the best film in Venice and the Golden Bear in Berlin; the Césars are the French film awards."
+        "explanation": "The best film at the Cannes Film Festival receives the Palme d'Or. The Golden Lion is awarded in Venice and the Golden Bear in Berlin. The Césars are French film awards."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Finale 🏆 Les Tontons flingueurs (1963) : qui a écrit les dialogues cultes du film ?",
+      "text": "Finale 🏆 Qui a écrit les dialogues du film « Les Tontons flingueurs », sorti en 1963 ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "acceptedAnswers": ["Michel Audiard", "Audiard"],
       "typoTolerance": true,
-      "explanation": "Michel Audiard. Le film a été boudé par la critique à sa sortie avant de devenir l'un des plus cités du cinéma français (« Touche pas au grisbi, salope ! »).",
+      "explanation": "Les dialogues sont de Michel Audiard. À sa sortie, le film n'a pas plu aux critiques. Aujourd'hui, ses répliques sont parmi les plus célèbres du cinéma français.",
       "en": {
-        "text": "Final 🏆 Monsieur Gangster (Les Tontons flingueurs, 1963): who wrote the film's cult dialogue?",
-        "explanation": "Michel Audiard. Critics snubbed the film on release before it became one of the most quoted in French cinema (« Touche pas au grisbi, salope ! »)."
+        "text": "Final 🏆 Who wrote the dialogue of the French film \"Les Tontons flingueurs\", released in 1963?",
+        "explanation": "The dialogue is by Michel Audiard. When it came out, critics did not like the film. Today, its lines are among the most famous in French cinema."
       }
     }
   ]

@@ -7,7 +7,7 @@
   "questions": [
     {
       "type": "MCQ",
-      "text": "Rébus 🧩 : 🔥 + ⭕ = ? Indice : les trois sorcières de Macbeth y jettent un œil de triton.",
+      "text": "Quel objet de sorcière se cache derrière ce rébus : 🔥 + ⭕ ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -28,30 +28,30 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Dans Macbeth (acte IV, scène 1), les trois sorcières y jettent aussi un orteil de grenouille, de la laine de chauve-souris et une langue de chien, en chantant « Double, double toil and trouble; Fire burn and cauldron bubble ».",
+      "explanation": "Chaud (le feu) et rond (le cercle) donnent « chaudron ». Dans « Macbeth », la pièce de Shakespeare, trois sorcières y préparent une potion avec un œil de triton et un orteil de grenouille.",
       "en": {
-        "text": "Rebus 🧩: 🔥 + ⭕ = ? Clue: Macbeth's three witches throw an eye of newt into it.",
+        "text": "Which witch's object is hidden in this picture puzzle: 🔥 + ⭕?",
         "choices": ["Broom", "Cauldron", "Spell book", "Candlestick"],
-        "explanation": "In Macbeth (Act IV, Scene 1), the three witches also throw in a toe of frog, wool of bat and tongue of dog, chanting \"Double, double toil and trouble; Fire burn and cauldron bubble\"."
+        "explanation": "It is a cauldron, a round pot placed on a fire. The puzzle is a French pun: \"chaud\" (hot) + \"rond\" (round) = \"chaudron\". In Shakespeare's \"Macbeth\", three witches brew a potion in one."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Légende irlandaise 🎃 : dans quel légume Stingy Jack loge-t-il la braise du diable pour s'éclairer ?",
+      "text": "Dans la légende irlandaise de Jack à la lanterne, quel légume lui sert de lanterne ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Navet", "Rutabaga"],
       "typoTolerance": true,
-      "explanation": "Refusé au paradis comme en enfer, Jack erre depuis avec sa lanterne : d'où « Jack-o'-lantern ». En Amérique, les émigrés irlandais et écossais ont remplacé le navet par la citrouille, plus grosse et bien plus facile à creuser.",
+      "explanation": "Jack utilise un navet. En Amérique, les immigrés irlandais et écossais ont remplacé le navet par la citrouille, qui est plus grosse et plus facile à creuser.",
       "en": {
-        "text": "Irish legend 🎃: in which vegetable does Stingy Jack put the devil's ember to light his way?",
+        "text": "In the Irish legend of Jack-o'-lantern, which vegetable does Jack use as his lantern?",
         "acceptedAnswers": ["Turnip", "Swede", "Rutabaga"],
-        "explanation": "Turned away from both heaven and hell, Jack has wandered ever since with his lantern: hence « Jack-o'-lantern ». In America, Irish and Scottish emigrants replaced the turnip with the pumpkin, bigger and much easier to carve."
+        "explanation": "Jack uses a turnip. In America, Irish and Scottish immigrants replaced the turnip with the pumpkin, which is bigger and easier to carve."
       }
     },
     {
       "type": "MCQ",
-      "text": "Lesquelles de ces fêtes accueillent les esprits des morts ? (plusieurs réponses)",
+      "text": "Pendant lesquelles de ces fêtes accueille-t-on les esprits des morts ? Cochez toutes les bonnes réponses.",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
@@ -72,34 +72,34 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Au Japon, Obon s'achève souvent par des lanternes posées sur l'eau (tōrō nagashi) pour raccompagner les esprits. Holi, elle, fête le printemps et la victoire du bien sur le mal, à coups de poudres colorées.",
+      "explanation": "Il fallait cocher Obon au Japon, Zhongyuan en Chine et la Fèt Gede en Haïti. Holi, en Inde, n'est pas une fête des morts : c'est la fête du printemps et des couleurs.",
       "en": {
-        "text": "Which of these festivals welcome the spirits of the dead? (several answers)",
+        "text": "During which of these festivals are the spirits of the dead welcomed? Tick all the right answers.",
         "choices": [
           "Obon (Japan)",
           "Holi (India)",
           "Zhongyuan, the Ghost Festival (China)",
           "Fèt Gede (Haiti)"
         ],
-        "explanation": "In Japan, Obon often ends with lanterns floated on water (tōrō nagashi) to see the spirits home. Holi celebrates spring and the victory of good over evil, with coloured powders."
+        "explanation": "You had to tick Obon in Japan, Zhongyuan in China and Fèt Gede in Haiti. Holi, in India, is not a festival of the dead: it is the festival of spring and colours."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 Au Mexique, quel nom porte la fleur orange qui guide les morts jusqu'aux autels ?",
+      "text": "Mytho ! 🤥 Au Mexique, quel est le nom de la fleur orange qui guide les morts pendant leur fête ?",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "Cempasúchil",
       "voteTimeSec": 20,
-      "explanation": "Son nom vient du nahuatl cempōhualxōchitl, « fleur vingt ». Sa couleur vive et son parfum attireraient les âmes : on en couvre les autels (ofrendas) et l'on sème parfois ses pétales en chemin depuis la tombe.",
+      "explanation": "Cette fleur s'appelle le cempasúchil, une sorte d'œillet d'Inde. On dit que sa couleur et son parfum aident les morts à retrouver le chemin de leur maison.",
       "en": {
-        "text": "Bluff! 🤥 In Mexico, what is the name of the orange flower that guides the dead to the altars?",
-        "explanation": "Its name comes from the Nahuatl cempōhualxōchitl, « twenty flower ». Its bright colour and scent are said to attract souls: altars (ofrendas) are covered in it, and its petals are sometimes scattered along the path from the grave."
+        "text": "Bluff! 🤥 In Mexico, what is the name of the orange flower that guides the dead during their festival?",
+        "explanation": "This flower is called cempasúchil, a kind of marigold. Its colour and its scent are said to help the dead find their way home."
       }
     },
     {
       "type": "SLIDER",
-      "text": "La fête chinoise des fantômes affamés tombe le 15e jour de quel mois lunaire ?",
+      "text": "En Chine, la fête des fantômes affamés a lieu le 15e jour d'un mois du calendrier lunaire. Lequel ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "slider": {
@@ -109,15 +109,15 @@
         "correct": 7,
         "margin": 0
       },
-      "explanation": "Tout le 7e mois lunaire est le « mois des fantômes » : les portes de l'enfer s'ouvrent. À Taïwan, on évite alors de nager, de déménager, de se marier, de siffler ou de sortir la nuit.",
+      "explanation": "C'est le 7e mois, appelé « le mois des fantômes ». On dit que les portes de l'enfer s'ouvrent alors. À Taïwan, on évite de se marier, de déménager ou de nager pendant ce mois.",
       "en": {
-        "text": "The Chinese Hungry Ghost Festival falls on the 15th day of which lunar month?",
-        "explanation": "The whole 7th lunar month is « Ghost Month »: the gates of hell open. In Taiwan, people then avoid swimming, moving house, marrying, whistling or going out at night."
+        "text": "In China, the Hungry Ghost Festival is on the 15th day of a month of the lunar calendar. Which month?",
+        "explanation": "It is the 7th month, called \"Ghost Month\". The gates of hell are said to open then. In Taiwan, people avoid getting married, moving house or swimming during that month."
       }
     },
     {
       "type": "PIN",
-      "text": "Point sur l'image 📍 « Le Triomphe de la Mort » (Bruegel, vers 1562) : trouvez le squelette qui joue de la vielle à roue.",
+      "text": "Dans ce tableau de Bruegel, touchez le squelette qui joue de la vielle, un instrument à manivelle.",
       "imageUrl": "images/triomphe-de-la-mort.jpg",
       "timeLimitSec": 30,
       "basePoints": 1000,
@@ -126,15 +126,15 @@
         "y": 0.655,
         "radius": 0.045
       },
-      "explanation": "Bruegel peint une armée de squelettes qui emporte tous les vivants, rois et paysans : une « danse macabre » géante. Sur la charrette pleine de crânes, ce squelette musicien parodie les joies humaines. Le tableau est au musée du Prado.",
+      "explanation": "Le squelette musicien est assis sur la charrette pleine de crânes. Ce tableau, « Le Triomphe de la Mort » (vers 1562), montre une armée de squelettes qui emporte tout le monde, riches et pauvres.",
       "en": {
-        "text": "Pin it 📍 \"The Triumph of Death\" (Bruegel, around 1562): find the skeleton playing the hurdy-gurdy.",
-        "explanation": "Bruegel paints an army of skeletons carrying off all the living, kings and peasants: a giant « danse macabre ». On the cart full of skulls, this musician skeleton mocks human joys. The painting is in the Prado."
+        "text": "In this painting by Bruegel, tap the skeleton playing the hurdy-gurdy, an instrument with a crank.",
+        "explanation": "The musician skeleton sits on the cart full of skulls. This painting, \"The Triumph of Death\" (around 1562), shows an army of skeletons taking everyone away, rich and poor."
       }
     },
     {
       "type": "MCQ",
-      "text": "Qui a dit ? 🗣️ « Nature les fait sorcières. — C'est le génie propre à la femme et son tempérament. »",
+      "text": "Quel écrivain français a écrit « La Sorcière » (1862), un livre qui prend la défense des sorcières ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -155,15 +155,15 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Dans La Sorcière (1862), l'historien Jules Michelet voit dans la sorcière une femme révoltée et une guérisseuse, née de la misère du Moyen Âge, plutôt qu'une servante du diable.",
+      "explanation": "Ce livre est de l'historien Jules Michelet. Pour lui, la sorcière du Moyen Âge n'était pas une servante du diable, mais une femme révoltée qui soignait les pauvres.",
       "en": {
-        "text": "Who said it? 🗣️ \"Nature makes them witches. — It is woman's own genius and temperament.\"",
-        "explanation": "In La Sorcière (1862), historian Jules Michelet sees the witch as a rebellious woman and a healer, born of medieval poverty, rather than a servant of the devil."
+        "text": "Which French writer wrote \"La Sorcière\" (1862), a book that defends witches?",
+        "explanation": "This book is by the historian Jules Michelet. For him, the medieval witch was not a servant of the devil, but a rebellious woman who healed the poor."
       }
     },
     {
       "type": "ORDER",
-      "text": "De la Toussaint à Halloween : remettez ces événements dans l'ordre, du plus ancien au plus récent.",
+      "text": "Remettez ces moments de l'histoire d'Halloween dans l'ordre, du plus ancien au plus récent.",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "items": [
@@ -173,9 +173,9 @@
         "Robert Burns écrit son poème « Halloween »",
         "« Trick or treat » apparaît pour la première fois dans un journal"
       ],
-      "explanation": "« Halloween » vient de « All Hallows' Eve », la veille de la Toussaint. L'expression « trick or treat » n'apparaît dans un journal qu'en 1917, au Canada, dans le Sault Daily Star.",
+      "explanation": "Boniface IV est pape au VIIe siècle et Grégoire III au VIIIe. Odilon de Cluny agit vers l'an 1000 et Robert Burns en 1785. « Trick or treat » apparaît dans un journal canadien en 1917.",
       "en": {
-        "text": "From All Saints' Day to Halloween: put these events in order, oldest first.",
+        "text": "Put these moments in the history of Halloween in order, from the oldest to the most recent.",
         "items": [
           "Boniface IV dedicates the Pantheon to all martyrs",
           "Gregory III dedicates a chapel to all saints",
@@ -183,12 +183,12 @@
           "Robert Burns writes his poem \"Halloween\"",
           "\"Trick or treat\" first appears in a newspaper"
         ],
-        "explanation": "« Halloween » comes from « All Hallows' Eve », the eve of All Saints' Day. The phrase « trick or treat » only appears in a newspaper in 1917, in Canada, in the Sault Daily Star."
+        "explanation": "Boniface IV was pope in the 7th century and Gregory III in the 8th. Odilo of Cluny acted around the year 1000 and Robert Burns in 1785. \"Trick or treat\" appeared in a Canadian newspaper in 1917."
       }
     },
     {
       "type": "DRAW",
-      "text": "Dessine-moi ✏️ Un joueur dessine en secret une créature de la nuit, les autres devinent en l'écrivant !",
+      "text": "Un joueur dessine en secret une créature de la nuit. Les autres, écrivez ce que vous devinez !",
       "timeLimitSec": 90,
       "basePoints": 1000,
       "words": [
@@ -204,29 +204,29 @@
         "Zombie",
         "Sorcière"
       ],
-      "explanation": "Pour les Celtes, Samhain marquait la fin des récoltes et le début de l'hiver : la frontière avec l'Autre Monde s'amincissait, laissant passer esprits et fées. D'où, peut-être, notre goût pour les créatures de la nuit.",
+      "explanation": "Halloween vient en partie de Samhain, une fête celte qui marquait le début de l'hiver. Les Celtes croyaient que les esprits pouvaient entrer dans notre monde cette nuit-là.",
       "en": {
-        "text": "Draw it ✏️ One player secretly draws a creature of the night, the others guess by typing!",
-        "explanation": "For the Celts, Samhain marked the end of the harvest and the start of winter: the border with the Otherworld grew thin, letting spirits and fairies through. Perhaps that's where our taste for night creatures comes from."
+        "text": "One player secretly draws a creature of the night. Everyone else, type what you think it is!",
+        "explanation": "Halloween comes partly from Samhain, a Celtic festival that marked the start of winter. The Celts believed that spirits could enter our world on that night."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quel est le nom du traité de chasse aux sorcières publié en 1486 par l'inquisiteur Heinrich Kramer ?",
+      "text": "Quel est le titre du livre de 1486 qui expliquait comment trouver et punir les sorcières ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "acceptedAnswers": ["Malleus Maleficarum", "Le Marteau des sorcières", "Malleus"],
       "typoTolerance": true,
-      "explanation": "Le Malleus a connu 28 éditions entre 1486 et 1600 grâce à l'imprimerie. Il affirme que la sorcellerie est surtout le fait des femmes. Dès 1490, les théologiens de Cologne le condamnaient pour ses procédures illégales.",
+      "explanation": "Ce livre s'appelle « Malleus Maleficarum », c'est-à-dire « Le Marteau des sorcières ». Écrit par l'inquisiteur Heinrich Kramer, il a été réimprimé de nombreuses fois.",
       "en": {
-        "text": "What is the name of the witch-hunting treatise published in 1486 by the inquisitor Heinrich Kramer?",
+        "text": "What is the title of the 1486 book that explained how to find and punish witches?",
         "acceptedAnswers": ["The Hammer of Witches", "Hammer of Witches"],
-        "explanation": "The Malleus went through 28 editions between 1486 and 1600 thanks to printing. It claims witchcraft is mostly done by women. As early as 1490, Cologne's theologians condemned it for its illegal procedures."
+        "explanation": "This book is called \"Malleus Maleficarum\", which means \"The Hammer of Witches\". Written by the inquisitor Heinrich Kramer, it was reprinted many times."
       }
     },
     {
       "type": "MCQ",
-      "text": "À Singapour, pendant le mois des fantômes, quelles places reste-t-il vides aux spectacles de getai ?",
+      "text": "À Singapour, quelles places laisse-t-on vides aux spectacles du mois des fantômes ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -247,16 +247,16 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Les getai sont joués la nuit et très fort : le bruit attirerait et réjouirait les fantômes. Le premier rang leur est réservé : un vivant ne s'y assoit pas.",
+      "explanation": "On laisse vide le premier rang, car il est réservé aux fantômes. Ces spectacles, appelés « getai », sont très bruyants : on dit que le bruit plaît aux esprits.",
       "en": {
-        "text": "In Singapore, during Ghost Month, which seats are left empty at getai shows?",
+        "text": "In Singapore, which seats are left empty at the shows held during Ghost Month?",
         "choices": ["The front row", "The back row", "The seats near the exit", "Every other seat"],
-        "explanation": "Getai shows are performed at night and very loud: the noise is said to attract and please the ghosts. The front row is reserved for them: no living person sits there."
+        "explanation": "The front row is left empty, because it is reserved for the ghosts. These shows, called \"getai\", are very loud: the noise is said to please the spirits."
       }
     },
     {
       "type": "SLIDER",
-      "text": "Combien de personnes ont été pendues pour sorcellerie à Salem en 1692 ?",
+      "text": "Combien de personnes accusées de sorcellerie ont été pendues à Salem, en Amérique, en 1692 ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "slider": {
@@ -267,30 +267,30 @@
         "margin": 2,
         "unit": "pendus"
       },
-      "explanation": "Il faut y ajouter Giles Corey, écrasé sous des pierres, et au moins 5 morts en prison. En 1711, la colonie réhabilita les condamnés et indemnisa leurs familles ; la dernière, Elizabeth Johnson Jr., n'a été innocentée qu'en 2022.",
+      "explanation": "19 personnes ont été pendues. Un homme, Giles Corey, a aussi été écrasé sous des pierres, et au moins 5 personnes sont mortes en prison. Les condamnés ont ensuite été reconnus innocents.",
       "en": {
-        "text": "How many people were hanged for witchcraft in Salem in 1692?",
+        "text": "How many people accused of witchcraft were hanged in Salem, in America, in 1692?",
         "unit": "hanged",
-        "explanation": "Add Giles Corey, crushed under stones, and at least 5 deaths in prison. In 1711 the colony cleared the convicted and compensated their families; the last one, Elizabeth Johnson Jr., was only exonerated in 2022."
+        "explanation": "19 people were hanged. One man, Giles Corey, was also crushed under stones, and at least 5 people died in prison. The victims were later found innocent."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 En Bretagne, selon Anatole Le Braz, qui devient l'Ankou de la paroisse pour l'année suivante ?",
+      "text": "Mytho ! 🤥 L'Ankou conduit les morts en Bretagne. Selon la légende, qui prend ce rôle chaque année ?",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "Le dernier mort de l'année",
       "voteTimeSec": 20,
-      "explanation": "L'Ankou, serviteur de la Mort en Bretagne, parcourt la nuit les chemins avec sa charrette qui grince (karrigell an Ankou) : entendre ce grincement annoncerait une mort prochaine.",
+      "explanation": "C'est le dernier mort de l'année dans la paroisse qui devient l'Ankou pour l'année suivante. Il passe la nuit avec une charrette qui grince. L'entendre annonce une mort prochaine.",
       "en": {
-        "text": "Bluff! 🤥 In Brittany, according to Anatole Le Braz, who becomes the parish's Ankou for the following year?",
+        "text": "Bluff! 🤥 The Ankou collects the dead in Brittany. According to legend, who takes on this role each year?",
         "truth": "The last person to die that year",
-        "explanation": "The Ankou, Death's servant in Brittany, travels the roads at night with his creaking cart (karrigell an Ankou): hearing that creak would announce a coming death."
+        "explanation": "The last person to die in the parish that year becomes the Ankou for the next year. He travels at night with a creaking cart. Hearing it means that someone will die soon."
       }
     },
     {
       "type": "MCQ",
-      "text": "En Autriche et en Bavière, quelle brioche tressée les parrains offrent-ils à leurs filleuls à la Toussaint ?",
+      "text": "En Autriche, quelle brioche en forme de tresse offre-t-on aux enfants à la Toussaint ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -311,28 +311,28 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Les parrains et marraines l'offrent pour la Toussaint. On rattache la coutume à d'anciens rites de deuil, où l'on se coupait les cheveux tressés pour exprimer son chagrin.",
+      "explanation": "Cette brioche s'appelle l'Allerheiligenstriezel, ce qui veut dire « tresse de la Toussaint ». Ce sont les parrains et les marraines qui l'offrent à leurs filleuls.",
       "en": {
-        "text": "In Austria and Bavaria, which braided bun do godparents give their godchildren on All Saints' Day?",
-        "explanation": "Godparents give it for All Saints' Day. The custom is linked to old mourning rites, when people cut off their braided hair to show their grief."
+        "text": "In Austria, which plaited bun is given to children on All Saints' Day?",
+        "explanation": "This bun is called Allerheiligenstriezel, which means \"All Saints' plait\". Godparents give it to their godchildren."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Haïti 💀 Chef des Guédé, en haut-de-forme et lunettes noires, il règne sur la Fèt Gede. Quel est ce lwa ?",
+      "text": "En Haïti, quel esprit vaudou à chapeau haut-de-forme est le chef des esprits des morts ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "acceptedAnswers": ["Baron Samedi", "Bawon Samdi", "Baron Samdi"],
       "typoTolerance": true,
-      "explanation": "Baron Samedi garde le seuil entre les vivants et les morts ; on lui prête un goût pour le rhum pimenté et les cigares. Pendant la Fèt Gede, les fidèles vont au cimetière, souvent vêtus de violet et de noir, les couleurs des Guédé.",
+      "explanation": "C'est Baron Samedi, qui garde le passage entre les vivants et les morts. Pendant la fête des morts haïtienne, les fidèles vont au cimetière, souvent habillés en violet et en noir.",
       "en": {
-        "text": "Haiti 💀 Chief of the Gede, in a top hat and dark glasses, he rules over the Fèt Gede. Which lwa is he?",
-        "explanation": "Baron Samedi guards the threshold between the living and the dead; he's said to love spiced rum and cigars. During the Fèt Gede, believers go to the cemetery, often dressed in purple and black, the Gede's colours."
+        "text": "In Haiti, which Vodou spirit in a top hat is the chief of the spirits of the dead?",
+        "explanation": "It is Baron Samedi, who guards the passage between the living and the dead. During the Haitian festival of the dead, believers go to the cemetery, often dressed in purple and black."
       }
     },
     {
       "type": "ORDER",
-      "text": "Remettez ces nuits et fêtes dans l'ordre du calendrier, de janvier à décembre.",
+      "text": "Remettez ces fêtes dans l'ordre du calendrier, de janvier à décembre.",
       "timeLimitSec": 40,
       "basePoints": 1000,
       "items": [
@@ -342,9 +342,9 @@
         "Andrzejki, la Saint-André polonaise",
         "Krampusnacht"
       ],
-      "explanation": "Pendant les Lémuries, fêtes romaines des morts, le père de famille jetait des fèves noires derrière lui à minuit pour chasser les lémures, les esprits malveillants (Ovide, Les Fastes, livre V).",
+      "explanation": "La nuit de Walpurgis est le 30 avril, les Lémuries romaines étaient en mai, le Día de Muertos est début novembre, Andrzejki fin novembre et la nuit du Krampus le 5 décembre.",
       "en": {
-        "text": "Put these nights and festivals in calendar order, from January to December.",
+        "text": "Put these festivals in calendar order, from January to December.",
         "items": [
           "Walpurgis Night",
           "The Roman Lemuria",
@@ -352,12 +352,12 @@
           "Andrzejki, Polish St Andrew's Eve",
           "Krampusnacht"
         ],
-        "explanation": "During the Lemuria, Roman festivals of the dead, the head of the household threw black beans behind him at midnight to drive away the lemures, the evil spirits (Ovid, Fasti, Book V)."
+        "explanation": "Walpurgis Night is on 30 April, the Roman Lemuria were in May, Día de Muertos is in early November, Andrzejki in late November and Krampus Night on 5 December."
       }
     },
     {
       "type": "PIN",
-      "text": "Point sur l'image 📍 Même tableau : trouvez l'homme en habit à damier rouge et blanc caché sous la table.",
+      "text": "Dans ce même tableau de Bruegel, touchez l'homme en costume rouge et blanc caché sous la table.",
       "imageUrl": "images/triomphe-de-la-mort.jpg",
       "timeLimitSec": 30,
       "basePoints": 2000,
@@ -366,15 +366,15 @@
         "y": 0.858,
         "radius": 0.05
       },
-      "explanation": "C'est le bouffon du banquet, réfugié sous la table : même lui n'échappera pas à la Mort. Autour, l'armée de squelettes avance à l'abri de boucliers faits de couvercles de cercueils.",
+      "explanation": "Cet homme est le bouffon du banquet. Il se cache sous la table pour échapper à la Mort, mais les squelettes arrivent de tous les côtés.",
       "en": {
-        "text": "Pin it 📍 Same painting: find the man in a red-and-white checked outfit hiding under the table.",
-        "explanation": "He's the jester of the banquet, hiding under the table: even he won't escape Death. All around, the army of skeletons advances behind shields made from coffin lids."
+        "text": "In the same painting by Bruegel, tap the man in a red-and-white costume hiding under the table.",
+        "explanation": "This man is the jester of the banquet. He hides under the table to escape Death, but the skeletons are coming from all sides."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quel poète a tiré des « Dziady », la fête slave des ancêtres, un grand drame romantique ?",
+      "text": "Quel poète a écrit « Les Aïeux » (Dziady), une pièce inspirée d'une fête des morts slave ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -395,29 +395,29 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Dziady (Les Aïeux) est devenu un symbole patriotique polonais : en 1968, l'interdiction de sa mise en scène à Varsovie par le pouvoir communiste déclencha des manifestations étudiantes.",
+      "explanation": "Cette pièce est du poète polonais Adam Mickiewicz. Elle est très importante en Pologne : en 1968, son interdiction par le pouvoir communiste a provoqué des manifestations d'étudiants.",
       "en": {
-        "text": "Which poet turned the \"Dziady\", the Slavic feast of the ancestors, into a great Romantic drama?",
+        "text": "Which poet wrote \"Forefathers' Eve\" (Dziady), a play inspired by a Slavic feast of the dead?",
         "choices": ["Juliusz Słowacki", "Adam Mickiewicz", "Alexander Pushkin", "Taras Shevchenko"],
-        "explanation": "Dziady (Forefathers' Eve) became a Polish patriotic symbol: in 1968, the communist authorities' ban on its staging in Warsaw sparked student protests."
+        "explanation": "This play is by the Polish poet Adam Mickiewicz. It is very important in Poland: in 1968, the communist government's ban on it led to student protests."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quel dramaturge a tiré des procès de 1692 la pièce « Les Sorcières de Salem » (The Crucible, 1953) ?",
+      "text": "Quel auteur américain a écrit la pièce de théâtre « Les Sorcières de Salem », en 1953 ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Arthur Miller", "Miller"],
       "typoTolerance": true,
-      "explanation": "Miller écrit la pièce en plein maccarthysme : les procès de 1692 y deviennent une allégorie de la « chasse aux sorcières » anticommuniste. Lui-même fut convoqué devant la commission parlementaire en 1956.",
+      "explanation": "Cette pièce est d'Arthur Miller. En parlant des procès de Salem, il critiquait aussi son époque : aux États-Unis, on poursuivait alors les personnes soupçonnées d'être communistes.",
       "en": {
-        "text": "Which playwright based \"The Crucible\" (1953) on the 1692 trials?",
-        "explanation": "Miller wrote the play at the height of McCarthyism: the 1692 trials become an allegory of the anti-communist « witch hunt ». He himself was summoned before the congressional committee in 1956."
+        "text": "Which American author wrote the play \"The Crucible\", about the Salem witch trials, in 1953?",
+        "explanation": "This play is by Arthur Miller. By writing about the Salem trials, he was also criticising his own time: in the US, people suspected of being communists were then being hunted down."
       }
     },
     {
       "type": "DRAW",
-      "text": "Dessine-moi ✏️ Cette fois, un objet d'Halloween à faire deviner !",
+      "text": "Un joueur dessine en secret un objet d'Halloween. Les autres, écrivez ce que vous devinez !",
       "timeLimitSec": 90,
       "basePoints": 1000,
       "words": [
@@ -433,15 +433,15 @@
         "Grimoire",
         "Bonbon"
       ],
-      "explanation": "Au Día de Muertos, les crânes en sucre (calaveras) portent souvent un prénom écrit sur le front : celui d'un défunt, ou de la personne à qui on l'offre.",
+      "explanation": "Au Mexique, pour la fête des morts, on offre des crânes en sucre. Un prénom est souvent écrit sur le front : celui d'un mort, ou celui de la personne qui reçoit le crâne.",
       "en": {
-        "text": "Draw it ✏️ This time, a Halloween object to guess!",
-        "explanation": "On Día de Muertos, sugar skulls (calaveras) often have a first name written on the forehead: that of a dead person, or of the person it's given to."
+        "text": "One player secretly draws a Halloween object. Everyone else, type what you think it is!",
+        "explanation": "In Mexico, sugar skulls are given for the festival of the dead. A first name is often written on the forehead: that of a dead person, or of the person who receives the skull."
       }
     },
     {
       "type": "SLIDER",
-      "text": "En quelle année l'illusionniste Harry Houdini est-il mort… un 31 octobre ?",
+      "text": "En quelle année le magicien Harry Houdini est-il mort, un soir d'Halloween ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "slider": {
@@ -451,29 +451,29 @@
         "correct": 1926,
         "margin": 3
       },
-      "explanation": "Houdini meurt d'une péritonite après une appendicite. Grand chasseur de faux médiums, il avait promis à sa femme Bess de lui envoyer un message de l'au-delà : elle tint une séance de spiritisme chaque Halloween pendant dix ans, en vain.",
+      "explanation": "Houdini est mort le 31 octobre 1926, d'une infection. Il avait promis à sa femme de lui parler depuis l'au-delà. Elle a essayé de le contacter chaque Halloween pendant dix ans, sans succès.",
       "en": {
-        "text": "In which year did the illusionist Harry Houdini die… on 31 October?",
-        "explanation": "Houdini died of peritonitis after appendicitis. A great debunker of fake mediums, he had promised his wife Bess to send her a message from beyond: she held a séance every Halloween for ten years, in vain."
+        "text": "In which year did the magician Harry Houdini die, on Halloween?",
+        "explanation": "Houdini died on 31 October 1926, from an infection. He had promised his wife to speak to her from beyond the grave. She tried to contact him every Halloween for ten years, without success."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 Écrasé sous des pierres à Salem en 1692, Giles Corey n'aurait répondu que trois mots. Lesquels ?",
+      "text": "Mytho ! 🤥 À Salem, Giles Corey est mort écrasé sous des pierres. Qu'aurait-il dit à ses bourreaux ?",
       "timeLimitSec": 45,
       "basePoints": 2000,
       "truth": "Plus de poids",
       "voteTimeSec": 20,
-      "explanation": "Corey refusa de plaider : sans plaidoyer, pas de procès possible. Il fut écrasé pendant deux à trois jours et mourut sans avoir été jugé ; ses biens revinrent ainsi à ses fils au lieu d'être saisis.",
+      "explanation": "Il aurait seulement dit « Plus de poids ». Il refusait de répondre au tribunal. Il est donc mort sans avoir été condamné, et ses biens sont restés à sa famille.",
       "en": {
-        "text": "Bluff! 🤥 Crushed under stones in Salem in 1692, Giles Corey supposedly answered only two words. Which ones?",
+        "text": "Bluff! 🤥 In Salem, Giles Corey was crushed to death under stones. What did he supposedly tell his torturers?",
         "truth": "More weight",
-        "explanation": "Corey refused to plead: without a plea, no trial was possible. He was crushed for two to three days and died without being tried; his property thus went to his sons instead of being seized."
+        "explanation": "He supposedly only said \"More weight\". He refused to answer the court. So he died without being convicted, and his property stayed with his family."
       }
     },
     {
       "type": "MCQ",
-      "text": "En 1609, quel magistrat bordelais mène une chasse aux sorcières sanglante dans le Labourd basque ?",
+      "text": "Quel juge de Bordeaux a mené une grande chasse aux sorcières au Pays basque, en 1609 ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "choices": [
@@ -494,29 +494,29 @@
           "isCorrect": false
         }
       ],
-      "explanation": "En 1609, Pierre de Lancre affirme que tout le Labourd est infesté de sorciers ; sa mission envoie de nombreuses personnes au bûcher, dont des prêtres. Il raconte le sabbat dans son Tableau de l'inconstance des mauvais anges et démons (1612).",
+      "explanation": "C'est Pierre de Lancre. Il croyait que toute la région était pleine de sorciers. Il a fait brûler de nombreuses personnes, dont des prêtres.",
       "en": {
-        "text": "In 1609, which Bordeaux magistrate led a bloody witch hunt in the Basque Labourd?",
-        "explanation": "In 1609, Pierre de Lancre claimed the whole Labourd was infested with witches; his mission sent many people to the stake, including priests. He described the sabbath in his Tableau de l'inconstance des mauvais anges et démons (1612)."
+        "text": "Which judge from Bordeaux led a great witch hunt in the Basque Country, in 1609?",
+        "explanation": "It was Pierre de Lancre. He believed that the whole region was full of witches. He had many people burned, including priests."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quel fantôme du folklore mexicain erre au bord des rivières en gémissant « ¡Ay, mis hijos! » ?",
+      "text": "Quel fantôme de femme pleure ses enfants au bord des rivières, dans une légende mexicaine ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["La Llorona", "Llorona", "La Pleureuse"],
       "typoTolerance": true,
-      "explanation": "Selon la légende, elle noya ses enfants et cherche leurs âmes pour l'éternité. La chanson traditionnelle « La Llorona » a été reprise par Chavela Vargas, et on l'entend dans le film Coco.",
+      "explanation": "C'est La Llorona, « la Pleureuse ». Selon la légende, elle a noyé ses enfants et les cherche pour toujours. On entend la chanson « La Llorona » dans le film « Coco ».",
       "en": {
-        "text": "Which ghost of Mexican folklore wanders along rivers wailing \"¡Ay, mis hijos!\"?",
+        "text": "Which ghostly woman weeps for her children by the rivers, in a Mexican legend?",
         "acceptedAnswers": ["The Weeping Woman", "The Llorona"],
-        "explanation": "According to legend, she drowned her children and searches for their souls for eternity. The traditional song « La Llorona » was covered by Chavela Vargas, and you can hear it in the film Coco."
+        "explanation": "It is La Llorona, \"the Weeping Woman\". According to legend, she drowned her children and searches for them forever. The song \"La Llorona\" can be heard in the film \"Coco\"."
       }
     },
     {
       "type": "ORDER",
-      "text": "Finale 🏆 Remettez ces procès de sorcellerie dans l'ordre chronologique.",
+      "text": "Finale 🏆 Remettez ces procès de sorcellerie dans l'ordre, du plus ancien au plus récent.",
       "timeLimitSec": 45,
       "basePoints": 2000,
       "items": [
@@ -526,9 +526,9 @@
         "Procès de Salem (Massachusetts)",
         "Anna Göldi décapitée à Glaris"
       ],
-      "explanation": "Anna Göldi, servante accusée d'avoir ensorcelé la fille de son maître, est souvent présentée comme la dernière « sorcière » exécutée en Europe. Le canton de Glaris l'a réhabilitée en 2008.",
+      "explanation": "Logroño a lieu en 1610, Pendle en 1612, Loudun en 1634, Salem en 1692 et Glaris en 1782. Anna Göldi, tuée à Glaris, est souvent appelée « la dernière sorcière d'Europe ».",
       "en": {
-        "text": "Final 🏆 Put these witch trials in chronological order.",
+        "text": "Final 🏆 Put these witch trials in order, from the oldest to the most recent.",
         "items": [
           "Auto-da-fé of Logroño (witches of Zugarramurdi)",
           "Pendle witch trials (Lancashire)",
@@ -536,7 +536,7 @@
           "Salem trials (Massachusetts)",
           "Anna Göldi beheaded in Glarus"
         ],
-        "explanation": "Anna Göldi, a maid accused of bewitching her master's daughter, is often called the last « witch » executed in Europe. The canton of Glarus cleared her name in 2008."
+        "explanation": "Logroño was in 1610, Pendle in 1612, Loudun in 1634, Salem in 1692 and Glarus in 1782. Anna Göldi, killed in Glarus, is often called \"the last witch in Europe\"."
       }
     }
   ]

@@ -7,7 +7,7 @@
   "questions": [
     {
       "type": "MCQ",
-      "text": "Quel dieu avalait ses enfants à leur naissance, par peur d'être détrôné ?",
+      "text": "Quel dieu grec mangeait ses enfants dès leur naissance, de peur qu'ils prennent sa place ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -28,30 +28,30 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Cronos avait lui-même détrôné son père Ouranos. Rhéa sauvera Zeus en lui faisant avaler une pierre emmaillotée à la place du nourrisson.",
+      "explanation": "C'est Cronos, le père de Zeus. Pour sauver Zeus, sa mère Rhéa a donné à Cronos une pierre enveloppée dans un tissu, et il l'a avalée à la place du bébé.",
       "en": {
-        "text": "Which god swallowed his children at birth, for fear of being overthrown?",
+        "text": "Which Greek god ate his children as soon as they were born, for fear they would take his place?",
         "choices": ["Uranus", "Cronus", "Hades", "Typhon"],
-        "explanation": "Cronus had himself overthrown his father Uranus. Rhea saved Zeus by making him swallow a stone wrapped in swaddling clothes instead of the baby."
+        "explanation": "It is Cronus, the father of Zeus. To save Zeus, his mother Rhea gave Cronus a stone wrapped in cloth, and he swallowed it instead of the baby."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Dans quel récipient Pandore gardait-elle les maux ? Attention, ce n'est pas une boîte…",
+      "text": "Pandore gardait les malheurs du monde dans un récipient, mais ce n'était pas une boîte. Lequel ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "acceptedAnswers": ["une jarre", "jarre", "un pithos", "pithos", "une amphore"],
       "typoTolerance": true,
-      "explanation": "Hésiode écrit « pithos », une grande jarre à grain. C'est Érasme qui, au XVIe siècle, l'a traduit par le latin « pyxis » — une boîte. L'erreur a tenu cinq siècles.",
+      "explanation": "C'était une jarre, un grand vase en terre. On parle de « boîte de Pandore » à cause d'une erreur de traduction faite par le savant Érasme, au XVIe siècle.",
       "en": {
-        "text": "In what container did Pandora keep the evils? Careful, it isn't a box…",
+        "text": "Pandora kept the world's evils in a container, but it was not a box. What was it?",
         "acceptedAnswers": ["a jar", "jar", "a pithos", "pithos"],
-        "explanation": "Hesiod writes « pithos », a large storage jar. It was Erasmus who, in the 16th century, translated it with the Latin « pyxis » — a box. The mistake lasted five centuries."
+        "explanation": "It was a jar, a large clay pot. We say \"Pandora's box\" because of a translation mistake made by the scholar Erasmus, in the 16th century."
       }
     },
     {
       "type": "MCQ",
-      "text": "Les trois Moires filent le destin. Coche les rôles exacts !",
+      "text": "Trois déesses, les Moires, décident de la vie des hommes. Coche toutes les phrases vraies.",
       "timeLimitSec": 35,
       "basePoints": 2000,
       "choices": [
@@ -72,21 +72,21 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Chez Hésiode, leurs noms disent leur fonction : Clotho « la Fileuse », Lachésis « celle qui attribue », Atropos « l'Inflexible ». Némésis, elle, est la vengeance divine.",
+      "explanation": "La vie est comme un fil : Clotho le fabrique, Lachésis le mesure et Atropos le coupe au moment de la mort. Némésis n'est pas une Moire : c'est la déesse de la vengeance.",
       "en": {
-        "text": "The three Fates spin destiny. Tick the correct roles!",
+        "text": "Three goddesses, the Fates, decide human lives. Tick all the true sentences.",
         "choices": [
           "Clotho spins the thread",
           "Lachesis measures the thread",
           "Atropos cuts the thread",
           "Nemesis weaves the thread"
         ],
-        "explanation": "In Hesiod, their names say what they do: Clotho « the Spinner », Lachesis « the Allotter », Atropos « the Inflexible ». Nemesis is divine retribution."
+        "explanation": "Life is like a thread: Clotho spins it, Lachesis measures it and Atropos cuts it at the moment of death. Nemesis is not one of the Fates: she is the goddess of revenge."
       }
     },
     {
       "type": "SLIDER",
-      "text": "Combien de travaux Eurysthée avait-il d'abord imposés à Héraclès ?",
+      "text": "Héraclès a accompli douze travaux. Combien lui en avait-on demandé au départ ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "slider": {
@@ -96,15 +96,15 @@
         "correct": 10,
         "margin": 1
       },
-      "explanation": "Dix. Eurysthée en a refusé deux et en a ajouté deux autres : c'est ainsi qu'on arrive aux douze travaux.",
+      "explanation": "On lui en avait demandé 10. Mais le roi Eurysthée a refusé d'en compter deux, et il lui en a donné deux autres. C'est pourquoi il y en a eu douze.",
       "en": {
-        "text": "How many labours had Eurystheus first set Heracles?",
-        "explanation": "Ten. Eurystheus rejected two and added two more: that's how we get to twelve labours."
+        "text": "Heracles performed twelve labours. How many was he first asked to do?",
+        "explanation": "He was asked to do 10. But King Eurystheus refused to count two of them, and gave him two more. That is why there were twelve."
       }
     },
     {
       "type": "MCQ",
-      "text": "Pourquoi Eurysthée a-t-il refusé de compter la victoire sur l'Hydre de Lerne ?",
+      "text": "Le roi Eurysthée n'a pas voulu compter la victoire d'Héraclès sur l'Hydre. Pourquoi ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "choices": [
@@ -125,36 +125,36 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Iolaos cautérisait les cous tranchés pour empêcher les têtes de repousser. Travail à deux : travail annulé.",
+      "explanation": "Parce que son neveu Iolaos l'avait aidé. L'Hydre avait plusieurs têtes qui repoussaient. Iolaos brûlait les cous coupés pour empêcher les têtes de repousser.",
       "en": {
-        "text": "Why did Eurystheus refuse to count the victory over the Lernaean Hydra?",
+        "text": "King Eurystheus refused to count Heracles' victory over the Hydra. Why?",
         "choices": [
           "Because the Hydra grew back at once",
           "Because Heracles had been paid",
           "Because Heracles had used a forbidden weapon",
           "Because his nephew Iolaus had helped him"
         ],
-        "explanation": "Iolaus cauterised the severed necks to stop the heads growing back. Teamwork: labour cancelled."
+        "explanation": "Because his nephew Iolaus had helped him. The Hydra had several heads that grew back. Iolaus burned the severed necks to stop the heads growing back."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quel autre travail a été annulé, parce qu'Héraclès s'était fait payer pour l'accomplir ?",
+      "text": "Pour lequel de ses travaux Héraclès a-t-il demandé un paiement, ce qui l'a fait annuler ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "buzzer": true,
       "acceptedAnswers": ["les écuries d'Augias", "écuries d'Augias", "Augias", "les écuries"],
       "typoTolerance": true,
-      "explanation": "Héraclès avait réclamé un dixième du bétail d'Augias. Eurysthée a jugé que ce n'était plus un travail mais un contrat.",
+      "explanation": "C'est le nettoyage des écuries d'Augias, qui étaient très sales. Héraclès a détourné deux rivières pour les laver, et il avait demandé une partie des vaches du roi en échange.",
       "en": {
-        "text": "Which other labour was cancelled, because Heracles had been paid to do it?",
+        "text": "For which of his labours did Heracles ask for payment, so that it was not counted?",
         "acceptedAnswers": ["the Augean stables", "Augean stables", "Augeas", "the stables"],
-        "explanation": "Heracles had asked for a tenth of Augeas's cattle. Eurystheus decided it was no longer a labour but a contract."
+        "explanation": "It is the cleaning of the Augean stables, which were very dirty. Heracles diverted two rivers to wash them, and he had asked for some of the king's cattle in return."
       }
     },
     {
       "type": "ORDER",
-      "text": "Remets les quatre premiers travaux d'Héraclès dans l'ordre.",
+      "text": "Remets les quatre premiers travaux d'Héraclès dans l'ordre où il les a accomplis.",
       "timeLimitSec": 45,
       "basePoints": 2000,
       "items": [
@@ -163,21 +163,21 @@
         "La biche de Cérynie",
         "Le sanglier d'Érymanthe"
       ],
-      "explanation": "L'ordre d'Apollodore. La peau du lion de Némée, invulnérable, deviendra le vêtement d'Héraclès pour tout le reste du cycle.",
+      "explanation": "Il a d'abord tué le lion de Némée, puis l'hydre de Lerne. Il a ensuite capturé la biche de Cérynie, puis le sanglier d'Érymanthe. Il portait la peau du lion comme armure.",
       "en": {
-        "text": "Put Heracles' first four labours in order.",
+        "text": "Put the first four labours of Heracles in the order he performed them.",
         "items": [
           "The Nemean lion",
           "The Lernaean Hydra",
           "The Ceryneian hind",
           "The Erymanthian boar"
         ],
-        "explanation": "Apollodorus's order. The invulnerable skin of the Nemean lion becomes Heracles' garment for the rest of the cycle."
+        "explanation": "He first killed the Nemean lion, then the Lernaean Hydra. He then captured the Ceryneian hind, and then the Erymanthian boar. He wore the lion's skin as armour."
       }
     },
     {
       "type": "SLIDER",
-      "text": "Combien de Muses compte la tradition classique ?",
+      "text": "Combien y a-t-il de Muses, les déesses des arts, dans la mythologie grecque ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "slider": {
@@ -187,15 +187,15 @@
         "correct": 9,
         "margin": 0
       },
-      "explanation": "Neuf, filles de Zeus et de Mnémosyne, la Mémoire. Chacune préside à un art : épopée, histoire, tragédie, danse, astronomie…",
+      "explanation": "Il y a 9 Muses. Ce sont les filles de Zeus et de Mnémosyne, la déesse de la mémoire. Chacune protège un art, comme la danse, la musique ou la tragédie.",
       "en": {
-        "text": "How many Muses are there in the classical tradition?",
-        "explanation": "Nine, daughters of Zeus and Mnemosyne, Memory. Each presides over an art: epic, history, tragedy, dance, astronomy…"
+        "text": "How many Muses, the goddesses of the arts, are there in Greek mythology?",
+        "explanation": "There are 9 Muses. They are the daughters of Zeus and Mnemosyne, the goddess of memory. Each one protects an art, such as dance, music or tragedy."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quelle Muse préside à la poésie épique ?",
+      "text": "Quelle Muse est la déesse de la poésie épique, celle qui raconte les exploits des héros ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "choices": [
@@ -216,16 +216,16 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Calliope, « la belle voix », mère d'Orphée. Clio tient l'histoire, Thalie la comédie et Melpomène la tragédie.",
+      "explanation": "C'est Calliope, dont le nom veut dire « belle voix ». Clio est la Muse de l'histoire, Thalie celle de la comédie et Melpomène celle de la tragédie.",
       "en": {
-        "text": "Which Muse presides over epic poetry?",
+        "text": "Which Muse is the goddess of epic poetry, which tells of the deeds of heroes?",
         "choices": ["Calliope", "Clio", "Thalia", "Melpomene"],
-        "explanation": "Calliope, « the beautiful voice », mother of Orpheus. Clio has history, Thalia comedy and Melpomene tragedy."
+        "explanation": "It is Calliope, whose name means \"beautiful voice\". Clio is the Muse of history, Thalia of comedy and Melpomene of tragedy."
       }
     },
     {
       "type": "PIN",
-      "text": "Sur ce tableau, montre l'attribut d'Uranie, la Muse de l'astronomie.",
+      "text": "Sur ce tableau, touche l'objet qui représente Uranie, la Muse de l'astronomie.",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "imageUrl": "images/pin-muses.jpg",
@@ -234,29 +234,29 @@
         "y": 0.866,
         "radius": 0.065
       },
-      "explanation": "Le globe céleste bleu, en bas à droite. Mengs a peint Apollon entouré de Mnémosyne et des neuf Muses, chacune avec son attribut : lyre, masque, rouleau, globe.",
+      "explanation": "Il fallait toucher le globe bleu, en bas à droite, qui montre le ciel et les étoiles. Ce tableau du peintre Mengs montre Apollon avec les neuf Muses.",
       "en": {
-        "text": "In this painting, show the attribute of Urania, the Muse of astronomy.",
-        "explanation": "The blue celestial globe, bottom right. Mengs painted Apollo surrounded by Mnemosyne and the nine Muses, each with her attribute: lyre, mask, scroll, globe."
+        "text": "In this painting, tap the object that represents Urania, the Muse of astronomy.",
+        "explanation": "You had to tap the blue globe, at the bottom right, which shows the sky and the stars. This painting by Mengs shows Apollo with the nine Muses."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "De quelle partie du corps de Zeus Athéna est-elle sortie, tout armée ?",
+      "text": "De quelle partie du corps de Zeus la déesse Athéna est-elle née ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["la tête", "tête", "le crâne", "crâne", "le front", "front"],
       "typoTolerance": true,
-      "explanation": "C'est Héphaïstos qui ouvre le crâne de Zeus d'un coup de hache pour la délivrer.",
+      "explanation": "Athéna est sortie de la tête de Zeus, déjà adulte et avec son armure. Le dieu Héphaïstos avait ouvert le crâne de Zeus avec une hache.",
       "en": {
-        "text": "From which part of Zeus's body did Athena spring, fully armed?",
+        "text": "From which part of Zeus's body was the goddess Athena born?",
         "acceptedAnswers": ["the head", "head", "the skull", "skull", "the forehead", "forehead"],
-        "explanation": "Hephaestus split Zeus's skull open with an axe to free her."
+        "explanation": "Athena came out of Zeus's head, already grown up and wearing her armour. The god Hephaestus had split Zeus's skull open with an axe."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Avant la naissance d'Athéna, Zeus avait avalé sa mère, la déesse Métis.",
+      "text": "Vrai ou faux : avant la naissance d'Athéna, Zeus avait avalé la mère de sa fille, Métis.",
       "timeLimitSec": 20,
       "basePoints": 2000,
       "choices": [
@@ -269,16 +269,16 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Chez Hésiode, Zeus avale Métis enceinte, pour éviter la prophétie annonçant un fils plus fort que lui. Athéna naîtra donc de son crâne.",
+      "explanation": "C'est vrai. Une prophétie disait que Métis aurait un fils plus fort que Zeus. Il l'a donc avalée alors qu'elle était enceinte d'Athéna.",
       "en": {
-        "text": "Before Athena was born, Zeus had swallowed her mother, the goddess Metis.",
+        "text": "True or false: before Athena was born, Zeus had swallowed his daughter's mother, Metis.",
         "choices": ["True", "False"],
-        "explanation": "In Hesiod, Zeus swallows the pregnant Metis, to avoid the prophecy of a son stronger than him. So Athena is born from his skull."
+        "explanation": "It is true. A prophecy said that Metis would have a son stronger than Zeus. So he swallowed her while she was pregnant with Athena."
       }
     },
     {
       "type": "MCQ",
-      "text": "Laquelle des trois Gorgones était la seule mortelle ?",
+      "text": "Les Gorgones étaient trois sœurs monstrueuses. Laquelle pouvait mourir ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
@@ -299,16 +299,16 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Sthéno et Euryale étaient immortelles : c'est pour cela que Persée ne pouvait trancher que la tête de Méduse.",
+      "explanation": "Seule Méduse était mortelle. C'est pourquoi le héros Persée a pu lui couper la tête. Ses deux sœurs, Sthéno et Euryale, étaient immortelles.",
       "en": {
-        "text": "Which of the three Gorgons was the only mortal one?",
+        "text": "The Gorgons were three monstrous sisters. Which one could die?",
         "choices": ["Stheno", "Euryale", "Medusa", "All three"],
-        "explanation": "Stheno and Euryale were immortal: that's why Perseus could only cut off Medusa's head."
+        "explanation": "Only Medusa was mortal. That is why the hero Perseus was able to cut off her head. Her two sisters, Stheno and Euryale, were immortal."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Cerbère a toujours eu trois têtes dans les textes antiques.",
+      "text": "Vrai ou faux : tous les auteurs grecs disent que Cerbère, le chien des Enfers, avait trois têtes.",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "choices": [
@@ -321,30 +321,30 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Hésiode, le plus ancien à le décrire, lui en donne cinquante ; Pindare cent. Les trois têtes ne s'imposent que chez les auteurs plus tardifs.",
+      "explanation": "C'est faux. Hésiode lui donne cinquante têtes, et Pindare cent. L'idée des trois têtes s'est imposée plus tard.",
       "en": {
-        "text": "Cerberus always had three heads in ancient texts.",
+        "text": "True or false: all Greek authors say that Cerberus, the dog of the Underworld, had three heads.",
         "choices": ["True", "False"],
-        "explanation": "Hesiod, the oldest to describe him, gives him fifty; Pindar a hundred. Three heads only became standard with later authors."
+        "explanation": "It is false. Hesiod gives him fifty heads, and Pindar a hundred. The idea of three heads became the usual one later."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Comment appelle-t-on la pièce glissée dans la bouche des morts pour payer Charon ?",
+      "text": "Mytho ! 🤥 Quel est le nom de la pièce que les morts donnaient à Charon pour passer le fleuve ?",
       "timeLimitSec": 45,
       "voteTimeSec": 25,
       "basePoints": 2000,
       "truth": "une obole",
-      "explanation": "L'obole de Charon. Les archéologues en retrouvent régulièrement dans les sépultures grecques et romaines, posées sur ou dans la bouche du défunt.",
+      "explanation": "Cette pièce s'appelle une obole. On la mettait dans la bouche du mort. Charon conduisait alors son âme en barque jusqu'au royaume des morts.",
       "en": {
-        "text": "What is the coin slipped into the mouth of the dead to pay Charon called?",
+        "text": "Bluff! 🤥 What is the name of the coin the dead gave Charon to cross the river?",
         "truth": "an obol",
-        "explanation": "Charon's obol. Archaeologists regularly find them in Greek and Roman graves, placed on or in the dead person's mouth."
+        "explanation": "This coin is called an obol. It was placed in the dead person's mouth. Charon then took their soul by boat to the kingdom of the dead."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quel est le supplice d'Ixion aux Enfers ?",
+      "text": "Comment le roi Ixion est-il puni aux Enfers ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
@@ -365,49 +365,49 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Ixion avait osé convoiter Héra. Zeus l'attache à une roue de feu tournant pour l'éternité dans le Tartare.",
+      "explanation": "Ixion est attaché à une roue en feu qui tourne sans jamais s'arrêter. Zeus l'a puni parce qu'il avait essayé de séduire sa femme, Héra.",
       "en": {
-        "text": "What is Ixion's punishment in the Underworld?",
+        "text": "How is King Ixion punished in the Underworld?",
         "choices": [
           "He pushes a rock forever",
           "Water drains away whenever he leans in",
           "An eagle eats his liver",
           "He spins on a flaming wheel"
         ],
-        "explanation": "Ixion had dared to desire Hera. Zeus ties him to a wheel of fire spinning for eternity in Tartarus."
+        "explanation": "Ixion is tied to a wheel of fire that spins without ever stopping. Zeus punished him because he had tried to seduce his wife, Hera."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quel héros délivre Prométhée de son rocher ?",
+      "text": "Quel héros a libéré Prométhée, que Zeus avait attaché à un rocher ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "buzzer": true,
       "acceptedAnswers": ["Héraclès", "Heracles", "Hercule"],
       "typoTolerance": true,
-      "explanation": "Héraclès abat l'aigle d'une flèche au cours de ses voyages. Prométhée, lui, avait donné le feu aux hommes.",
+      "explanation": "C'est Héraclès (Hercule). Chaque jour, un aigle venait manger le foie de Prométhée. Héraclès a tué l'aigle avec une flèche. Prométhée était puni pour avoir donné le feu aux hommes.",
       "en": {
-        "text": "Which hero frees Prometheus from his rock?",
+        "text": "Which hero freed Prometheus, whom Zeus had chained to a rock?",
         "acceptedAnswers": ["Hercules"],
-        "explanation": "Heracles shoots down the eagle with an arrow during his travels. Prometheus had given fire to mankind."
+        "explanation": "It is Heracles (Hercules). Every day, an eagle came to eat Prometheus's liver. Heracles killed the eagle with an arrow. Prometheus was being punished for giving fire to humans."
       }
     },
     {
       "type": "ORDER",
-      "text": "Remets les trois générations de souverains divins dans l'ordre.",
+      "text": "Trois dieux ont régné sur le monde, de père en fils. Remets-les dans l'ordre, du premier au dernier.",
       "timeLimitSec": 35,
       "basePoints": 1000,
       "items": ["Ouranos", "Cronos", "Zeus"],
-      "explanation": "Chacun renverse son père : Cronos castre Ouranos, Zeus détrône Cronos. La Titanomachie met fin au règne des Titans.",
+      "explanation": "Ouranos, le Ciel, a régné le premier. Son fils Cronos l'a renversé, puis Zeus, le fils de Cronos, a renversé son père à son tour.",
       "en": {
-        "text": "Put the three generations of divine rulers in order.",
+        "text": "Three gods ruled the world, from father to son. Put them in order, from first to last.",
         "items": ["Uranus", "Cronus", "Zeus"],
-        "explanation": "Each overthrows his father: Cronus castrates Uranus, Zeus dethrones Cronus. The Titanomachy ends the reign of the Titans."
+        "explanation": "Uranus, the Sky, ruled first. His son Cronus overthrew him, then Zeus, the son of Cronus, overthrew his father in turn."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quel supplice attend les Danaïdes aux Enfers ?",
+      "text": "Comment les Danaïdes, qui ont tué leurs maris, sont-elles punies aux Enfers ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "choices": [
@@ -428,30 +428,30 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Les cinquante filles de Danaos avaient tué leurs époux la nuit de leurs noces — toutes sauf une. La dernière proposition, c'est le supplice de Tantale.",
+      "explanation": "Elles doivent remplir d'eau un vase percé, et ce travail ne finit donc jamais. Quarante-neuf de ces cinquante sœurs avaient tué leur mari pendant la nuit de noces.",
       "en": {
-        "text": "What punishment awaits the Danaids in the Underworld?",
+        "text": "How are the Danaids, who killed their husbands, punished in the Underworld?",
         "choices": [
           "Endlessly filling a leaking jar",
           "Rolling a rock up to the top",
           "Spinning on a flaming wheel",
           "Watching water slip away from their lips"
         ],
-        "explanation": "The fifty daughters of Danaus had killed their husbands on their wedding night — all but one. The last option is the punishment of Tantalus."
+        "explanation": "They must fill a leaking jar with water, so their work never ends. Forty-nine of these fifty sisters had killed their husbands on their wedding night."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quel roi est condamné à rouler éternellement un rocher qui redescend ?",
+      "text": "Finale 🏆 Quel roi doit pousser pour toujours un rocher en haut d'une colline, aux Enfers ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Sisyphe", "Sisyphos"],
       "typoTolerance": true,
-      "explanation": "Sisyphe, roi de Corinthe, avait enchaîné Thanatos, la Mort elle-même. Camus en fera le symbole de l'absurde heureux.",
+      "explanation": "C'est Sisyphe, le roi de Corinthe. Chaque fois qu'il arrive en haut, le rocher redescend. Il est puni parce qu'il avait trompé les dieux et la Mort.",
       "en": {
-        "text": "Which king is condemned to roll a rock that always rolls back down, forever?",
+        "text": "Final 🏆 Which king must push a rock up a hill forever, in the Underworld?",
         "acceptedAnswers": ["Sisyphus"],
-        "explanation": "Sisyphus, king of Corinth, had chained up Thanatos, Death himself. Camus made him the symbol of the happy absurd."
+        "explanation": "It is Sisyphus, the king of Corinth. Every time he reaches the top, the rock rolls back down. He is punished because he had tricked the gods and Death."
       }
     }
   ]

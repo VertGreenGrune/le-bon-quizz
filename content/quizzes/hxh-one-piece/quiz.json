@@ -7,7 +7,7 @@
   "questions": [
     {
       "type": "MCQ",
-      "text": "Rébus 🧩 🐟 + 🧍 + 🏝️ = quel lieu de One Piece ?",
+      "text": "Quel lieu de One Piece se cache derrière ce rébus : 🐟 + 🧍 + 🏝️ ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -28,16 +28,16 @@
           "isCorrect": false
         }
       ],
-      "explanation": "L'île des Hommes-Poissons est à 10 000 mètres sous la mer, au pied de Red Line. L'équipage y descend en bulle juste avant d'entrer dans le Nouveau Monde.",
+      "explanation": "C'est l'île des Hommes-Poissons, située à 10 000 mètres sous la mer. Luffy et son équipage y descendent dans un bateau entouré d'une bulle.",
       "en": {
-        "text": "Rebus 🧩 🐟 + 🧍 + 🏝️ = which One Piece place?",
+        "text": "Which One Piece place is hidden in this picture puzzle: 🐟 + 🧍 + 🏝️?",
         "choices": ["Water 7", "Skypiea", "Fish-Man Island", "Amazon Lily"],
-        "explanation": "Fish-Man Island lies 10,000 metres under the sea, at the foot of the Red Line. The crew go down in a bubble just before entering the New World."
+        "explanation": "It is Fish-Man Island, which lies 10,000 metres under the sea. Luffy and his crew go down there in a ship surrounded by a bubble."
       }
     },
     {
       "type": "POLL",
-      "text": "Sondage 🗳️ Pour commencer : tu es plutôt…",
+      "text": "Sondage 🗳️ Lequel de ces deux mangas préfères-tu ?",
       "timeLimitSec": 15,
       "basePoints": 0,
       "choices": [
@@ -54,21 +54,21 @@
           "text": "Je découvre ce soir"
         }
       ],
-      "explanation": "One Piece (Eiichirō Oda) a commencé en 1997 dans le Weekly Shōnen Jump, Hunter × Hunter (Yoshihiro Togashi) en 1998, dans le même magazine.",
+      "explanation": "Les deux mangas sont parus dans le même magazine japonais, le Weekly Shōnen Jump. One Piece, d'Eiichirō Oda, a commencé en 1997. Hunter × Hunter, de Yoshihiro Togashi, a commencé en 1998.",
       "en": {
-        "text": "Poll 🗳️ To start: you're more…",
+        "text": "Poll 🗳️ Which of these two manga do you prefer?",
         "choices": [
           "One Piece 🏴‍☠️",
           "Hunter × Hunter 🎣",
           "Both, captain!",
           "I'm discovering them tonight"
         ],
-        "explanation": "One Piece (Eiichirō Oda) started in 1997 in Weekly Shōnen Jump, Hunter × Hunter (Yoshihiro Togashi) in 1998, in the same magazine."
+        "explanation": "Both manga were published in the same Japanese magazine, Weekly Shōnen Jump. One Piece, by Eiichirō Oda, began in 1997. Hunter × Hunter, by Yoshihiro Togashi, began in 1998."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quel fruit du démon Luffy a-t-il mangé (son nom officiel avant le chapitre 1044) ?",
+      "text": "Dans One Piece, sous quel nom connaît-on d'abord le fruit du démon mangé par Luffy ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -89,15 +89,15 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Le Gomu Gomu no Mi (fruit du caoutchouc) était en réalité un nom de couverture : le Gouvernement mondial appelait ainsi le Hito Hito no Mi, modèle Nika, révélé au chapitre 1044.",
+      "explanation": "On l'appelle d'abord le Gomu Gomu no Mi, le fruit du caoutchouc. Bien plus tard, au chapitre 1044, on apprend son vrai nom : le Hito Hito no Mi, modèle Nika.",
       "en": {
-        "text": "Which Devil Fruit did Luffy eat (its official name before chapter 1044)?",
-        "explanation": "The Gum-Gum Fruit (Gomu Gomu no Mi) was actually a cover name: the World Government called the Human-Human Fruit, Model: Nika, by that name, revealed in chapter 1044."
+        "text": "In One Piece, under what name do we first know the Devil Fruit that Luffy ate?",
+        "explanation": "It is first called the Gomu Gomu no Mi, the Gum-Gum Fruit. Much later, in chapter 1044, we learn its real name: the Human-Human Fruit, Model: Nika."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Vrai ou faux : Gon a 12 ans quand il passe l'examen de Hunter.",
+      "text": "Vrai ou faux : dans Hunter × Hunter, Gon a 12 ans quand il passe l'examen de Hunter.",
       "timeLimitSec": 15,
       "basePoints": 1000,
       "choices": [
@@ -110,29 +110,29 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Gon Freecss a 12 ans au début de l'histoire, tout comme Kirua. Il quitte l'île de la Baleine pour devenir Hunter et retrouver son père, Ging.",
+      "explanation": "C'est vrai. Gon quitte son île à 12 ans pour devenir Hunter et retrouver son père, Ging, qui est lui-même un célèbre Hunter.",
       "en": {
-        "text": "True or false: Gon is 12 when he takes the Hunter Exam.",
+        "text": "True or false: in Hunter × Hunter, Gon is 12 years old when he takes the Hunter Exam.",
         "choices": ["True", "False"],
-        "explanation": "Gon Freecss is 12 at the start of the story, like Killua. He leaves Whale Island to become a Hunter and find his father, Ging."
+        "explanation": "It is true. Gon leaves his island at 12 to become a Hunter and find his father, Ging, who is a famous Hunter himself."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Réponse libre ✍️ Quel est le nom de famille de Kirua, célèbre famille d'assassins ?",
+      "text": "Dans Hunter × Hunter, Kirua vient d'une famille d'assassins. Quel est son nom de famille ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Zoldik", "Zoldyck", "Zaoldyeck"],
       "typoTolerance": true,
-      "explanation": "La famille Zoldik vit sur le mont Kukuru, derrière la « Porte de l'Épreuve » dont chaque battant pèse au moins 2 tonnes. Kirua en est l'héritier désigné.",
+      "explanation": "Son nom de famille est Zoldik (Zoldyck en anglais). Sa famille vit sur une montagne, derrière une porte géante qui pèse plusieurs tonnes.",
       "en": {
-        "text": "Free answer ✍️ What is Killua's surname, a famous family of assassins?",
-        "explanation": "The Zoldyck family lives on Kukuroo Mountain, behind the « Testing Gate », each door of which weighs at least 2 tonnes. Killua is the designated heir."
+        "text": "In Hunter × Hunter, Killua comes from a family of assassins. What is his surname?",
+        "explanation": "His surname is Zoldyck. His family lives on a mountain, behind a giant gate that weighs several tonnes."
       }
     },
     {
       "type": "MCQ",
-      "text": "Photo floutée 🔍 Ce chapeau rappelle celui de Luffy. Qui le lui a confié ?",
+      "text": "Ce chapeau ressemble à celui de Luffy, dans One Piece. Qui a donné son chapeau à Luffy ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "imageUrl": "images/chapeau-de-paille.jpg",
@@ -155,29 +155,29 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Shanks laisse son chapeau à Luffy, enfant, au village de Fuchsia, en lui faisant promettre de le lui rendre une fois devenu un grand pirate. Le chapeau appartenait avant à Gol D. Roger.",
+      "explanation": "C'est Shanks le Roux, un pirate que Luffy admire depuis l'enfance. Luffy lui a promis de le lui rendre quand il sera devenu un grand pirate.",
       "en": {
-        "text": "Blurred photo 🔍 This hat looks like Luffy's. Who entrusted it to him?",
+        "text": "This hat looks like Luffy's, in One Piece. Who gave Luffy his hat?",
         "choices": ["Red-Haired Shanks", "Gol D. Roger", "Monkey D. Garp", "Portgas D. Ace"],
-        "explanation": "Shanks leaves his hat with the child Luffy in Foosha Village, making him promise to give it back once he's a great pirate. The hat used to belong to Gol D. Roger."
+        "explanation": "It was Red-Haired Shanks, a pirate Luffy has admired since childhood. Luffy promised to give it back once he has become a great pirate."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Réponse libre ✍️ Comment s'appelle l'énergie vitale que maîtrisent les Hunters (3 lettres) ?",
+      "text": "Dans Hunter × Hunter, comment s'appelle l'énergie que les combattants apprennent à utiliser ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "acceptedAnswers": ["Nen", "Le Nen"],
       "typoTolerance": true,
-      "explanation": "Le Nen permet de contrôler l'aura, l'énergie vitale. Ses quatre principes de base sont le Ten, le Zetsu, le Ren et le Hatsu.",
+      "explanation": "Cette énergie s'appelle le Nen. C'est l'art de contrôler son aura, c'est-à-dire l'énergie de son corps. Chaque personnage peut créer ses propres pouvoirs avec le Nen.",
       "en": {
-        "text": "Free answer ✍️ What is the life energy Hunters master called (3 letters)?",
-        "explanation": "Nen lets you control your aura, your life energy. Its four basic principles are Ten, Zetsu, Ren and Hatsu."
+        "text": "In Hunter × Hunter, what is the name of the energy that fighters learn to use?",
+        "explanation": "This energy is called Nen. It is the art of controlling your aura, meaning your body's energy. Each character can create their own powers with Nen."
       }
     },
     {
       "type": "SLIDER",
-      "text": "Curseur 💰 Quelle est la toute première prime de Luffy, après Arlong Park (en millions de berrys) ?",
+      "text": "Dans One Piece, combien de millions de berrys vaut la toute première prime de Luffy ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "slider": {
@@ -188,27 +188,27 @@
         "margin": 5,
         "unit": "M ฿"
       },
-      "explanation": "30 millions de berrys : sa prime tombe après la défaite d'Arlong, dont la prime était de 20 millions. Elle passe à 100 millions après Alabasta.",
+      "explanation": "Sa première prime est de 30 millions de berrys. Il la reçoit après avoir battu Arlong, un pirate dont la prime était de 20 millions.",
       "en": {
-        "text": "Slider 💰 What is Luffy's very first bounty, after Arlong Park (in millions of berries)?",
-        "explanation": "30 million berries: his bounty comes after Arlong's defeat, whose own bounty was 20 million. It goes up to 100 million after Alabasta."
+        "text": "In One Piece, how many million berries is Luffy's very first bounty worth?",
+        "explanation": "His first bounty is 30 million berries. He gets it after beating Arlong, a pirate whose bounty was 20 million."
       }
     },
     {
       "type": "WHO_OF_US",
-      "text": "Qui de nous ? 🧭 Qui se perdrait en allant chercher du pain, comme Zoro ?",
+      "text": "Votez pour un joueur 🧭 Qui de nous se perdrait en allant chercher du pain, comme Zoro ?",
       "timeLimitSec": 20,
       "basePoints": 0,
       "majorityBonus": true,
-      "explanation": "Le sens de l'orientation catastrophique de Roronoa Zoro est un running gag depuis East Blue : il se perd même sur un bateau.",
+      "explanation": "Dans One Piece, Zoro n'a aucun sens de l'orientation. Il se perd tout le temps, même en ligne droite, et c'est une blague qui revient dans toute la série.",
       "en": {
-        "text": "Who of us? 🧭 Who would get lost going to buy bread, like Zoro?",
-        "explanation": "Roronoa Zoro's catastrophic sense of direction has been a running gag since East Blue: he even gets lost on a ship."
+        "text": "Vote for a player 🧭 Which one of us would get lost going to buy bread, like Zoro?",
+        "explanation": "In One Piece, Zoro has no sense of direction. He gets lost all the time, even in a straight line, and it is a running joke throughout the series."
       }
     },
     {
       "type": "MCQ",
-      "text": "Plusieurs réponses ✅ Lesquels de ces personnages font partie de la Brigade fantôme ?",
+      "text": "Dans Hunter × Hunter, lesquels sont membres de la Brigade fantôme ? Coche toutes les bonnes réponses.",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "choices": [
@@ -229,15 +229,15 @@
           "isCorrect": false
         }
       ],
-      "explanation": "La Brigade fantôme (Genei Ryodan) compte 13 membres dirigés par Chrollo Lucifer. Biscuit Krueger, elle, est une Hunter qui entraîne Gon et Kirua sur Greed Island.",
+      "explanation": "Il fallait cocher Nobunaga, Feitan et Shizuku. La Brigade fantôme est un groupe de voleurs dirigé par Chrollo. Biscuit Krueger, elle, est la professeure de Gon et Kirua.",
       "en": {
-        "text": "Several answers ✅ Which of these characters are members of the Phantom Troupe?",
-        "explanation": "The Phantom Troupe (Genei Ryodan) has 13 members led by Chrollo Lucilfer. Biscuit Krueger is a Hunter who trains Gon and Killua on Greed Island."
+        "text": "In Hunter × Hunter, which of these are members of the Phantom Troupe? Tick all the right answers.",
+        "explanation": "You had to tick Nobunaga, Feitan and Shizuku. The Phantom Troupe is a group of thieves led by Chrollo. Biscuit Krueger is Gon and Killua's teacher."
       }
     },
     {
       "type": "MCQ",
-      "text": "Qui a dit ? 💬 « Les rêves des hommes… ne meurent jamais ! »",
+      "text": "Dans One Piece, qui crie : « Les rêves des hommes ne meurent jamais ! »",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -258,49 +258,49 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Barbe Noire prononce cette phrase dans un bar de Mock Town, sur l'île de Jaya, devant Luffy et Zoro qui viennent de se laisser humilier par Bellamy.",
+      "explanation": "C'est Marshall D. Teach, surnommé Barbe Noire. Il le dit à Luffy et Zoro, dans la ville de Mock Town, après que le pirate Bellamy s'est moqué de leurs rêves.",
       "en": {
-        "text": "Who said it? 💬 \"People's dreams… never end!\"",
+        "text": "In One Piece, who shouts: \"People's dreams never end!\"",
         "choices": [
           "Monkey D. Luffy",
           "Gol D. Roger",
           "Edward Newgate (Whitebeard)",
           "Marshall D. Teach (Blackbeard)"
         ],
-        "explanation": "Blackbeard says this in a bar in Mock Town, on Jaya, in front of Luffy and Zoro, who have just let Bellamy humiliate them."
+        "explanation": "It is Marshall D. Teach, nicknamed Blackbeard. He says it to Luffy and Zoro, in the town of Mock Town, after the pirate Bellamy has mocked their dreams."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Zoom 🔎 Quel personnage de Hunter × Hunter se bat avec ce genre de jouet (en métal, et très lourd) ?",
+      "text": "Quel personnage de Hunter × Hunter se bat avec des yo-yos en métal très lourds ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "imageUrl": "images/yoyo.jpg",
       "imageEffect": "zoom",
       "acceptedAnswers": ["Kirua", "Killua", "Kirua Zoldik", "Killua Zoldyck"],
       "typoTolerance": true,
-      "explanation": "Les yo-yos de Kirua pèsent chacun environ 50 kg : c'est pour ça que personne d'autre n'arrive à les soulever lors de l'examen de Hunter.",
+      "explanation": "C'est Kirua, le meilleur ami de Gon. Chacun de ses yo-yos en métal pèse environ 50 kg.",
       "en": {
-        "text": "Zoom 🔎 Which Hunter × Hunter character fights with this kind of toy (metal, and very heavy)?",
-        "explanation": "Killua's yo-yos weigh about 50 kg each: that's why no one else can lift them during the Hunter Exam."
+        "text": "Which Hunter × Hunter character fights with very heavy metal yo-yos?",
+        "explanation": "It is Killua, Gon's best friend. Each of his metal yo-yos weighs about 50 kg."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 À Orange Town, comment s'appelle le chien qui garde la boutique de son maître disparu ?",
+      "text": "Mytho ! 🤥 Dans One Piece, quel est le nom du chien qui garde le magasin de son maître mort ?",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "Chouchou",
       "voteTimeSec": 20,
-      "explanation": "Chouchou garde l'animalerie de son maître, mort de maladie, et refuse de la quitter. Luffy le défend contre le pirate Baggy le Clown.",
+      "explanation": "Ce chien s'appelle Chouchou. Son maître tenait une boutique de nourriture pour animaux à Orange Town. Luffy l'aide contre les pirates de Baggy le Clown.",
       "en": {
-        "text": "Bluff! 🤥 In Orange Town, what is the name of the dog guarding his late master's shop?",
-        "explanation": "Chouchou guards the pet shop of his master, who died of illness, and refuses to leave it. Luffy defends him against the pirate Buggy the Clown."
+        "text": "Bluff! 🤥 In One Piece, what is the name of the dog guarding his dead master's shop?",
+        "explanation": "This dog is called Chouchou. His master ran a pet food shop in Orange Town. Luffy helps him against the pirates of Buggy the Clown."
       }
     },
     {
       "type": "PIN",
-      "text": "Point sur la carte 📍 Dans quelle ville du Japon est né Eiichirō Oda, l'auteur de One Piece ?",
+      "text": "Touchez sur la carte la ville du Japon où est né Eiichirō Oda, l'auteur de One Piece.",
       "imageUrl": "images/carte-japon.jpg",
       "timeLimitSec": 30,
       "basePoints": 1000,
@@ -309,15 +309,15 @@
         "y": 0.8245,
         "radius": 0.05
       },
-      "explanation": "Oda est né à Kumamoto, sur l'île de Kyūshū, en 1975. Après le séisme de 2016, la préfecture a installé des statues des membres de l'équipage dans ses villes.",
+      "explanation": "Il est né à Kumamoto, dans le sud du Japon, en 1975. Cette région a installé des statues des héros de One Piece dans plusieurs de ses villes.",
       "en": {
-        "text": "Pin it on the map 📍 In which Japanese city was Eiichirō Oda, the author of One Piece, born?",
-        "explanation": "Oda was born in Kumamoto, on the island of Kyūshū, in 1975. After the 2016 earthquake, the prefecture put up statues of the crew members in its towns."
+        "text": "On the map, tap the Japanese city where Eiichirō Oda, the author of One Piece, was born.",
+        "explanation": "He was born in Kumamoto, in the south of Japan, in 1975. This region has put up statues of the One Piece heroes in several of its towns."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Blind test au buzzer 🔔 Quel est le titre du tout premier générique de One Piece ?",
+      "text": "Écoutez, puis buzzez 🔔 Quel est le titre du tout premier générique de One Piece ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "buzzer": true,
@@ -328,28 +328,28 @@
       },
       "acceptedAnswers": ["We Are!", "We Are"],
       "typoTolerance": true,
-      "explanation": "« We Are! » est chanté par Hiroshi Kitadani, sur une musique de Kōhei Tanaka. C'est le générique des épisodes 1 à 47.",
+      "explanation": "Ce générique s'appelle « We Are! ». Il est chanté par Hiroshi Kitadani et ouvre les 47 premiers épisodes.",
       "en": {
-        "text": "Buzzer blind test 🔔 What is the title of One Piece's very first opening theme?",
-        "explanation": "« We Are! » is sung by Hiroshi Kitadani, with music by Kōhei Tanaka. It's the opening for episodes 1 to 47."
+        "text": "Listen, then buzz 🔔 What is the title of the very first One Piece opening song?",
+        "explanation": "This opening song is called \"We Are!\". It is sung by Hiroshi Kitadani and opens the first 47 episodes."
       }
     },
     {
       "type": "ORDER",
-      "text": "Remettez dans l'ordre 🏴‍☠️ Dans quel ordre ces pirates ont-ils rejoint l'équipage de Luffy ?",
+      "text": "Remettez ces pirates dans l'ordre où ils sont entrés dans l'équipage de Luffy, du premier au dernier.",
       "timeLimitSec": 35,
       "basePoints": 1000,
       "items": ["Roronoa Zoro", "Usopp", "Tony Tony Chopper", "Nico Robin", "Brook", "Jinbe"],
-      "explanation": "Zoro est recruté à Shells Town, Usopp au village de Sirop, Chopper sur l'île de Drum, Robin après Alabasta, Brook à Thriller Bark et Jinbe à Wano.",
+      "explanation": "Zoro est le tout premier. Viennent ensuite Usopp, le renne Chopper, l'archéologue Nico Robin, le squelette Brook et enfin l'homme-poisson Jinbe.",
       "en": {
-        "text": "Put in order 🏴‍☠️ In what order did these pirates join Luffy's crew?",
+        "text": "Put these pirates in the order they joined Luffy's crew, from first to last.",
         "items": ["Roronoa Zoro", "Usopp", "Tony Tony Chopper", "Nico Robin", "Brook", "Jinbe"],
-        "explanation": "Zoro is recruited in Shells Town, Usopp in Syrup Village, Chopper on Drum Island, Robin after Alabasta, Brook at Thriller Bark and Jinbe in Wano."
+        "explanation": "Zoro is the very first. Next come Usopp, the reindeer Chopper, the archaeologist Nico Robin, the skeleton Brook and finally the fish-man Jinbe."
       }
     },
     {
       "type": "MCQ",
-      "text": "À quel type de Nen appartient Gon ?",
+      "text": "Dans Hunter × Hunter, il existe six types de Nen. Quel est celui de Gon ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -370,16 +370,16 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Gon est du type Renforcement : lors du test de la divination par l'eau, le volume d'eau du verre augmente. Son « Jajanken » vient de là.",
+      "explanation": "Gon est du type Renforcement. Ce type permet de rendre son corps et ses coups beaucoup plus forts, comme son attaque « Jajanken ».",
       "en": {
-        "text": "Which Nen type is Gon?",
+        "text": "In Hunter × Hunter, there are six types of Nen. Which one is Gon's?",
         "choices": ["Emission", "Enhancement", "Transmutation", "Specialization"],
-        "explanation": "Gon is an Enhancer: in the water divination test, the volume of water in the glass increases. His « Jajanken » comes from that."
+        "explanation": "Gon is the Enhancement type. This type makes your body and your blows much stronger, like his \"Jajanken\" attack."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Vrai ou faux : le Vogue Merry a été construit par Franky.",
+      "text": "Vrai ou faux : dans One Piece, le bateau Vogue Merry a été construit par Franky.",
       "timeLimitSec": 15,
       "basePoints": 1000,
       "choices": [
@@ -392,27 +392,27 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Le Vogue Merry a été conçu par Merry, le majordome de Kaya, au village de Sirop. Franky construit le bateau suivant, le Thousand Sunny, avec le bois d'Adam.",
+      "explanation": "C'est faux. Le Vogue Merry a été dessiné par Merry, le majordome de Kaya, l'amie d'Usopp. Franky a construit le bateau suivant, le Thousand Sunny.",
       "en": {
-        "text": "True or false: the Going Merry was built by Franky.",
+        "text": "True or false: in One Piece, the ship Going Merry was built by Franky.",
         "choices": ["True", "False"],
-        "explanation": "The Going Merry was designed by Merry, Kaya's butler, in Syrup Village. Franky builds the next ship, the Thousand Sunny, from Adam wood."
+        "explanation": "It is false. The Going Merry was designed by Merry, the butler of Usopp's friend Kaya. Franky built the next ship, the Thousand Sunny."
       }
     },
     {
       "type": "WORD_CLOUD",
-      "text": "Nuage de mots ☁️ Quel pouvoir de fruit du démon (ou de Nen) aimerais-tu avoir ?",
+      "text": "Quel pouvoir de One Piece ou de Hunter × Hunter aimerais-tu avoir ? Écris-le.",
       "timeLimitSec": 25,
       "basePoints": 0,
-      "explanation": "Il existe trois grandes familles de fruits du démon : Paramecia, Zoan et Logia. Tous font perdre la capacité de nager.",
+      "explanation": "Dans One Piece, les pouvoirs viennent des fruits du démon. Mais ils ont un prix : la personne qui mange un de ces fruits ne peut plus jamais nager.",
       "en": {
-        "text": "Word cloud ☁️ Which Devil Fruit (or Nen) power would you like to have?",
-        "explanation": "There are three main families of Devil Fruits: Paramecia, Zoan and Logia. All of them take away the ability to swim."
+        "text": "Which power from One Piece or Hunter × Hunter would you like to have? Type it.",
+        "explanation": "In One Piece, powers come from Devil Fruits. But they have a price: anyone who eats one of these fruits can never swim again."
       }
     },
     {
       "type": "MCQ",
-      "text": "Pixelisé 🟦 Ce chewing-gum rappelle le pouvoir d'un personnage. Lequel, et comment s'appelle-t-il ?",
+      "text": "Ce chewing-gum rappelle un pouvoir de Hunter × Hunter. Quel est ce pouvoir, et qui l'utilise ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "imageUrl": "images/chewing-gum.jpg",
@@ -435,48 +435,48 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Le Bungee Gum de Hisoka a les propriétés du caoutchouc et du chewing-gum à la fois. Sa « Texture surprise » lui permet de reproduire n'importe quelle surface.",
+      "explanation": "C'est le « Bungee Gum » de Hisoka. Avec ce pouvoir, son aura devient collante comme un chewing-gum et élastique comme du caoutchouc.",
       "en": {
-        "text": "Pixelated 🟦 This chewing gum recalls a character's power. Which one, and what is it called?",
+        "text": "This chewing gum recalls a power from Hunter × Hunter. What is it, and who uses it?",
         "choices": [
           "Kurapika: \"Emperor Time\"",
           "Gon: \"Jajanken\"",
           "Hisoka: \"Bungee Gum\"",
           "Killua: \"Godspeed\""
         ],
-        "explanation": "Hisoka's Bungee Gum has the properties of both rubber and gum. His « Texture Surprise » lets him copy any surface."
+        "explanation": "It is Hisoka's \"Bungee Gum\". With this power, his aura becomes sticky like chewing gum and stretchy like rubber."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Réponse libre ✍️ Comment s'appelle la dernière île de Grand Line, où Gol D. Roger a laissé son trésor ?",
+      "text": "Dans One Piece, comment s'appelle la dernière île, où le trésor de Gol D. Roger est caché ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Laugh Tale", "Raftel", "Rough Tell"],
       "typoTolerance": true,
-      "explanation": "Laugh Tale a longtemps été appelée Raftel. Son vrai nom est révélé au chapitre 967 : Roger l'a baptisée ainsi en riant de ce qu'il y a trouvé.",
+      "explanation": "Cette île s'appelle Laugh Tale. Pendant longtemps, on a cru que son nom était Raftel. Roger l'a appelée ainsi parce qu'il a beaucoup ri en découvrant le trésor.",
       "en": {
-        "text": "Free answer ✍️ What is the name of the last island of the Grand Line, where Gol D. Roger left his treasure?",
-        "explanation": "Laugh Tale was long called Raftel. Its real name is revealed in chapter 967: Roger named it so, laughing at what he found there."
+        "text": "In One Piece, what is the name of the last island, where Gol D. Roger's treasure is hidden?",
+        "explanation": "This island is called Laugh Tale. For a long time, people thought its name was Raftel. Roger named it so because he laughed a lot when he found the treasure."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 Sur quelle île Gon a-t-il grandi, élevé par sa tante Mito ?",
+      "text": "Mytho ! 🤥 Dans Hunter × Hunter, comment s'appelle l'île où Gon a grandi ?",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "L'île de la Baleine",
       "voteTimeSec": 20,
-      "explanation": "Gon a grandi sur l'île de la Baleine avec sa tante Mito et son arrière-grand-mère. Il y revient à la fin de l'arc de l'Élection.",
+      "explanation": "Gon a grandi sur l'île de la Baleine. Il y a été élevé par sa tante Mito, car son père était parti à l'aventure.",
       "en": {
-        "text": "Bluff! 🤥 On which island did Gon grow up, raised by his aunt Mito?",
+        "text": "Bluff! 🤥 In Hunter × Hunter, what is the name of the island where Gon grew up?",
         "truth": "Whale Island",
-        "explanation": "Gon grew up on Whale Island with his aunt Mito and his great-grandmother. He returns there at the end of the Election arc."
+        "explanation": "Gon grew up on Whale Island. He was raised there by his aunt Mito, because his father had left on his adventures."
       }
     },
     {
       "type": "MCQ",
-      "text": "Écoutez à la révélation 🎵 Qui chante « departure! », le générique de Hunter × Hunter (2011) ?",
+      "text": "Quel chanteur interprète « departure! », le générique de la série Hunter × Hunter de 2011 ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "audio": {
@@ -503,15 +503,15 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Masatoshi Ono, chanteur du groupe de metal Galneryus, chante « departure! » (2011). Hiroshi Kitadani est la voix de « We Are! » dans One Piece.",
+      "explanation": "C'est Masatoshi Ono, qui chantait aussi dans le groupe de metal Galneryus. Hiroshi Kitadani, lui, chante le premier générique de One Piece.",
       "en": {
-        "text": "Listen at the reveal 🎵 Who sings \"departure!\", the Hunter × Hunter (2011) opening?",
-        "explanation": "Masatoshi Ono, singer of the metal band Galneryus, sings « departure! » (2011). Hiroshi Kitadani is the voice of « We Are! » in One Piece."
+        "text": "Which singer performs \"departure!\", the opening song of the 2011 Hunter × Hunter series?",
+        "explanation": "It is Masatoshi Ono, who also sang in the metal band Galneryus. Hiroshi Kitadani sings the first One Piece opening."
       }
     },
     {
       "type": "SLIDER",
-      "text": "Curseur 📺 Combien d'épisodes compte l'anime Hunter × Hunter de 2011 ?",
+      "text": "Combien d'épisodes compte la série animée Hunter × Hunter de 2011 ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "slider": {
@@ -522,16 +522,16 @@
         "margin": 5,
         "unit": "épisodes"
       },
-      "explanation": "148 épisodes, de 2011 à 2014, produits par Madhouse. L'anime s'arrête à la fin de l'arc de l'Élection, là où en était alors le manga.",
+      "explanation": "Cette série compte 148 épisodes, diffusés de 2011 à 2014. Il existe aussi une première série, plus ancienne, qui date de 1999.",
       "en": {
-        "text": "Slider 📺 How many episodes does the 2011 Hunter × Hunter anime have?",
+        "text": "How many episodes does the 2011 Hunter × Hunter animated series have?",
         "unit": "episodes",
-        "explanation": "148 episodes, from 2011 to 2014, produced by Madhouse. The anime stops at the end of the Election arc, where the manga was at the time."
+        "explanation": "This series has 148 episodes, shown from 2011 to 2014. There is also a first, older series, from 1999."
       }
     },
     {
       "type": "PIN",
-      "text": "Point sur la carte 📍 Dans quelle ville est né Yoshihiro Togashi, l'auteur de Hunter × Hunter ?",
+      "text": "Touchez sur la carte la ville du Japon où est né Yoshihiro Togashi, l'auteur de Hunter × Hunter.",
       "imageUrl": "images/carte-japon.jpg",
       "timeLimitSec": 30,
       "basePoints": 2000,
@@ -540,29 +540,29 @@
         "y": 0.4482,
         "radius": 0.05
       },
-      "explanation": "Togashi est né en 1966 à Shinjō, dans la préfecture de Yamagata, au nord de Honshū. Il est aussi l'auteur de YuYu Hakusho.",
+      "explanation": "Il est né en 1966 à Shinjō, dans le nord de l'île principale du Japon. Il est aussi l'auteur d'un autre manga célèbre, YuYu Hakusho.",
       "en": {
-        "text": "Pin it on the map 📍 In which city was Yoshihiro Togashi, the author of Hunter × Hunter, born?",
-        "explanation": "Togashi was born in 1966 in Shinjō, in Yamagata Prefecture, in northern Honshū. He also created YuYu Hakusho."
+        "text": "On the map, tap the Japanese town where Yoshihiro Togashi, the author of Hunter × Hunter, was born.",
+        "explanation": "He was born in 1966 in Shinjō, in the north of Japan's main island. He is also the author of another famous manga, YuYu Hakusho."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Au buzzer 🔔 Quel membre de la famille Zoldik abrite la mystérieuse créature Nanika ?",
+      "text": "Dans Hunter × Hunter, quel membre de la famille Zoldik abrite la créature Nanika dans son corps ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "buzzer": true,
       "acceptedAnswers": ["Alluka", "Arluka", "Aruka", "Alluka Zoldyck", "Alluka Zoldik"],
       "typoTolerance": true,
-      "explanation": "Alluka peut exaucer n'importe quel vœu grâce à Nanika, mais chaque demande a un prix terrible. Kirua est le seul à qui Nanika obéit sans contrepartie.",
+      "explanation": "C'est Alluka. Grâce à Nanika, Alluka peut réaliser n'importe quel vœu, mais quelqu'un doit ensuite payer un prix terrible. Seul Kirua peut faire un vœu sans danger.",
       "en": {
-        "text": "Buzzer 🔔 Which member of the Zoldyck family hosts the mysterious creature Nanika?",
-        "explanation": "Alluka can grant any wish thanks to Nanika, but every request comes at a terrible price. Killua is the only one Nanika obeys with nothing in return."
+        "text": "In Hunter × Hunter, which member of the Zoldyck family has the creature Nanika inside their body?",
+        "explanation": "It is Alluka. Thanks to Nanika, Alluka can grant any wish, but someone must then pay a terrible price. Only Killua can make a wish safely."
       }
     },
     {
       "type": "MCQ",
-      "text": "Avant One Piece, Eiichirō Oda a été l'assistant de quel mangaka ?",
+      "text": "Avant de créer One Piece, Eiichirō Oda était assistant. Pour quel auteur de manga travaillait-il ?",
       "timeLimitSec": 20,
       "basePoints": 2000,
       "choices": [
@@ -583,36 +583,36 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Oda a travaillé pour Nobuhiro Watsuki pendant Kenshin le vagabond. Il cite Akira Toriyama comme sa grande influence, mais n'a jamais été son assistant.",
+      "explanation": "Il travaillait pour Nobuhiro Watsuki, l'auteur de « Kenshin le vagabond ». Oda admire beaucoup Akira Toriyama, mais il n'a jamais été son assistant.",
       "en": {
-        "text": "Before One Piece, Eiichirō Oda was the assistant of which manga artist?",
+        "text": "Before creating One Piece, Eiichirō Oda was an assistant. Which manga author did he work for?",
         "choices": [
           "Nobuhiro Watsuki (Rurouni Kenshin)",
           "Akira Toriyama (Dragon Ball)",
           "Yoshihiro Togashi (YuYu Hakusho)",
           "Hirohiko Araki (JoJo's Bizarre Adventure)"
         ],
-        "explanation": "Oda worked for Nobuhiro Watsuki on Rurouni Kenshin. He cites Akira Toriyama as his big influence, but was never his assistant."
+        "explanation": "He worked for Nobuhiro Watsuki, the author of \"Rurouni Kenshin\". Oda greatly admires Akira Toriyama, but he was never his assistant."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Floutée 🔍 Comment s'appelle le Roi des Fourmis-Chimères ?",
+      "text": "Dans Hunter × Hunter, comment s'appelle le Roi des Fourmis-Chimères ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "imageUrl": "images/fourmis.jpg",
       "imageEffect": "blur",
       "acceptedAnswers": ["Meruem", "Méruem", "Merum"],
       "typoTolerance": true,
-      "explanation": "Son nom, choisi par la Reine, signifie « la lumière qui illumine tout ». Ses parties de gungi contre Komugi, une jeune championne aveugle, le transforment.",
+      "explanation": "Le Roi s'appelle Meruem. Il est très cruel au début. Il change peu à peu en jouant à un jeu de stratégie avec Komugi, une jeune fille aveugle.",
       "en": {
-        "text": "Blurred 🔍 What is the name of the Chimera Ant King?",
-        "explanation": "His name, chosen by the Queen, means « the light that illuminates all ». His games of gungi against Komugi, a young blind champion, transform him."
+        "text": "In Hunter × Hunter, what is the name of the Chimera Ant King?",
+        "explanation": "The King is called Meruem. He is very cruel at first. He slowly changes by playing a strategy game with Komugi, a young blind girl."
       }
     },
     {
       "type": "DRAW",
-      "text": "Dessine-moi ✏️ Un objet de One Piece ou de Hunter × Hunter !",
+      "text": "Un joueur dessine en secret un mot lié aux deux mangas. Les autres, écrivez ce que vous devinez !",
       "timeLimitSec": 90,
       "basePoints": 1000,
       "words": [
@@ -629,15 +629,15 @@
         "Fourmi",
         "Squelette"
       ],
-      "explanation": "L'escargophone (den den mushi) sert de téléphone dans One Piece. Les cartes à jouer sont l'arme favorite de Hisoka.",
+      "explanation": "Dans One Piece, l'escargophone est un escargot qui sert de téléphone. Dans Hunter × Hunter, Hisoka se bat avec des cartes à jouer.",
       "en": {
-        "text": "Draw it ✏️ An object from One Piece or Hunter × Hunter!",
-        "explanation": "The Den Den Mushi (transponder snail) is the phone in One Piece. Playing cards are Hisoka's favourite weapon."
+        "text": "One player secretly draws a word linked to the two manga. Everyone else, type what you think it is!",
+        "explanation": "In One Piece, the Den Den Mushi is a snail used as a telephone. In Hunter × Hunter, Hisoka fights with playing cards."
       }
     },
     {
       "type": "ORDER",
-      "text": "Finale 🏁 Remettez ces îles dans l'ordre où l'équipage de Luffy les visite.",
+      "text": "Finale 🏆 Remettez ces îles de One Piece dans l'ordre où l'équipage de Luffy les visite.",
       "timeLimitSec": 40,
       "basePoints": 2000,
       "items": [
@@ -648,9 +648,9 @@
         "L'île des Hommes-Poissons",
         "Dressrosa"
       ],
-      "explanation": "Alabasta (arc de Crocodile), Skypiea (île céleste), Water Seven, Thriller Bark (Gecko Moria), l'île des Hommes-Poissons après l'ellipse de deux ans, puis Dressrosa (Doflamingo).",
+      "explanation": "L'équipage visite le désert d'Alabasta, l'île du ciel Skypiea, la ville de Water Seven, le bateau géant Thriller Bark, l'île des Hommes-Poissons, puis Dressrosa.",
       "en": {
-        "text": "Final 🏁 Put these islands in the order Luffy's crew visits them.",
+        "text": "Final 🏆 Put these One Piece islands in the order Luffy's crew visits them.",
         "items": [
           "Alabasta",
           "Skypiea",
@@ -659,7 +659,7 @@
           "Fish-Man Island",
           "Dressrosa"
         ],
-        "explanation": "Alabasta (Crocodile arc), Skypiea (sky island), Water 7, Thriller Bark (Gecko Moria), Fish-Man Island after the two-year timeskip, then Dressrosa (Doflamingo)."
+        "explanation": "The crew visits the desert of Alabasta, the sky island Skypiea, the city of Water 7, the giant ship Thriller Bark, Fish-Man Island, then Dressrosa."
       }
     }
   ]

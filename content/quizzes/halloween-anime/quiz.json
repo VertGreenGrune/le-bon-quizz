@@ -6,11 +6,11 @@
   "coverImageUrl": "images/27-skeleton-dance.jpg",
   "questions": [
     {
-      "text": "Rébus 🧩 : 🎃 + 👑 = ? Indice : il s'ennuie et veut kidnapper le Père Noël.",
+      "text": "Quel personnage se cache derrière 🎃 + 👑 ? Indice : il s'ennuie et veut remplacer le Père Noël.",
       "imageUrl": "images/01-citrouilles.jpg",
       "timeLimitSec": 20,
       "basePoints": 1000,
-      "explanation": "Jack est le « Roi des citrouilles » d'Halloween Town dans L'Étrange Noël de monsieur Jack (1993). En VO, c'est Danny Elfman, le compositeur du film, qui chante pour lui.",
+      "explanation": "C'est Jack Skellington, le « Roi des citrouilles », héros du film « L'Étrange Noël de monsieur Jack » (1993).",
       "type": "MCQ",
       "choices": [
         {
@@ -31,32 +31,32 @@
         }
       ],
       "en": {
-        "text": "Rebus 🧩: 🎃 + 👑 = ? Clue: he's bored and wants to kidnap Santa Claus.",
+        "text": "Which character is hidden in 🎃 + 👑? Clue: he is bored and wants to replace Santa Claus.",
         "choices": ["Jack Skellington", "Oogie Boogie", "Zero", "The Mayor of Halloween Town"],
-        "explanation": "Jack is the « Pumpkin King » of Halloween Town in The Nightmare Before Christmas (1993). In the original version, Danny Elfman, the film's composer, sings for him."
+        "explanation": "It is Jack Skellington, the \"Pumpkin King\", hero of the film \"The Nightmare Before Christmas\" (1993)."
       }
     },
     {
-      "text": "Disney 👾 En VO, le petit monstre vert s'appelle Mike. Et dans la version française ?",
+      "text": "Dans « Monstres & Cie », comment s'appelle en français Mike, le petit monstre vert à un seul œil ?",
       "imageUrl": "images/17-deguisements.jpg",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "explanation": "Bob Razowski ! Et la petite Boo devient Bouh. À Monstropolis, l'énergie vient des cris des enfants… jusqu'à ce que Bob et Sulli découvrent que leurs rires sont bien plus puissants.",
+      "explanation": "En français, il s'appelle Bob Razowski (Mike Wazowski en anglais). Avec son ami Sulli, il découvre que le rire des enfants donne plus d'énergie que leurs cris.",
       "type": "TYPE_ANSWER",
       "acceptedAnswers": ["Bob Razowski", "Bob", "Razowski"],
       "typoTolerance": true,
       "en": {
-        "text": "Disney 👾 In English the little green monster is called Mike. And in the French version?",
-        "explanation": "Bob Razowski! And little Boo becomes Bouh. In Monstropolis, energy comes from children's screams… until Mike and Sulley discover that their laughter is much more powerful."
+        "text": "In \"Monsters, Inc.\", what is Mike, the little one-eyed green monster, called in the French version?",
+        "explanation": "In French, he is called Bob Razowski (Mike Wazowski in English). With his friend Sulley, he discovers that children's laughter gives more energy than their screams."
       }
     },
     {
-      "text": "Pac-Man 👾 Les quatre fantômes s'appellent Blinky, Pinky, Inky et Clyde. Lequel est orange ?",
+      "text": "Dans le jeu vidéo Pac-Man, comment s'appelle le fantôme orange ?",
       "imageUrl": "images/03-pac-man.jpg",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "imageEffect": "pixelate",
-      "explanation": "Clyde est orange, Blinky rouge, Pinky rose et Inky bleu. Chacun chasse à sa façon : Blinky vous suit à la trace, Pinky essaie de vous couper la route… et Clyde se balade un peu au hasard. Pac-Man (Namco) est sorti en 1980.",
+      "explanation": "Le fantôme orange s'appelle Clyde. Blinky est rouge, Pinky est rose et Inky est bleu. Pac-Man est sorti en 1980.",
       "type": "MCQ",
       "choices": [
         {
@@ -77,31 +77,31 @@
         }
       ],
       "en": {
-        "text": "Pac-Man 👾 The four ghosts are Blinky, Pinky, Inky and Clyde. Which one is orange?",
-        "explanation": "Clyde is orange, Blinky red, Pinky pink and Inky blue. Each hunts in its own way: Blinky follows you, Pinky tries to cut you off… and Clyde wanders around a bit randomly. Pac-Man (Namco) came out in 1980."
+        "text": "In the video game Pac-Man, what is the name of the orange ghost?",
+        "explanation": "The orange ghost is called Clyde. Blinky is red, Pinky is pink and Inky is blue. Pac-Man came out in 1980."
       }
     },
     {
-      "text": "Mytho ! 🤥 SOS Fantômes (1984), que ne doivent JAMAIS faire les chasseurs de fantômes avec leurs packs de protons ?",
+      "text": "Mytho ! 🤥 Dans « SOS Fantômes » (1984), que ne faut-il JAMAIS faire avec les armes à protons ?",
       "imageUrl": "images/25-ecto-1.jpg",
       "timeLimitSec": 45,
       "basePoints": 1000,
-      "explanation": "Egon répète qu'il ne faut jamais croiser les effluves (\"Don't cross the streams\") sous peine de provoquer une inversion ionique totale. Ils finiront pourtant par le faire à la toute fin pour vaincre Gozer.",
+      "explanation": "Il ne faut jamais croiser les effluves, c'est-à-dire les rayons des armes, car cela pourrait tout détruire. À la fin du film, les héros le font quand même pour battre Gozer.",
       "type": "BLUFF",
       "truth": "Croiser les effluves",
       "voteTimeSec": 20,
       "en": {
-        "text": "Bluff! 🤥 Ghostbusters (1984): what must ghostbusters NEVER do with their proton packs?",
+        "text": "Bluff! 🤥 In \"Ghostbusters\" (1984), what must you NEVER do with the proton weapons?",
         "truth": "Cross the streams",
-        "explanation": "Egon keeps saying never to cross the streams (\"Don't cross the streams\") or it causes total protonic reversal. Yet they end up doing it at the very end to defeat Gozer."
+        "explanation": "You must never cross the streams, meaning the beams of the weapons, because it could destroy everything. At the end of the film, the heroes do it anyway to defeat Gozer."
       }
     },
     {
-      "text": "Vrai ou faux : le masque de Michael Myers (Halloween, 1978) est celui du capitaine Kirk (Star Trek), repeint en blanc.",
+      "text": "Vrai ou faux : dans « Halloween » (1978), le tueur porte un masque du capitaine Kirk peint en blanc.",
       "imageUrl": "images/23-chat-noir.jpg",
       "timeLimitSec": 15,
       "basePoints": 1000,
-      "explanation": "Vrai ! Avec un tout petit budget, l'équipe de John Carpenter a acheté un masque de William Shatner (le capitaine Kirk) pour moins de deux dollars, a agrandi les trous des yeux et l'a peint en blanc.",
+      "explanation": "C'est vrai. Le film avait très peu d'argent. L'équipe a donc acheté un masque bon marché du capitaine Kirk, le héros de « Star Trek », puis l'a peint en blanc.",
       "type": "TRUE_FALSE",
       "choices": [
         {
@@ -114,17 +114,17 @@
         }
       ],
       "en": {
-        "text": "True or false: Michael Myers' mask (Halloween, 1978) is Captain Kirk's (Star Trek), painted white.",
+        "text": "True or false: in \"Halloween\" (1978), the killer wears a Captain Kirk mask painted white.",
         "choices": ["True", "False"],
-        "explanation": "True! On a tiny budget, John Carpenter's crew bought a William Shatner (Captain Kirk) mask for under two dollars, widened the eye holes and painted it white."
+        "explanation": "It is true. The film had very little money. So the crew bought a cheap mask of Captain Kirk, the hero of \"Star Trek\", and painted it white."
       }
     },
     {
-      "text": "Scooby-Doo 🐕 Le nom « Scooby-Doo » vient des paroles d'une chanson. Laquelle ?",
+      "text": "De quelle chanson vient le nom du chien « Scooby-Doo » ?",
       "imageUrl": "images/05-mystery-machine.jpg",
       "timeLimitSec": 20,
       "basePoints": 1000,
-      "explanation": "Fred Silverman, le patron des programmes de CBS, a eu le déclic en entendant Sinatra chanter « doo-be-doo-be-doo » à la fin de Strangers in the Night (1966). La série est arrivée en 1969. En photo : une réplique de la Mystery Machine.",
+      "explanation": "Il vient de « Strangers in the Night », où Frank Sinatra chante « doo-be-doo-be-doo ». La série a commencé en 1969. La photo montre une copie de la camionnette des héros.",
       "type": "MCQ",
       "choices": [
         {
@@ -145,30 +145,30 @@
         }
       ],
       "en": {
-        "text": "Scooby-Doo 🐕 The name \"Scooby-Doo\" comes from a song's lyrics. Which one?",
-        "explanation": "Fred Silverman, head of programming at CBS, had the idea hearing Sinatra sing « doo-be-doo-be-doo » at the end of Strangers in the Night (1966). The series arrived in 1969. In the photo: a replica of the Mystery Machine."
+        "text": "Which song does the name of the dog \"Scooby-Doo\" come from?",
+        "explanation": "It comes from \"Strangers in the Night\", where Frank Sinatra sings \"doo-be-doo-be-doo\". The series began in 1969. The photo shows a copy of the heroes' van."
       }
     },
     {
-      "text": "Scooby-Doo 🔍 En VF, Shaggy s'appelle Sammy. Quel est le nom VF de Velma, la fille à lunettes ?",
+      "text": "Dans « Scooby-Doo », comment s'appelle en français Velma, la fille à lunettes ?",
       "imageUrl": "images/04-dogue-allemand.jpg",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "explanation": "Véra ! Daphné et Fred, eux, gardent leur prénom. Scooby est un dogue allemand (en photo) : son dessinateur, Iwao Takamoto, a pris le contre-pied de tous les critères de la race.",
+      "explanation": "En français, Velma s'appelle Véra. Shaggy s'appelle Sammy, mais Fred et Daphné gardent leur nom. La photo montre un dogue allemand, la race de Scooby.",
       "type": "TYPE_ANSWER",
       "acceptedAnswers": ["Véra", "Vera Dinkley"],
       "typoTolerance": true,
       "en": {
-        "text": "Scooby-Doo 🔍 In the French dub, Shaggy is called Sammy. What is the French name of Velma, the girl with glasses?",
-        "explanation": "Véra! Daphne and Fred keep their names. Scooby is a Great Dane (in the photo): his designer, Iwao Takamoto, did the opposite of all the breed's standards."
+        "text": "In \"Scooby-Doo\", what is Velma, the girl with glasses, called in the French version?",
+        "explanation": "In French, Velma is called Véra. Shaggy is called Sammy, but Fred and Daphne keep their names. The photo shows a Great Dane, Scooby's breed."
       }
     },
     {
-      "text": "Frissons au cinéma 🎬 Remettez ces films dans l'ordre de sortie, du plus ancien au plus récent.",
+      "text": "Remettez ces films dans l'ordre de leur sortie, du plus ancien au plus récent.",
       "imageUrl": "images/09-stanley-hotel.jpg",
       "timeLimitSec": 40,
       "basePoints": 1000,
-      "explanation": "1984, 1988, 1993, 1995, 2005. Hocus Pocus a fait un flop à sa sortie, avant de devenir un classique d'Halloween grâce aux rediffusions à la télé, au point d'avoir une suite en 2022.",
+      "explanation": "« SOS Fantômes » date de 1984, « Beetlejuice » de 1988, « Hocus Pocus » de 1993, « Casper » de 1995 et « Les Noces funèbres » de 2005.",
       "type": "ORDER",
       "items": [
         "SOS Fantômes",
@@ -178,17 +178,17 @@
         "Les Noces funèbres"
       ],
       "en": {
-        "text": "Movie chills 🎬 Put these films in release order, oldest first.",
+        "text": "Put these films in the order they were released, from the oldest to the most recent.",
         "items": ["Ghostbusters", "Beetlejuice", "Hocus Pocus", "Casper", "Corpse Bride"],
-        "explanation": "1984, 1988, 1993, 1995, 2005. Hocus Pocus flopped on release, before becoming a Halloween classic thanks to TV reruns, to the point of getting a sequel in 2022."
+        "explanation": "\"Ghostbusters\" dates from 1984, \"Beetlejuice\" from 1988, \"Hocus Pocus\" from 1993, \"Casper\" from 1995 and \"Corpse Bride\" from 2005."
       }
     },
     {
-      "text": "Dans Casper, quel est l'objectif principal de la « machine Lazarus » ?",
+      "text": "Dans le film « Casper » (1995), à quoi sert la machine appelée « Lazarus » ?",
       "imageUrl": "images/29-friendly-ghost.jpg",
       "timeLimitSec": 45,
       "basePoints": 2000,
-      "explanation": "Teigneux, Crado et Bouffi. Casper est né en 1945 dans un dessin animé des studios Famous (en photo) : un petit fantôme qui ne veut faire peur à personne. Le film de 1995 est l'un des premiers à avoir un héros entièrement en images de synthèse.",
+      "explanation": "Cette machine sert à ramener les morts à la vie. Son nom vient de Lazare, un homme ressuscité par Jésus dans la Bible. La photo montre le tout premier dessin animé de Casper, sorti en 1945.",
       "type": "MCQ",
       "choices": [
         {
@@ -209,38 +209,54 @@
         }
       ],
       "en": {
-        "text": "In Casper, what is the main purpose of the \"Lazarus machine\"?",
+        "text": "In the film \"Casper\" (1995), what is the machine called \"Lazarus\" for?",
         "choices": [
           "To lock up ghosts",
           "To make ghosts visible",
           "To bring the dead back to life",
           "To destroy ghosts"
         ],
-        "explanation": "Stretch, Stinkie and Fatso. Casper was born in 1945 in a Famous Studios cartoon (in the photo): a little ghost who doesn't want to scare anyone. The 1995 film is one of the first with a fully computer-generated hero."
+        "explanation": "This machine is for bringing the dead back to life. Its name comes from Lazarus, a man raised from the dead by Jesus in the Bible. The photo shows the very first Casper cartoon, from 1945."
       }
     },
     {
-      "text": "Le Voyage de Chihiro 🏮 Quelle méthode Yubaba utilise-t-elle pour s'assurer la loyauté absolue de ses employés ?",
+      "text": "Dans « Le Voyage de Chihiro », que vole la sorcière Yubaba à ses employés pour les garder avec elle ?",
       "imageUrl": "images/10-dogo-onsen.jpg",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "imageEffect": "zoom",
-      "explanation": "Sans-Visage (Kaonashi en japonais). Les bains de Yubaba s'inspirent en partie de vieux bains japonais comme le Dōgo Onsen de Matsuyama (en photo). Le film a reçu l'Oscar du meilleur film d'animation en 2003.",
+      "explanation": "Yubaba vole le nom de ses employés. Ceux qui oublient leur vrai nom ne peuvent plus partir. Elle appelle ainsi Chihiro « Sen ». La photo montre des bains japonais, à Matsuyama.",
       "type": "TYPE_ANSWER",
-      "acceptedAnswers": ["Elle vole leurs noms", "vole de nom"],
+      "acceptedAnswers": [
+        "Leur nom",
+        "Leurs noms",
+        "Elle vole leurs noms",
+        "vole de nom",
+        "Le nom",
+        "Leur prénom",
+        "Leur identité"
+      ],
       "typoTolerance": true,
       "en": {
-        "text": "Spirited Away 🏮 What method does Yubaba use to make sure her employees are completely loyal?",
-        "acceptedAnswers": ["She steals their names", "stealing their names", "steals names"],
-        "explanation": "No-Face (Kaonashi in Japanese). Yubaba's bathhouse is partly inspired by old Japanese baths like Dōgo Onsen in Matsuyama (in the photo). The film won the Oscar for Best Animated Feature in 2003."
+        "text": "In \"Spirited Away\", what does the witch Yubaba steal from her workers to keep them with her?",
+        "acceptedAnswers": [
+          "Their name",
+          "Their names",
+          "The name",
+          "She steals their names",
+          "stealing their names",
+          "steals names",
+          "Their identity"
+        ],
+        "explanation": "Yubaba steals her workers' names. Those who forget their real name can never leave. That is why she calls Chihiro \"Sen\". The photo shows a Japanese bathhouse, in Matsuyama."
       }
     },
     {
-      "text": "Mon voisin Totoro, comment s'appellent les petites boules de suie aux grands yeux ?",
+      "text": "Dans « Mon voisin Totoro », comment s'appellent les petites boules de suie noires aux grands yeux ?",
       "imageUrl": "images/16-foret-automne.jpg",
       "timeLimitSec": 20,
       "basePoints": 1000,
-      "explanation": "Les noiraudes (susuwatari en japonais) quittent la maison quand la famille éclate de rire. Miyazaki les a fait revenir dans Le Voyage de Chihiro, où elles portent le charbon de Kamaji.",
+      "explanation": "Elles s'appellent les noiraudes. Elles vivent dans les vieilles maisons vides. On les voit aussi dans « Le Voyage de Chihiro », où elles transportent du charbon.",
       "type": "MCQ",
       "choices": [
         {
@@ -261,34 +277,34 @@
         }
       ],
       "en": {
-        "text": "My Neighbor Totoro: what are the little big-eyed soot balls called in French?",
+        "text": "In \"My Neighbor Totoro\", what are the little black soot balls with big eyes called in French?",
         "choices": ["Les poussiérots", "Les charbonnets", "Les suies-suies", "Les noiraudes"],
-        "explanation": "The noiraudes (susuwatari in Japanese, soot sprites in English) leave the house when the family bursts out laughing. Miyazaki brought them back in Spirited Away, where they carry Kamaji's coal."
+        "explanation": "In French they are called \"les noiraudes\" (soot sprites in English). They live in old empty houses. They also appear in \"Spirited Away\", where they carry coal."
       }
     },
     {
-      "text": "Death Note 📓 Ryuk, le dieu de la mort qui suit Light, est accro à un fruit du monde des humains. Lequel ?",
+      "text": "Mytho ! 🤥 Dans le manga « Death Note », quel fruit le dieu de la mort Ryuk adore-t-il ?",
       "imageUrl": "images/12-kohada-koheiji.jpg",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "imageEffect": "blur",
-      "explanation": "Les pommes ! Privé de pommes, Ryuk se tord dans tous les sens ; celles du monde des dieux de la mort sont, dit-il, sèches comme du sable. En photo : le fantôme Kohada Koheiji, peint par Hokusai (vers 1831).",
+      "explanation": "Ryuk adore les pommes. S'il n'en mange pas, son corps se tord dans tous les sens. L'image montre un fantôme peint par l'artiste japonais Hokusai, vers 1831.",
       "type": "BLUFF",
       "truth": "Pommes",
       "voteTimeSec": 20,
       "en": {
-        "text": "Death Note 📓 Ryuk, the death god who follows Light, is hooked on a fruit from the human world. Which one?",
+        "text": "Bluff! 🤥 In the manga \"Death Note\", which fruit does the death god Ryuk love?",
         "truth": "Apples",
-        "explanation": "Apples! Without them, Ryuk twists himself into knots; those in the death gods' world are, he says, as dry as sand. In the photo: the ghost Kohada Koheiji, painted by Hokusai (around 1831)."
+        "explanation": "Ryuk loves apples. If he does not eat any, his body twists in every direction. The picture shows a ghost painted by the Japanese artist Hokusai, around 1831."
       }
     },
     {
-      "text": "Jujutsu Kaisen 🩸 Sukuna, le roi des fléaux, a été découpé en doigts maudits. Combien de doigts ?",
+      "text": "Dans « Jujutsu Kaisen », combien de doigts maudits du monstre Sukuna existe-t-il ?",
       "imageUrl": "images/13-takiyasha.jpg",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "imageEffect": "zoom",
-      "explanation": "Vingt doigts : Sukuna avait quatre bras ! Yuji Itadori avale le premier pour sauver ses amis et devient son hôte. En photo : la sorcière Takiyasha et son squelette géant, estampe d'Utagawa Kuniyoshi (vers 1844).",
+      "explanation": "Il existe 20 doigts, car Sukuna avait quatre bras. Le héros, Yuji Itadori, avale l'un de ces doigts et le monstre entre dans son corps.",
       "type": "SLIDER",
       "slider": {
         "max": 30,
@@ -299,17 +315,17 @@
         "correct": 20
       },
       "en": {
-        "text": "Jujutsu Kaisen 🩸 Sukuna, the King of Curses, was cut up into cursed fingers. How many fingers?",
+        "text": "In \"Jujutsu Kaisen\", how many cursed fingers of the monster Sukuna are there?",
         "unit": "fingers",
-        "explanation": "Twenty fingers: Sukuna had four arms! Yuji Itadori swallows the first one to save his friends and becomes his host. In the photo: the witch Takiyasha and her giant skeleton, a print by Utagawa Kuniyoshi (around 1844)."
+        "explanation": "There are 20 fingers, because Sukuna had four arms. The hero, Yuji Itadori, swallows one of these fingers and the monster enters his body."
       }
     },
     {
-      "text": "Demon Slayer 🗡️ Le soleil tue les démons. Comment Tanjirō transporte-t-il sa sœur transformée pendant la journée ?",
+      "text": "Dans « Demon Slayer », comment Tanjirō protège-t-il sa sœur du soleil quand il la transporte ?",
       "imageUrl": "images/14-foret-nikko.jpg",
       "timeLimitSec": 20,
       "basePoints": 1000,
-      "explanation": "Dans une caisse en bois portée sur le dos, où Nezuko se fait toute petite. Elle porte aussi un bâillon de bambou pour ne mordre personne. Demon Slayer (Kimetsu no Yaiba) a été publié de 2016 à 2020.",
+      "explanation": "Il la transporte dans une caisse en bois, sur son dos. Sa sœur Nezuko est devenue un démon, et le soleil tue les démons. Elle peut rapetisser pour entrer dans la caisse.",
       "type": "MCQ",
       "choices": [
         {
@@ -330,37 +346,37 @@
         }
       ],
       "en": {
-        "text": "Demon Slayer 🗡️ Sunlight kills demons. How does Tanjirō carry his transformed sister during the day?",
+        "text": "In \"Demon Slayer\", how does Tanjirō protect his sister from the sun when he carries her?",
         "choices": [
           "In a wooden box on his back",
           "Under a big red umbrella",
           "In a wicker basket",
           "Hidden under his cape"
         ],
-        "explanation": "In a wooden box on his back, where Nezuko makes herself tiny. She also wears a bamboo muzzle so she doesn't bite anyone. Demon Slayer (Kimetsu no Yaiba) ran from 2016 to 2020."
+        "explanation": "He carries her in a wooden box on his back. His sister Nezuko has become a demon, and sunlight kills demons. She can shrink to fit in the box."
       }
     },
     {
-      "text": "Pokémon 👻 Le Pokémon spectre Fantominus évolue en Spectrum… puis en quel Pokémon ?",
+      "text": "Le Pokémon Fantominus évolue en Spectrum. En quel Pokémon Spectrum évolue-t-il ensuite ?",
       "imageUrl": "images/15-sekien-ten.jpg",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "imageEffect": "pixelate",
-      "explanation": "Ectoplasma (Gengar en VO). Pour l'obtenir, il faut échanger son Spectrum avec un ami ! Dans les premiers jeux, les fantômes hantent la Tour Pokémon de Lavanville. En photo : un yōkai dessiné par Toriyama Sekien en 1776.",
+      "explanation": "Spectrum évolue en Ectoplasma (Gengar en anglais). Pour cela, il faut l'échanger avec un autre joueur. L'image montre un esprit japonais dessiné en 1776.",
       "type": "TYPE_ANSWER",
       "acceptedAnswers": ["Ectoplasma", "Gengar"],
       "typoTolerance": true,
       "en": {
-        "text": "Pokémon 👻 The Ghost Pokémon Gastly evolves into Haunter… then into which Pokémon?",
-        "explanation": "Gengar (Ectoplasma in French). To get it, you have to trade your Haunter with a friend! In the first games, ghosts haunt the Pokémon Tower in Lavender Town. In the photo: a yōkai drawn by Toriyama Sekien in 1776."
+        "text": "The Pokémon Gastly evolves into Haunter. Which Pokémon does Haunter then evolve into?",
+        "explanation": "Haunter evolves into Gengar (Ectoplasma in French). For this, you must trade it with another player. The picture shows a Japanese spirit drawn in 1776."
       }
     },
     {
-      "text": "Dans Le Château ambulant, où se trouve le prince Justin ?",
+      "text": "Touchez sur l'image le prince Justin, un personnage du film « Le Château ambulant ».",
       "imageUrl": "images/16-ghibli.jpg",
       "timeLimitSec": 45,
       "basePoints": 1000,
-      "explanation": "Karl Tastroff… comme « catastrophe » ! En VO, c'est le professeur E. Gadd. Avec son aspirateur, l'Ectoblast, Luigi capture les fantômes du manoir pour délivrer Mario, prisonnier du roi Boo.",
+      "explanation": "Il fallait toucher l'épouvantail à chapeau, en haut à droite. Dans le film, une sorcellerie a changé le prince Justin en épouvantail à tête de navet. Le baiser de Sophie le délivre.",
       "type": "PIN",
       "zone": {
         "x": 0.8145,
@@ -368,16 +384,16 @@
         "radius": 0.07
       },
       "en": {
-        "text": "In Howl's Moving Castle, where is Prince Justin?",
-        "explanation": "Karl Tastroff… as in « catastrophe »! In English he's Professor E. Gadd. With his vacuum, the Poltergust, Luigi captures the mansion's ghosts to free Mario, held prisoner by King Boo."
+        "text": "On the picture, tap Prince Justin, a character from the film \"Howl's Moving Castle\".",
+        "explanation": "You had to tap the scarecrow with a hat, at the top right. In the film, a spell has turned Prince Justin into a scarecrow with a turnip head. Sophie's kiss frees him."
       }
     },
     {
-      "text": "Vrai ou faux : dans Minecraft, une citrouille sur la tête permet de regarder un Enderman sans le fâcher.",
+      "text": "Vrai ou faux : dans Minecraft, porter une citrouille permet de regarder un Enderman sans danger.",
       "imageUrl": "images/03-champ-de-citrouilles.jpg",
       "timeLimitSec": 15,
       "basePoints": 1000,
-      "explanation": "Vrai ! Sans citrouille, croiser le regard d'un Enderman le rend furieux. Le prix à payer : la citrouille cache une bonne partie de l'écran. Les Endermen sont arrivés dans le jeu en 2011.",
+      "explanation": "C'est vrai. Sans citrouille sur la tête, si vous regardez un Enderman dans les yeux, il vous attaque. Mais la citrouille cache une partie de l'écran.",
       "type": "TRUE_FALSE",
       "choices": [
         {
@@ -390,27 +406,27 @@
         }
       ],
       "en": {
-        "text": "True or false: in Minecraft, wearing a pumpkin on your head lets you look at an Enderman without making it angry.",
+        "text": "True or false: in Minecraft, wearing a pumpkin lets you look at an Enderman safely.",
         "choices": ["True", "False"],
-        "explanation": "True! Without a pumpkin, meeting an Enderman's gaze makes it furious. The price: the pumpkin hides a good part of the screen. Endermen arrived in the game in 2011."
+        "explanation": "It is true. Without a pumpkin on your head, if you look an Enderman in the eyes, it attacks you. But the pumpkin hides part of the screen."
       }
     },
     {
-      "text": "Trouve cet animal déguisé pour Halloween",
+      "text": "Un joueur dessine en secret un animal déguisé pour Halloween. Les autres, écrivez votre réponse !",
       "timeLimitSec": 90,
       "basePoints": 1000,
       "type": "DRAW",
       "words": ["chat sorcière", "chien vampire", "serpent diable"],
       "en": {
-        "text": "Find this animal in a Halloween costume"
+        "text": "One player secretly draws an animal in a Halloween costume. Everyone else, type your guess!"
       }
     },
     {
-      "text": "Harry Potter 🏰 Nick Quasi-Sans-Tête a raté de peu sa décapitation. Combien de coups de hache émoussée a-t-il reçus ?",
+      "text": "Dans Harry Potter, combien de coups de hache Nick Quasi-Sans-Tête a-t-il reçus sur le cou ?",
       "imageUrl": "images/19-chateau-cantacuzino.jpg",
       "timeLimitSec": 25,
       "basePoints": 2000,
-      "explanation": "Quarante-cinq coups, et sa tête tient encore par un lambeau de peau : voilà pourquoi le club des Chasseurs sans tête refuse de l'accueillir. Dans La Chambre des secrets, Harry fête avec lui son 500e anniversaire de mort.",
+      "explanation": "Il a reçu 45 coups d'une hache mal aiguisée, mais sa tête tient encore par un bout de peau. C'est pour cela qu'on l'appelle « Quasi-Sans-Tête ».",
       "type": "SLIDER",
       "slider": {
         "max": 60,
@@ -421,32 +437,32 @@
         "correct": 45
       },
       "en": {
-        "text": "Harry Potter 🏰 Nearly Headless Nick narrowly missed being beheaded. How many blows of a blunt axe did he get?",
+        "text": "In Harry Potter, how many blows of the axe did Nearly Headless Nick receive on the neck?",
         "unit": "blows",
-        "explanation": "Forty-five blows, and his head still hangs by a strip of skin: that's why the Headless Hunt won't let him join. In Chamber of Secrets, Harry celebrates his 500th Deathday with him."
+        "explanation": "He received 45 blows from a blunt axe, but his head still hangs on by a bit of skin. That is why he is called \"Nearly Headless\"."
       }
     },
     {
-      "text": "Harry Potter 🚽 Quel fantôme pleurnichard hante les toilettes des filles du deuxième étage de Poudlard ?",
+      "text": "Dans Harry Potter, quel fantôme pleure sans arrêt dans les toilettes des filles de Poudlard ?",
       "imageUrl": "images/20-toilettes.jpg",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "explanation": "Mimi Geignarde (Moaning Myrtle en VO) est morte dans ces toilettes en croisant le regard du Basilic, libéré de la Chambre des secrets par Tom Jedusor cinquante ans plus tôt.",
+      "explanation": "C'est Mimi Geignarde (Moaning Myrtle en anglais). Elle est morte dans ces toilettes, tuée par le regard du Basilic, le serpent géant de la Chambre des secrets.",
       "type": "TYPE_ANSWER",
       "acceptedAnswers": ["Mimi Geignarde", "Mimi", "Mimi la Geignarde"],
       "typoTolerance": true,
       "en": {
-        "text": "Harry Potter 🚽 Which whiny ghost haunts the girls' toilets on Hogwarts' second floor?",
+        "text": "In Harry Potter, which ghost cries all the time in the girls' toilets at Hogwarts?",
         "acceptedAnswers": ["Moaning Myrtle", "Myrtle"],
-        "explanation": "Moaning Myrtle (Mimi Geignarde in French) died in those toilets meeting the Basilisk's gaze, released from the Chamber of Secrets by Tom Riddle fifty years earlier."
+        "explanation": "It is Moaning Myrtle (Mimi Geignarde in French). She died in those toilets, killed by the gaze of the Basilisk, the giant snake of the Chamber of Secrets."
       }
     },
     {
-      "text": "Lesquels de ces personnages sont des fantômes ? (plusieurs réponses)",
+      "text": "Lesquels de ces personnages sont des fantômes ? Cochez toutes les bonnes réponses.",
       "imageUrl": "images/27-skeleton-dance.jpg",
       "timeLimitSec": 25,
       "basePoints": 1000,
-      "explanation": "La Chose est une main vivante, pas un fantôme ! Les Boo, eux, cachent leur visage quand Mario les regarde et avancent dès qu'il a le dos tourné. En photo : The Skeleton Dance (Disney, 1929), l'ancêtre des dessins animés d'Halloween.",
+      "explanation": "Il fallait cocher Danny Fenton (moitié humain, moitié fantôme, dans « Danny Fantôme »), Désastre (dans « Esprit Fantômes ») et les Boo de Super Mario. La Chose est une main vivante, pas un fantôme.",
       "type": "MCQ",
       "choices": [
         {
@@ -458,7 +474,7 @@
           "isCorrect": true
         },
         {
-          "text": "Desastre",
+          "text": "Désastre",
           "isCorrect": true
         },
         {
@@ -467,22 +483,22 @@
         }
       ],
       "en": {
-        "text": "Which of these characters are ghosts? (several answers)",
+        "text": "Which of these characters are ghosts? Tick all the right answers.",
         "choices": [
           "Thing (The Addams Family)",
           "Danny Fenton",
-          "Desastre",
+          "Désastre",
           "The Boos (Super Mario)"
         ],
-        "explanation": "Thing is a living hand, not a ghost! The Boos hide their faces when Mario looks at them and move as soon as he turns his back. In the photo: The Skeleton Dance (Disney, 1929), the ancestor of Halloween cartoons."
+        "explanation": "You had to tick Danny Fenton (half human, half ghost, in \"Danny Phantom\"), Désastre (in the French series \"Esprit Fantômes\") and the Boos from Super Mario. Thing is a living hand, not a ghost."
       }
     },
     {
-      "text": "Gremlins (1984) 🌙 Trois règles à respecter avec un mogwaï comme Gizmo. Laquelle n'en fait PAS partie ?",
+      "text": "Dans le film « Gremlins », laquelle de ces règles n'existe PAS pour s'occuper d'un mogwaï ?",
       "imageUrl": "images/12-maison-kansas.jpg",
       "timeLimitSec": 20,
       "basePoints": 1000,
-      "explanation": "La lumière vive le blesse (le soleil le tue), l'eau le fait se multiplier, et un repas après minuit le transforme en gremlin. Le film se passe à Noël, dans la petite ville de Kingston Falls.",
+      "explanation": "La règle « ne jamais le laisser seul la nuit » n'existe pas. Les trois vraies règles sont : pas de lumière vive, pas d'eau et pas de nourriture après minuit.",
       "type": "MCQ",
       "choices": [
         {
@@ -503,23 +519,23 @@
         }
       ],
       "en": {
-        "text": "Gremlins (1984) 🌙 Three rules for a mogwai like Gizmo. Which one is NOT one of them?",
+        "text": "In the film \"Gremlins\", which of these rules for looking after a mogwai does NOT exist?",
         "choices": [
           "Never expose it to light",
           "Never get it wet",
           "Never leave it alone at night",
           "Never feed it after midnight"
         ],
-        "explanation": "Bright light hurts it (sunlight kills it), water makes it multiply, and a meal after midnight turns it into a gremlin. The film is set at Christmas, in the small town of Kingston Falls."
+        "explanation": "The rule \"never leave it alone at night\" does not exist. The three real rules are: no bright light, no water and no food after midnight."
       }
     },
     {
-      "text": "Qui a dit ? 🗣️ « Je ne bois jamais… de vin. »",
+      "text": "Quel personnage de film dit cette phrase célèbre : « Je ne bois jamais… de vin » ?",
       "imageUrl": "images/23-chauve-souris.jpg",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "imageEffect": "blur",
-      "explanation": "Réplique culte de Bela Lugosi dans Dracula (1931) : « I never drink… wine. » Lugosi avait déjà joué le comte au théâtre, à Broadway, et il a été enterré avec sa cape.",
+      "explanation": "C'est le comte Dracula, dans le film « Dracula » de 1931. Il ne boit pas de vin, car il boit du sang. Le rôle est joué par l'acteur Bela Lugosi.",
       "type": "MCQ",
       "choices": [
         {
@@ -540,32 +556,32 @@
         }
       ],
       "en": {
-        "text": "Who said it? 🗣️ \"I never drink… wine.\"",
+        "text": "Which film character says this famous line: \"I never drink… wine\"?",
         "choices": ["Count Dracula", "Gomez Addams", "Beetlejuice", "Frankenstein's monster"],
-        "explanation": "Bela Lugosi's cult line in Dracula (1931): \"I never drink… wine.\" Lugosi had already played the count on stage, on Broadway, and he was buried in his cape."
+        "explanation": "It is Count Dracula, in the 1931 film \"Dracula\". He does not drink wine, because he drinks blood. The role is played by the actor Bela Lugosi."
       }
     },
     {
-      "text": "Mytho ! 🤥 Le roman Frankenstein (1818) de Mary Shelley a un sous-titre : « Frankenstein ou… » quoi ?",
+      "text": "Mytho ! 🤥 Quel est le deuxième titre du roman « Frankenstein » : « Frankenstein ou… » ?",
       "imageUrl": "images/24-mary-shelley.jpg",
       "timeLimitSec": 45,
       "basePoints": 1000,
-      "explanation": "Frankenstein ou le Prométhée moderne : comme Prométhée, qui vola le feu aux dieux, Victor Frankenstein défie la nature. Et la créature n'a pas de nom : Frankenstein, c'est le savant, pas le monstre !",
+      "explanation": "Le titre complet est « Frankenstein ou le Prométhée moderne ». Dans un mythe grec, Prométhée a créé les hommes. Attention : Frankenstein est le nom du savant, pas celui du monstre.",
       "type": "BLUFF",
       "truth": "Le Prométhée moderne",
       "voteTimeSec": 20,
       "en": {
-        "text": "Bluff! 🤥 Mary Shelley's novel Frankenstein (1818) has a subtitle: \"Frankenstein; or,…\" what?",
+        "text": "Bluff! 🤥 What is the second title of the novel \"Frankenstein\": \"Frankenstein; or, …\"?",
         "truth": "The Modern Prometheus",
-        "explanation": "Frankenstein; or, The Modern Prometheus: like Prometheus, who stole fire from the gods, Victor Frankenstein defies nature. And the creature has no name: Frankenstein is the scientist, not the monster!"
+        "explanation": "The full title is \"Frankenstein; or, The Modern Prometheus\". In Greek myth, Prometheus created humans. Careful: Frankenstein is the name of the scientist, not of the monster."
       }
     },
     {
-      "text": "Point sur l'image 📍 En 1816, Mary Shelley a imaginé Frankenstein au bord d'un lac. Pointez ce lac !",
+      "text": "En 1816, Mary Shelley a inventé l'histoire de Frankenstein près d'un lac. Touchez ce lac sur la carte.",
       "imageUrl": "images/carte-europe.png",
       "timeLimitSec": 30,
       "basePoints": 1000,
-      "explanation": "Le lac Léman ! À la villa Diodati, près de Genève, Lord Byron lance un défi : chacun écrit une histoire de fantômes. Mary Shelley, 18 ans, en tire Frankenstein, et John Polidori Le Vampire. Il fait si froid qu'on parle de « l'année sans été ».",
+      "explanation": "Il fallait toucher le lac Léman, près de Genève, en Suisse. Mary Shelley, 18 ans, y passait l'été avec des amis. Le poète Lord Byron a proposé que chacun écrive une histoire de fantômes.",
       "type": "PIN",
       "zone": {
         "x": 0.3567,
@@ -573,17 +589,17 @@
         "radius": 0.03
       },
       "en": {
-        "text": "Pin it 📍 In 1816, Mary Shelley came up with Frankenstein by a lake. Point to that lake!",
-        "explanation": "Lake Geneva! At the Villa Diodati, near Geneva, Lord Byron sets a challenge: everyone writes a ghost story. Mary Shelley, 18, makes Frankenstein out of it, and John Polidori The Vampyre. It was so cold that it's called « the year without a summer »."
+        "text": "In 1816, Mary Shelley invented the story of Frankenstein near a lake. Tap that lake on the map.",
+        "explanation": "You had to tap Lake Geneva, in Switzerland. Mary Shelley, aged 18, was spending the summer there with friends. The poet Lord Byron suggested that each of them write a ghost story."
       }
     },
     {
-      "text": "Le Horla (1887) de Maupassant 👁️ Quel phénomène prouve au narrateur qu'un être invisible vit chez lui ?",
+      "text": "Dans « Le Horla » de Maupassant, quel fait prouve au héros qu'un être invisible vit chez lui ?",
       "imageUrl": "images/27-maupassant.jpg",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "imageEffect": "pixelate",
-      "explanation": "La nuit, quelqu'un boit l'eau, et même le lait, de sa carafe, alors qu'il est seul et que tout est fermé. Maupassant (en photo, par Nadar) a écrit deux versions de cette nouvelle, en 1886 et 1887.",
+      "explanation": "Sa carafe d'eau se vide pendant qu'il dort, alors qu'il est seul et que tout est fermé à clé. La photo montre Guy de Maupassant, l'auteur de cette histoire de 1887.",
       "type": "MCQ",
       "choices": [
         {
@@ -604,37 +620,37 @@
         }
       ],
       "en": {
-        "text": "Maupassant's The Horla (1887) 👁️ Which phenomenon proves to the narrator that an invisible being lives in his house?",
+        "text": "In Maupassant's story \"The Horla\", what proves to the hero that an invisible being lives in his house?",
         "choices": [
           "His mirrors break at night",
           "His water jug empties while he sleeps",
           "His candles go out by themselves",
           "His dog refuses to enter the bedroom"
         ],
-        "explanation": "At night, someone drinks the water, and even the milk, from his jug, while he's alone and everything is locked. Maupassant (in the photo, by Nadar) wrote two versions of this story, in 1886 and 1887."
+        "explanation": "His water jug empties while he sleeps, although he is alone and everything is locked. The photo shows Guy de Maupassant, the author of this 1887 story."
       }
     },
     {
-      "text": "Le Fantôme de l'Opéra 🎭 Dans le roman de Gaston Leroux (1910), quel est le prénom du Fantôme ?",
+      "text": "Quel est le prénom du Fantôme dans le roman « Le Fantôme de l'Opéra » de Gaston Leroux ?",
       "imageUrl": "images/26-palais-garnier.jpg",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "imageEffect": "zoom",
-      "explanation": "Erik, un génie défiguré caché dans les dessous du Palais Garnier (en photo), au bord d'un lac souterrain. Ce « lac » existe : une immense citerne sous l'Opéra, où les pompiers de Paris viennent s'entraîner.",
+      "explanation": "Le Fantôme s'appelle Erik. Il a le visage déformé et vit caché sous l'Opéra de Paris, que l'on voit sur la photo. Il y a vraiment un grand réservoir d'eau sous ce bâtiment.",
       "type": "TYPE_ANSWER",
       "acceptedAnswers": ["Erik", "Éric"],
       "typoTolerance": true,
       "en": {
-        "text": "The Phantom of the Opera 🎭 In Gaston Leroux's novel (1910), what is the Phantom's first name?",
-        "explanation": "Erik, a disfigured genius hidden in the depths of the Palais Garnier (in the photo), by an underground lake. This « lake » exists: a huge tank under the Opera, where Paris firefighters come to train."
+        "text": "What is the Phantom's first name in Gaston Leroux's novel \"The Phantom of the Opera\"?",
+        "explanation": "The Phantom is called Erik. His face is disfigured and he lives hidden under the Paris Opera, shown in the photo. There really is a large water tank under this building."
       }
     },
     {
-      "text": "Point sur l'image 📍 Le château du comte Dracula se trouve en Transylvanie. Pointez la Transylvanie sur la carte.",
+      "text": "Touchez sur la carte la Transylvanie, la région où se trouve le château du comte Dracula.",
       "imageUrl": "images/carte-europe.png",
       "timeLimitSec": 30,
       "basePoints": 1000,
-      "explanation": "La Transylvanie est au cœur de la Roumanie, entourée par les Carpates. Bram Stoker n'y est jamais allé : il s'est documenté dans les bibliothèques. Le château de Bran, vendu aux touristes comme « le château de Dracula », n'a presque rien à voir avec le roman.",
+      "explanation": "La Transylvanie est au centre de la Roumanie, dans les montagnes des Carpates. Bram Stoker, l'auteur de « Dracula », n'y est jamais allé : il a tout appris dans des livres.",
       "type": "PIN",
       "zone": {
         "x": 0.6981,
@@ -642,15 +658,15 @@
         "radius": 0.04
       },
       "en": {
-        "text": "Pin it 📍 Count Dracula's castle is in Transylvania. Point to Transylvania on the map.",
-        "explanation": "Transylvania is at the heart of Romania, surrounded by the Carpathians. Bram Stoker never went there: he did his research in libraries. Bran Castle, sold to tourists as « Dracula's castle », has almost nothing to do with the novel."
+        "text": "On the map, tap Transylvania, the region where Count Dracula's castle is.",
+        "explanation": "Transylvania is in the centre of Romania, in the Carpathian mountains. Bram Stoker, the author of \"Dracula\", never went there: he learned everything from books."
       }
     },
     {
-      "text": "Dessine-moi 🎨 Un joueur dessine en secret une star d'Halloween de la pop culture, les autres devinent en l'écrivant !",
+      "text": "Un joueur dessine en secret un personnage célèbre qui fait peur. Les autres, écrivez votre réponse !",
       "timeLimitSec": 90,
       "basePoints": 1000,
-      "explanation": "Astuce de dessinateur : commencez par le détail qui se reconnaît au premier coup d'œil : la cape de Dracula, les boulons de Frankenstein, la grande bouche de Pac-Man, le masque de Ghostface…",
+      "explanation": "Un détail suffit souvent à reconnaître un personnage : la cape de Dracula, les boulons du monstre de Frankenstein ou la grande bouche de Pac-Man.",
       "type": "DRAW",
       "words": [
         "Casper",
@@ -667,16 +683,16 @@
         "La Chose"
       ],
       "en": {
-        "text": "Draw it 🎨 One player secretly draws a pop-culture Halloween star, the others guess by typing!",
-        "explanation": "A drawer's tip: start with the detail you recognise at first glance: Dracula's cape, Frankenstein's bolts, Pac-Man's big mouth, Ghostface's mask…"
+        "text": "One player secretly draws a famous spooky character. Everyone else, type your guess!",
+        "explanation": "One detail is often enough to recognise a character: Dracula's cape, the bolts of Frankenstein's monster or Pac-Man's big mouth."
       }
     },
     {
-      "text": "Finale 🏆 Les grands classiques qui font peur : remettez-les dans l'ordre de publication, du plus ancien au plus récent.",
+      "text": "Finale 🏆 Remettez ces histoires qui font peur dans l'ordre de publication, de la plus ancienne à la plus récente.",
       "imageUrl": "images/07-edgar-poe.jpg",
       "timeLimitSec": 45,
       "basePoints": 2000,
-      "explanation": "1818, 1843, 1887, 1897, 1910, 1986. C'est Charles Baudelaire qui a traduit Le Chat noir et les autres contes de Poe (en photo) en français, dans les années 1850.",
+      "explanation": "Frankenstein date de 1818, Le Chat noir de 1843, Le Horla de 1887, Dracula de 1897, Le Fantôme de l'Opéra de 1910 et Ça de 1986.",
       "type": "ORDER",
       "items": [
         "Frankenstein (Mary Shelley)",
@@ -687,7 +703,7 @@
         "Ça (Stephen King)"
       ],
       "en": {
-        "text": "Final 🏆 The great scary classics: put them in order of publication, oldest first.",
+        "text": "Final 🏆 Put these scary stories in order of publication, from the oldest to the most recent.",
         "items": [
           "Frankenstein (Mary Shelley)",
           "The Black Cat (Edgar Allan Poe)",
@@ -696,7 +712,7 @@
           "The Phantom of the Opera (Gaston Leroux)",
           "It (Stephen King)"
         ],
-        "explanation": "1818, 1843, 1887, 1897, 1910, 1986. Charles Baudelaire translated The Black Cat and Poe's other tales (in the photo) into French, in the 1850s."
+        "explanation": "Frankenstein dates from 1818, The Black Cat from 1843, The Horla from 1887, Dracula from 1897, The Phantom of the Opera from 1910 and It from 1986."
       }
     }
   ]

@@ -9,6 +9,7 @@ interface RawQuestion {
   choices?: { isCorrect?: boolean }[];
   slider?: { min: number; max: number; correct: number; margin: number };
   en?: unknown;
+  explanation?: string;
 }
 
 /**
@@ -20,6 +21,9 @@ const ROOT = join(import.meta.dirname, '../../../content/quizzes');
 
 /** Sliders whose range is natural and can't move (e.g. a month: 1–12). */
 const FIXED_RANGE = new Set(['halloween#5']);
+
+/** Types with nothing to explain: no right answer, or a word drawn by a player. */
+const NO_ANSWER_TO_EXPLAIN = new Set(['POLL', 'WHO_OF_US', 'WORD_CLOUD', 'DRAW']);
 
 const quizzes = readdirSync(ROOT)
   .filter((dir) => existsSync(join(ROOT, dir, 'quiz.json')))
@@ -83,6 +87,15 @@ describe('bundled quizzes (T48)', () => {
         const en = QuestionEnSchema.safeParse(q.en);
         expect(en.success, `question ${i + 1}: ${en.error?.message}`).toBe(true);
         expect(en.data?.text, `question ${i + 1} has no English text`).toBeTruthy();
+      });
+    });
+
+    it('explains every answer in French and English (T71)', () => {
+      quiz.questions.forEach((q, i) => {
+        if (NO_ANSWER_TO_EXPLAIN.has(q.type ?? 'MCQ')) return;
+        const en = QuestionEnSchema.safeParse(q.en);
+        expect(q.explanation, `question ${i + 1} has no explanation`).toBeTruthy();
+        expect(en.data?.explanation, `question ${i + 1} has no English explanation`).toBeTruthy();
       });
     });
   });

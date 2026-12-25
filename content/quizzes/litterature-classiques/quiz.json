@@ -5,7 +5,7 @@
   "questions": [
     {
       "type": "POLL",
-      "text": "Sondage 📚 Au lycée, les lectures obligatoires, tu les…",
+      "text": "Sondage 📚 Au lycée, que faisais-tu quand il fallait lire un livre pour les cours ?",
       "timeLimitSec": 15,
       "basePoints": 0,
       "choices": [
@@ -22,16 +22,16 @@
           "text": "Faisais semblant"
         }
       ],
-      "explanation": "Pas de jugement ici… mais Les Misérables font plus de 1 500 pages dans leur version intégrale, alors on comprend.",
+      "explanation": "Certains classiques sont très longs : « Les Misérables » compte plus de 1 500 pages. Beaucoup d'élèves n'en lisent donc que des extraits.",
       "en": {
-        "text": "Poll 📚 At school, the set books, you…",
+        "text": "Poll 📚 At school, what did you do when you had to read a book for class?",
         "choices": ["Read them in full", "Read the summary", "Watched the film", "Pretended"],
-        "explanation": "No judgement here… but Les Misérables runs to over 1,500 pages unabridged, so we understand."
+        "explanation": "Some classics are very long: \"Les Misérables\" has more than 1,500 pages. So many students only read extracts from it."
       }
     },
     {
       "type": "MCQ",
-      "text": "Qui a écrit Les Misérables (1862) ?",
+      "text": "Qui a écrit le roman « Les Misérables » ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -52,29 +52,29 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Victor Hugo, alors en exil à Guernesey. Le roman suit Jean Valjean, ancien forçat condamné pour avoir volé un pain.",
+      "explanation": "Ce roman est de Victor Hugo. Il raconte la vie de Jean Valjean, un homme envoyé au bagne pour avoir volé un pain.",
       "en": {
-        "text": "Who wrote Les Misérables (1862)?",
-        "explanation": "Victor Hugo, then in exile on Guernsey. The novel follows Jean Valjean, a former convict sentenced for stealing a loaf of bread."
+        "text": "Who wrote the novel \"Les Misérables\"?",
+        "explanation": "This novel is by Victor Hugo. It tells the life of Jean Valjean, a man sent to a prison camp for stealing a loaf of bread."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Le Petit Prince 🦊 Quel animal demande au Petit Prince de l'apprivoiser ?",
+      "text": "Dans « Le Petit Prince », quel animal demande au Petit Prince de l'apprivoiser ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Renard", "Le renard"],
       "typoTolerance": true,
-      "explanation": "Le renard, qui lui confie : « On ne voit bien qu'avec le cœur. L'essentiel est invisible pour les yeux. »",
+      "explanation": "C'est le renard. Il apprend au Petit Prince ce qu'est l'amitié et lui dit : « L'essentiel est invisible pour les yeux. »",
       "en": {
-        "text": "The Little Prince 🦊 Which animal asks the Little Prince to tame it?",
+        "text": "In \"The Little Prince\", which animal asks the Little Prince to tame it?",
         "acceptedAnswers": ["Fox", "The fox"],
-        "explanation": "The fox, who tells him: « One sees clearly only with the heart. What is essential is invisible to the eye. »"
+        "explanation": "It is the fox. He teaches the Little Prince what friendship is, and that the most important things cannot be seen with the eyes."
       }
     },
     {
       "type": "MATCH",
-      "text": "Associer 📖 Reliez chaque héros à son auteur.",
+      "text": "Reliez chaque héros de roman à l'écrivain qui l'a créé.",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "pairs": [
@@ -127,15 +127,15 @@
           }
         }
       ],
-      "explanation": "Les Misérables, Les Trois Mousquetaires, Madame Bovary, L'Assommoir, Le Rouge et le Noir et Le Père Goriot : six classiques du XIXe siècle.",
+      "explanation": "Jean Valjean est de Victor Hugo, d'Artagnan d'Alexandre Dumas, Emma Bovary de Gustave Flaubert, Gervaise d'Émile Zola, Julien Sorel de Stendhal et Eugène de Rastignac d'Honoré de Balzac.",
       "en": {
-        "text": "Match 📖 Link each hero to their author.",
-        "explanation": "Les Misérables, The Three Musketeers, Madame Bovary, L'Assommoir, The Red and the Black and Père Goriot: six 19th-century classics."
+        "text": "Link each hero of a novel to the writer who created them.",
+        "explanation": "Jean Valjean is by Victor Hugo, d'Artagnan by Alexandre Dumas, Emma Bovary by Gustave Flaubert, Gervaise by Émile Zola, Julien Sorel by Stendhal and Eugène de Rastignac by Honoré de Balzac."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Vrai ou faux : Jules Verne a écrit Le Tour du monde en quatre-vingts jours.",
+      "text": "Vrai ou faux : Jules Verne a écrit « Le Tour du monde en quatre-vingts jours ».",
       "timeLimitSec": 15,
       "basePoints": 1000,
       "choices": [
@@ -148,16 +148,16 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Vrai, en 1872. Phileas Fogg gagne son pari grâce au décalage horaire : en voyageant vers l'est, il a « gagné » un jour sans s'en rendre compte.",
+      "explanation": "C'est vrai. Le héros, Phileas Fogg, croit avoir perdu son pari. Mais en voyageant vers l'est, il a gagné un jour grâce au décalage horaire.",
       "en": {
-        "text": "True or false: Jules Verne wrote Around the World in Eighty Days.",
+        "text": "True or false: Jules Verne wrote \"Around the World in Eighty Days\".",
         "choices": ["True", "False"],
-        "explanation": "True, in 1872. Phileas Fogg wins his bet thanks to time zones: travelling east, he « gained » a day without realising."
+        "explanation": "It is true. The hero, Phileas Fogg, thinks he has lost his bet. But by travelling east, he has gained a day thanks to the time difference."
       }
     },
     {
       "type": "SLIDER",
-      "text": "Jules Verne 🐙 Vingt mille lieues sous les mers… combien de lieues, exactement ?",
+      "text": "Dans le titre du roman de Jules Verne, combien de lieues parcourt-on « sous les mers » ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "slider": {
@@ -168,29 +168,29 @@
         "margin": 0,
         "unit": "lieues"
       },
-      "explanation": "20 000 lieues, soit environ 80 000 km : c'est la distance parcourue par le Nautilus du capitaine Nemo, pas la profondeur !",
+      "explanation": "Le titre est « Vingt mille lieues sous les mers ». 20 000 lieues font environ 80 000 km. C'est la distance parcourue par le sous-marin, pas la profondeur.",
       "en": {
-        "text": "Jules Verne 🐙 Twenty Thousand Leagues Under the Sea… how many leagues, exactly?",
+        "text": "In the title of Jules Verne's novel, how many leagues are travelled \"under the sea\"?",
         "unit": "leagues",
-        "explanation": "20,000 leagues, about 80,000 km: that's the distance travelled by Captain Nemo's Nautilus, not the depth!"
+        "explanation": "The title is \"Twenty Thousand Leagues Under the Sea\". 20,000 leagues is about 80,000 km. It is the distance travelled by the submarine, not the depth."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 Quel est le vrai nom de Voltaire ?",
+      "text": "Mytho ! 🤥 Voltaire est un nom d'écrivain. Quel était son vrai nom ?",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "François-Marie Arouet",
       "voteTimeSec": 20,
-      "explanation": "François-Marie Arouet. Il prend le nom de Voltaire vers 1718, en sortant de la Bastille, où il avait été enfermé pour des vers insolents contre le Régent.",
+      "explanation": "Il s'appelait François-Marie Arouet. Il a choisi le nom de Voltaire vers 1718, après avoir passé près d'un an en prison à la Bastille pour des écrits insolents.",
       "en": {
-        "text": "Bluff! 🤥 What is Voltaire's real name?",
-        "explanation": "François-Marie Arouet. He took the name Voltaire around 1718, on leaving the Bastille, where he'd been locked up for cheeky verses against the Regent."
+        "text": "Bluff! 🤥 Voltaire is a pen name. What was the writer's real name?",
+        "explanation": "His name was François-Marie Arouet. He chose the name Voltaire around 1718, after spending nearly a year in the Bastille prison for insolent writings."
       }
     },
     {
       "type": "MCQ",
-      "text": "Les Trois Mousquetaires ⚔️ Combien sont-ils vraiment, d'Artagnan compris ?",
+      "text": "Combien sont les héros des « Trois Mousquetaires », si on compte aussi d'Artagnan ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "choices": [
@@ -211,41 +211,41 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Quatre : Athos, Porthos, Aramis… et d'Artagnan, qui ne devient mousquetaire qu'au cours du roman. « Tous pour un, un pour tous ! »",
+      "explanation": "Ils sont quatre : Athos, Porthos, Aramis et d'Artagnan. D'Artagnan n'est pas encore mousquetaire au début de l'histoire.",
       "en": {
-        "text": "The Three Musketeers ⚔️ How many are there really, counting d'Artagnan?",
-        "explanation": "Four: Athos, Porthos, Aramis… and d'Artagnan, who only becomes a musketeer during the novel. « All for one, one for all! »"
+        "text": "How many heroes are there in \"The Three Musketeers\", if you also count d'Artagnan?",
+        "explanation": "There are four of them: Athos, Porthos, Aramis and d'Artagnan. D'Artagnan is not yet a musketeer at the start of the story."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Au buzzer 🔔 Qui a écrit Le Petit Prince ?",
+      "text": "Au buzzer 🔔 Qui a écrit et dessiné « Le Petit Prince » ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Antoine de Saint-Exupéry", "Saint-Exupéry", "Saint Exupery"],
       "typoTolerance": true,
       "buzzer": true,
-      "explanation": "Antoine de Saint-Exupéry, aviateur, en 1943 à New York. C'est l'un des livres les plus traduits au monde.",
+      "explanation": "C'est Antoine de Saint-Exupéry, qui était aussi pilote d'avion. Le livre est sorti en 1943 à New York. C'est l'un des livres les plus traduits au monde.",
       "en": {
-        "text": "Buzzer 🔔 Who wrote The Little Prince?",
-        "explanation": "Antoine de Saint-Exupéry, an aviator, in 1943 in New York. It's one of the most translated books in the world."
+        "text": "Buzzer 🔔 Who wrote and illustrated \"The Little Prince\"?",
+        "explanation": "It is Antoine de Saint-Exupéry, who was also a pilot. The book was published in 1943 in New York. It is one of the most translated books in the world."
       }
     },
     {
       "type": "ORDER",
-      "text": "Remettez ces auteurs dans l'ordre de naissance, du plus ancien au plus récent.",
+      "text": "Remettez ces écrivains français dans l'ordre de leur naissance, du plus ancien au plus récent.",
       "timeLimitSec": 40,
       "basePoints": 1000,
       "items": ["Molière", "Voltaire", "Victor Hugo", "Émile Zola", "Marcel Pagnol"],
-      "explanation": "Molière (1622), Voltaire (1694), Victor Hugo (1802), Émile Zola (1840), Marcel Pagnol (1895).",
+      "explanation": "Molière est né en 1622, Voltaire en 1694, Victor Hugo en 1802, Émile Zola en 1840 et Marcel Pagnol en 1895.",
       "en": {
-        "text": "Put these authors in order of birth, oldest first.",
-        "explanation": "Molière (1622), Voltaire (1694), Victor Hugo (1802), Émile Zola (1840), Marcel Pagnol (1895)."
+        "text": "Put these French writers in order of birth, from the oldest to the most recent.",
+        "explanation": "Molière was born in 1622, Voltaire in 1694, Victor Hugo in 1802, Émile Zola in 1840 and Marcel Pagnol in 1895."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quel roman commence par « Aujourd'hui, maman est morte » ?",
+      "text": "Quel roman commence par la phrase « Aujourd'hui, maman est morte » ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -266,28 +266,28 @@
           "isCorrect": true
         }
       ],
-      "explanation": "L'Étranger d'Albert Camus (1942) : « Aujourd'hui, maman est morte. Ou peut-être hier, je ne sais pas. » La Nausée est de Sartre, Bonjour tristesse de Françoise Sagan.",
+      "explanation": "C'est « L'Étranger », d'Albert Camus, publié en 1942. « La Peste » est aussi de Camus, « La Nausée » est de Jean-Paul Sartre et « Bonjour tristesse » de Françoise Sagan.",
       "en": {
-        "text": "Which novel begins \"Mother died today\" (« Aujourd'hui, maman est morte »)?",
+        "text": "Which French novel begins with the sentence \"Mother died today\"?",
         "choices": ["The Plague", "Nausea", "Bonjour Tristesse", "The Stranger"],
-        "explanation": "Albert Camus's The Stranger (1942): « Mother died today. Or maybe yesterday, I don't know. » Nausea is by Sartre, Bonjour Tristesse by Françoise Sagan."
+        "explanation": "It is \"The Stranger\", by Albert Camus, published in 1942. \"The Plague\" is also by Camus, \"Nausea\" is by Jean-Paul Sartre and \"Bonjour Tristesse\" by Françoise Sagan."
       }
     },
     {
       "type": "WHO_OF_US",
-      "text": "Qui de nous ? 🎩 Qui ferait le meilleur gentleman cambrioleur, façon Arsène Lupin ?",
+      "text": "Votez pour un joueur 🎩 Qui de nous serait le meilleur gentleman cambrioleur, comme Arsène Lupin ?",
       "timeLimitSec": 20,
       "basePoints": 0,
       "majorityBonus": true,
-      "explanation": "Arsène Lupin vole les riches avec élégance et laisse souvent sa carte de visite sur les lieux du « crime ».",
+      "explanation": "Arsène Lupin est un voleur élégant et très malin. Il vole surtout les riches et laisse parfois sa carte de visite chez ses victimes.",
       "en": {
-        "text": "Who of us? 🎩 Who would make the best gentleman thief, Arsène Lupin style?",
-        "explanation": "Arsène Lupin robs the rich with elegance and often leaves his calling card at the scene of the « crime »."
+        "text": "Vote for a player 🎩 Which one of us would be the best gentleman thief, like Arsène Lupin?",
+        "explanation": "Arsène Lupin is an elegant and very clever thief. He mostly robs the rich and sometimes leaves his calling card with his victims."
       }
     },
     {
       "type": "MCQ",
-      "text": "Quel écrivain a créé Arsène Lupin ?",
+      "text": "Quel écrivain a inventé le personnage d'Arsène Lupin ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -308,15 +308,15 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Maurice Leblanc, en 1905. Il l'a même opposé à « Herlock Sholmès », clin d'œil peu discret au détective de Conan Doyle. Gaston Leroux, lui, a créé Rouletabille.",
+      "explanation": "Arsène Lupin a été inventé par Maurice Leblanc, en 1905. Gaston Leroux a créé Rouletabille, Conan Doyle Sherlock Holmes et Georges Simenon le commissaire Maigret.",
       "en": {
-        "text": "Which writer created Arsène Lupin?",
-        "explanation": "Maurice Leblanc, in 1905. He even pitted him against « Herlock Sholmes », a not-so-subtle nod to Conan Doyle's detective. Gaston Leroux created Rouletabille."
+        "text": "Which writer invented the character Arsène Lupin?",
+        "explanation": "Arsène Lupin was invented by Maurice Leblanc, in 1905. Gaston Leroux created Rouletabille, Conan Doyle Sherlock Holmes and Georges Simenon Inspector Maigret."
       }
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Vrai ou faux : Molière est mort sur scène, en jouant Le Malade imaginaire.",
+      "text": "Vrai ou faux : Molière est mort sur scène, pendant une pièce de théâtre.",
       "timeLimitSec": 15,
       "basePoints": 1000,
       "choices": [
@@ -329,16 +329,16 @@
           "isCorrect": true
         }
       ],
-      "explanation": "Faux, même si c'est une légende tenace : pris d'un malaise sur scène lors de la 4e représentation, il est mort quelques heures plus tard chez lui, rue de Richelieu.",
+      "explanation": "C'est faux, même si beaucoup de gens le croient. Molière s'est senti mal en jouant « Le Malade imaginaire », en 1673. Il est mort chez lui quelques heures plus tard.",
       "en": {
-        "text": "True or false: Molière died on stage, playing The Imaginary Invalid.",
+        "text": "True or false: Molière died on stage, during a play.",
         "choices": ["True", "False"],
-        "explanation": "False, though it's a stubborn legend: taken ill on stage at the 4th performance, he died a few hours later at home, rue de Richelieu."
+        "explanation": "It is false, even though many people believe it. Molière felt ill while performing \"The Imaginary Invalid\", in 1673. He died at home a few hours later."
       }
     },
     {
       "type": "SLIDER",
-      "text": "En quelle année Les Misérables ont-ils été publiés ?",
+      "text": "En quelle année Victor Hugo a-t-il publié « Les Misérables » ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "slider": {
@@ -348,28 +348,28 @@
         "correct": 1862,
         "margin": 2
       },
-      "explanation": "En 1862, simultanément à Paris et à Bruxelles. Hugo aurait envoyé à son éditeur le télégramme « ? » et reçu en réponse « ! » pour savoir si le livre se vendait.",
+      "explanation": "Le livre est sorti en 1862. Victor Hugo vivait alors en exil sur l'île de Guernesey, car il s'opposait à l'empereur Napoléon III.",
       "en": {
-        "text": "In which year was Les Misérables published?",
-        "explanation": "In 1862, in Paris and Brussels at the same time. Hugo supposedly sent his publisher the telegram « ? » and got « ! » back, to find out if the book was selling."
+        "text": "In which year did Victor Hugo publish \"Les Misérables\"?",
+        "explanation": "The book was published in 1862. Victor Hugo was then living in exile on the island of Guernsey, because he opposed Emperor Napoleon III."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Quel héros d'Edmond Rostand est connu pour son très long nez ?",
+      "text": "Quel héros de théâtre, créé par Edmond Rostand, est célèbre pour son très long nez ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "acceptedAnswers": ["Cyrano de Bergerac", "Cyrano"],
       "typoTolerance": true,
-      "explanation": "Cyrano de Bergerac (1897), avec sa célèbre « tirade du nez ». Le personnage s'inspire d'un vrai écrivain du XVIIe siècle, Savinien de Cyrano de Bergerac.",
+      "explanation": "C'est Cyrano de Bergerac, dans la pièce du même nom (1897). Dans une scène célèbre, il invente lui-même des moqueries sur son nez. Un vrai écrivain du XVIIe siècle portait ce nom.",
       "en": {
-        "text": "Which Edmond Rostand hero is known for his very long nose?",
-        "explanation": "Cyrano de Bergerac (1897), with his famous « nose speech ». The character is based on a real 17th-century writer, Savinien de Cyrano de Bergerac."
+        "text": "Which hero of the stage, created by Edmond Rostand, is famous for his very long nose?",
+        "explanation": "It is Cyrano de Bergerac, in the play of the same name (1897). In a famous scene, he makes up jokes about his own nose. A real 17th-century writer had this name."
       }
     },
     {
       "type": "DRAW",
-      "text": "Dessine-moi… un mouton 🐑 Ou plutôt l'un de ces mots (à faire deviner !)",
+      "text": "Un joueur dessine en secret un mot lié aux livres. Les autres, écrivez ce que vous devinez !",
       "timeLimitSec": 90,
       "basePoints": 1000,
       "words": [
@@ -385,12 +385,12 @@
         "nez de Cyrano"
       ],
       "en": {
-        "text": "Draw me… a sheep 🐑 Or rather one of these words (make them guess!)"
+        "text": "One player secretly draws a word linked to books. Everyone else, type what you think it is!"
       }
     },
     {
       "type": "MCQ",
-      "text": "Le Comte de Monte-Cristo d'Alexandre Dumas est avant tout un roman de…",
+      "text": "Quel est le sujet principal du roman « Le Comte de Monte-Cristo » d'Alexandre Dumas ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -411,38 +411,38 @@
           "isCorrect": false
         }
       ],
-      "explanation": "Vengeance : Edmond Dantès, emprisonné à tort au château d'If, s'évade, trouve un trésor sur l'île de Monte-Cristo et punit un à un ceux qui l'ont trahi.",
+      "explanation": "C'est la vengeance. Edmond Dantès est mis en prison alors qu'il est innocent. Il s'évade, trouve un trésor et punit un par un ceux qui l'ont trahi.",
       "en": {
-        "text": "Alexandre Dumas's The Count of Monte Cristo is above all a novel about…",
+        "text": "What is the main theme of Alexandre Dumas's novel \"The Count of Monte Cristo\"?",
         "choices": ["piracy", "revenge", "science fiction", "chivalry"],
-        "explanation": "Revenge: Edmond Dantès, wrongly imprisoned in the Château d'If, escapes, finds a treasure on the island of Monte Cristo and punishes those who betrayed him one by one."
+        "explanation": "It is revenge. Edmond Dantès is put in prison although he is innocent. He escapes, finds a treasure and punishes one by one those who betrayed him."
       }
     },
     {
       "type": "BLUFF",
-      "text": "Mytho ! 🤥 George Sand était une femme. Quel était son vrai prénom (celui qu'on utilisait) ?",
+      "text": "Mytho ! 🤥 L'écrivain George Sand était une femme. Quel était son vrai prénom d'usage ?",
       "timeLimitSec": 45,
       "basePoints": 1000,
       "truth": "Aurore",
       "voteTimeSec": 20,
-      "explanation": "Aurore Dupin, baronne Dudevant. Elle prend un pseudonyme masculin pour être publiée et lue sérieusement, et fait scandale en portant le pantalon.",
+      "explanation": "Elle s'appelait Aurore Dupin. Elle a pris un nom d'homme pour publier ses livres. Elle portait aussi des pantalons, ce qui choquait à son époque.",
       "en": {
-        "text": "Bluff! 🤥 George Sand was a woman. What was her real first name (the one she went by)?",
-        "explanation": "Aurore Dupin, Baroness Dudevant. She took a male pen name to be published and taken seriously, and caused a scandal by wearing trousers."
+        "text": "Bluff! 🤥 The writer George Sand was a woman. What was the real first name she went by?",
+        "explanation": "Her name was Aurore Dupin. She took a man's name to publish her books. She also wore trousers, which was shocking in her day."
       }
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Finale 🏆 Quel recueil de Baudelaire, publié en 1857, a été condamné pour « outrage à la morale publique » ?",
+      "text": "Finale 🏆 Quel livre de poèmes de Baudelaire a été condamné par la justice en 1857 ?",
       "timeLimitSec": 25,
       "basePoints": 2000,
       "acceptedAnswers": ["Les Fleurs du mal", "Fleurs du mal"],
       "typoTolerance": true,
-      "explanation": "Les Fleurs du mal. Six poèmes furent censurés ; la condamnation n'a été annulée qu'en 1949, près d'un siècle plus tard.",
+      "explanation": "Ce livre est « Les Fleurs du mal ». Les juges l'ont trouvé immoral et ont interdit six poèmes. Cette condamnation n'a été annulée qu'en 1949.",
       "en": {
-        "text": "Final 🏆 Which Baudelaire collection, published in 1857, was condemned for \"offence to public morals\"?",
+        "text": "Final 🏆 Which book of poems by Baudelaire was condemned by a court in 1857?",
         "acceptedAnswers": ["The Flowers of Evil", "Flowers of Evil"],
-        "explanation": "Les Fleurs du mal (The Flowers of Evil). Six poems were banned; the conviction was only overturned in 1949, almost a century later."
+        "explanation": "This book is \"The Flowers of Evil\" (Les Fleurs du mal). The judges found it immoral and banned six poems. This conviction was only overturned in 1949."
       }
     }
   ]

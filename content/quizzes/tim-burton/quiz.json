@@ -6,7 +6,7 @@
   "questions": [
     {
       "type": "MCQ",
-      "text": "Rébus 🎬 : 😴 + 🕳️ + 🎃🐴 = quel film de Tim Burton ?",
+      "text": "Quel film de Tim Burton se cache derrière ce rébus : 😴 + 🕳️ + 🎃🐴 ? Pensez en anglais !",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -28,13 +28,15 @@
         }
       ],
       "en": {
-        "text": "Rebus 🎬: 😴 + 🕳️ + 🎃🐴 = which Tim Burton film?",
-        "choices": ["Corpse Bride", "Dark Shadows", "Sleepy Hollow", "Beetlejuice"]
-      }
+        "text": "Which Tim Burton film is hidden in this picture puzzle: 😴 + 🕳️ + 🎃🐴?",
+        "choices": ["Corpse Bride", "Dark Shadows", "Sleepy Hollow", "Beetlejuice"],
+        "explanation": "It is \"Sleepy Hollow\" (1999): \"sleepy\" for the tired face and \"hollow\" for the hole. The headless horseman is the monster of the film."
+      },
+      "explanation": "C'est « Sleepy Hollow » (1999). En anglais, « sleepy » veut dire endormi et « hollow » veut dire creux. Le cavalier sans tête est le monstre du film."
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Vrai ou faux : avant de devenir réalisateur, Tim Burton a été animateur chez Disney.",
+      "text": "Vrai ou faux : Tim Burton a travaillé comme dessinateur chez Disney avant de réaliser des films.",
       "imageUrl": "images/tim-burton.jpg",
       "timeLimitSec": 15,
       "basePoints": 1000,
@@ -49,13 +51,15 @@
         }
       ],
       "en": {
-        "text": "True or false: before becoming a director, Tim Burton was an animator at Disney.",
-        "choices": ["True", "False"]
-      }
+        "text": "True or false: Tim Burton worked as an animator at Disney before directing films.",
+        "choices": ["True", "False"],
+        "explanation": "It is true. In the early 80s, he worked at Disney, for example on the animated film \"The Fox and the Hound\"."
+      },
+      "explanation": "C'est vrai. Au début des années 80, il a travaillé chez Disney, par exemple sur le dessin animé « Rox et Rouky »."
     },
     {
       "type": "MCQ",
-      "text": "Blind test 🎵 De quel film vient cette chanson ?",
+      "text": "Écoutez 🎵 De quel film d'animation cette chanson vient-elle ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "audio": {
@@ -82,13 +86,15 @@
         }
       ],
       "en": {
-        "text": "Blind test 🎵 Which film is this song from?",
-        "choices": ["The Nightmare Before Christmas", "Corpse Bride", "Frankenweenie", "Coraline"]
-      }
+        "text": "Listen 🎵 Which animated film does this song come from?",
+        "choices": ["The Nightmare Before Christmas", "Corpse Bride", "Frankenweenie", "Coraline"],
+        "explanation": "This song, \"This Is Halloween\", comes from \"The Nightmare Before Christmas\" (1993). It is heard at the very start of the film, when we discover Halloween Town."
+      },
+      "explanation": "Cette chanson, « This Is Halloween », vient de « L'Étrange Noël de monsieur Jack » (1993). On l'entend au tout début du film, quand on découvre la ville d'Halloween."
     },
     {
       "type": "TRUE_FALSE",
-      "text": "Vrai ou faux : Tim Burton a lui-même réalisé L'Étrange Noël de monsieur Jack (1993).",
+      "text": "Vrai ou faux : Tim Burton est le réalisateur de « L'Étrange Noël de monsieur Jack » (1993).",
       "timeLimitSec": 15,
       "basePoints": 2000,
       "choices": [
@@ -102,13 +108,15 @@
         }
       ],
       "en": {
-        "text": "True or false: Tim Burton himself directed The Nightmare Before Christmas (1993).",
-        "choices": ["True", "False"]
-      }
+        "text": "True or false: Tim Burton is the director of \"The Nightmare Before Christmas\" (1993).",
+        "choices": ["True", "False"],
+        "explanation": "It is false. The director is Henry Selick. Tim Burton came up with the story and the characters, and he produced the film."
+      },
+      "explanation": "C'est faux. Le réalisateur est Henry Selick. Tim Burton a imaginé l'histoire et les personnages, et il a produit le film."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Zoom 🔍 Qui est cet acteur, à la fois Beetlejuice et Batman chez Burton ?",
+      "text": "Quel acteur, sur cette photo, a joué Beetlejuice et Batman dans des films de Tim Burton ?",
       "imageUrl": "images/michael-keaton.jpg",
       "imageEffect": "zoom",
       "timeLimitSec": 30,
@@ -116,12 +124,14 @@
       "acceptedAnswers": ["Michael Keaton", "Keaton"],
       "typoTolerance": true,
       "en": {
-        "text": "Zoom 🔍 Who is this actor, both Beetlejuice and Batman for Burton?"
-      }
+        "text": "Which actor, in this photo, played both Beetlejuice and Batman in Tim Burton films?",
+        "explanation": "It is Michael Keaton. He played Beetlejuice, then Batman the following year. He played Beetlejuice again in 2024, in \"Beetlejuice Beetlejuice\"."
+      },
+      "explanation": "C'est Michael Keaton. Il a joué Beetlejuice, puis Batman l'année suivante. Il a repris le rôle de Beetlejuice en 2024, dans « Beetlejuice Beetlejuice »."
     },
     {
       "type": "MCQ",
-      "text": "Qui a dit ? « T'as déjà dansé avec le diable au clair de lune ? »",
+      "text": "Dans le « Batman » de Tim Burton, qui demande : « T'as déjà dansé avec le diable au clair de lune ? »",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "choices": [
@@ -143,13 +153,15 @@
         }
       ],
       "en": {
-        "text": "Who said it? \"You ever dance with the devil in the pale moonlight?\"",
-        "choices": ["Batman", "The Joker", "The Penguin", "Beetlejuice"]
-      }
+        "text": "In Tim Burton's \"Batman\", who asks: \"You ever dance with the devil in the pale moonlight?\"",
+        "choices": ["Batman", "The Joker", "The Penguin", "Beetlejuice"],
+        "explanation": "It is the Joker, played by Jack Nicholson. He asks his victims this question before killing them. This is how Batman understands who killed his parents."
+      },
+      "explanation": "C'est le Joker, joué par Jack Nicholson. Il pose cette question à ses victimes avant de les tuer. Batman comprend ainsi qui a tué ses parents."
     },
     {
       "type": "SLIDER",
-      "text": "En quelle année est sorti le Batman de Tim Burton, avec Jack Nicholson en Joker ?",
+      "text": "En quelle année le film « Batman » de Tim Burton est-il sorti au cinéma ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "slider": {
@@ -160,12 +172,14 @@
         "margin": 2
       },
       "en": {
-        "text": "In which year was Tim Burton's Batman, with Jack Nicholson as the Joker, released?"
-      }
+        "text": "In which year was Tim Burton's film \"Batman\" released in cinemas?",
+        "explanation": "The film was released in 1989. Michael Keaton plays Batman and Jack Nicholson the Joker. Tim Burton directed the sequel, \"Batman Returns\", in 1992."
+      },
+      "explanation": "Le film est sorti en 1989. Michael Keaton y joue Batman et Jack Nicholson le Joker. Tim Burton a réalisé la suite, « Batman : Le Défi », en 1992."
     },
     {
       "type": "POLL",
-      "text": "Sondage 🗳️ Ton film de Tim Burton préféré ?",
+      "text": "Sondage 🗳️ Parmi ces films de Tim Burton, lequel préfères-tu ?",
       "timeLimitSec": 20,
       "basePoints": 0,
       "choices": [
@@ -183,7 +197,7 @@
         }
       ],
       "en": {
-        "text": "Poll 🗳️ Your favourite Tim Burton film?",
+        "text": "Poll 🗳️ Which of these Tim Burton films do you like best?",
         "choices": [
           "Beetlejuice",
           "Edward Scissorhands",
@@ -194,7 +208,7 @@
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Pixels 👾 Ce compositeur signe la musique de presque tous les films de Burton. Qui est-ce ?",
+      "text": "Quel compositeur, sur cette photo, a écrit la musique de presque tous les films de Tim Burton ?",
       "imageUrl": "images/danny-elfman.jpg",
       "imageEffect": "pixelate",
       "timeLimitSec": 30,
@@ -202,12 +216,14 @@
       "acceptedAnswers": ["Danny Elfman", "Elfman"],
       "typoTolerance": true,
       "en": {
-        "text": "Pixels 👾 This composer scores almost all of Burton's films. Who is he?"
-      }
+        "text": "Which composer, in this photo, wrote the music for almost all of Tim Burton's films?",
+        "explanation": "It is Danny Elfman. He has worked with Tim Burton since 1985. He also sings for Jack in \"The Nightmare Before Christmas\"."
+      },
+      "explanation": "C'est Danny Elfman. Il travaille avec Tim Burton depuis 1985. Il chante aussi pour Jack dans « L'Étrange Noël de monsieur Jack »."
     },
     {
       "type": "MCQ",
-      "text": "Blind test 🎵 Pour quel film de Burton Danny Elfman a-t-il composé ce thème ?",
+      "text": "Écoutez 🎵 Pour quel film de Tim Burton cette musique a-t-elle été écrite ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "audio": {
@@ -234,13 +250,15 @@
         }
       ],
       "en": {
-        "text": "Blind test 🎵 For which Burton film did Danny Elfman compose this theme?",
-        "choices": ["Beetlejuice", "Edward Scissorhands", "Mars Attacks!", "Batman"]
-      }
+        "text": "Listen 🎵 Which Tim Burton film was this music written for?",
+        "choices": ["Beetlejuice", "Edward Scissorhands", "Mars Attacks!", "Batman"],
+        "explanation": "Danny Elfman wrote this music for \"Batman\" (1989). It was later used as the model for the opening of the Batman animated series."
+      },
+      "explanation": "Danny Elfman a écrit cette musique pour « Batman » (1989). Elle a ensuite servi de modèle pour le générique de la série animée Batman."
     },
     {
       "type": "MCQ",
-      "text": "Trouve l'intrus 🕵️ Dans lequel de ces films de Burton Johnny Depp ne joue-t-il PAS ?",
+      "text": "Dans lequel de ces films de Tim Burton l'acteur Johnny Depp ne joue-t-il PAS ?",
       "timeLimitSec": 20,
       "basePoints": 2000,
       "choices": [
@@ -262,13 +280,15 @@
         }
       ],
       "en": {
-        "text": "Odd one out 🕵️ In which of these Burton films does Johnny Depp NOT appear?",
-        "choices": ["Ed Wood", "Big Fish", "Sleepy Hollow", "Edward Scissorhands"]
-      }
+        "text": "In which of these Tim Burton films does the actor Johnny Depp NOT appear?",
+        "choices": ["Ed Wood", "Big Fish", "Sleepy Hollow", "Edward Scissorhands"],
+        "explanation": "Johnny Depp is not in \"Big Fish\" (2003). The hero of this film is played by Ewan McGregor as a young man and by Albert Finney as an old man."
+      },
+      "explanation": "Johnny Depp ne joue pas dans « Big Fish » (2003). Le héros de ce film est joué par Ewan McGregor quand il est jeune et par Albert Finney quand il est âgé."
     },
     {
       "type": "SLIDER",
-      "text": "Combien de films de Tim Burton Johnny Depp a-t-il tournés (rôles vocaux compris) ?",
+      "text": "Dans combien de films réalisés par Tim Burton Johnny Depp a-t-il joué, voix comprises ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "slider": {
@@ -280,12 +300,14 @@
         "unit": "films"
       },
       "en": {
-        "text": "How many Tim Burton films has Johnny Depp made (voice roles included)?"
-      }
+        "text": "How many films directed by Tim Burton has Johnny Depp been in, counting voice roles?",
+        "explanation": "Johnny Depp has been in 8 Tim Burton films. The first is \"Edward Scissorhands\" (1990) and the last is \"Dark Shadows\" (2012)."
+      },
+      "explanation": "Johnny Depp a joué dans 8 films de Tim Burton. Le premier est « Edward aux mains d'argent » (1990) et le dernier « Dark Shadows » (2012)."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Blind test 🎵 Pendant un dîner, des invités possédés dansent sur ce tube. Quel film ?",
+      "text": "Écoutez 🎵 Dans quel film des invités ensorcelés dansent-ils sur cette chanson pendant un dîner ?",
       "timeLimitSec": 25,
       "basePoints": 1000,
       "audio": {
@@ -296,12 +318,14 @@
       "acceptedAnswers": ["Beetlejuice", "Beetle Juice"],
       "typoTolerance": true,
       "en": {
-        "text": "Blind test 🎵 At a dinner party, possessed guests dance to this hit. Which film?"
-      }
+        "text": "Listen 🎵 In which film do guests under a spell dance to this song during a dinner?",
+        "explanation": "This scene is in \"Beetlejuice\" (1988). Ghosts force the guests to dance. The song is called \"Day-O\" and it is sung by Harry Belafonte."
+      },
+      "explanation": "Cette scène est dans « Beetlejuice » (1988). Des fantômes forcent les invités à danser. La chanson s'appelle « Day-O » et elle est chantée par Harry Belafonte."
     },
     {
       "type": "MCQ",
-      "text": "Flou 🌫️ Cette actrice a joué Mrs Lovett dans Sweeney Todd. Qui est-ce ?",
+      "text": "Quelle actrice, sur cette photo, joue Mrs Lovett dans le film « Sweeney Todd » ?",
       "imageUrl": "images/helena-bonham-carter.jpg",
       "imageEffect": "blur",
       "timeLimitSec": 20,
@@ -325,12 +349,14 @@
         }
       ],
       "en": {
-        "text": "Blur 🌫️ This actress played Mrs Lovett in Sweeney Todd. Who is she?"
-      }
+        "text": "Which actress, in this photo, plays Mrs Lovett in the film \"Sweeney Todd\"?",
+        "explanation": "It is Helena Bonham Carter, in this 2007 film. She has been in several films by Tim Burton, who was her partner for many years."
+      },
+      "explanation": "C'est Helena Bonham Carter, dans ce film de 2007. Elle a joué dans plusieurs films de Tim Burton, qui a longtemps été son compagnon."
     },
     {
       "type": "MCQ",
-      "text": "Qui a dit ? « Qu'on lui coupe la tête ! » (Alice au pays des merveilles, 2010)",
+      "text": "Dans « Alice au pays des merveilles » (2010), qui crie « Qu'on lui coupe la tête ! » ?",
       "timeLimitSec": 15,
       "basePoints": 1000,
       "choices": [
@@ -352,13 +378,15 @@
         }
       ],
       "en": {
-        "text": "Who said it? \"Off with his head!\" (Alice in Wonderland, 2010)",
-        "choices": ["The White Queen", "The Mad Hatter", "The Red Queen", "The Knave of Hearts"]
-      }
+        "text": "In \"Alice in Wonderland\" (2010), who shouts \"Off with his head!\"?",
+        "choices": ["The White Queen", "The Mad Hatter", "The Red Queen", "The Knave of Hearts"],
+        "explanation": "It is the Red Queen, played by Helena Bonham Carter. Her sister, the White Queen, is played by Anne Hathaway."
+      },
+      "explanation": "C'est la Reine Rouge, jouée par Helena Bonham Carter. Sa sœur, la Reine Blanche, est jouée par Anne Hathaway."
     },
     {
       "type": "TYPE_ANSWER",
-      "text": "Rébus 🎬 : 🍫 + 🏭 + 🎫✨ = quel film de Burton sorti en 2005 ?",
+      "text": "Quel film de Tim Burton, sorti en 2005, se cache derrière ce rébus : 🍫 + 🏭 + 🎫 ?",
       "timeLimitSec": 30,
       "basePoints": 1000,
       "acceptedAnswers": [
@@ -368,12 +396,14 @@
       ],
       "typoTolerance": true,
       "en": {
-        "text": "Rebus 🎬: 🍫 + 🏭 + 🎫✨ = which Burton film released in 2005?"
-      }
+        "text": "Which Tim Burton film, released in 2005, is hidden in this picture puzzle: 🍫 + 🏭 + 🎫?",
+        "explanation": "It is \"Charlie and the Chocolate Factory\", based on a novel by Roald Dahl. Johnny Depp plays Willy Wonka, the owner of the chocolate factory."
+      },
+      "explanation": "C'est « Charlie et la Chocolaterie », tiré d'un roman de Roald Dahl. Johnny Depp y joue Willy Wonka, le patron de l'usine de chocolat."
     },
     {
       "type": "MCQ",
-      "text": "Zoom 🔍 Qui incarne Mercredi Addams dans la série Mercredi de Tim Burton ?",
+      "text": "Quelle actrice joue Mercredi Addams dans la série « Mercredi », sortie en 2022 ?",
       "imageUrl": "images/jenna-ortega.jpg",
       "imageEffect": "zoom",
       "timeLimitSec": 20,
@@ -397,12 +427,14 @@
         }
       ],
       "en": {
-        "text": "Zoom 🔍 Who plays Wednesday Addams in Tim Burton's series Wednesday?"
-      }
+        "text": "Which actress plays Wednesday Addams in the series \"Wednesday\", released in 2022?",
+        "explanation": "Wednesday is played by Jenna Ortega. Christina Ricci, who played Wednesday in the 90s films, has another role in this series."
+      },
+      "explanation": "Mercredi est jouée par Jenna Ortega. Christina Ricci, qui jouait Mercredi dans les films des années 90, a un autre rôle dans cette série."
     },
     {
       "type": "MCQ",
-      "text": "Sur quel titre des Cramps Mercredi danse-t-elle au bal ? (écoutez la réponse 🎵)",
+      "text": "Sur quelle chanson du groupe The Cramps Mercredi danse-t-elle au bal de son école ?",
       "timeLimitSec": 20,
       "basePoints": 1000,
       "audio": {
@@ -430,12 +462,14 @@
         }
       ],
       "en": {
-        "text": "To which Cramps song does Wednesday dance at the ball? (listen to the answer 🎵)"
-      }
+        "text": "Which song by the band The Cramps does Wednesday dance to at her school ball?",
+        "explanation": "She dances to \"Goo Goo Muck\", the song you are hearing. The actress Jenna Ortega made up this dance herself."
+      },
+      "explanation": "Elle danse sur « Goo Goo Muck », la chanson que vous entendez. L'actrice Jenna Ortega a inventé cette danse elle-même."
     },
     {
       "type": "SLIDER",
-      "text": "Alice au pays des merveilles (2010), son plus gros succès, a rapporté combien dans le monde ?",
+      "text": "Combien de millions de dollars « Alice au pays des merveilles » (2010) a-t-il rapportés dans le monde ?",
       "timeLimitSec": 30,
       "basePoints": 2000,
       "slider": {
@@ -447,13 +481,15 @@
         "unit": "M$"
       },
       "en": {
-        "text": "Alice in Wonderland (2010), his biggest hit, made how much worldwide?",
-        "unit": "$M"
-      }
+        "text": "How many million dollars did \"Alice in Wonderland\" (2010) make worldwide?",
+        "unit": "$M",
+        "explanation": "The film made about 1,025 million dollars, a little over one billion. It is Tim Burton's biggest success."
+      },
+      "explanation": "Le film a rapporté environ 1 025 millions de dollars, soit un peu plus d'un milliard. C'est le plus gros succès de Tim Burton."
     },
     {
       "type": "SLIDER",
-      "text": "Dernière ! Combien de fois faut-il dire son nom pour invoquer Beetlejuice ?",
+      "text": "Finale 🏆 Combien de fois faut-il dire le nom de Beetlejuice pour le faire apparaître ?",
       "timeLimitSec": 15,
       "basePoints": 1000,
       "slider": {
@@ -465,9 +501,11 @@
         "unit": "fois"
       },
       "en": {
-        "text": "Last one! How many times do you have to say his name to summon Beetlejuice?",
-        "unit": "times"
-      }
+        "text": "Final 🏆 How many times must you say Beetlejuice's name to make him appear?",
+        "unit": "times",
+        "explanation": "You must say his name 3 times in a row. Saying it another 3 times sends him away."
+      },
+      "explanation": "Il faut dire son nom 3 fois de suite. Le dire encore 3 fois le fait repartir."
     }
   ]
 }
