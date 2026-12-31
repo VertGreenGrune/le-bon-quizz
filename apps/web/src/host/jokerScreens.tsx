@@ -36,37 +36,38 @@ export function JokerAnnouncements() {
   }, [current]);
 
   return (
-    <div className="pointer-events-none fixed inset-x-0 top-[32vh] z-40 flex justify-center px-8">
+    // A small banner just under the header, so it never hides the question.
+    <div className="pointer-events-none fixed inset-x-0 top-[4.5rem] z-40 flex justify-center px-8">
       <AnimatePresence mode="wait">
         {current && (
           <motion.div
             key={current.key}
             role="status"
             data-testid="joker-announcement"
-            initial={{ scale: 0.3, rotate: -8, opacity: 0 }}
-            animate={{ scale: 1, rotate: 0, opacity: 1 }}
-            exit={{ scale: 1.3, opacity: 0 }}
-            transition={{ type: 'spring', stiffness: 320, damping: 16 }}
-            className={`flex items-center gap-6 rounded-3xl px-10 py-6 shadow-2xl ${
+            initial={{ y: -60, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            exit={{ y: -60, opacity: 0 }}
+            transition={{ type: 'spring', stiffness: 380, damping: 26 }}
+            className={`flex max-w-[70vw] items-center gap-3 rounded-full px-5 py-1.5 shadow-xl ${
               current.blocked ? 'bg-sky-200 text-sky-950' : 'bg-white text-brand'
             }`}
           >
             <motion.span
-              className="text-8xl"
+              className="text-3xl"
               animate={{ rotate: [0, -12, 12, -6, 0], scale: [1, 1.2, 1] }}
               transition={{ duration: 0.8 }}
               aria-hidden="true"
             >
               {current.blocked ? '🛡️' : JOKERS[current.joker].icon}
             </motion.span>
-            <Avatar id={current.by.avatar} size="lg" />
-            <span className="flex flex-col">
-              <span className="text-4xl font-black">{announcement(current).title}</span>
-              <span className="text-2xl font-semibold opacity-75">
+            <Avatar id={current.by.avatar} size="sm" />
+            <span className="flex min-w-0 items-baseline gap-2">
+              <span className="truncate text-xl font-black">{announcement(current).title}</span>
+              <span className="truncate text-base font-semibold opacity-75">
                 {announcement(current).detail}
               </span>
             </span>
-            {current.target && <Avatar id={current.target.avatar} size="lg" />}
+            {current.target && <Avatar id={current.target.avatar} size="sm" />}
           </motion.div>
         )}
       </AnimatePresence>
